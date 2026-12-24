@@ -10,7 +10,7 @@ To add or update assets: `python3 game-assets/tools/publish.py <name> ...`
 ## Catalog
 
 <!-- catalog:start -->
-25 assets published.
+26 assets published.
 
 | | Asset | Models | Textures and source files |
 |---|---|---|---|
@@ -29,6 +29,7 @@ To add or update assets: `python3 game-assets/tools/publish.py <name> ...`
 | <img src="assets/katana/previews/hero_side.jpg" width="220"> | [Katana](assets/katana/previews) | [GLB](assets/katana/SM_Katana.glb) · FBX [LOD0](assets/katana/SM_Katana_LOD0.fbx) · [LOD1](assets/katana/SM_Katana_LOD1.fbx) · [LOD2](assets/katana/SM_Katana_LOD2.fbx) | [4K maps](assets/katana/textures) · [Painter files](assets/katana/painter) · [Renders](assets/katana/renders) |
 | <img src="assets/laser_rifle/previews/hero.jpg" width="220"> | [Laser rifle](assets/laser_rifle/previews) | [GLB](assets/laser_rifle/SM_LaserRifle.glb) · FBX [LOD0](assets/laser_rifle/SM_LaserRifle_LOD0.fbx) · [LOD1](assets/laser_rifle/SM_LaserRifle_LOD1.fbx) · [LOD2](assets/laser_rifle/SM_LaserRifle_LOD2.fbx) | [4K maps](assets/laser_rifle/textures) · [Painter files](assets/laser_rifle/painter) · [Renders](assets/laser_rifle/renders) |
 | <img src="assets/mailbox/previews/hero.jpg" width="220"> | [Mailbox](assets/mailbox/previews) | [GLB](assets/mailbox/SM_Mailbox.glb) · FBX [LOD0](assets/mailbox/SM_Mailbox_LOD0.fbx) · [LOD1](assets/mailbox/SM_Mailbox_LOD1.fbx) · [LOD2](assets/mailbox/SM_Mailbox_LOD2.fbx) | [4K maps](assets/mailbox/textures) · [Painter files](assets/mailbox/painter) · [Renders](assets/mailbox/renders) |
+| <img src="assets/mounted_turret/previews/hero.jpg" width="220"> | [Mounted turret](assets/mounted_turret/previews) | [GLB](assets/mounted_turret/SM_MountedTurret.glb) · FBX [LOD0](assets/mounted_turret/SM_MountedTurret_LOD0.fbx) · [LOD1](assets/mounted_turret/SM_MountedTurret_LOD1.fbx) · [LOD2](assets/mounted_turret/SM_MountedTurret_LOD2.fbx) | [4K maps](assets/mounted_turret/textures) · [Painter files](assets/mounted_turret/painter) · [Renders](assets/mounted_turret/renders) |
 | <img src="assets/oil_drum/previews/hero.jpg" width="220"> | [Oil drum](assets/oil_drum/previews) | [GLB](assets/oil_drum/SM_OilDrum.glb) · FBX [LOD0](assets/oil_drum/SM_OilDrum_LOD0.fbx) · [LOD1](assets/oil_drum/SM_OilDrum_LOD1.fbx) · [LOD2](assets/oil_drum/SM_OilDrum_LOD2.fbx) | [4K maps](assets/oil_drum/textures) · [Painter files](assets/oil_drum/painter) · [Renders](assets/oil_drum/renders) |
 | <img src="assets/pump_shotgun/previews/hero_side.jpg" width="220"> | [Pump shotgun](assets/pump_shotgun/previews) | [GLB](assets/pump_shotgun/SM_PumpShotgun.glb) · FBX [LOD0](assets/pump_shotgun/SM_PumpShotgun_LOD0.fbx) · [LOD1](assets/pump_shotgun/SM_PumpShotgun_LOD1.fbx) · [LOD2](assets/pump_shotgun/SM_PumpShotgun_LOD2.fbx) | [4K maps](assets/pump_shotgun/textures) · [Painter files](assets/pump_shotgun/painter) · [Renders](assets/pump_shotgun/renders) |
 | <img src="assets/revolver/previews/hero_side.jpg" width="220"> | [Revolver](assets/revolver/previews) | [GLB](assets/revolver/SM_Revolver.glb) · FBX [LOD0](assets/revolver/SM_Revolver_LOD0.fbx) · [LOD1](assets/revolver/SM_Revolver_LOD1.fbx) · [LOD2](assets/revolver/SM_Revolver_LOD2.fbx) | [4K maps](assets/revolver/textures) · [Painter files](assets/revolver/painter) · [Renders](assets/revolver/renders) |

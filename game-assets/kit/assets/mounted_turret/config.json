@@ -1,0 +1,3 @@
+{"sets":{"base":"^(b_|bolts_base|bolts_cone|bolts_ring)","mount":"^(m_|bolts_trun|bolts_arm|bolts_disc)","gun":".*"},
+"uv_scale":{"(g_shield|g_side|g_eye|g_drum_[rl]|m_arm_[rlp])":1.25,"(g_core|b_gear|m_cross|b_plate$|m_disc|g_barrel$)":0.7,"(b_cables|m_hoses|b_leg_ribs)":0.7},
+"bevel_radius":0.0016,"edge_radius":0.0045,"ao_dist":0.16,"cav_dist":0.013,"margin":0.0010,"concave_max":30000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

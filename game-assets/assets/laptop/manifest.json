@@ -1,0 +1,367 @@
+{
+ "name": "laptop",
+ "digest": "744be2114b8722a209ba3bcebd2b0ac881f38645ea942009ca46b0077b15454a",
+ "total_bytes": 166132158,
+ "files": [
+  {
+   "path": "SM_Laptop.glb",
+   "bytes": 8964832,
+   "sha256": "e84f966936e8274119fa0eebd57885f176f4be0473c4aa223277b684c134919b"
+  },
+  {
+   "path": "SM_Laptop_LOD0.fbx",
+   "bytes": 1814172,
+   "sha256": "d2bf820c48803a3fa7f969421ca5cecbe42a3f9fd4f77a19dee4b201a1694aec"
+  },
+  {
+   "path": "SM_Laptop_LOD1.fbx",
+   "bytes": 1101100,
+   "sha256": "bda00fadf9286ec9b71c4e70c66353214780456f05895d59981f3459229132bd"
+  },
+  {
+   "path": "SM_Laptop_LOD2.fbx",
+   "bytes": 653980,
+   "sha256": "8a9cd69c8b4089bebb8ae88678a9dcdab2dca1fb3de305a996efca3543d1d8a8"
+  },
+  {
+   "path": "painter/SM_Laptop_low.fbx",
+   "bytes": 1814172,
+   "sha256": "d2bf820c48803a3fa7f969421ca5cecbe42a3f9fd4f77a19dee4b201a1694aec"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_badge_engraving.png",
+   "bytes": 83915,
+   "sha256": "a3cbccb121ae21568ba76d00a065b9de2c2912f24de354714cdd60603acb094e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_bare_magnesium.png",
+   "bytes": 165863,
+   "sha256": "fb8f835f22a921397ad257effe6fc03e95d70d440ea07d6408cd68205d7599d6"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_coat_primer.png",
+   "bytes": 185383,
+   "sha256": "8af271108502b2228692be793c2f725d311f5222aeea626a363f45fe1d458e71"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_coffee_ring.png",
+   "bytes": 96799,
+   "sha256": "56095aace97eba86aa98b25cfc80e2c8bb40e46a04cf603b8062d32a366f1762"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_crumbs.png",
+   "bytes": 92328,
+   "sha256": "bb78ef5ec8bd809afd18cf30cf16f908512edadc56496e801fd057f8e1bf9298"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_deep_scratches.png",
+   "bytes": 334139,
+   "sha256": "0d4a16ec64b5aa0d19fa147ba8b7b8e82a5eb7ecc76a5f9060343229297a544e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_dried_mud.png",
+   "bytes": 1582623,
+   "sha256": "ceea8a81e8eb8d2d354c2311a16b9be93c5379e1b9372f5496a5e6d30f7a924b"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_dust.png",
+   "bytes": 3592086,
+   "sha256": "5d551c2373690d36dc36a1829f3a9751a7360ddcbcc498d26b526c437d888c39"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_edge_polish.png",
+   "bytes": 1703718,
+   "sha256": "3a8bfd140ce9ef6184e688cd46ad022e321b50b80f8bc7c253e3243e89ca3066"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_grime.png",
+   "bytes": 1522673,
+   "sha256": "72f705578d5cd420f8f805ce386795973a37e2d5890a2f3d420452584861bab9"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_key_print.png",
+   "bytes": 150560,
+   "sha256": "476565a83c835fc8a812293c6a1d0c8f54ad98a4cd5a81675836847a62b2b13e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_labels.png",
+   "bytes": 90829,
+   "sha256": "48382517d8156e9d795c1ffd1bb393235e1ce4dd9ae6dd4f0dfac1cb9500fe0a"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_lint.png",
+   "bytes": 145630,
+   "sha256": "7fb862b1911801c9d7c264c4b1fff051951ae9a85509c79e3d1e44373ac34971"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_moulded_text.png",
+   "bytes": 81019,
+   "sha256": "cf51059608e7ba6aa7a47a83fc79753330dba4918a0ec217685d5dfb842d7246"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_print.png",
+   "bytes": 85134,
+   "sha256": "66a45806f7322403b807025c02d701657d4adc8cdfefee9150c7f6ad820cc306"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_scratches.png",
+   "bytes": 1391592,
+   "sha256": "d0793c9d6ddaaaaef3054415e983969deb556b0b0be6a57f0abfcefa629575fe"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_soft_touch_speckle.png",
+   "bytes": 960528,
+   "sha256": "ae54c0172f907dd78c437d81e180bceb39466bb2eb9c0f0ab0c0579ddea62e49"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_speaker_holes.png",
+   "bytes": 83946,
+   "sha256": "e3aa46062ae2933b96d745487338d79d61bf763d448d071760aac6b1d2e2b4f0"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_stickers.png",
+   "bytes": 79337,
+   "sha256": "b2e59d2fe5f7a6b9dee9eab845e3dea01eeb06349672bed89ec2e17822580a1e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Base_tape_note.png",
+   "bytes": 81088,
+   "sha256": "2fa14498d35384ffcd4ba48a3affa0b05ddc1f8cafa91e677ce449034a6447be"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_badge_engraving.png",
+   "bytes": 87850,
+   "sha256": "ab616644cc933c97f10c797ae07c6047c16b2e9527e6bb78994993b27152d7d9"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_bare_magnesium.png",
+   "bytes": 230780,
+   "sha256": "8967f7a36dfd597afb51d9e055be2ea871b225fd9af809c3c851c6703a534827"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_coat_primer.png",
+   "bytes": 256985,
+   "sha256": "a5027751344675c0f009ddf7fb7ed138624317540dea08acdf4bd9a49d68821a"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_deep_scratches.png",
+   "bytes": 332756,
+   "sha256": "a02e54231e7399b44fc8454ecf55c5fafdfc681b14b3f1c3a9c1df054f39f61e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_dried_mud.png",
+   "bytes": 410050,
+   "sha256": "7cc46c71fda6c2119bb2715655dcec35ef60c53f076b224c315319dfe6ecafed"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_dust.png",
+   "bytes": 1075829,
+   "sha256": "f43ee55c2f5d3fdf6821adba9576d9360c5aa545db8065cc4ddeb46262cf172b"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_edge_polish.png",
+   "bytes": 211879,
+   "sha256": "e00cad4bd03e6cee55e18b03435a0aba5d72d702dc53c458a3f873dd89b70cd5"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_grime.png",
+   "bytes": 1038832,
+   "sha256": "d2428d0e835edaae34355e37c24d5801ba08062a58330689a88850df19b5585a"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_hand_grease.png",
+   "bytes": 168943,
+   "sha256": "fa31c4091d4e026d435401e0fe4468bc42057b770c0b7eac4023b8c020edc960"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_key_marks_on_screen.png",
+   "bytes": 141218,
+   "sha256": "509b43e2b3e132b15c8865dbabdc1d34ac4d59dce7d866816bbbc74b8119e0fe"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_labels.png",
+   "bytes": 79281,
+   "sha256": "b6a397d6374860cbabdc2d5f356d4b05a0497a19ab16ed593c12b24d301b5595"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_mud_specks.png",
+   "bytes": 203904,
+   "sha256": "fa3a5cbe131009d92e472de8fe7bb50104a144c58b5c766e25afb3659a243204"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_print.png",
+   "bytes": 81755,
+   "sha256": "20676e18decae95e0a06bdfe2ee6f2112f75d685990b61d51cb695ca70fefbbd"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_scratches.png",
+   "bytes": 950428,
+   "sha256": "0c42b673723b481f938fe4b2f16c8f4a1138ca68502df1a193669f037b70c04c"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_screen.png",
+   "bytes": 84834,
+   "sha256": "410d7920568a9cebd8d10085181430932e3f96822fbf14cd17fc80f815e8ec0e"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_screen_specks.png",
+   "bytes": 104597,
+   "sha256": "d251e01c9f789ae33da69e862dc28a2879a42e73e6c1bbfbc006e7ef6472a446"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_soft_touch_speckle.png",
+   "bytes": 993471,
+   "sha256": "aa15e1af5c0cb73166d9d48e893e1b82162aff38616c5434f5c0a3f2731e10c3"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_sticker_backing.png",
+   "bytes": 90064,
+   "sha256": "b3dbd1ebd9a7a4dd2c43464b26dfaea2fee72896d25facfee5b522bc1d0a50d0"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_sticker_glue.png",
+   "bytes": 84819,
+   "sha256": "a674ae377e5370dd6d33abe2af87301b518bc6dc6d1366e99406f836707c3fe1"
+  },
+  {
+   "path": "painter/layer_masks/Laptop_Lid_stickers.png",
+   "bytes": 114641,
+   "sha256": "a9a502bba1cfd545212412fd7588b1b6e08ebd568b54343695121bd448241497"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 2697304,
+   "sha256": "22ada9f85f3ed6b07b9693d26988936b0eb0a422122f53fd57bd4db8a11d001e"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 4881078,
+   "sha256": "08a7a71747af19346c7d44a78c3489b193574971ed267c8a6ccb935c11663b21"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 346365,
+   "sha256": "bb5b1089cdbff6ad0975100710f26981265091389b383c466370afab4c5cd6b0"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 8181717,
+   "sha256": "2ed25479f323dfd1c1843ea1653949f521c5bdf002a6a4ae1224b8162b55cfcb"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 1285294,
+   "sha256": "ea6e03dccd2c5c77bcce393db2cdc5c83d9379c41c882a416bfb4f73c23712ee"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 2161436,
+   "sha256": "f4709b78d59dcf4a574bca5a0e26253fe438f16b645c1f2cf11e5f39eab9f2cf"
+  },
+  {
+   "path": "painter/mesh_maps/lid_ambient_occlusion.png",
+   "bytes": 1327805,
+   "sha256": "7958ba21c181c0ac6feb37ca73ff402b3bcb4120ff7db11908e605924042885d"
+  },
+  {
+   "path": "painter/mesh_maps/lid_curvature.png",
+   "bytes": 2776116,
+   "sha256": "426fb14d75af8cc164cf392eb33044d74c2dd56b11bc9bd93f98e557e0ff3637"
+  },
+  {
+   "path": "painter/mesh_maps/lid_id.png",
+   "bytes": 273521,
+   "sha256": "5f5feeac9e3ace1f5c5e16a3a716e8988a14ac4acf5dbce957b628a40e34ddef"
+  },
+  {
+   "path": "painter/mesh_maps/lid_normal_base.png",
+   "bytes": 2094486,
+   "sha256": "02d92e2e6b856341ccc447881088b90a170b09a8393965f2fdf6f6cd6c272bc9"
+  },
+  {
+   "path": "painter/mesh_maps/lid_position.png",
+   "bytes": 796545,
+   "sha256": "0bf85a4953452bef7ab7009221ae0c039123d3a4670f75e4cc8c788d0f2b23e9"
+  },
+  {
+   "path": "painter/mesh_maps/lid_world_space_normals.png",
+   "bytes": 434904,
+   "sha256": "2e62292aed2d42448dd325c28b0a26b91fdd5d97273f8a3319b8878076bb7445"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1546577,
+   "sha256": "5d6540258c1f852cdce7cbf5058c2f5c0b4428019d995d2f7b5c7f5a0f7156fe"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1338325,
+   "sha256": "d2164d6c51589f33d712fd247c054eb8dc3c7b556945871ffc81f969614993e9"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1589077,
+   "sha256": "03545bc8173927c59d32bf9f83b2ac04ca5ffc03ccb39ddb77c1ae7e4f5cdfa2"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1418881,
+   "sha256": "fdb014ccf8e0a12fc274558bbc7847cbe22e9c8c20d9bc9ad25b5e90611cc171"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1487495,
+   "sha256": "9400d8bcdf4589f928f847bef7f0ee0f78bd827f32a46989ea50b79f43cd3324"
+  },
+  {
+   "path": "textures/T_Laptop_Base_BaseColor.png",
+   "bytes": 10820881,
+   "sha256": "8363de11ee3077b32c13beeee7cb7ab15375a01eecd180b3fd0a93a9fc6200ab"
+  },
+  {
+   "path": "textures/T_Laptop_Base_Emissive.png",
+   "bytes": 226962,
+   "sha256": "2a697459fdb57a8c0a677065184b74de90d8b2af2120a8dd518b02debd547027"
+  },
+  {
+   "path": "textures/T_Laptop_Base_Height.png",
+   "bytes": 20223614,
+   "sha256": "2aed42692b4d2f375f7e53925c873a15a377aab71ec78844dccaf7848f112b2b"
+  },
+  {
+   "path": "textures/T_Laptop_Base_Normal.png",
+   "bytes": 17444123,
+   "sha256": "664bdaaaac6b05859277189f7b240e6df4f50a956b93c04bd811e736a43e80e9"
+  },
+  {
+   "path": "textures/T_Laptop_Base_ORM.png",
+   "bytes": 11847225,
+   "sha256": "6a11698ebfe6e237db65a088ca8ec4f87badceb50ecdf3ac20f2f9b0b05f1657"
+  },
+  {
+   "path": "textures/T_Laptop_Lid_BaseColor.png",
+   "bytes": 7364645,
+   "sha256": "7f661951d46e19dff41c9b72733190c7b75c6704632b119cdbba7a5a8d032dcf"
+  },
+  {
+   "path": "textures/T_Laptop_Lid_Emissive.png",
+   "bytes": 1326968,
+   "sha256": "185816aaa1aebf03abdeac9fa7f63cc24ead147eca8385ec289588c1198f85f3"
+  },
+  {
+   "path": "textures/T_Laptop_Lid_Height.png",
+   "bytes": 11749006,
+   "sha256": "7d04f925e0346bb9d896b88804abe44043a457f324ff47e88a317023090f9d8f"
+  },
+  {
+   "path": "textures/T_Laptop_Lid_Normal.png",
+   "bytes": 9162226,
+   "sha256": "6ec2a3c38e92d3ac76ca31c6be469283e64cfcf511cd6f81fd5821da52449220"
+  },
+  {
+   "path": "textures/T_Laptop_Lid_ORM.png",
+   "bytes": 7729220,
+   "sha256": "cee24cd3f63af5ad2c1860961ad333060ecff50653c945eaa1e0e9bdf47c92e4"
+  }
+ ]
+}

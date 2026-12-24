@@ -1,0 +1,342 @@
+{
+ "name": "war_hammer",
+ "digest": "dd8a3281f26c8dcc343726459c190205d908b05e977f9029a32d497aa837b422",
+ "total_bytes": 226456228,
+ "files": [
+  {
+   "path": "SM_WarHammer.glb",
+   "bytes": 12204996,
+   "sha256": "aad6f79038b6d33bf53e3cfbf44790db0b821a913cc11a2fa32970e7b9af7fe4"
+  },
+  {
+   "path": "SM_WarHammer_LOD0.fbx",
+   "bytes": 2387228,
+   "sha256": "ea56d06c949d3e8e2693f4c82303ddc2a60cdb2b3742e40548f15a1c484b89b0"
+  },
+  {
+   "path": "SM_WarHammer_LOD1.fbx",
+   "bytes": 1410028,
+   "sha256": "166acc6aefe3458aca4603ae8eeaa9f2f3a6d0011eac6f6b379956cdf50a3591"
+  },
+  {
+   "path": "SM_WarHammer_LOD2.fbx",
+   "bytes": 843612,
+   "sha256": "dbb983beae2658ff2ad75b8e9a0e654f7bff6b33af4a52538f74218f62214abb"
+  },
+  {
+   "path": "painter/SM_WarHammer_low.fbx",
+   "bytes": 2387228,
+   "sha256": "ea56d06c949d3e8e2693f4c82303ddc2a60cdb2b3742e40548f15a1c484b89b0"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_bone_cracks.png",
+   "bytes": 91060,
+   "sha256": "faea0557f78860a4aa2b3ed4ac64dfa6a0b32ced1b6cd91bff7e0d9753ee10b5"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_brand_burn.png",
+   "bytes": 108869,
+   "sha256": "ac67363faabd4bff802d0335a97a95fe588b5b9afad3b1f42874ab73b39c2fe0"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_cord_grooves.png",
+   "bytes": 1021069,
+   "sha256": "83c27a09b4fa386acc359698d36ccf070184641aed1bed069254f55e968d554f"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_dents.png",
+   "bytes": 110569,
+   "sha256": "e12c00e061421859f749a0bdbe2f17d24ceeaeec18a98a6b15e9cef1cd07f453"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_dried_mud.png",
+   "bytes": 2164884,
+   "sha256": "4eac34d0b50846022c9e9dfc030fdc96ff1563d4f5e97a664e3cbcfd1924d892"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_dust.png",
+   "bytes": 2821686,
+   "sha256": "2c5fd59e6138bd887b68e41ea13af7a7cb21eb7ba3a19d25ed5eb5a793c54187"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_edge_polish.png",
+   "bytes": 774423,
+   "sha256": "38a97d2fdf1e6189c4d0259c7f5b30df9465bd230abd1417e981cbf39b2c8afd"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_engraving.png",
+   "bytes": 189792,
+   "sha256": "bf7ce55639823a638376aa12f681fdc4fee0a6627b5ade8c35e3d44a4e05e5be"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_fire_scale.png",
+   "bytes": 406956,
+   "sha256": "b9eae87198d4842ff93f200c064a85b68ddc468894f4bd8bac1674b6e85b008d"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_gold_inlay.png",
+   "bytes": 126590,
+   "sha256": "a7f5c3000202f8063c3ed07ea0b68659cdfd9947cca14e8fe97db463eaecebf9"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_grime.png",
+   "bytes": 1790820,
+   "sha256": "8bdc12a199e94abdc965386a6c2b665b9aa506edac277283903de4ddbb149167"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_hand_grime.png",
+   "bytes": 1018842,
+   "sha256": "fb5e04d3e18d4c88e04cfb3f1d723925ec71a203e8fccbffe276171ef5a60543"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_hand_polish.png",
+   "bytes": 255788,
+   "sha256": "51ff93944cd16e2a13cf7949824a106aba7139df6c0cae1ddd01abb8c0cbb6d2"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_leather_creases.png",
+   "bytes": 238749,
+   "sha256": "4cb9c1b176b8c484e72440f66b333e8d358454acb2c3817a24c148f9a18a129d"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_patina.png",
+   "bytes": 624200,
+   "sha256": "a53916d1725addb6c72fb6b8aeab585dffe6f5790cb651457f13099b83762b0f"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_rust.png",
+   "bytes": 699787,
+   "sha256": "075115a7d4b431c40bb89e5cf31ef9cbfe2eb95f8d4498a9a2df52b72d0f97a1"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_rust_stain.png",
+   "bytes": 252425,
+   "sha256": "dc404c6230479649b603af3e4f98cff761e4d183076883fac4a8c4a3f91f14ab"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_scratches.png",
+   "bytes": 1866486,
+   "sha256": "484cb27719d5cfdf5829e4ae57b0effcb5b768978b14cc8fcff722064a25fb02"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_scuffs.png",
+   "bytes": 444813,
+   "sha256": "1fa824015517f442305517f8f5024f83e944f382c325fd7628363876007111d6"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_stitches.png",
+   "bytes": 133048,
+   "sha256": "410bfed95a6b67c3388617c95ed90a4e52e6e8656144bdcdb16fd4b6c510af75"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_tooling.png",
+   "bytes": 177021,
+   "sha256": "6462de5a5c00ed5e617c90a993d3dabc4c034d411cfe379ab5ffa8f0c2d85c58"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_verdigris.png",
+   "bytes": 403017,
+   "sha256": "1d93f3e96775b1927a917ec69ac98bedc9d903c67abfc0ea70a0e7106f039f71"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_wrap_seams.png",
+   "bytes": 186221,
+   "sha256": "5474093db6b9f3bbc85cdaac17b62222cbbd0503f7c2eb6e05f94cc83bee2f27"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Haft_yellowing.png",
+   "bytes": 94021,
+   "sha256": "9c0ad4faef7d1724e179406d40c25540e5c2bdd74df1c434961db5789de64767"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_dried_mud.png",
+   "bytes": 1731305,
+   "sha256": "ca0b3c842aa49c8fd49b7d9e3397e3df895973c747851c89551436d0cfd7cb7d"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_dust.png",
+   "bytes": 2505323,
+   "sha256": "6a98d61f268dfd225c1792aba03defd8cbe2105becb07242163dbd2764119140"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_edge_polish.png",
+   "bytes": 1433135,
+   "sha256": "80a4509d4dae77c2322297391c9e642b69a6242030bc1d57765d0840150dc975"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_engraving.png",
+   "bytes": 489465,
+   "sha256": "a09a4e3e5fc036f8097cc7c19637e24acc539adc181235ef37dcdb22f13701f1"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_fire_scale.png",
+   "bytes": 1341189,
+   "sha256": "e6d5f83b0b03ffd91067b9fa6dda04d4bf938e47ab11fa1948910f3098da81e5"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_gold_inlay.png",
+   "bytes": 142571,
+   "sha256": "ea1441322b9127c311b15ebfb1bb543ca3ae5e75338fac630c09bfd387ce16cb"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_grime.png",
+   "bytes": 2703018,
+   "sha256": "b6665e8fe1e3775e240b1e19fdf1f6ca1ad51ad573af6fa4f8e8492d7088f2c1"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_heat_tint.png",
+   "bytes": 181534,
+   "sha256": "eb39d450cb1df616a732aacd2d10a3b4aa9a765c1d5a9e5611a09c66060aa2c1"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_nicks.png",
+   "bytes": 152389,
+   "sha256": "969d3fb9d585f4c06b616594bbd568749bc8135aaec1250785f62730b8a23fb5"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_patina.png",
+   "bytes": 596745,
+   "sha256": "7f6bb09ed269016964826e5ba07c0eb5eefe2da1374ecf06b998176d2d8276b0"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_rust.png",
+   "bytes": 3089769,
+   "sha256": "ceb5868c64186d5adc236d6f43c57915fb01bfb697636bb6d4df5d48f280204b"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_rust_stain.png",
+   "bytes": 1355385,
+   "sha256": "801f10b3f61d3a1140e052b95c78306e93ae08b5915390ec044e7a3e7a0230b0"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_scratches.png",
+   "bytes": 2597422,
+   "sha256": "fd05d4e00020fb2eff809631cf5d867d143d6d3789ecd938c08d6bedeaf43675"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_scuffs.png",
+   "bytes": 79050,
+   "sha256": "110d394f84fc974317a6b0e5de23473072701cde251128e574212813afdf6e00"
+  },
+  {
+   "path": "painter/layer_masks/WarHammer_Head_verdigris.png",
+   "bytes": 432387,
+   "sha256": "bf7128ed01f2636632589074e7193e66225e60d8c21ccb3de7e9091f73ed7bd6"
+  },
+  {
+   "path": "painter/mesh_maps/haft_ambient_occlusion.png",
+   "bytes": 3026540,
+   "sha256": "e972b23bff5376e7f1304515a49fccac6b60215a4af791f24fc062e0f711a415"
+  },
+  {
+   "path": "painter/mesh_maps/haft_curvature.png",
+   "bytes": 6432671,
+   "sha256": "52efd03e0556ddda094cc730d6ee9479de12b50ba550e8b43b76142ec7f6658d"
+  },
+  {
+   "path": "painter/mesh_maps/haft_id.png",
+   "bytes": 405073,
+   "sha256": "19a615c80ee479f07e446f92a844633d07ceeb11985b0067b863021905b1a436"
+  },
+  {
+   "path": "painter/mesh_maps/haft_normal_base.png",
+   "bytes": 10814108,
+   "sha256": "53e9c24631205b731e41e6ead088745d260628f168fdbb5707f46407e19ebd0b"
+  },
+  {
+   "path": "painter/mesh_maps/haft_position.png",
+   "bytes": 1239522,
+   "sha256": "c8fe0e0cd1438b176b0560333470ebb0f53818e34ce3e8b4f5adac40320d860b"
+  },
+  {
+   "path": "painter/mesh_maps/haft_world_space_normals.png",
+   "bytes": 4255649,
+   "sha256": "99562a52467aa2739f7cfb2d05a889238a9006332d0ff59237ddfaa281be6ed2"
+  },
+  {
+   "path": "painter/mesh_maps/head_ambient_occlusion.png",
+   "bytes": 3446331,
+   "sha256": "11933bb8e5ee2ea9f67b18fae49b0fb1f7e9245a28b13c91df12c7a0167b65b1"
+  },
+  {
+   "path": "painter/mesh_maps/head_curvature.png",
+   "bytes": 5444354,
+   "sha256": "aba84ce24008601f90cccae4ff15c7192c00f396a408cca70a3f671d85ecf5b4"
+  },
+  {
+   "path": "painter/mesh_maps/head_id.png",
+   "bytes": 282168,
+   "sha256": "5304d8ad2fca226e368ca5b1402ea06d70e23cdf877a2f248a58d4b8cbee3e4b"
+  },
+  {
+   "path": "painter/mesh_maps/head_normal_base.png",
+   "bytes": 7752506,
+   "sha256": "e4236c311431715e4de8f80c222c9fccb3d7b0a6e2b2ad20066c8b23e1e04d83"
+  },
+  {
+   "path": "painter/mesh_maps/head_position.png",
+   "bytes": 1205890,
+   "sha256": "fa47ac8703aeddc7371e86ec70dc7723f885f6365bc13e549398a0605854e22b"
+  },
+  {
+   "path": "painter/mesh_maps/head_world_space_normals.png",
+   "bytes": 2303931,
+   "sha256": "5e6c87cce7383576f777cd7e381240abe0fe1e45a9c63e66959bf84b45653cea"
+  },
+  {
+   "path": "renders/grip_closeup.png",
+   "bytes": 1925696,
+   "sha256": "c2605a4740bb0cc0a0ec312656a5d099c11b20bb43128c3cb9f46a8b3c6bcaac"
+  },
+  {
+   "path": "renders/head_closeup.png",
+   "bytes": 1880505,
+   "sha256": "60950f019b568aca74c8137c144fc6cc66b5dafceece4b6bb2320817826004d5"
+  },
+  {
+   "path": "renders/hero_side.png",
+   "bytes": 1804736,
+   "sha256": "759a6b8a3a9c6b1551420277f89d7c879606bd3b29fe67b7e62850d6371c39a8"
+  },
+  {
+   "path": "textures/T_WarHammer_Haft_BaseColor.png",
+   "bytes": 12733774,
+   "sha256": "bed5376729c3b5934d73bdfa917c3e650f087226884d7b9470ec897cb86a108f"
+  },
+  {
+   "path": "textures/T_WarHammer_Haft_Height.png",
+   "bytes": 16311691,
+   "sha256": "df3f33cb3ad4a2f039b293a0ee2d4ed4f578f30dce39da3538bd214f27a02966"
+  },
+  {
+   "path": "textures/T_WarHammer_Haft_Normal.png",
+   "bytes": 19199293,
+   "sha256": "9f1d843f67ffba98b861b42a4f0ea03495d8ca163a1e56066a9fd224aa963ff3"
+  },
+  {
+   "path": "textures/T_WarHammer_Haft_ORM.png",
+   "bytes": 11208530,
+   "sha256": "4d19d109f78eb5874f9044cf9c1dcafe7064fd865d96d07775620380d3c66723"
+  },
+  {
+   "path": "textures/T_WarHammer_Head_BaseColor.png",
+   "bytes": 13899513,
+   "sha256": "7586c39a4e1264a13091ad371bd045fdb15b09d1d2801a53bf1f2f220474d393"
+  },
+  {
+   "path": "textures/T_WarHammer_Head_Height.png",
+   "bytes": 16041507,
+   "sha256": "f49a37fbefc16c28542b8a85185c61fff01de45cc263be5f9af2e95b4b2621a6"
+  },
+  {
+   "path": "textures/T_WarHammer_Head_Normal.png",
+   "bytes": 15452357,
+   "sha256": "848ed89f045ca7d5b9f571f6953c47fdca6b116945912a1105932336d006eeda"
+  },
+  {
+   "path": "textures/T_WarHammer_Head_ORM.png",
+   "bytes": 15324968,
+   "sha256": "a5b433c42a9613151529081c8864f27979ff56b6c80c303f7d23fef9cd53f492"
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "name": "refrigerator",
+ "digest": "fd86852311c9f7c3312697dc4e3c031a8398d06bac0f9148e736dd3db85cd959",
+ "total_bytes": 273445730,
+ "files": [
+  {
+   "path": "SM_Refrigerator.glb",
+   "bytes": 15588832,
+   "sha256": "941b019b8635da3a19a5e8d6c500accfee14c80834934931e1588cc08fc58566"
+  },
+  {
+   "path": "SM_Refrigerator_LOD0.fbx",
+   "bytes": 2804572,
+   "sha256": "75a2379aabed2cae544def31e719d974765cf965c32e330e5857ed503600b0fd"
+  },
+  {
+   "path": "SM_Refrigerator_LOD1.fbx",
+   "bytes": 1697708,
+   "sha256": "3021257ddd789f41fce4ea55fb78185e6368f7f960f636f3e3bf4750b389a815"
+  },
+  {
+   "path": "SM_Refrigerator_LOD2.fbx",
+   "bytes": 1010188,
+   "sha256": "eaa7f846d4bbae38e4d7202a86bdbfe086c7f418a42a5353ae65ebe316d65032"
+  },
+  {
+   "path": "painter/SM_Refrigerator_low.fbx",
+   "bytes": 2804572,
+   "sha256": "75a2379aabed2cae544def31e719d974765cf965c32e330e5857ed503600b0fd"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_chip_metal.png",
+   "bytes": 213677,
+   "sha256": "80156fdd22a6e8bb7890f4dde54ad30b1527dae8431aedf7ae0e5f74ccefc320"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_chip_primer.png",
+   "bytes": 232132,
+   "sha256": "c2b4b3931fd0f4f20102d5363cc8de0fa9e798784b1e295b3140f155d05b4999"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_chip_rust.png",
+   "bytes": 240982,
+   "sha256": "b838bf5fd3873da38afed1eca97e80b2de3c8a9d3120e0eed690cf9f84787359"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_chrome_pitting.png",
+   "bytes": 234635,
+   "sha256": "9b14d8960e2c8e205324d92cdb2edf20b10e5321eb742a98aef9e7b6758542de"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_crazing.png",
+   "bytes": 338000,
+   "sha256": "0398c457c57b2b25d016138f2c68586f57a5d0e426450632aed47b8234694faa"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_cup_ring.png",
+   "bytes": 85236,
+   "sha256": "3fc839a9e9bf04066fe536c8cf29d663b0f47a2cddeb22dc601dd736f7d4431c"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_decals.png",
+   "bytes": 82859,
+   "sha256": "bb303febd836462bbfa7d1f430ca89dc1b12a4c0160e3a0adc41358422b72528"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_dirt_runs.png",
+   "bytes": 132509,
+   "sha256": "e0d9e2fc8a7820d8b65d242d47f323aaaeb88323c991c24f9bf59398a071f036"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_dust.png",
+   "bytes": 3070312,
+   "sha256": "d1a0b6d97b76c34aa386f0cca45e43b3cab9dd206d100158aa996f43ccc81a66"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_edge_polish.png",
+   "bytes": 658117,
+   "sha256": "a31ff0397a91c970fd7bfb8933e79e3c5cd7d902cf5a8b34be5354da99f193c1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_greasy_dust.png",
+   "bytes": 362581,
+   "sha256": "dac950e86da970b1e9d6d0be9a0bffcf23c95a64b722f6602468120bd6fa6600"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_grime.png",
+   "bytes": 1703686,
+   "sha256": "b671eb7bb0ff5018cbe6f1901a7aa90040093f11f6adfb01481aa9517ca9125c"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_grime_film.png",
+   "bytes": 112754,
+   "sha256": "4812f446df27565506e9931abb2b47c0b3853a0eac7a71de585c430e18481a4a"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_hand_grease.png",
+   "bytes": 136784,
+   "sha256": "50d3cf7451efb6962c74d55e6a1d4c5940349397b309b7f4eaccfaeac631bf8f"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_lint.png",
+   "bytes": 800800,
+   "sha256": "1deccb9133bb5c44a44a59f6e0cedced20fb1554de8cb5b08349cb655404074d"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_logo.png",
+   "bytes": 84150,
+   "sha256": "5aa7438a7f42b0ed80e909d8d70d0d34802473067ab3fa4e370e3c67a8d6367e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_mildew.png",
+   "bytes": 125346,
+   "sha256": "35e3598303e1cc640067e3996a97104e875e9bae4bb21edf9b3166476830847f"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_note.png",
+   "bytes": 80485,
+   "sha256": "611e8e2cd41e93a954dd258aaa0f012e657278d2f1f7eed7c22374b93eb8a7e6"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_paper_age.png",
+   "bytes": 108075,
+   "sha256": "9922cb79dd2f6c2a4c0436dcb172c2748aa2df0a20aa2030871c482c08f0ede7"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_rust.png",
+   "bytes": 467716,
+   "sha256": "650c8e35479b4cf214cf9faa75894e111130bb4ed6ca4d40de3b75c5de3af70b"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_rust_runs.png",
+   "bytes": 121619,
+   "sha256": "0336d7daed2f856cfa892fd68d1528bc4d3f081150204ee49b02427ead69dffe"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_rust_stain.png",
+   "bytes": 238418,
+   "sha256": "0ef581aa33c4f989d6ab89838a2948e9831c3add388960a431be5f1e1ac4519b"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_scratches.png",
+   "bytes": 1765946,
+   "sha256": "7e6797b69d3dffe7d0df0b5e41182812e82ddf4a01385753bced5fbf53f35322"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_scuffs.png",
+   "bytes": 364219,
+   "sha256": "97b340211c7d677cc8ee77b92db9fd03bab22b974e99f2a11e7b9d471104acd2"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_stickers.png",
+   "bytes": 82690,
+   "sha256": "13788c9d51e15b352bc7347d5e24c5c5329e8b4c1a9366c9d25db8af484f5fba"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_tarnish.png",
+   "bytes": 223438,
+   "sha256": "2f01fa36613622e6c85e9fcbee8ecba50563f9ba1085399f247005f8f9d8b4ec"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Body_wiring_diagram.png",
+   "bytes": 80210,
+   "sha256": "f0507a932b2aa04a1965294961e336ad38b69ce599ea923fc36b5fa6c538984a"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_badge_engraving.png",
+   "bytes": 90249,
+   "sha256": "1df43a9f5410aa93c583500e2cf6b789f4c999665400cea8f16718c90ee430b1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_chip_metal.png",
+   "bytes": 123061,
+   "sha256": "14d057053710bd7e874c9084d57b0d6ed93eb66ab807eedacdd0d9a7818d7cf6"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_chip_primer.png",
+   "bytes": 129738,
+   "sha256": "0c906b0dac683e09de106b9d6f3480bd08e93280a8cd4c6019642d9f0b99b6a8"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_chip_rust.png",
+   "bytes": 126605,
+   "sha256": "6ec5010d7f75bad6aba459c9749e3531d68724f460d3525d6aeba88ac95aa63e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_chrome_pitting.png",
+   "bytes": 114789,
+   "sha256": "3c2869a995e48c958417f743dc809d953ff04ca8d8032e37989fcf6f9faa2c32"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_crayon.png",
+   "bytes": 87666,
+   "sha256": "187f29fb1c799eb8e0d9e286bddb0800b40403c3489b5002d1b260b0e5560b48"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_crazing.png",
+   "bytes": 307630,
+   "sha256": "518189001ece1b3d0c4128ac15a82eb231f534084ff09b5138d9cb78d177acfe"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_decals.png",
+   "bytes": 97588,
+   "sha256": "58fbb84b8bcff6b6a6b4b61df495462f89f6339d17d2d5c5a1d9dbaaa002d58b"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_dirt_runs.png",
+   "bytes": 101579,
+   "sha256": "32415870b0a65862cf3c7401a0e36ede7d66938cd72ecfed48bf997527699a5d"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_drawing.png",
+   "bytes": 113221,
+   "sha256": "be855417bd1da176e864f726ae7f6a68d7f732555f50311d435d402166133228"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_dust.png",
+   "bytes": 1761429,
+   "sha256": "c7cddaed56beaa7f97209461cc945249124785c1403cbe16a24cc5d48b8a00d9"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_edge_polish.png",
+   "bytes": 426204,
+   "sha256": "ad6658ed88ae31d157235358374c61eda61a2d63a22111827fa98c97d8a63869"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_egg_speckle.png",
+   "bytes": 93147,
+   "sha256": "9dac7122d529e7add7290ee2dfb3af3a16adfaa1d7d9bc969751bee30dfe3885"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_food_drips.png",
+   "bytes": 187114,
+   "sha256": "ded3374bc350d98eecc0a52fa0972ec57e7a46f0bd0a04c71bc19ff0acde732e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_grime.png",
+   "bytes": 2266280,
+   "sha256": "73f9ec842d9ec67b9d5fe24e99b9c5be8ddbead379bdcb5cd3fc41ce82e02a3b"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_hand_grease.png",
+   "bytes": 132576,
+   "sha256": "7840417e7d19c9a6689508ffc7d8a83bf49f1eb2f7db9d25d395d6d08367b696"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_labels.png",
+   "bytes": 120809,
+   "sha256": "920761e116dfdccd4613094978dd3736598c916bcadf127f59739ff2eddfae89"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_list.png",
+   "bytes": 82705,
+   "sha256": "f87849c4abc08096ac7efacd082c19bcd2d9bf98f43f911cbcc47514a277a90e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_mildew.png",
+   "bytes": 162651,
+   "sha256": "01f37be9c6e6227c503b2927344317d253feef7e89ee982d7b95326656eb0c3e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_paper_age.png",
+   "bytes": 234851,
+   "sha256": "df2a4ed7b009ee0b0814aa2f6dfc8de48e19453843d18b327f95d230e28189c1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_photo.png",
+   "bytes": 80751,
+   "sha256": "304ed5c9450bf1fcfa8e21554d2cfd9aad87cd99abb4194b9d12b799b86ed127"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_rust.png",
+   "bytes": 79050,
+   "sha256": "72e0df46a58614b9bcc5df7bdc85331d514a3a0579ec74ae1ceb5c1f31d4e864"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_rust_stain.png",
+   "bytes": 137804,
+   "sha256": "e0a9d1c66dcd23032bc3cd17d268d9e024d60add2ccea993876da3c16e2e21b8"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_scratches.png",
+   "bytes": 1375596,
+   "sha256": "e3bb19f1bbf3dc8f3480d7511525ea2df0e198861b8c67f84afc5c87d2ae7eb9"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_scuffs.png",
+   "bytes": 213618,
+   "sha256": "6ecc29b46be17c9f8051f654dc719ab6d6d9412250c63433c14ae1d1cc0330d4"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_tarnish.png",
+   "bytes": 101294,
+   "sha256": "9d27c36a587179ad5787961896a1173f5b2a72cb45a75ee2e1e84b58f3d4989e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Door_yellowing.png",
+   "bytes": 1029540,
+   "sha256": "59610e12542ae80c4c1799f72301a584386fa75c5965e8d20ccd9d277f01fe43"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_browning.png",
+   "bytes": 206558,
+   "sha256": "e2948027ec06bbb5b3f078645f048400da96888179e652ab2ab63148b9b78e34"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_carrot_rings.png",
+   "bytes": 102939,
+   "sha256": "1eccef1f268eedce93b338ffb832b90fa7c0bcacf35b3fcc51464451ba10fdb9"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_cheese_age.png",
+   "bytes": 132275,
+   "sha256": "ea179ff559e2b7dee586880bc8e9d867e4998f6e707675e187cc4c92c17c77fe"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_china_pattern.png",
+   "bytes": 108005,
+   "sha256": "38305277a2442a628e58428c9205a2510dba4be777104871903813a097cf525d"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_chip_metal.png",
+   "bytes": 128157,
+   "sha256": "56929bbdf63c3b369b4e6b789cf4b51dabca48bd395e07956b4b8a779c81bce6"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_chip_primer.png",
+   "bytes": 135963,
+   "sha256": "ffc365df3e05114d6c58c02eacbbb55b82dd11b429670c9e1cc864fa95dc9d98"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_chip_rust.png",
+   "bytes": 129196,
+   "sha256": "5406f0fc292676194b28835d38cc66e817b3e41b01ee205d724a1ffbb5c1f9ae"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_chrome_pitting.png",
+   "bytes": 141906,
+   "sha256": "9ec1eba762b4bbef3be3839719128d6b6d329415bb228802611693461f6cac6d"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_condensation.png",
+   "bytes": 273644,
+   "sha256": "29953758d32bcab35f25b144b43495574c9d38a6aa87c70e48e91fb9b1c3f18e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_crazing.png",
+   "bytes": 196090,
+   "sha256": "2e844e462185630171e74952d1c5c1fb638666445de62209c95cb7da972b96fd"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_cream.png",
+   "bytes": 89661,
+   "sha256": "ff953481315e5f26c7b8a5c7b73de7795644943f83c37b801a16a9c9775d83bb"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_crumb.png",
+   "bytes": 320559,
+   "sha256": "0b32a3e080bff635ebaf118fc728b02394212166cfdc6640c22f9f7cc8f309f5"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_decals.png",
+   "bytes": 95637,
+   "sha256": "2fe7c8ee3050302b9fe3cbd1f71cfc1a8cd9d4847fd0e1eee790f83c5f4e08fe"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_drip_stains.png",
+   "bytes": 83904,
+   "sha256": "a6776f41457194bf8df52b1e2dd505a09adc22f063b69006afcd46f471db8776"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_dust.png",
+   "bytes": 1327586,
+   "sha256": "6963fa3f60b16a00f208f222d1b1697e582f2442a9bf1dfcb21916660c3ee9e1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_edge_polish.png",
+   "bytes": 625348,
+   "sha256": "3734d3250fab433f96d2b1e497c014d5afe2e83ebafc03d8d38909f67214b9e8"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_frost.png",
+   "bytes": 211877,
+   "sha256": "3805784c7ff2f3fbc181c3fd147f7f8e8dcdc50f3ab76249c865589ab8bd8042"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_gravy.png",
+   "bytes": 134857,
+   "sha256": "6a13f4415a9ae6a597cb23153ff44899eb938c898c2f8b6a65666e421f0c9a8f"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_grime.png",
+   "bytes": 2410609,
+   "sha256": "3d398caf957dc3271a8fd05d4e90b52f9a0753e5b5737349f51377314dfbeab7"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_herbs.png",
+   "bytes": 104035,
+   "sha256": "49ede1b31164912f08e6b2118c1132714016cf4a98c6a985b21f73d5abd293ce"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_jam.png",
+   "bytes": 87291,
+   "sha256": "eed3a203b10b3ae4d7da819448ba6feda2b81fed243b5c76bdc2e6162dce35c7"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_labels.png",
+   "bytes": 126262,
+   "sha256": "9d1e76d1d8e28625fbb83a9fdf729b9448abb8ae0901b664161cc831ce9c17d4"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_leaf_veins.png",
+   "bytes": 158237,
+   "sha256": "88a3b46b7c601a1856317762d7b0798b10534293253bf9c16297087caf1b7baf"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_mildew.png",
+   "bytes": 79050,
+   "sha256": "f61331485b55f31070b8fdd523984277140ec8c2048d31eeb572575163226d28"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_olives.png",
+   "bytes": 107207,
+   "sha256": "81175cc84a58a34f7fa7ba9d3140bdfd56265e50dee56e64c9672f11f9131e83"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_onion.png",
+   "bytes": 82676,
+   "sha256": "814a5d1bf58cf8c05080e3fb61164223695481ac5422e78d1783ed206497ada1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_paper_age.png",
+   "bytes": 79050,
+   "sha256": "acef9c2a01fb3b48e9077aa2ba227b922b7161c07333d1a9cbf7bccdf8e22e2c"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_pickles.png",
+   "bytes": 120079,
+   "sha256": "f5fd9d0890bfaa949792191fc2bde7e4069be973f9e634076e959d94b08b75f8"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_potato_eyes.png",
+   "bytes": 82202,
+   "sha256": "abfffe65b99170f7ba02c6d455d41e3976cd6afa707c47fb7cf4c8daae05f2a1"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_rust.png",
+   "bytes": 186394,
+   "sha256": "fd095b5424dd5108062ccdbe2d512f6659db2e0cb2a9dbfa25e33693b3dba333"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_rust_stain.png",
+   "bytes": 140636,
+   "sha256": "0b265b4b8f77e11d7d10624ff1084dc70049d210cbf360a2b456e75aec70214e"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_scratches.png",
+   "bytes": 1099833,
+   "sha256": "159b287fe648bacd81c911435e602161cf4cb7e57c7b4134139910578f186c7f"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_spill.png",
+   "bytes": 108640,
+   "sha256": "a425e48167722390a0096cbb42a553ec1dd068a1d36df70b7832cc7149ae0ac2"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_sprinkles.png",
+   "bytes": 82088,
+   "sha256": "1970d01ee6f5530168d1aa9ee02e684ab0247dde792528ddf330427e1741088b"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_tarnish.png",
+   "bytes": 122197,
+   "sha256": "13e20937ceee66fc4432cc688959b89326a8aa66dcdd49a434d7e7fdfecdbbe7"
+  },
+  {
+   "path": "painter/layer_masks/Refrigerator_Inside_yellowing.png",
+   "bytes": 1203261,
+   "sha256": "41d79fbc55862805c5de4e4dd1eebf52d9bb5aa5d0e1676bb342a4636b7c0806"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 2706405,
+   "sha256": "a1c1f5df676db91c75688a8a6b12385cca809471640da88d943a8d005d7814b1"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 3541416,
+   "sha256": "7fc93ddfe5540e456928dcf5e788a6ac2b802513849cc8ac34248c2b44b03010"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 313303,
+   "sha256": "c8be4afbd0f6709840b0ff1c37a0847386a505cc820575a37ed0c36d893d22e9"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 4375414,
+   "sha256": "f46c58bd506ce3c12b9cd7fc1ee6e54f4b461d3e46b8c05ced2e8c000ebda670"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 998791,
+   "sha256": "fa1a0772e0bd0acf9aecdf9cf9dab19aa8c0687a975fbb6e2cdb1255ce303db7"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 1033266,
+   "sha256": "b822e61c46e0610a8091ca67f00065cf21e21f94c3a2d10be3bb10f0cc11170a"
+  },
+  {
+   "path": "painter/mesh_maps/door_ambient_occlusion.png",
+   "bytes": 3231878,
+   "sha256": "4e27c16ded2d241cf5acb6a00dfc532f2d577aac7c640f1f19870ede723a445f"
+  },
+  {
+   "path": "painter/mesh_maps/door_curvature.png",
+   "bytes": 4481111,
+   "sha256": "49db350111a2c76b27951f77de3e1715d0ba5026ddcca88fb05ea3ce222c32d7"
+  },
+  {
+   "path": "painter/mesh_maps/door_id.png",
+   "bytes": 306348,
+   "sha256": "f06b92459d3b47d288aaca8af0ca582271bfa0570bf215fa41aa6b86419241aa"
+  },
+  {
+   "path": "painter/mesh_maps/door_normal_base.png",
+   "bytes": 5871537,
+   "sha256": "68c02e3ad70b568894255847da0ad0f8280db1b6616531e8ba4e6e528a4d8426"
+  },
+  {
+   "path": "painter/mesh_maps/door_position.png",
+   "bytes": 1274264,
+   "sha256": "9d08bab24023e62c1b036f61c182c5bf5d4537625d501d7f2d311069f189a788"
+  },
+  {
+   "path": "painter/mesh_maps/door_world_space_normals.png",
+   "bytes": 1867526,
+   "sha256": "60b2c7b6f26df110c500d1edd6c127522bc104da5bacecaeca70ed038f3c3932"
+  },
+  {
+   "path": "painter/mesh_maps/inside_ambient_occlusion.png",
+   "bytes": 4065125,
+   "sha256": "905137e4b7835d225905442e52dc5a9a4e678c70f64a32ab9c58883070db4c93"
+  },
+  {
+   "path": "painter/mesh_maps/inside_curvature.png",
+   "bytes": 3982976,
+   "sha256": "5de15f4ed29d3c5e8100de0e96708271b84da86a60fe5945c71cb8847be4cfd7"
+  },
+  {
+   "path": "painter/mesh_maps/inside_id.png",
+   "bytes": 365027,
+   "sha256": "cf3548e6f68d31bedec4da291f1ee976fe09278816337f0e2f42f21f6d68b88a"
+  },
+  {
+   "path": "painter/mesh_maps/inside_normal_base.png",
+   "bytes": 7226523,
+   "sha256": "5511dde45c452704b9ec4d33aa41de9c82c90858790a69255ae47034e636e721"
+  },
+  {
+   "path": "painter/mesh_maps/inside_position.png",
+   "bytes": 1507895,
+   "sha256": "bc18079319363f146963f532c1a54a7f8a4fc4de993a4b4f22f68b4ca5b6ca28"
+  },
+  {
+   "path": "painter/mesh_maps/inside_world_space_normals.png",
+   "bytes": 2710936,
+   "sha256": "068fc0244066f7ae8c46c09ec725020f0adb729cc5bb50f32d01f8837e46e3f6"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1397522,
+   "sha256": "eb2e5c10be61e71af9e1a56eafeb01a97be67a01679c189e43e9de0e8a5abf37"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1332181,
+   "sha256": "d77ecca6e7dd54ebdffe8b9e565a1038fe5a1328e5a7717ad16c15670b768dc0"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1158490,
+   "sha256": "e871d5140314f087895cee7d19b1f809dc796fbdaf03a6555d7e500f59c6f626"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1434295,
+   "sha256": "320c18b896a2277aba5a158235e1976bdb52e7f69110c7b0400dee860e9a343a"
+  },
+  {
+   "path": "renders/close_5_door_closed.png",
+   "bytes": 1906686,
+   "sha256": "11590cf3b47d355768dfba864ff4560d6fa9ce3cdf79df938c213b7de9e918c3"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2759628,
+   "sha256": "b845020bcaa5eb0c7822165b400f14f8c95e4ddb49bf284ffa4bf3861a6c0fe3"
+  },
+  {
+   "path": "textures/T_Refrigerator_Body_BaseColor.png",
+   "bytes": 10645714,
+   "sha256": "1bb823211dab3c7bd0288651bab9979d54b242626254fd34129ef7a594402f8a"
+  },
+  {
+   "path": "textures/T_Refrigerator_Body_Height.png",
+   "bytes": 18265632,
+   "sha256": "8b3057207a3fa93905e2eb147be9e9755fe53f2b60202b2ba80ebeb1ae2031b8"
+  },
+  {
+   "path": "textures/T_Refrigerator_Body_Normal.png",
+   "bytes": 10817544,
+   "sha256": "6b2a27780a9d575e1224db67984698ccca4776c5439f7ec08fa06eb9b61e4f22"
+  },
+  {
+   "path": "textures/T_Refrigerator_Body_ORM.png",
+   "bytes": 11515641,
+   "sha256": "a5b434ffc167ef1a9827937a12ce869d1e935acd87300e69c4acfe269da46674"
+  },
+  {
+   "path": "textures/T_Refrigerator_Door_BaseColor.png",
+   "bytes": 9688157,
+   "sha256": "a5f315af19a91caec2d902c8b6f0904296261e873cab9d4115161b656313254c"
+  },
+  {
+   "path": "textures/T_Refrigerator_Door_Height.png",
+   "bytes": 20070856,
+   "sha256": "bc5086e66726932c494c23bd71a91e6f9d5ee64fc69ab84631317ccc4def960a"
+  },
+  {
+   "path": "textures/T_Refrigerator_Door_Normal.png",
+   "bytes": 11922166,
+   "sha256": "cbdfe9080203b274d3a2763da1d5abf28a70714bfe02dd78b0848a123105053b"
+  },
+  {
+   "path": "textures/T_Refrigerator_Door_ORM.png",
+   "bytes": 11519221,
+   "sha256": "a9a1b0f65a78a6283279361bc59afec3698d8878b5cdd52d60c089abf29e3940"
+  },
+  {
+   "path": "textures/T_Refrigerator_Inside_BaseColor.png",
+   "bytes": 8608437,
+   "sha256": "349fb9af0c8f617920951734c655affc930ccd2820917a67837eb08a0ff22772"
+  },
+  {
+   "path": "textures/T_Refrigerator_Inside_Emissive.png",
+   "bytes": 7586494,
+   "sha256": "2dd7e5fd02105393cf486b4905ededb3db92b4544e4dfaa5d86e02dbc77d92a7"
+  },
+  {
+   "path": "textures/T_Refrigerator_Inside_Height.png",
+   "bytes": 12275613,
+   "sha256": "7bfcf2d357b093512d88fa6833694ff36793555c88f74df8b1698ea84626d44e"
+  },
+  {
+   "path": "textures/T_Refrigerator_Inside_Normal.png",
+   "bytes": 12089885,
+   "sha256": "a67d193b0eb3c89fe2bafc030ca17da3179e645497479ca3353e1201b144c894"
+  },
+  {
+   "path": "textures/T_Refrigerator_Inside_ORM.png",
+   "bytes": 11937125,
+   "sha256": "2d512d8577aadef63fa99ae4c566117b9e3d3fad8520933ce33fd20a50c1fbb1"
+  }
+ ]
+}

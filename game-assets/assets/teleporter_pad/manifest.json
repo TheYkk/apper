@@ -1,0 +1,642 @@
+{
+ "name": "teleporter_pad",
+ "digest": "c33619dfae2dee762f5b7c39424562b8957c58f93fd8e401f26be63e75ede6a6",
+ "total_bytes": 423101884,
+ "files": [
+  {
+   "path": "SM_TeleporterPad.glb",
+   "bytes": 30225672,
+   "sha256": "165f6c4ac5dc7c46ae72cf314fa24b371a39b7300cd305f7fdd30b7b38526388"
+  },
+  {
+   "path": "SM_TeleporterPad_LOD0.fbx",
+   "bytes": 4481756,
+   "sha256": "fb46716ba6f25d8514cce55bc12a3b7e25622daccb3aa814b491ffee3b575ce4"
+  },
+  {
+   "path": "SM_TeleporterPad_LOD1.fbx",
+   "bytes": 2942156,
+   "sha256": "7fd7919913250909365cee2a257919f5cbe2edce2ce950dcbad38a0c3f31eb31"
+  },
+  {
+   "path": "SM_TeleporterPad_LOD2.fbx",
+   "bytes": 1696476,
+   "sha256": "00eb9f79740d000277cf7016505c0592fdec6005bbe4564618e2f14fca53c288"
+  },
+  {
+   "path": "painter/SM_TeleporterPad_low.fbx",
+   "bytes": 4481756,
+   "sha256": "fb46716ba6f25d8514cce55bc12a3b7e25622daccb3aa814b491ffee3b575ce4"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_chip_metal.png",
+   "bytes": 346323,
+   "sha256": "d0d4ad97be3ca98970356520d7f12b79d87db7d15a0cc334e80003fe9e7b5dfd"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_chip_primer.png",
+   "bytes": 378520,
+   "sha256": "0d52177fbcda9788f1a6115a3ac5fdfd02af6ff5edf80ccc65049fa8deb2cb03"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_chip_rust.png",
+   "bytes": 394117,
+   "sha256": "b7862cd0dc602eef5cae2e886c273eae6ed7e422c77c86426bb4c88dba40ea06"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_decals.png",
+   "bytes": 164597,
+   "sha256": "9346d9fb5c121d19ab6d59b066b247b38c8a355ce2f5480322d437ee0d33234c"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_dust.png",
+   "bytes": 3528875,
+   "sha256": "77e5151ddf674c2ce401f6084d9228f64b2f273ca41a73a9c5bcb71472aa7f63"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_edge_polish.png",
+   "bytes": 2611026,
+   "sha256": "aba8068cb3fd9b304c84351f5ee10c15c9822470a3e53b1bab6ec7681b7c78ee"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_grime.png",
+   "bytes": 2883315,
+   "sha256": "a755607e30047a907947726d892de0218840203828fcffadb2c195ae8520e7aa"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_hand_grease.png",
+   "bytes": 440067,
+   "sha256": "69c50aa935671ddff187aa5e7b03b7ee58d5add09b47168a8f485af8cd212383"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_oil.png",
+   "bytes": 216926,
+   "sha256": "22e5ce0610f5e3ebe15c01da0f61918aeada9bdc8468bfcc1b7e473b268b7ffd"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_panel_lines.png",
+   "bytes": 82527,
+   "sha256": "6f62dc159e41f105c47b2133302c0a774a7583100273fb76903e605ef11310fa"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_rust.png",
+   "bytes": 433392,
+   "sha256": "e3022bc2326da0969413e2ac557457ce6e5b8280bc3bb7628fd098380b60fa28"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_rust_runs.png",
+   "bytes": 598884,
+   "sha256": "05973c42cab811987d2d913e464caf8889068842b2e902fd574e2e26c16c4276"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_rust_stain.png",
+   "bytes": 396910,
+   "sha256": "8c38f584bef852ce7c20d9e00265a6af3a575200484f7bd3e64d7f8a42e3e2bf"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_scratches.png",
+   "bytes": 1939398,
+   "sha256": "2313a714107e219311ff2405ff6bdef748a268eac8f724ba4a5a6272b12504e2"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Aux_water_runs.png",
+   "bytes": 772412,
+   "sha256": "b811f270122ba7ee0fdc5bc1b4d24fbe04eb8eae88e83111cfa233fa39d5dc54"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Beam_beam_opacity.png",
+   "bytes": 2188180,
+   "sha256": "8bb34a83ef0420cf04dbbb31ea3b92cb412b2da7d3238fd734507f06544a6e71"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_chip_metal.png",
+   "bytes": 318889,
+   "sha256": "d881812b58583edb014d9e1ae060a2cba4fd434cfbd6511b3d4e4a6d9309a7d1"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_chip_primer.png",
+   "bytes": 356265,
+   "sha256": "eff3dfe9021b8e4c4a6b43448f685ec00dace89997e1bf8584919937276c9ca4"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_chip_rust.png",
+   "bytes": 318067,
+   "sha256": "dc81b2baac78151e1a16467c15d6e630d866a48d271ecbb3cb217e5a45883221"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_decals.png",
+   "bytes": 161688,
+   "sha256": "e46bd0911783aac50ad86d934f842b2edc42e22f4b4932b4e9b649a7fa2270be"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_dust.png",
+   "bytes": 4758324,
+   "sha256": "c0bc433bb2b07aa94e3da9b8a9ff232d7e6cf8eb56949621d2e76725bf848e51"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_edge_polish.png",
+   "bytes": 1410745,
+   "sha256": "7920baacb91a0bb29d4a206b5c6c6f5efb12a9e1f49983241ea0694570baec43"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_foot_traffic.png",
+   "bytes": 125235,
+   "sha256": "86335a8e4fe13d5de5ffe04232a1237d8bb381aa578ed4e48def17c40e93b54d"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_grime.png",
+   "bytes": 2972910,
+   "sha256": "cb6a8cc52c737f970e99d639266e825d107dae6ce091519feea1fe167c4f06f0"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_oil.png",
+   "bytes": 111268,
+   "sha256": "15599c0ea9999eba13e6d6a144544761369096f4290a3bd5be657d5543b21e80"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_panel_lines.png",
+   "bytes": 84767,
+   "sha256": "ce974a78ce86d5b9f540c63566d6f530b8a930264d2ed665b15bdee3da4999d2"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_rust.png",
+   "bytes": 607056,
+   "sha256": "edf45ad86b0246b68cfac8f813848f04fdf73108c8730a70d4700d6cf2d5a9c0"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_rust_runs.png",
+   "bytes": 280279,
+   "sha256": "4c8d2bf5a4ad052419cde2f2c404281617319cd98087e65c1d6fb6efab99a08d"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_rust_stain.png",
+   "bytes": 432438,
+   "sha256": "1a3796c81d4318357fa51618118edc5b922e0804528b51dd078efab2badeb94d"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_scratches.png",
+   "bytes": 1977254,
+   "sha256": "5bc481c90f69f2b16486c687d5f886950405bbf7babc87d30bcff5cb276e28fc"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_tread_wear.png",
+   "bytes": 266947,
+   "sha256": "3b16935d764f2ea60d7060d6268960ebf06f6d2fe03599a422a8cccec04a9172"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pad_water_runs.png",
+   "bytes": 309537,
+   "sha256": "edc9055baf1313d4388bdec32051a06234a69fdc461130b5dae756f04ff4d02f"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_chip_metal.png",
+   "bytes": 436725,
+   "sha256": "a95578cd0736fcecd901f92f99284fa41669d59bd67a1a1e30ad57973afc323f"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_chip_primer.png",
+   "bytes": 483331,
+   "sha256": "745416153b8db8974d960f24d95542b55044e28ff2a178c13a07fb7467c3dee8"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_chip_rust.png",
+   "bytes": 492683,
+   "sha256": "0c9b78ff3af31d347cda452fecfa9883edf5b8d4821b038a80f516fe7e41ed78"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_decals.png",
+   "bytes": 134237,
+   "sha256": "d803aea30a4252a2b46917879440aab8a522be6978e301ad74b81020a5a543e2"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_dust.png",
+   "bytes": 3035042,
+   "sha256": "e75aaf941ea4df8b2efc1581a823ee0aef4c1665a42dda9cba48798921545f5c"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_edge_polish.png",
+   "bytes": 2883754,
+   "sha256": "8eeb071a1ac613d827b4a31dab465668b409f16ad2f7829481588d30f3e7e652"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_grime.png",
+   "bytes": 2962914,
+   "sha256": "418883a23162f98baee0084c01876c3b533da7885dca674c59e4f2a78216c3a4"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_hand_grease.png",
+   "bytes": 203376,
+   "sha256": "3f6728974f4931c5ed025eb85c7bc32aef5d9768159cba5bb92a7fd0e946fa69"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_oil.png",
+   "bytes": 160820,
+   "sha256": "f8066c628b0dd5fcd66925f90d49391c4ad5a72592c60748f2c9d68ccaa104a7"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_panel_lines.png",
+   "bytes": 289668,
+   "sha256": "1b47c6f828de67f620719f9c4d7da69d1afb3963b9b20b34823624d29a48bfd0"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_rust.png",
+   "bytes": 163176,
+   "sha256": "3e73df2a72b7b1f9447f4ab853eba0c370af166e45659853eb13aa4ded8b6e96"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_rust_runs.png",
+   "bytes": 900512,
+   "sha256": "217008376b2d3085d736acddeb01948fd9efd5cfa40d0ac2f4243f209acc699a"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_rust_stain.png",
+   "bytes": 505875,
+   "sha256": "71a4554c7961f227c62a23eb328abb38e627321ac1803134499278389664d7d4"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_scratches.png",
+   "bytes": 1847467,
+   "sha256": "6d7e2dc1e62a4279bbc1545fc8c8fc33693bd738af41cf9e3b938ad2ebc3b110"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Pylons_water_runs.png",
+   "bytes": 1110681,
+   "sha256": "46aa5242a627527520826d3ebb67c53cfaf86f979d9647ecd5fc572c3431bf1d"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_chip_metal.png",
+   "bytes": 300398,
+   "sha256": "f2bd464f00156fa2bea74fa39fea54893a89e90831cfc1df1f6ffabef30537ef"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_chip_primer.png",
+   "bytes": 342157,
+   "sha256": "72bf3a19d23b3b637a6cdb2979de7881e98a629a184cf1846056cfc655f05074"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_chip_rust.png",
+   "bytes": 276228,
+   "sha256": "0ccaff0aff5c3d9ae73b9cd0bf04ea2e531fa800daab2fb023781470f1fcd3d5"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_decals.png",
+   "bytes": 128566,
+   "sha256": "4a59655857bbdf1b54b5761a42b24d84c36c035ae6ecd0c47244fc1f18f15497"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_dust.png",
+   "bytes": 2697482,
+   "sha256": "bac52da6e977e353f24324e3919db4921bb72aa5c974a8883600f1387d2d5bf8"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_edge_polish.png",
+   "bytes": 2021747,
+   "sha256": "80add513f94c4c8c09109d2501a394e742ca10a31ea222481ff263cd5cb88a88"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_grime.png",
+   "bytes": 2139494,
+   "sha256": "746cbd1d680ec482a81ece97dba0cb1345d8f774082bd8c857a2267c4a27d3eb"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_panel_lines.png",
+   "bytes": 132979,
+   "sha256": "6e27a6daaf211927630869c212fc1cd82aa5a99a38baec287be1d2c6a6f604ba"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_rust.png",
+   "bytes": 463679,
+   "sha256": "73a20210b53918638c53c8034959e5ccef8d9f425f7c58366e174ddd080d63ef"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_rust_runs.png",
+   "bytes": 588832,
+   "sha256": "c4d256305d3073748fb69831a7197e8ac43ffcdfb92fbf724a86dcef1cff75c8"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_rust_stain.png",
+   "bytes": 354739,
+   "sha256": "f13a5cc39ce33855a18e73f30765208aa8305c6ae9b81be9a548630b42e9f585"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_scratches.png",
+   "bytes": 1538580,
+   "sha256": "bb747bf56bc78aeaf0f88f3dd725827fdbbc34c0024ef6278c6e57a0168156a0"
+  },
+  {
+   "path": "painter/layer_masks/TeleporterPad_Ring_water_runs.png",
+   "bytes": 575885,
+   "sha256": "e3c3ffaa803e78d70f9c1ea8e4113c38d79e8c61145aaaa11d30b448a5470fd4"
+  },
+  {
+   "path": "painter/mesh_maps/aux_ambient_occlusion.png",
+   "bytes": 4093048,
+   "sha256": "b0054b833d497c11ff1255e25ade8b5208f0d75b0d697c57c7744b4ca7392e4d"
+  },
+  {
+   "path": "painter/mesh_maps/aux_curvature.png",
+   "bytes": 4810031,
+   "sha256": "41ac61b4f847b92f936b9aab1c0f9f34315733f78b6786c41045a4df19127949"
+  },
+  {
+   "path": "painter/mesh_maps/aux_id.png",
+   "bytes": 340656,
+   "sha256": "3d9d7fb5b4d729719555811ab3656cfcd2642787688318b60036a064a63d2c37"
+  },
+  {
+   "path": "painter/mesh_maps/aux_normal_base.png",
+   "bytes": 6675841,
+   "sha256": "1355faf3bc2c5d2512488807cb7511a05a3c036aa5d86c0e67f47a73889141b1"
+  },
+  {
+   "path": "painter/mesh_maps/aux_position.png",
+   "bytes": 1144299,
+   "sha256": "3abbe0697183b5fccd3b19d319275795244f5845bfdc19ff83d93d6ca924de28"
+  },
+  {
+   "path": "painter/mesh_maps/aux_world_space_normals.png",
+   "bytes": 1704745,
+   "sha256": "d0ba9e8f8b9728b6948388a4ef8eb8386f645df0d3680da9211af1a905f51a32"
+  },
+  {
+   "path": "painter/mesh_maps/beam_ambient_occlusion.png",
+   "bytes": 4729152,
+   "sha256": "a14d846af4c243b26cefab353f1710d22e1481c5b779c875ac893410afea7b2d"
+  },
+  {
+   "path": "painter/mesh_maps/beam_curvature.png",
+   "bytes": 4802338,
+   "sha256": "c5f710b138b2fd2563434ccca5c79b6656a8779a9c4a391a953f5bd4dc29784b"
+  },
+  {
+   "path": "painter/mesh_maps/beam_id.png",
+   "bytes": 235420,
+   "sha256": "807f573518840421759f3379d24ad96a2788f2906f712a8ebe68ce2630500427"
+  },
+  {
+   "path": "painter/mesh_maps/beam_normal_base.png",
+   "bytes": 2230520,
+   "sha256": "d688b918943bab80031b993d974e84af6b224862a220fa0f488d093ba961d2e1"
+  },
+  {
+   "path": "painter/mesh_maps/beam_position.png",
+   "bytes": 588560,
+   "sha256": "e7c366750d73800570777ede01deb5361a74894adb6e8fe49b944ea50dcb08c0"
+  },
+  {
+   "path": "painter/mesh_maps/beam_world_space_normals.png",
+   "bytes": 778069,
+   "sha256": "8849575775d509a39a1d843823ec6a136d698efe457d741016ca88d437deea0a"
+  },
+  {
+   "path": "painter/mesh_maps/pad_ambient_occlusion.png",
+   "bytes": 2832547,
+   "sha256": "7944c8cc98aeb9600de0db21f3609d62e38b63e0704feb89ef620a3523da72df"
+  },
+  {
+   "path": "painter/mesh_maps/pad_curvature.png",
+   "bytes": 3228796,
+   "sha256": "bb0cf18c8c351655cfb741e0c916a3c4c167c6afcebd61134597be1dc4d8e333"
+  },
+  {
+   "path": "painter/mesh_maps/pad_id.png",
+   "bytes": 328272,
+   "sha256": "daea5ed5765ede2eb1352eecf35e1a358ae91ebed49c375d182f06e6da9165c9"
+  },
+  {
+   "path": "painter/mesh_maps/pad_normal_base.png",
+   "bytes": 5467299,
+   "sha256": "cae40bf70d8f6be604bf6d00963d954654e2360652e12036ae59d559c287d291"
+  },
+  {
+   "path": "painter/mesh_maps/pad_position.png",
+   "bytes": 2103277,
+   "sha256": "f3cf7269c15ec9d2ac42ddcdeebb1cf009c70e0ed03bc792ced016163e0c9ee5"
+  },
+  {
+   "path": "painter/mesh_maps/pad_world_space_normals.png",
+   "bytes": 1001037,
+   "sha256": "4dab98d03e4aee43a31bc938cb6c11239b3fc177d751f7773052798204ee9f31"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_ambient_occlusion.png",
+   "bytes": 3567313,
+   "sha256": "f2fb602ce3a352db6fdddc1e134eefbdb1ae929aabda083cf2474ed832022ac7"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_curvature.png",
+   "bytes": 5122140,
+   "sha256": "0dab18d58169e7401247d5792f66ae4f46353ee34d9e914f081e1724de716e97"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_id.png",
+   "bytes": 303244,
+   "sha256": "e81b64984466fe4306e0fbf4f26339121ada5564a16e31f049c2b6bd0c744f26"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_normal_base.png",
+   "bytes": 7088284,
+   "sha256": "328d1822ae03fba28c8691b7c7f38d296d6958ce8af369682f59edc8f581de57"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_position.png",
+   "bytes": 1399284,
+   "sha256": "2a2c9a816976b5ee41502ac7b56da6245afe74ad24dfef150a8bc08b8e921f3a"
+  },
+  {
+   "path": "painter/mesh_maps/pylons_world_space_normals.png",
+   "bytes": 1089667,
+   "sha256": "72fa6525f1f9cdff8882caf4eee67e55ba9620e3d952e5291093dc2ba79cb56d"
+  },
+  {
+   "path": "painter/mesh_maps/ring_ambient_occlusion.png",
+   "bytes": 3188149,
+   "sha256": "33936a4b17e1a22eb3ab04c92b5d2fc170b8ad29d5e870003d9b642b8d8d2753"
+  },
+  {
+   "path": "painter/mesh_maps/ring_curvature.png",
+   "bytes": 3997320,
+   "sha256": "b0cfac8bcc1601259c1273aaedbe153e25e5f14046aaa5da0f7a7bdd141ce255"
+  },
+  {
+   "path": "painter/mesh_maps/ring_id.png",
+   "bytes": 342873,
+   "sha256": "a82c16678bd8bec359d0585ecd067126c98825ea2a7146872f69ffdb285ef737"
+  },
+  {
+   "path": "painter/mesh_maps/ring_normal_base.png",
+   "bytes": 6468435,
+   "sha256": "19da26a1419f23038909b07b10146bc8c27ec53d49b90f9994170c026c20826c"
+  },
+  {
+   "path": "painter/mesh_maps/ring_position.png",
+   "bytes": 2271280,
+   "sha256": "ab7f4c115a1a61b0308b850ef15023d855a92b2daf17e7ddcee9fb2658ddff2c"
+  },
+  {
+   "path": "painter/mesh_maps/ring_world_space_normals.png",
+   "bytes": 2434606,
+   "sha256": "647b8e67fafa319331981faebf67163c6879862ff40ec5a887e592f346ea5026"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2235818,
+   "sha256": "8fb7a0544cf61ef6a595981a5fe6226525a1408ff81cb7584581721085e15587"
+  },
+  {
+   "path": "renders/console.png",
+   "bytes": 2605268,
+   "sha256": "0f1584fdfe169fdce84427cca062d9fd492333fad269eb5fa36eb6fd74b151d2"
+  },
+  {
+   "path": "renders/emitter_ring.png",
+   "bytes": 2196664,
+   "sha256": "13c14f4177ddc437e3d3bf44cee4c4dce87ddfc3548f2ab561a2ba4366d20203"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2306454,
+   "sha256": "0dbf661dbe860ca677bbd7d2f8de7e0f3ba0163e7a36bda3f2deeead5cdb6ff0"
+  },
+  {
+   "path": "renders/pad.png",
+   "bytes": 2811886,
+   "sha256": "f63f3184132e10b859ccc1b3da7e5701face9582e218083a69766016d6b200f2"
+  },
+  {
+   "path": "renders/power_unit.png",
+   "bytes": 2413800,
+   "sha256": "abaca5f62c8d8da09a6421e58d4c9e0bdf560178dd6f65a14bf70b70ea25052b"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Aux_BaseColor.png",
+   "bytes": 11728380,
+   "sha256": "872a57bce5c67e7a5d419b527568ff6760f84e8d9f7c1f7cb25cdcbdfe236996"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Aux_Emissive.png",
+   "bytes": 862223,
+   "sha256": "3a72f37aeac2a5747949f1969f8d4463035fe3d29d3d596619e038acbdefcb05"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Aux_Height.png",
+   "bytes": 18089280,
+   "sha256": "945332e4d6f22bafb7f2f90b4f788f1d2b9bfa22a62d73283a0748b6e659c5b1"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Aux_Normal.png",
+   "bytes": 12616939,
+   "sha256": "9a4bbc4480ff84e784384a52d0d9af63f67cf6500c424f57f0ca3cd100015ffe"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Aux_ORM.png",
+   "bytes": 13766438,
+   "sha256": "1868f8dfc59f39b9a45a34836032142ab593a5ebedb4c7abf191758b9e9283d8"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_BaseColor.png",
+   "bytes": 4850127,
+   "sha256": "d62cc65f401ed5a083c4b56764bce8ee7d793a6dc5cd978d54980349db500004"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_Emissive.png",
+   "bytes": 6316265,
+   "sha256": "1e5444bf75b3096f47d76dd52d30b0e322112f7ee8ee3457299c309a9c6501ec"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_Height.png",
+   "bytes": 152245,
+   "sha256": "9d42c65340ef593ea1f0bba5bb042a6a83cf9c676516e192b7f6ce1ecdcae23b"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_Normal.png",
+   "bytes": 2230029,
+   "sha256": "14f06e7787dcfedb4772d84d3734da2809e8b87e4550f49cfc17ed5d10b4c512"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_ORM.png",
+   "bytes": 6794036,
+   "sha256": "8c393090ea8c3309753a5b2f0cda0a2b03d17f64afffd178985ac6bcecf34cec"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Beam_Opacity.png",
+   "bytes": 2188180,
+   "sha256": "4fd110fae6c20838bfb2d8a76db5f5df0560cea7af165016d8155a1f65139896"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pad_BaseColor.png",
+   "bytes": 11580394,
+   "sha256": "6f9df513245027dd3b6ae6b91a214c54921dc2cdb2f141b4230791a749d2c143"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pad_Emissive.png",
+   "bytes": 1329170,
+   "sha256": "4dde4d7ee95fae76dacedd0d4c22846497a990b6d0be4fbb39e6c85e83e45c32"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pad_Height.png",
+   "bytes": 13076633,
+   "sha256": "2802c4b029311525a4b9c707ecdd5b16768fbd4b720a08b586b8e6d732c67226"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pad_Normal.png",
+   "bytes": 11049897,
+   "sha256": "7c182581e152941bf6ec961260fd4c5063168646aca5edff1f6146ec5795a951"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pad_ORM.png",
+   "bytes": 11781216,
+   "sha256": "20d4c214ef6c38b0e9506d15dda79e0d713ceb2ab5091f1bb0927f4bcc1d78a0"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pylons_BaseColor.png",
+   "bytes": 11355589,
+   "sha256": "588a2294d12e667011a14c92a422423af3bdab174d85c71686f3f1e9dbf6de3c"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pylons_Emissive.png",
+   "bytes": 1173695,
+   "sha256": "47354cf407ad9d2714c66d465ff6eab22c9783ede5ed349f73f8b3a5982c5ca3"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pylons_Height.png",
+   "bytes": 14574754,
+   "sha256": "a92fa470e2fc583c9da86bd2bc50823a36d833ce82711f8b2d186e03b64dd526"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pylons_Normal.png",
+   "bytes": 12046317,
+   "sha256": "d300a89b4cdcde8cb137fc2037dc022421f8ecff7df2343953b61254559f2860"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Pylons_ORM.png",
+   "bytes": 12571384,
+   "sha256": "4e8a8792b9ec6196cc962f72120807df58841c350f299c3f5c6166b2e7f115f7"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Ring_BaseColor.png",
+   "bytes": 8422911,
+   "sha256": "252ff90991c7bf1ead34b2d08f3c17b435dffa81b7b6254e7cb0b23fdeed5e2c"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Ring_Emissive.png",
+   "bytes": 1014669,
+   "sha256": "836308e97f34deefcd09d07f8c16817c569af4ddff2750dc2ac292222caa6bda"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Ring_Height.png",
+   "bytes": 11509883,
+   "sha256": "355ab85b5a5e4e597e43bdf0f7f95f999700a67aebb82666e75a97ed97084a79"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Ring_Normal.png",
+   "bytes": 9716652,
+   "sha256": "2186f3e3a003a361a9142deadf629ec3707c2121a0f9a94c3962511542186021"
+  },
+  {
+   "path": "textures/T_TeleporterPad_Ring_ORM.png",
+   "bytes": 10502205,
+   "sha256": "44efaf44fcb2d43f64cdd26d3366fd226b52376904c364c2e6624d549b17c349"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "name": "vending_machine",
+ "digest": "aaec20dff7857f8356ebfdc4baa28b1e86479d58bf06e38a867ec6a0ef470537",
+ "total_bytes": 332087364,
+ "files": [
+  {
+   "path": "SM_VendingMachine.glb",
+   "bytes": 20882664,
+   "sha256": "9dc1ab6beab98953aa6ed8df16e286905bb3849ac9f55c57af9a3e761fc78282"
+  },
+  {
+   "path": "SM_VendingMachine_LOD0.fbx",
+   "bytes": 3168636,
+   "sha256": "441f9a84a762c92fc7924ff6d02b2a95981e1e59606cb11f4f109ad11a5e2e94"
+  },
+  {
+   "path": "SM_VendingMachine_LOD1.fbx",
+   "bytes": 2014508,
+   "sha256": "218e87c11cb5f995f7a84e6999947598ce4e5610c038fcaa4cbd0ec707a0dd5e"
+  },
+  {
+   "path": "SM_VendingMachine_LOD2.fbx",
+   "bytes": 1202732,
+   "sha256": "afc4952d744c5153f6cd2e6a605f78f18b5bcf3aa1e54afe9c3c09d3d83996f1"
+  },
+  {
+   "path": "painter/SM_VendingMachine_low.fbx",
+   "bytes": 3168636,
+   "sha256": "441f9a84a762c92fc7924ff6d02b2a95981e1e59606cb11f4f109ad11a5e2e94"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_chip_metal.png",
+   "bytes": 222420,
+   "sha256": "8638cb01964050a61dac56f63fdee71a1021bca5f991744647e398a1d021c3ba"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_chip_primer.png",
+   "bytes": 237736,
+   "sha256": "76d974033f508e3a70494f498de31b6a4fdbed09e8dd4b858773950667533549"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_chip_rust.png",
+   "bytes": 270069,
+   "sha256": "38d124651b407c89c1285050e970e1cb1d4844df7f80b29c44bf0f09016d788a"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_cup_rings.png",
+   "bytes": 83517,
+   "sha256": "7fd17d7eca143da0dfbb0961e743e11e32ea0fe296088427be331df2c36c24b4"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_decals.png",
+   "bytes": 89139,
+   "sha256": "889dab2c4077f1e472272cd26d7ec9b1fea8b303b151685ab27832eccb0e7888"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_dust.png",
+   "bytes": 3559625,
+   "sha256": "30877e80aecb9cdab223269fee7e93ff40f96ba58751be01a666706863faa6fd"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_edge_polish.png",
+   "bytes": 600169,
+   "sha256": "e53fb3a00bdb89ed4734d15635adaa1543ef490d0614f4114f337d72ea14c319"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_gouges.png",
+   "bytes": 96833,
+   "sha256": "dbd521cac1fbc9a94caf704588fc323f04e1c4bf575eb1821cee9c92daf4f556"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_grime.png",
+   "bytes": 1471306,
+   "sha256": "1e9fc480090e8a91062d7555b84091cad2cd41000a294e4d7f24aa52a62ba854"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_hand_polish.png",
+   "bytes": 79050,
+   "sha256": "faaa0220740f3e3bee7ad91ae776ed6e1273bc10b1fa45f50012fd42521d7af1"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_lint.png",
+   "bytes": 266818,
+   "sha256": "7ab07d131cce7ad04f3c702e0d0c61ef16962ff5a285b98f8531d5cb54ca3f67"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_rust.png",
+   "bytes": 508210,
+   "sha256": "01264a386a95a7ea3231ad0b6d5c4375095b7857a57b1f5fead8bad776f2cedc"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_rust_stain.png",
+   "bytes": 299532,
+   "sha256": "a621d9a98d4aa00de7339fe22cbab2c0dbe91285025aa22fc346913cd0da1f5a"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_scratches.png",
+   "bytes": 1958023,
+   "sha256": "2e1dbc550c0be143aa806f358b8968aafed85d5dd2b5b1be28ff2b6ade7fb669"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_side_graphic.png",
+   "bytes": 173922,
+   "sha256": "e80702ac0384408941694b0536407db0e342e85766fdd2d61ee9c81912804d79"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_streaks.png",
+   "bytes": 337164,
+   "sha256": "c02a8aee2572e3b9c4112daadd21d15c4925f1bb96f7b40619f21e40096bb2b1"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Cabinet_white_rust.png",
+   "bytes": 354663,
+   "sha256": "6b83955b50ad35f5d05290058bcf4b4d871fb38fdb0506130dd6a685991ebe13"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_chip_metal.png",
+   "bytes": 149033,
+   "sha256": "190212204017ed1c5f332784a8e5b1bbce0df17642ded30155acd7c70574186c"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_chip_primer.png",
+   "bytes": 157313,
+   "sha256": "7810c9019d5db25353e0b94b3465f0b8aace53c6e7f11a8db4e1e6ecdd6c4731"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_chip_rust.png",
+   "bytes": 162656,
+   "sha256": "c41a4c18ee0eb7c58a7d90346f4b8c52aadc8930fcc6a36f6d1d9f11b7c5a735"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_decals.png",
+   "bytes": 149378,
+   "sha256": "048ab8c3b60fd699b890fcc8b3276eb336401fe6de56cfc3a59ac947b16c26aa"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_display.png",
+   "bytes": 90550,
+   "sha256": "ccc4314987cb6c011fef2165d200bc64c8d6e001e443ef5d708ae35bfe001d0f"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_dust.png",
+   "bytes": 3110799,
+   "sha256": "62a587a2b2b8d0cba84e7c97335073cf345c21ff57b5e37cc5e3864056923ab6"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_edge_polish.png",
+   "bytes": 1552416,
+   "sha256": "38de1e338e089ea39045130b38d40186485fab730a9a4ad4e37ec654f94a0315"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_grime.png",
+   "bytes": 2166230,
+   "sha256": "1af28ba7a91b5dc0c33f9ed4519378508aa695e98f07a6ed8fd616baa6d43040"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_hand_polish.png",
+   "bytes": 349818,
+   "sha256": "761a064fa806a84f86436bdfb6a93bb6f4d37ab33266d038f2a06d1de753c551"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_header_art.png",
+   "bytes": 88891,
+   "sha256": "d30edeea638d9f005210e65f925637637abaffaf1a46da1278c9c53fbf6a822c"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_rust.png",
+   "bytes": 421390,
+   "sha256": "1b9a86076f9f0f7fd91566d1d9287f311243207411c049b2e9114f2e0614cec3"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_rust_stain.png",
+   "bytes": 168254,
+   "sha256": "424311da40a4680fc8fb6ba585b414f4d9e95ea00e79fe5475e4b418886f7c0e"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_scratches.png",
+   "bytes": 1682241,
+   "sha256": "b203ded887a30d2caf3a7386424770cbb655bd91324964dc46135fbe37dbd471"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_shoe_scuffs.png",
+   "bytes": 116226,
+   "sha256": "7681ba2464bc3baac38038a31198d93d046f719cd84722544c490ba2fc047e0b"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_soda_drips.png",
+   "bytes": 82958,
+   "sha256": "9d2f96e29a58151d4063252a317e6dd1e34887c37446c93feb80101f27f3bda9"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Door_streaks.png",
+   "bytes": 148056,
+   "sha256": "967daf5983dc4b991c685b4af57d1796f353781df99821a9de0643d2a49d4c93"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_glue_residue.png",
+   "bytes": 86192,
+   "sha256": "2f1f64c39c5307ac60b3d152c71834ced6f72b89bf57258119874ceaa7a86989"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_grime.png",
+   "bytes": 464821,
+   "sha256": "5ea47df08d86ba943209419e9424e4000ef5e7a8870695b0dad121be5b852cbb"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_hand_print.png",
+   "bytes": 267543,
+   "sha256": "c31ab2dd663104bfee2cf21e94f7843f54f7c9cd65bf5a4047f0da5d3b7b24bf"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_scratches.png",
+   "bytes": 605056,
+   "sha256": "54e0d9316dcadda027470de47d5837c9e2dec583a29524bb395a13c57efb669a"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_stickers.png",
+   "bytes": 86250,
+   "sha256": "910c2199fb04a16345a6f8ee4eb5c31527d7b1f6c233abfffbfc1266362e2170"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_tag.png",
+   "bytes": 86798,
+   "sha256": "881621d31a61c4bdeb8b59b4221ecc3c37ec784bc60b347bbbd5b0ec1035d7e8"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Glass_wipe_marks.png",
+   "bytes": 2488348,
+   "sha256": "978cbf314895ea25d43d267872e179aa53a0fe8225423c5d733a38e0a3c4e3d3"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_condensation.png",
+   "bytes": 588843,
+   "sha256": "f669295ca9edd5f5ad88fda25a34996bcc3b00bc01cb6cdd90a1586b26d4e360"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_decals.png",
+   "bytes": 351312,
+   "sha256": "f698ae2ac61651a201090d49a6d0f16cea40e8281d5a4a768b10fe20f63838a1"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_dust.png",
+   "bytes": 2434310,
+   "sha256": "16a0693a20ccda9f9bcaced63319919274e7675b848d3b07763cb2cc643d0a14"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_edge_polish.png",
+   "bytes": 2341815,
+   "sha256": "8e357e3e248c16d48100cf3086e76f1581f60d0e538fe254bc7a8bb977eab893"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_grime.png",
+   "bytes": 4121635,
+   "sha256": "86aecd7c6571ca15681537f9b11ec8ed009adef7416cb2b2aa26f38903e8feb1"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_rust.png",
+   "bytes": 161273,
+   "sha256": "ea7bee170dbe70f1ffaca557b4178f49005876825d22392d8b1cf08212751b52"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_scratches.png",
+   "bytes": 1344151,
+   "sha256": "ea236fd5c049f56b6cea44d39ab41c60d9aed4c35b4531828c08f496ebb09882"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_soda_spill.png",
+   "bytes": 80794,
+   "sha256": "73dfc62bac3f7b9bd6667fedd7cfe8946261780ffc45ffce703e3963063f97cc"
+  },
+  {
+   "path": "painter/layer_masks/VendingMachine_Inside_yellowing.png",
+   "bytes": 1027738,
+   "sha256": "97963837c686c4ba8823dd9c7dcb5faa4b45290cbd230d2d7c1eeb52528323a5"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_ambient_occlusion.png",
+   "bytes": 2256796,
+   "sha256": "dbd8fcbd356a7965a87a6d6d0d5744a937b9136cd8edc1dbe81f17eca16c0d63"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_curvature.png",
+   "bytes": 3145509,
+   "sha256": "f5c27fd853f688203aa8bbbb82d1f41ca4a125f8ecfeccd89692ffc558a13ffc"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_id.png",
+   "bytes": 271517,
+   "sha256": "5b1bb4c587f5476352ce9154513644ec42120f97a928b0df7e72491d318f21d1"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_normal_base.png",
+   "bytes": 2589062,
+   "sha256": "3b7771a7d77daad1c3ddfc9a32c56b56b3be5d452cedcf4ca050597643eae65a"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_position.png",
+   "bytes": 548468,
+   "sha256": "afc8abe053a466ad6f9c22a16f78c4ca9f505f4e7a7715ed6784e9fef55c7b81"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_world_space_normals.png",
+   "bytes": 473552,
+   "sha256": "455e8918c0a662461961225e6547cadef1b06fb3170bb263d105ecf7d75fa956"
+  },
+  {
+   "path": "painter/mesh_maps/door_ambient_occlusion.png",
+   "bytes": 3023091,
+   "sha256": "28e816475f68cb95899e49765e8785a26293147fdfcc140eb88fd20017076dfd"
+  },
+  {
+   "path": "painter/mesh_maps/door_curvature.png",
+   "bytes": 4205883,
+   "sha256": "92451ccf2337d65f86308f9838c7dc3c7cdee7a3821ec00f50b8b596fdf7cfdd"
+  },
+  {
+   "path": "painter/mesh_maps/door_id.png",
+   "bytes": 309526,
+   "sha256": "efc234570860db8460f7d2374b81c7e9b38c1dc92ae216e110947dc40a4ff700"
+  },
+  {
+   "path": "painter/mesh_maps/door_normal_base.png",
+   "bytes": 6013814,
+   "sha256": "586515eebf446fe16a49add3d953df956f0aede8029451eae12ea33d2b9f4adf"
+  },
+  {
+   "path": "painter/mesh_maps/door_position.png",
+   "bytes": 610931,
+   "sha256": "62b295287835c10551d6c5de9016e80bc7c5b4570f6b228240bfef3db4f1098e"
+  },
+  {
+   "path": "painter/mesh_maps/door_world_space_normals.png",
+   "bytes": 758852,
+   "sha256": "ea50d263afd61197910db75e934d29cfd502c992a3a1e974cf8159d39b6363d9"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 5557490,
+   "sha256": "bcdb81ba269e0dc9ba86597ebe7f5bfac1e52042d7c05cefdb4c9c1b0e9fe6c5"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 710826,
+   "sha256": "8be49e88a915d88fdf45265c2db0b0af371dc41ef59ef35c7efdebb39fe337b2"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235421,
+   "sha256": "4511f38b941306de48372a2d1d9b20ce70085b9dad920995694e3b8e2fc48a34"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 652289,
+   "sha256": "e15fa855b41479fa472221dedb8555231b724716cd1c5aedfd8406bbed05758f"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 246603,
+   "sha256": "2fdfe3cce01a358f516c847fbe5bbd06fabf5a760541aa6d055f87773b699ad0"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 240787,
+   "sha256": "bb4a3bc22edd9d5c5b24d1dbf870bf785c5cbfa68ea41f429e3f83239387c8f6"
+  },
+  {
+   "path": "painter/mesh_maps/inside_ambient_occlusion.png",
+   "bytes": 5466474,
+   "sha256": "b51dbc8ae01991991dd4e0304e009cb9714ff7638d1e1217870190869dcaa412"
+  },
+  {
+   "path": "painter/mesh_maps/inside_curvature.png",
+   "bytes": 6097070,
+   "sha256": "2035f5402e50fdd3c1ddaea227600f7d5153394b6d21075032a22d8b4d613d71"
+  },
+  {
+   "path": "painter/mesh_maps/inside_id.png",
+   "bytes": 344154,
+   "sha256": "5ebf51ae473af25705f6c1a517580e578937cbcfe964b6a14a9bae6ac15783eb"
+  },
+  {
+   "path": "painter/mesh_maps/inside_normal_base.png",
+   "bytes": 9547422,
+   "sha256": "4b2fbea83001fc3f920a0537742dcd2c378a87809b51f141fa3c5ec46c6f6e5e"
+  },
+  {
+   "path": "painter/mesh_maps/inside_position.png",
+   "bytes": 2656934,
+   "sha256": "d301ab0844786d3cdb7952cba78b696919c56bd75d9c9863d6574219ed29bb55"
+  },
+  {
+   "path": "painter/mesh_maps/inside_world_space_normals.png",
+   "bytes": 5365266,
+   "sha256": "0a98a85b98778439c49c2869c3709b1b85e2c9d25106ed1b55255310269e0617"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1539299,
+   "sha256": "7083aa31437113af2e903e2f6208a27aff8d4dcee2d6966762689bf3438a4f3a"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1388100,
+   "sha256": "e4c642bfd85261aae140da132fa998419df0cedac747a81692f35dd77371acff"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2872140,
+   "sha256": "614e4d80bb9dad75e92547f240dbde79db55d705451a6ae0d31a2f4e5a0956d5"
+  },
+  {
+   "path": "textures/T_VendingMachine_Cabinet_BaseColor.png",
+   "bytes": 11227743,
+   "sha256": "7aa200910a74068f9262e4193cdfd73f7c2cc26b53d2efa47a6cec9176f60e66"
+  },
+  {
+   "path": "textures/T_VendingMachine_Cabinet_Height.png",
+   "bytes": 20270407,
+   "sha256": "a88fda097eb8b56784590fbf8a8a44098fc5ec1e33557696b5724b380e2c5fac"
+  },
+  {
+   "path": "textures/T_VendingMachine_Cabinet_Normal.png",
+   "bytes": 11482916,
+   "sha256": "ece210d745195d90c8c3538eafdeb3dcd4eada3302d8a1d9aef0b6810a004827"
+  },
+  {
+   "path": "textures/T_VendingMachine_Cabinet_ORM.png",
+   "bytes": 10159950,
+   "sha256": "28ac3634ef8045a3fd9f474c34566610fb763636ea9b4e18b1520b40868055cc"
+  },
+  {
+   "path": "textures/T_VendingMachine_Door_BaseColor.png",
+   "bytes": 10219262,
+   "sha256": "59f7264201605838456fd349f87ba793095901db9f1a39287e644e803ca48e81"
+  },
+  {
+   "path": "textures/T_VendingMachine_Door_Emissive.png",
+   "bytes": 600307,
+   "sha256": "c51453a4b6e32e97c602c7363fda97365acf4a17289070f9435f21fd7fb86345"
+  },
+  {
+   "path": "textures/T_VendingMachine_Door_Height.png",
+   "bytes": 16285449,
+   "sha256": "af8c8418543eb09aff1ffa5214bc0436ae6fb22bce508869d3cafba939b0b69a"
+  },
+  {
+   "path": "textures/T_VendingMachine_Door_Normal.png",
+   "bytes": 12480798,
+   "sha256": "e5d34268996db25e90e4083e995d70c6b5fa9697df7b724718e2f40d8de061ad"
+  },
+  {
+   "path": "textures/T_VendingMachine_Door_ORM.png",
+   "bytes": 10680203,
+   "sha256": "7aa7f99fedc71409641418743700a44d926d8783c65775a90c6356a69b7a711c"
+  },
+  {
+   "path": "textures/T_VendingMachine_Glass_BaseColor.png",
+   "bytes": 3784765,
+   "sha256": "79549279c1dea2b2253e18cc8d68e068ebac2fd6db5cb970314e27585df12838"
+  },
+  {
+   "path": "textures/T_VendingMachine_Glass_Height.png",
+   "bytes": 1193495,
+   "sha256": "0f26b610f48a6423437ae475fa29e3ef059727fb0768fc974431b39150f4e4c9"
+  },
+  {
+   "path": "textures/T_VendingMachine_Glass_Normal.png",
+   "bytes": 1165995,
+   "sha256": "884f468aa0cc6cef60a0d762c65c0769ad913dda22d4de10eeb5a200d005822e"
+  },
+  {
+   "path": "textures/T_VendingMachine_Glass_ORM.png",
+   "bytes": 11322079,
+   "sha256": "c75d362a1bfa7ba4877ca61d5e5bf8d6c6ff8362e277f03900c8bd9528b1cc76"
+  },
+  {
+   "path": "textures/T_VendingMachine_Glass_Opacity.png",
+   "bytes": 1401722,
+   "sha256": "2eec7a77fa7a426e0bedc56deea87cc171461b5c43b7d52c11d411f344d6bfc6"
+  },
+  {
+   "path": "textures/T_VendingMachine_Inside_BaseColor.png",
+   "bytes": 13097069,
+   "sha256": "1b308029ced3fe1fb1bae29e4000694aedda9bdbf2d06530b3ed3d3013688a6a"
+  },
+  {
+   "path": "textures/T_VendingMachine_Inside_Emissive.png",
+   "bytes": 13098235,
+   "sha256": "48ecd5c11bef470970d5cefcde21ad9e8631df2bafbb9fbe8c7ea8a4c32ec1a2"
+  },
+  {
+   "path": "textures/T_VendingMachine_Inside_Height.png",
+   "bytes": 17361404,
+   "sha256": "a0b242fb53b6bff7eaa210906e9b6ef6cd8d17eb590babf12dfa66be8043bab6"
+  },
+  {
+   "path": "textures/T_VendingMachine_Inside_Normal.png",
+   "bytes": 15118335,
+   "sha256": "890163d263f3cf093847edf1b9f8c2826bfe8b7ceaaa3cf1ada3486a499a2c94"
+  },
+  {
+   "path": "textures/T_VendingMachine_Inside_ORM.png",
+   "bytes": 15831494,
+   "sha256": "993cd734776c9e74d9e682f59e9d823a30d2b06e423fe216a1178cab2ca876b1"
+  }
+ ]
+}

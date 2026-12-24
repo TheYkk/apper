@@ -1,0 +1,4 @@
+{"sets":{"glass":"^glass_mon","cabinet":"^(side_|tmold|base_|carcass|back_|top_panel|shelf|feet|wheel|iec|cord|plug)","front":".*"},
+"uv_scale":{"side_":1.0,"tmold":0.6,"(shelf_inner|back_dark|back_vent_dark)":0.12,"base_plinth":0.5,"(carcass|back_door|back_slope|back_batt|top_panel)":0.65,"back_plate_id":1.6,"(plug|iec|feet|wheel)":1.1,
+"crt":1.7,"marquee$":1.7,"cp_overlay":1.9,"cp_front":1.4,"cp_box":0.4,"front_panel":0.8,"front_under":0.6,"speaker_panel":0.7,"(btn_|ball|tokens|token_b|stick)":2.2,"(coin_lens|coin_slot|coin_bez|locks|hasp|ret_)":2.0,"coin_door|cash_door|coin_frame":1.4,"spk_grille":1.4,"spk_label":1.6,"bez_board":0.8,"bez_mold":0.6},
+"bevel_radius":0.0010,"edge_radius":0.0030,"ao_dist":0.13,"cav_dist":0.012,"margin":0.0008,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

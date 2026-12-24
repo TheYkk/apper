@@ -1,0 +1,437 @@
+{
+ "name": "arcade_cabinet",
+ "digest": "b007ba3392a43d87603a91233e08c49537f4e70e953f364c4163959ba1370f08",
+ "total_bytes": 158318607,
+ "files": [
+  {
+   "path": "SM_ArcadeCabinet.glb",
+   "bytes": 11847248,
+   "sha256": "926b1ef779b200492a7b602b26e58d7e097d481f912fca4ce8b2d05f63fd20a7"
+  },
+  {
+   "path": "SM_ArcadeCabinet_LOD0.fbx",
+   "bytes": 1347996,
+   "sha256": "980c4c2dbdbd922c4ddeca383ab588db6040afc892879203f1477ea0ca4723a9"
+  },
+  {
+   "path": "SM_ArcadeCabinet_LOD1.fbx",
+   "bytes": 827340,
+   "sha256": "b1152b7c78bfe723cadf40654bda2c029c42d23cf943f27b0641f77074549e49"
+  },
+  {
+   "path": "SM_ArcadeCabinet_LOD2.fbx",
+   "bytes": 496828,
+   "sha256": "45da4f1073569b1313b518f54809185b8e1c2343b901d8838f9885fe1451a007"
+  },
+  {
+   "path": "painter/SM_ArcadeCabinet_low.fbx",
+   "bytes": 1347996,
+   "sha256": "980c4c2dbdbd922c4ddeca383ab588db6040afc892879203f1477ea0ca4723a9"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_bare_wood.png",
+   "bytes": 156279,
+   "sha256": "ffd035f9c236dbaa9034fa9c283fa88b1b2a3c8891c08ddbf1fda7ec98eac852"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_damp_swelling.png",
+   "bytes": 201714,
+   "sha256": "381a249d7c05d06a41bd8308a47233c3bbe1c77d8fd1221fadfb45ee2161c8b8"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_decals.png",
+   "bytes": 82797,
+   "sha256": "b771bcd5df28f0bda2385abd85bbc257152be8e88488cf832a4151f2b0916b15"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_dust.png",
+   "bytes": 1405018,
+   "sha256": "e819c73d630d2d9a97b5dbac166d483d35889891dd83f1566fbb7c004e8a2efc"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_edge_polish.png",
+   "bytes": 331289,
+   "sha256": "60cf8c0fc33287b7567899a0749bbefb3ccc03bc2305cefd08d4292bb58d40d7"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_gouges.png",
+   "bytes": 88207,
+   "sha256": "0731076db96b66a7818793088d0e231ec47c586bf14c9638204c013efcddaf6a"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_grime.png",
+   "bytes": 726686,
+   "sha256": "a7c557b479b71dc6845fb0b7aa97911c4cfba1cba6f2efd4c200a8f4dfa839ad"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_hand_grease.png",
+   "bytes": 185520,
+   "sha256": "71dbe16096135b51ddc7c6d9395f2bdf57828910dbc4a5aa54563a8f166bdbfb"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_lint.png",
+   "bytes": 128277,
+   "sha256": "c93143453f50883f70bcd75a6816aeab41819515c374ba122c068fb80b2f50cf"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_rust.png",
+   "bytes": 127928,
+   "sha256": "dc3976d0c8c7b2ad407fb75a39c56d7e6594cdf44d27da2a428b1d748b90feaa"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_scratches.png",
+   "bytes": 829229,
+   "sha256": "7b49d744852fa8eccd9604f4095be56e5183151994fd5852ff602d6c7dc26438"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_side_art.png",
+   "bytes": 154308,
+   "sha256": "9cceae7fdea13f0d0f223e16437590d2156bf8ab4c1efbafe3aa2ed4c2925197"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_streaks.png",
+   "bytes": 325814,
+   "sha256": "77cf76bfbcc977578c7890aa9e68070c2728a8b7eb76b79f167faa79b61fab1e"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_sun_fade.png",
+   "bytes": 223286,
+   "sha256": "b025f315372f244bb2a5153d71c9991224be533148dc3cf7c11cc2d6703bf14e"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_tarnish.png",
+   "bytes": 79050,
+   "sha256": "7c20dc093507dae8915ef5b4cf8eabd3ffa1c3bca3e6463699d83d5bc33104f7"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Cabinet_vinyl_chip.png",
+   "bytes": 168394,
+   "sha256": "26a4c03846e57a5b829801e4b878ac1624e664670a17c76e900417c4bdd79fc6"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_bare_steel.png",
+   "bytes": 138623,
+   "sha256": "472ea57504bb137daf01d0d7e9720b21aea65df724ecfb48b0779b0bb92b17ff"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_bare_wood.png",
+   "bytes": 113811,
+   "sha256": "e2da3e461d3eae897936736dbb0a45caf4145a19a5d4a34636b5bc8e0083b0dc"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_button_polish.png",
+   "bytes": 107653,
+   "sha256": "743dc723b2a95870b1170d896412aa14dbafa46ea478ab1b230dcb33c2d255c5"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_chip_metal.png",
+   "bytes": 154838,
+   "sha256": "3c9aa8b8981e483464c02793e8d489f3221f84c43a7d733e337f5162b6abef61"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_chip_primer.png",
+   "bytes": 156423,
+   "sha256": "e589c070f818c763dede8de8938c97a46798d05c6601f8a8ea1b898cd8451de0"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_chip_rust.png",
+   "bytes": 176850,
+   "sha256": "69f97989570db36bc9d1dba20ce599354774a187c1358ab026d93b87592b6a96"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_cig_burns.png",
+   "bytes": 104838,
+   "sha256": "0738fc36a18aba39c8aeb3bfed2c78a2fc1f9fba1493cada5f0af72877ee2c12"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_cup_ring.png",
+   "bytes": 92978,
+   "sha256": "1d3dc60885d39a050bf41ebbb9a27c0ac2311e4b40d4a15d39174b12c2599990"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_decals.png",
+   "bytes": 132472,
+   "sha256": "8f42d5b559a1897e6c5eda37fc67f9e5e82c53e2429a2abad1faba6d52abd194"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_dust.png",
+   "bytes": 2659402,
+   "sha256": "37ca95127fc8de6ccee135bcf2c5a7720afb77da942efc875cb9f9716fbf9faa"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_edge_polish.png",
+   "bytes": 1324417,
+   "sha256": "d86e6e46df28b0d191216fc1f8d65482893ecff061126e19b368e2b9988a27d0"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_grime.png",
+   "bytes": 1440451,
+   "sha256": "0db32799368ad3bcc741042453d4365f396753cf803af7f5d89c5ce87fe2c656"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_ink_rub.png",
+   "bytes": 189733,
+   "sha256": "f888cdd172fdb3ed8517e8ffbd3d3b9bcae3aee785f9787b052ee4a31d9b0ea0"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_marquee_art.png",
+   "bytes": 84232,
+   "sha256": "5c71e1f51bb59e65ba14ab2e3b04df82ff042e552d8009fc2f0f0cbced56edce"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_panel_art.png",
+   "bytes": 83480,
+   "sha256": "57d6f20bef14570c476e355df61fa32bdd9e072e478a0aaac626f6d2cfbd043e"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_rust.png",
+   "bytes": 374485,
+   "sha256": "4dbd5c992f82820998f355277cd7421308ea65d973ef0b5e5316af8e5ad1a9a1"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_rust_stain.png",
+   "bytes": 131442,
+   "sha256": "c7f5c6a17e894b83c3584c92b72f84d12b923324550d08e74362c07f352d6af0"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_scratches.png",
+   "bytes": 1058744,
+   "sha256": "7b90cfd5d88a7079e7fca0dc8adac3f7bcf405696aaa28adb15546ff9c1d6c60"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_screen.png",
+   "bytes": 82373,
+   "sha256": "70682092ae66ac268396dacded556a3ac9bc557c70af7487049315b56344a977"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_shoe_scuffs.png",
+   "bytes": 147627,
+   "sha256": "9ecefd9c7434c2987e63217a2ad4893ad677d6acc283a8bd89b9b832fa2443e6"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_slot_scratches.png",
+   "bytes": 122800,
+   "sha256": "b0960199e34d5c286ae3d61bd6835e744195567200fb64b90903caf40013cae3"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_soda_drips.png",
+   "bytes": 88257,
+   "sha256": "2f0f938618933254f6117e874c54858585e9b24a7e51c7c926602a076d08af77"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_streaks.png",
+   "bytes": 112721,
+   "sha256": "2da927980c45f653d6809eb8038a7a44c362a0aa069ecbee7f12829639c886ce"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_tarnish.png",
+   "bytes": 139336,
+   "sha256": "3377d1da6c6c95967ed61404852fd42c1dbd96b74723ea56bf74c294291a0b41"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Front_yellowing.png",
+   "bytes": 161504,
+   "sha256": "26ec0e0829f08fef577d935810e09f5f52485902bbe7cf13fce8350e27423c7a"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Glass_dust_film.png",
+   "bytes": 1561248,
+   "sha256": "04b801464cc279a2fa3695c50015d20d2614233c5f698c4259770ec669a0666f"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Glass_finger_smears.png",
+   "bytes": 306164,
+   "sha256": "b0367e371b9157c8a087578e2db606e3ee40fcda880a5a5535a0b37f6679f1e9"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Glass_grime.png",
+   "bytes": 441956,
+   "sha256": "4c412b587d55045a010acbadf6aa54efadea163c38f530a1d7741e2c9459a8df"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Glass_scratches.png",
+   "bytes": 515180,
+   "sha256": "20dea1fb9ead946c5dfa3f395c90f48ee7426d932789c3cc0f5192972ba8b04a"
+  },
+  {
+   "path": "painter/layer_masks/ArcadeCabinet_Glass_stickers.png",
+   "bytes": 83551,
+   "sha256": "4a5706a02fbcb43ded64ffb17d9768bb9431d8e423c54fef1d3453a29e6450af"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_ambient_occlusion.png",
+   "bytes": 1302597,
+   "sha256": "f4dd7d2fa6e991fd1d5bb7539717a52925d4f4cd4ac4a32c2bf6e9830cbfb422"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_curvature.png",
+   "bytes": 1332210,
+   "sha256": "a960d8f1743b3d945628535a9a92302f4fd645d80445633ed45ba041c15103b9"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_id.png",
+   "bytes": 282611,
+   "sha256": "22f4425eb2a86be1b73806f17cba7047e5decb68ab4bd18ef9ac09679c19f8c4"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_normal_base.png",
+   "bytes": 1631159,
+   "sha256": "f1a326dac4544e0af45aebb4893e098ea3675198634c70b100534dfa41bc13b1"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_position.png",
+   "bytes": 609924,
+   "sha256": "b62acf834297a9ecd9a1b5978c0a6abb6ad5e22e8bf5960576ecc2539d537baa"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_world_space_normals.png",
+   "bytes": 461717,
+   "sha256": "d898361a6ce5c04231ff848a63bb16d4926305cb7b17b8e3c5e59716897a241a"
+  },
+  {
+   "path": "painter/mesh_maps/front_ambient_occlusion.png",
+   "bytes": 3767701,
+   "sha256": "29262d1958fe71422bc90bd37c8e10f94a76e1591e2bd6aee00f6ac9ef88c588"
+  },
+  {
+   "path": "painter/mesh_maps/front_curvature.png",
+   "bytes": 3334264,
+   "sha256": "ba3ca1235ed3321f9789344cc4497f8c7b36f6c34370f38dec500f55a349b23c"
+  },
+  {
+   "path": "painter/mesh_maps/front_id.png",
+   "bytes": 306143,
+   "sha256": "b86b44231e4d6771198f59975adb2ca8afc3fda0a2e4a248a6875a4fd63b84e4"
+  },
+  {
+   "path": "painter/mesh_maps/front_normal_base.png",
+   "bytes": 7203585,
+   "sha256": "345064c8b62b52a965fe5f36d70f67be21ee5dac5f4b21ca21c9a3e13dc5753f"
+  },
+  {
+   "path": "painter/mesh_maps/front_position.png",
+   "bytes": 925161,
+   "sha256": "fe8c57f94f31f610f9536cb8d1066674b983ebe8d7d8c9c1b440f468e794e19d"
+  },
+  {
+   "path": "painter/mesh_maps/front_world_space_normals.png",
+   "bytes": 1630277,
+   "sha256": "d401934e6c00b65685f42ed572d0d0de3ca3ecd78bd1d730c1e217191da8cfa9"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 4021733,
+   "sha256": "e62e6fce3db0e5dc0c3b71f31a875f4a16553d26158f8356011a2ff2638b6c54"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 2187125,
+   "sha256": "b3ed18fc68c84a429db43ba71239b99ad5fadbf14fee62f8354002a6224dae74"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235420,
+   "sha256": "b295f70eb068d2d5616310978740124395a14c8c9a72adb7c5b4db2cb7c6dd9c"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 657256,
+   "sha256": "c002a3a653efe1e9fbbbad1fce9b681569a9f351c55d73790e3acf3ac2b78b8c"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 259999,
+   "sha256": "7e45a887bfaa8d7adb2cf2df8ccb9e8a814f51a22fae16549af78ad4514e21a4"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 243631,
+   "sha256": "a3c318c45d3969a0efd0073c8ce0944de8c818e45d69c6bfa2bb714e9f634a57"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1447891,
+   "sha256": "d17e6495e3c3f37c9b331c63d1e0c49d7f6207b10268c0c5d5cc34dd5a1ed214"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1229763,
+   "sha256": "d8859f86764abf1c96c879837f5048999fd71de355203616f97d2ee624b0de23"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2825623,
+   "sha256": "d68d9a31fd228ae27e60118fac171adbd0fb592acbc1d1279066960716699f51"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Cabinet_BaseColor.png",
+   "bytes": 5698683,
+   "sha256": "b5dad6fd43c5d670f060fa36aaf0884202d67032ad72f1e8ef7aa4ce174aa548"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Cabinet_Height.png",
+   "bytes": 9236969,
+   "sha256": "cfaa1dfe1d616d211e9c909b2e720a2e0c5e745870aab50b5a65a6464bb2950c"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Cabinet_Normal.png",
+   "bytes": 5996680,
+   "sha256": "09e2e31fcf154732726862f1da06c5ba54bb1753a14423aab65f44c43db8a078"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Cabinet_ORM.png",
+   "bytes": 5081278,
+   "sha256": "dd1909ff40b374a392a478ff2c22e5c39a5beb9818f6dbef67edeec446016cad"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Front_BaseColor.png",
+   "bytes": 10245788,
+   "sha256": "dbdd40949da635ab509592ce38cd8fc4462d4c7b31dcd153ce25bab343d7c35b"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Front_Emissive.png",
+   "bytes": 1695517,
+   "sha256": "a13870dd3c755583b2a7119be6722dae6615c21f7dbb576ba8f02925d59c84bc"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Front_Height.png",
+   "bytes": 12851475,
+   "sha256": "2487cdd20a2e116e1963db42028eaa53513c5132c7372766e21cdd5ccfcf0f1d"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Front_Normal.png",
+   "bytes": 12649406,
+   "sha256": "5d8c2869a15b3bb34c3e5e87405509155d5dd3579c1391f9ecb0f47e78488107"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Front_ORM.png",
+   "bytes": 11399299,
+   "sha256": "9d1f00aaa3fa5fb552e218520ce742fa5dc2ef7602993fe6158a4703fb3d012c"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Glass_BaseColor.png",
+   "bytes": 2911807,
+   "sha256": "415e4d5d699353bd11ed3f5aacf50a7f1223a89d3c29bf2395966603ca6a8900"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Glass_Height.png",
+   "bytes": 1024422,
+   "sha256": "c211ddf519adf5fec7c300b2a042e6a9a3864592da490acc95aa5f2ab1962e4c"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Glass_Normal.png",
+   "bytes": 1096610,
+   "sha256": "d815042ec5604767e037d01fe9ca9cee1beda73c8c864d3111c9b2b08a56a808"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Glass_ORM.png",
+   "bytes": 8397697,
+   "sha256": "b6e27fcdf4cb06211ff0adca8e8c21e9dddaa6169421068b06fa4d746c827857"
+  },
+  {
+   "path": "textures/T_ArcadeCabinet_Glass_Opacity.png",
+   "bytes": 768393,
+   "sha256": "48d0a1e1d0854aa6845dd85f2c36826c0c502e64a2a0666fa22277177864ada6"
+  }
+ ]
+}

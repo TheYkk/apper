@@ -1,0 +1,457 @@
+{
+ "name": "cash_register",
+ "digest": "da2c47c6b0cdc62d577eceae9ad18e178cb37f74f01ef9d744c5b74b98b9dc1d",
+ "total_bytes": 264632113,
+ "files": [
+  {
+   "path": "SM_CashRegister.glb",
+   "bytes": 15306772,
+   "sha256": "1d6fc84433c15705140bcb8a603e85cf9d0e9ce29765d1e8e69db1a7cd337943"
+  },
+  {
+   "path": "SM_CashRegister_LOD0.fbx",
+   "bytes": 2935612,
+   "sha256": "ce33e7fb80726d5a52904c9d79b4b3234de092fac244702895063b0d0687696e"
+  },
+  {
+   "path": "SM_CashRegister_LOD1.fbx",
+   "bytes": 1728204,
+   "sha256": "1836362c79cf0610dac8d5b9f5104068d3c93fd1e772928b649b2293f21f103e"
+  },
+  {
+   "path": "SM_CashRegister_LOD2.fbx",
+   "bytes": 1025740,
+   "sha256": "505ba857981c5745fa91ddb46424abac3c7f5fb958ec61def05a7ecab55deee8"
+  },
+  {
+   "path": "painter/SM_CashRegister_low.fbx",
+   "bytes": 2935612,
+   "sha256": "ce33e7fb80726d5a52904c9d79b4b3234de092fac244702895063b0d0687696e"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_bare_wood.png",
+   "bytes": 80696,
+   "sha256": "118fce7e11bf47fa35d3a8c07afa812d3c4a8405a9f848c741896603df805102"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_brown_patina.png",
+   "bytes": 3672069,
+   "sha256": "6fb55fc9d9c4cdb013da34e361c8108629db01ce0521beb038c76e53e53c21c0"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_dark_ground.png",
+   "bytes": 461768,
+   "sha256": "93b26cf2293e61189db092a700f478aab0aeb3ad2f4041fd84f0c6d953c546e5"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_dark_tarnish.png",
+   "bytes": 2852294,
+   "sha256": "e1db6e1642835aab685fc126b5cf3ae6f9f4b4c279c874c70b87b071af2c8f38"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_dust.png",
+   "bytes": 2672975,
+   "sha256": "0c68e0a416ce19d7166451a6bdfddd6f20c8b7f733c48680ddcaddadfb539ce2"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_edge_polish.png",
+   "bytes": 2294985,
+   "sha256": "cd29064f41dde82270cede579bc63b1cddcbbd988cf3f4911b5d690333db5227"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_enamel_art.png",
+   "bytes": 84511,
+   "sha256": "557f6b7a8622a941c32fc7746e481f462a323a573b8ed04a39b9ffbcdaa8f71c"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_enamel_chips.png",
+   "bytes": 96422,
+   "sha256": "f568cc068c0c5cc22b55b73176e7dc14b3dbca3f2880698cd65ef037895f56c6"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_engraving.png",
+   "bytes": 120240,
+   "sha256": "13ee8c04c4f0e2a25362fb78cdef33469991f64c9cd7e2f24bfd1c71bef92cfe"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_grime.png",
+   "bytes": 2381865,
+   "sha256": "3c14903af6e14a95e50185e00ced40f08b4c3518708cc3bd8da6a384d3e414f2"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_hand_grease.png",
+   "bytes": 79050,
+   "sha256": "5ddc01785b7c4d745493d8525b6046dd80908ac451121e5397e3c7122d3dcddf"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_nickel_worn_to_brass.png",
+   "bytes": 141912,
+   "sha256": "9f4fb920a9bc56f4f8592b29668e859a1b3ebc3863686b0a7fa3cdb8c0ce342d"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_relief_polish.png",
+   "bytes": 509044,
+   "sha256": "e29bbd55fe51fc67822743a9e5d53f089192ec413beaaef64f73517cd46a083e"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_relief_shadow.png",
+   "bytes": 412901,
+   "sha256": "97d7f26314621346becad2d8c5eebc28f21c476298ad51b3baafe719ad76c0d8"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_rust.png",
+   "bytes": 79050,
+   "sha256": "3fc07bad42ae9981fc79f0efd8587d7718aed3e563c58f32767a65e9232d0203"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_scratches.png",
+   "bytes": 1827767,
+   "sha256": "a83b688f1b0a901bae0fb7c840ca74cd979c0e11c0693ce0ecbe3d0da9a40084"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_varnish_crackle.png",
+   "bytes": 82901,
+   "sha256": "53c5b7cec5c849835e47b3d939c7b091a03af58db0738c77f6ad1866353066cf"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_varnish_wear.png",
+   "bytes": 81878,
+   "sha256": "263a5b9a46cdcb4fa46c0bb2c035b16773debce794991e42d75a1ce17354f7aa"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Brass_verdigris.png",
+   "bytes": 1919823,
+   "sha256": "90a9d591b427cfd1dd1a7eec1e1979abb215ac2d6079242e13a459a53f18f42a"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Glass_dust_film.png",
+   "bytes": 621287,
+   "sha256": "888400fa8c5a459c0ae3e404097596bd4c8c9b3cb0235dcffd24846fbc957a54"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Glass_gold_leaf.png",
+   "bytes": 125219,
+   "sha256": "45b9bc074c120c8dde5f0744b143b417ba68fece5d6bcf5aac69b34ad9b246fb"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Glass_grime.png",
+   "bytes": 536953,
+   "sha256": "e2db0f650b45483c09b61f3ec253891bf16c6291b78ef4149fd9a527c51edf24"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Glass_scratches.png",
+   "bytes": 482812,
+   "sha256": "3bbf163e756a3b66da6f11225da58aad18db8acae38c6be7cb5b8d423caae004"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_bare_wood.png",
+   "bytes": 232359,
+   "sha256": "c1f6b020f00dc0526ef0cae7db205759b618b322b6fdfc94d41ed0ed6cc4bb16"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_brown_patina.png",
+   "bytes": 153329,
+   "sha256": "be06208e9d0e0736f87d347c21627e9a5a3bc5a5df868e55178900d993d308ff"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_celluloid_cracks.png",
+   "bytes": 96436,
+   "sha256": "5cb7f81f1509c761a3436aa97c51fbb71714b75f16201e28ef14adc2197215d8"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_dark_tarnish.png",
+   "bytes": 500823,
+   "sha256": "b4c42921c28a0b8131d6a43b644d3eec769fafa5ee08fd9f13cdb0b1947cde16"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_decals.png",
+   "bytes": 99270,
+   "sha256": "c4b5b9ad0fe8f7ecac84299ef9fa522e6744f6c7aa5a0e725c44fbfc12138d74"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_dust.png",
+   "bytes": 3388300,
+   "sha256": "c1ec0b00b9e7e3d440564cb56c95b83d70d9174bb8a665b3eeb50e493f5e47da"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_edge_polish.png",
+   "bytes": 1540866,
+   "sha256": "27e47a6cacdbd8d1fbcf7d6f135779c11744c2bb34b8c5e59d46e79809d4ed44"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_engraving.png",
+   "bytes": 81419,
+   "sha256": "f0091a4ebad67ff8b00d25b70a167f5e86d05caff5ba5b0ca9ab41c73be6f535"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_foxing.png",
+   "bytes": 853366,
+   "sha256": "513cea4109efaaeadd0ab8004b0e1787765b23bb29282787e146b70dd89c74b1"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_grime.png",
+   "bytes": 2592694,
+   "sha256": "f1e0239b0efb55559ec95d575a29267bfa92bc64c082b231f7310cb6c9b6704b"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_hand_grease.png",
+   "bytes": 637725,
+   "sha256": "b4aa49989893cad7d1dc2708cc4d20223ebfe4f4d006871e10249d3ddfe553da"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_ink_stains.png",
+   "bytes": 139890,
+   "sha256": "f6a5f80f1552114b347f9d184c0151b59ee4028951dc5574f8009557c56070b2"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_key_print.png",
+   "bytes": 101029,
+   "sha256": "e88fa7515b328593be7b84befa168284c4cec5de06cc5d3524ceadb2ce19534d"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_marble_chips.png",
+   "bytes": 84875,
+   "sha256": "32fb2e6134c8c96311302f2e9b7d4e946d6354ea96eb3cb2d9f2d7bd28c2dd0b"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_marble_crack.png",
+   "bytes": 87235,
+   "sha256": "63310bc6f3f2b40cdd170e5f2be7a59e8a5aaa17ba8bd0f381e3409eacc10c4f"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_marble_stain.png",
+   "bytes": 172974,
+   "sha256": "c63d61972d36b0dcca0609b3ed99b1d7cafdc767f17f15f796bae76571bbe6b7"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_marble_veins.png",
+   "bytes": 221268,
+   "sha256": "bf387b440c4c36346e62d52a311fc2a45771eb0832baf977129881824533cdd2"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_nickel_worn_to_brass.png",
+   "bytes": 338998,
+   "sha256": "2f466d0843fb693fbb03e131f63a2be9cffd54b4c96de08b0135bb264c7b8bff"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_note_print.png",
+   "bytes": 274596,
+   "sha256": "03e9da99237cf2ae22fc6fa024f86c0065bfe7ae8e4e87e138fb912caab5b768"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_rust.png",
+   "bytes": 187029,
+   "sha256": "7c707d4e0908058d393db9a503c0d4d11f1cd5a2252b6bb5fd1b61f3462d7b34"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_scratches.png",
+   "bytes": 1524027,
+   "sha256": "ded82af081bb1cd1ef153d7558d1d07766749cab1ac7e91e279e4f13bb5b2641"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_varnish_crackle.png",
+   "bytes": 817462,
+   "sha256": "9950ef45359d843b835f0702b480655e2efec6b9c2004df51fc34536e7038f83"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_varnish_wear.png",
+   "bytes": 290268,
+   "sha256": "ff28ef87eec5966514ad8404b0cab3a60c0919e23808c20acd0f789114bcb872"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_verdigris.png",
+   "bytes": 120741,
+   "sha256": "64f88f20d3f8eff292b3b601c69ef1a77666ba84fa779cf38aefb4290f67d42e"
+  },
+  {
+   "path": "painter/layer_masks/CashRegister_Parts_yellowing.png",
+   "bytes": 442217,
+   "sha256": "5b41516d2596a3b0a98e6b4ade822c0c109f19da89fa8439bd0fb41b2335b275"
+  },
+  {
+   "path": "painter/mesh_maps/brass_ambient_occlusion.png",
+   "bytes": 3556064,
+   "sha256": "720ace8860b5bf8be69e583c4645fa8d54c459934eff1abd631ac25de5b3c34f"
+  },
+  {
+   "path": "painter/mesh_maps/brass_curvature.png",
+   "bytes": 3714651,
+   "sha256": "d9dade1922854ad68fc26281446335760c84f7dd2dab96ade4db83d581a9599e"
+  },
+  {
+   "path": "painter/mesh_maps/brass_id.png",
+   "bytes": 293368,
+   "sha256": "80dfdc5235650acb404330d1067898bd95d5fb3b109be2e8058b21e49dd522cb"
+  },
+  {
+   "path": "painter/mesh_maps/brass_normal_base.png",
+   "bytes": 4828834,
+   "sha256": "9f9fbf136024950ee1ce624f9f31953f38415d22f6044218ade2536ac5a45a5a"
+  },
+  {
+   "path": "painter/mesh_maps/brass_position.png",
+   "bytes": 1272724,
+   "sha256": "0f8841d5a07c30894c703bbc5b6497152ff63e6536bca504befd2d8dfaf908d4"
+  },
+  {
+   "path": "painter/mesh_maps/brass_world_space_normals.png",
+   "bytes": 1207219,
+   "sha256": "dda55d943e873adfc30628ffebfefb2d301b6c0ce97f80861900e3d83ba942b0"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 6383369,
+   "sha256": "54dbd1bb530af35f78a36cbcfa06162a02000170c9fa7d0d958025a2abfc09ca"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 2449263,
+   "sha256": "fe1807799d618d1cf2186ff901067f410dfb4f0dcf373fa608dc64b9a48eb9c1"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235422,
+   "sha256": "dc7dc0f5280cef79cd02a703e861049f2bd121ca55a50b3d863db716dc6be27b"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 1512732,
+   "sha256": "e02bfb12f7c767914c21d192eadf325663cf6ae1cc5a9299668c3e5751674afe"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 250098,
+   "sha256": "dff3ea7b89fd989ec0193e7f0f4652263e186d03a7dfccd76b3d554760a50a8e"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 241039,
+   "sha256": "5f0419e4c451f33df07948e543ffaa40af9a2d80c436bf67d9678a31bd170c42"
+  },
+  {
+   "path": "painter/mesh_maps/parts_ambient_occlusion.png",
+   "bytes": 3756983,
+   "sha256": "9274e818789bb9608b706d45b7c4c68478ee3d6165ff938742b04e4406283129"
+  },
+  {
+   "path": "painter/mesh_maps/parts_curvature.png",
+   "bytes": 5037053,
+   "sha256": "afe2aac288fc66dbc33f4f817c22ccac6bacbc84263d1f55ad577b37b45314fe"
+  },
+  {
+   "path": "painter/mesh_maps/parts_id.png",
+   "bytes": 356027,
+   "sha256": "b0464ffa80bdfd335148fd8fc22a02bf90b0bcae36fc93d3d51552c62ed330d1"
+  },
+  {
+   "path": "painter/mesh_maps/parts_normal_base.png",
+   "bytes": 7805527,
+   "sha256": "465b7c9c16b3855cfb022860076ca6b44fcf94c37f7b2652109ff6e0282638c8"
+  },
+  {
+   "path": "painter/mesh_maps/parts_position.png",
+   "bytes": 1902579,
+   "sha256": "09f96adc29350fa5a5e4484e0b72e4ca6df96155b6255774b3e25ff7e22b5031"
+  },
+  {
+   "path": "painter/mesh_maps/parts_world_space_normals.png",
+   "bytes": 3289800,
+   "sha256": "0f299434e4c46986e5f2613c4a560a67be84500ae21a51dc94da0c467c7676ef"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1840649,
+   "sha256": "1c3e8a6d0b6d9e950957bebf31cf4005afcb19ad48627014cac36623adc51b54"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1469897,
+   "sha256": "933f6a17f7fda18700bb906fbc7bd7ec2530d325723a546820620271b86c8bd0"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1615398,
+   "sha256": "1695dd4d82bb545bc582cddaba53ddea653e7c728d63f03302aec9eaf700755d"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1345629,
+   "sha256": "d5e4c7bf7ae406f4061d61631f87f88facf29ebcf110101f57b9e17770ef0d50"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2002104,
+   "sha256": "6fd0ff03edb7e92bfc2d515cf54d772196c7a11365dbb4d2ebaf5f952d1b62ab"
+  },
+  {
+   "path": "textures/T_CashRegister_Brass_BaseColor.png",
+   "bytes": 13009787,
+   "sha256": "63bb7a4ba3f174edab7f58dc1fa1e4ac576cc3785f09ab9bc55a2dd8449e809f"
+  },
+  {
+   "path": "textures/T_CashRegister_Brass_Height.png",
+   "bytes": 16148019,
+   "sha256": "e52783daf3caf976cccb7a4aaae41765252ec7aad593f58dd53b824a1c7f39d7"
+  },
+  {
+   "path": "textures/T_CashRegister_Brass_Normal.png",
+   "bytes": 15919292,
+   "sha256": "219bf06999fb0be23079a806f5787fec1d83fd3b245c251ddff35913f9470c06"
+  },
+  {
+   "path": "textures/T_CashRegister_Brass_ORM.png",
+   "bytes": 15198338,
+   "sha256": "4ec8fd5c479f216d8e06a0c3acbc475cf62d3b5b3411949deb868a9b4e7b313b"
+  },
+  {
+   "path": "textures/T_CashRegister_Glass_BaseColor.png",
+   "bytes": 1988413,
+   "sha256": "bcc7db93dc8d4c43d9d9e58a0028da3c5ead0a7cebe47bb3723b2d95452c84b7"
+  },
+  {
+   "path": "textures/T_CashRegister_Glass_Height.png",
+   "bytes": 9887877,
+   "sha256": "61e99c5f40f562ff1ac775f858ed51ec6946785b1d0f732113a97e106b27d12d"
+  },
+  {
+   "path": "textures/T_CashRegister_Glass_Normal.png",
+   "bytes": 2148032,
+   "sha256": "12ca8a7a2f87db131e89040937728aec8a9a6e2b2b9aff9053b146fd62857de0"
+  },
+  {
+   "path": "textures/T_CashRegister_Glass_ORM.png",
+   "bytes": 11866908,
+   "sha256": "89932f05b7222ff2bdc820e9c5cfa0dcc09be0f164afa23481b2781149fa09f5"
+  },
+  {
+   "path": "textures/T_CashRegister_Glass_Opacity.png",
+   "bytes": 563815,
+   "sha256": "e0c578b12574d00b0c5e10123c00167283fc3aad55f6651bf2d979db003d66b6"
+  },
+  {
+   "path": "textures/T_CashRegister_Parts_BaseColor.png",
+   "bytes": 16544813,
+   "sha256": "5408299fbf38eb78ef5b7f3ad17622f158d91ae56fc0348c947d13ca33672068"
+  },
+  {
+   "path": "textures/T_CashRegister_Parts_Emissive.png",
+   "bytes": 386962,
+   "sha256": "407511ba51b5f73ed8fd924eefa450f73e39c9446ba976639c57bfe72623eb49"
+  },
+  {
+   "path": "textures/T_CashRegister_Parts_Height.png",
+   "bytes": 16845771,
+   "sha256": "4f75f55d06066342d911db68e3d1f32399a3804a42979f254754c64f0383468c"
+  },
+  {
+   "path": "textures/T_CashRegister_Parts_Normal.png",
+   "bytes": 14192674,
+   "sha256": "0d9c557579ba563bac0fce77c0ac002a967b64474bcc37490aaef2f30c41c780"
+  },
+  {
+   "path": "textures/T_CashRegister_Parts_ORM.png",
+   "bytes": 13035425,
+   "sha256": "c960b166c1a155c4a785328ad3b68f0ae1cb5ea57a839075506c1af3573b18ce"
+  }
+ ]
+}

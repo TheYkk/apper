@@ -1,0 +1,392 @@
+{
+ "name": "longsword",
+ "digest": "51cf7131eb350992f71ee18afca7e7537ec15d1609c43e7c496572d9f5c7ab9d",
+ "total_bytes": 218359643,
+ "files": [
+  {
+   "path": "SM_Longsword.glb",
+   "bytes": 14319440,
+   "sha256": "04034848b9bb606a0c2a9ed24bb995f25d482420dc68ff8c3659bc5dd9076cc9"
+  },
+  {
+   "path": "SM_Longsword_LOD0.fbx",
+   "bytes": 3652012,
+   "sha256": "362d4dedb5decbf822a33d144bd065778e2ca92fd0236be2d76af5273d6851de"
+  },
+  {
+   "path": "SM_Longsword_LOD1.fbx",
+   "bytes": 2161852,
+   "sha256": "7729644d6eb44df1a4cd9dd50d6af5678c5740b04c93819a7bb23c427120b56d"
+  },
+  {
+   "path": "SM_Longsword_LOD2.fbx",
+   "bytes": 1285740,
+   "sha256": "57680af76bc91506a54ff29fc38158c14e7bd8d0069ef933ead7e844b4e8e329"
+  },
+  {
+   "path": "painter/SM_Longsword_low.fbx",
+   "bytes": 3652012,
+   "sha256": "362d4dedb5decbf822a33d144bd065778e2ca92fd0236be2d76af5273d6851de"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_burnished_edge.png",
+   "bytes": 118294,
+   "sha256": "88a134366849a6787ad6ee480b40324ce23ddc7c7433bed2cba6f9877b5e7457"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_dust.png",
+   "bytes": 1552844,
+   "sha256": "06f46ac8f71567f5f69d090e67a601b1c3a558ec756dd2e9a2c109c8c9538a2d"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_edge_polish.png",
+   "bytes": 679784,
+   "sha256": "e9923b26a7227ad3625a742bb12f2ebe6b2eb3fb47afa8e59ad8b63a901bd5a3"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_engraving.png",
+   "bytes": 552923,
+   "sha256": "c3b551285561f585a4ec79c826993784f14efa7fbc61260c413cf965650963a8"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_gilding_wear.png",
+   "bytes": 215117,
+   "sha256": "4234bd097e868e282a562f1c68c749ce50bca851424ebe9c3fb20e2763a63f23"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_gold_inlay.png",
+   "bytes": 256007,
+   "sha256": "1fa4158be12fd26cd86a5377259d44ffe637f610d051ddffc4756b3b2d019fc6"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_gold_leaf.png",
+   "bytes": 307502,
+   "sha256": "6d26baf5eeb0004ff4db6e4ae2c8c6397630e94b0352398e367834b7714928fb"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_grime.png",
+   "bytes": 1212738,
+   "sha256": "9dffbd29a06a2516f8e96dc71ba124cca4afcd99ae115642eb902beac05ece49"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_hand_polish.png",
+   "bytes": 372145,
+   "sha256": "90012f1a5f47090811e96a7efff631a3d0b360e2f4957b2b102ebf3602bf8f72"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_leather_creases.png",
+   "bytes": 340990,
+   "sha256": "ae8d9644972b9ff8e3be3482e0ea3473a6a338761d8bdb9f0472bea04c1f23b8"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_nicks.png",
+   "bytes": 88661,
+   "sha256": "107a55533324e7bfc6e5373ae89dbe9c2ac3178a9a0b24a1f63a8dbf45abb339"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_patina.png",
+   "bytes": 1344484,
+   "sha256": "64e67dc1046f8042195da85b0c96d49c50101684dc46c8f4433bd5553636ac27"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_punched_ground.png",
+   "bytes": 686956,
+   "sha256": "adb090637c9e55059eeb3ecf69ef05f3ef9a9f2f71ca207540118e3b1b94ac61"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_rust.png",
+   "bytes": 660313,
+   "sha256": "a6096590ed8bd490ff2fc82bcbb9d1acf70536db532c100b4a3860e07020d3a0"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_rust_stain.png",
+   "bytes": 930550,
+   "sha256": "eec285a4cedfc2190c49a28c43f7e9dd076a1842c92f5c5889dc37795b7215c5"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_scratches.png",
+   "bytes": 2655388,
+   "sha256": "d97d43bb3305f72daabba364dea0bd6213ea6ed80b97e916fad2aec3b9e85a5f"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_scuffs.png",
+   "bytes": 648252,
+   "sha256": "ceac75a04b704c375749e5a4c66eb038e3e5bb0dc64a9b481c3594b1de1b7b4b"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_stitches.png",
+   "bytes": 281365,
+   "sha256": "5caee4c593a6aacb6366360770c6011067a99b78c6cf66f17024bc2ec04f7d79"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_tooling.png",
+   "bytes": 1535238,
+   "sha256": "12463ace01ea72fb67664e38ebcfd1f2645670742f090a487be16aece79db2a6"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Scabbard_wrap_seams.png",
+   "bytes": 115983,
+   "sha256": "78acc00bf012d87445d586bc7fb08e475a1e67eb8aeb281d51adfe5452d5fe91"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_cloisonne.png",
+   "bytes": 106726,
+   "sha256": "3049e87e9ee5b553baaa6abd26b61e54f75b6d6056115cad82c82fb3648aab86"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_dust.png",
+   "bytes": 1974447,
+   "sha256": "e54521d4bd213c83ac1159d0317fb845420961f5005f98d061a6d7c1ef50e2d0"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_edge_polish.png",
+   "bytes": 937826,
+   "sha256": "bfb051d1d73cb834ab2978e69f59a1c034902039af14484ff216a6847f97b147"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_enamel_cracks.png",
+   "bytes": 79050,
+   "sha256": "bfe64c2a80261ba9515ca25b88c3fe71a74dad1c0e7d1550ee1d965ee6ea99a4"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_enamel_pits.png",
+   "bytes": 90558,
+   "sha256": "bf403de46e513901c068badbbba1e33eefc36257ed0f019a696f25a631220ac2"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_engraving.png",
+   "bytes": 536363,
+   "sha256": "f04a71b3cda0d6c512444948428211498d0dca8105eac1dec2cb1a8305f41f17"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_gilding_wear.png",
+   "bytes": 350836,
+   "sha256": "c6e2f742d39e1cdec538f6e51a2aaf7b5536e15551b2e27bed4ce46f38b06c3c"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_gold_inlay.png",
+   "bytes": 147892,
+   "sha256": "3995eb5326853da1da1eb563b404f1da3a039861b856622f9022ff38407a7822"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_gold_studs.png",
+   "bytes": 108076,
+   "sha256": "3bf2b31cfe1dad4ede1b33b1ef99646861a82391da38683a31487d23c57d3da6"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_grime.png",
+   "bytes": 1580531,
+   "sha256": "3192361a4aefac317ae08b9b0bb2d1a757b1af32ebef5482d1e75b7edcc9cf09"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_hairlines.png",
+   "bytes": 169297,
+   "sha256": "8c0374964e8b9c95cac9b325f1d007f60ac3b515bdef4573f6e45756fc89cdd3"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_hand_grime.png",
+   "bytes": 131443,
+   "sha256": "15b9155eaad261a9040780e203687fd631aeb8583c6a5a2cf85758f1cd96cca4"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_hand_polish.png",
+   "bytes": 170774,
+   "sha256": "01ee9ca2a41fecb186552168518172b981ce0a98dc8167bd95eabbd96945624d"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_leather_creases.png",
+   "bytes": 153787,
+   "sha256": "a447e50046fe44536d7eb01c81732ecf34b08e394c8ebf64d43e23bce312e945"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_nicks.png",
+   "bytes": 109420,
+   "sha256": "203f7fb04ff4e1561e086970e7fac6a653d411f3421bd1b98ee74f2cd67fd96c"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_patina.png",
+   "bytes": 1215808,
+   "sha256": "27d7bcae6586638ec2bd6477988bbf9632530638150fc88d5a4bc14053d6f127"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_pattern_weld.png",
+   "bytes": 97252,
+   "sha256": "baa6d2b0a70e30cd31b544895e2b277dd1928ca6c3ee799da4040ad029b7da76"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_pits.png",
+   "bytes": 159050,
+   "sha256": "9bbd758906f5849d16ee0c1bf7225d557b896a26a426e554d2335ab91a56b3c8"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_punched_ground.png",
+   "bytes": 215729,
+   "sha256": "d2db77ea1845d1b4705d12c2f712f7cc30722d59dd30d4ba77d2407f98a62cdf"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_rust.png",
+   "bytes": 480011,
+   "sha256": "568dbd7cdc21d4f3593bc714404599f4c91661d71a00f172fc7756676e07ddd2"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_rust_stain.png",
+   "bytes": 645009,
+   "sha256": "d4cc89474dc2c22f996e3ac720d60d6ac24e556a902eaa97dc43d7fb4b389a79"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_scratches.png",
+   "bytes": 2596276,
+   "sha256": "ff184b9ac1272b1b2009d08fc7a289c67207efb4fc5208400fb149e6fa397b41"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_stitches.png",
+   "bytes": 84495,
+   "sha256": "ece02e2ae7ccc36b889b66304742e338947a7cfa8d8bed61b4df165cf007f352"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_tarnish.png",
+   "bytes": 473644,
+   "sha256": "ef4f6bf98955e658211945b79bf25790f60bb6cbbaa67efa21da0fc587cbb3b4"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_tooling.png",
+   "bytes": 212343,
+   "sha256": "8c358af9d5936f2d4da21236a3097c241902b38f09750dff50e299abaf1101e8"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_whetstone.png",
+   "bytes": 317356,
+   "sha256": "b814336914ed94ded8c09fb552fa19385101bea9fa58044038b0c9f377e88959"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_wire_grooves.png",
+   "bytes": 830692,
+   "sha256": "f30339dea98708613c6649ddc023d08a535fc1860fab871229280a75c922b3d2"
+  },
+  {
+   "path": "painter/layer_masks/Longsword_Sword_wrap_seams.png",
+   "bytes": 83238,
+   "sha256": "70055438c71c2c0fea3928a7cdcdb80f6aec87a8b60ed9ce1df1c4a27f5c83ff"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_ambient_occlusion.png",
+   "bytes": 2169881,
+   "sha256": "ff228c4e6cbf1994b7192d45f8bad9fc57075a18ec1a8f392a019238e1784f89"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_curvature.png",
+   "bytes": 4179404,
+   "sha256": "ec378471547fc7c93afd1826207b4e4e25abf1c77de8a5cde05a927d96b3dd75"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_id.png",
+   "bytes": 323408,
+   "sha256": "ea997402e2c98a03b51012bcf2835be9a43259d683cfd9cb50c79a74adeab457"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_normal_base.png",
+   "bytes": 10361196,
+   "sha256": "f723b5aa45f299daee45dbeded07487002a505bc99f98272de1746c41ea0e02f"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_position.png",
+   "bytes": 925007,
+   "sha256": "47c7d6a98d0c99d68ef3ee8b84280e66044a9ec70cf74e834aefd81a2acfc2d5"
+  },
+  {
+   "path": "painter/mesh_maps/scabbard_world_space_normals.png",
+   "bytes": 3117163,
+   "sha256": "b68c0b3ab1f3e842321708433da8a6fba5d2eed6979160d2916b52fc82751bce"
+  },
+  {
+   "path": "painter/mesh_maps/sword_ambient_occlusion.png",
+   "bytes": 2787026,
+   "sha256": "1c43bb93e32b99302461994f8571b9a44c97d33005ce4027e36ea69128b9dccd"
+  },
+  {
+   "path": "painter/mesh_maps/sword_curvature.png",
+   "bytes": 4997587,
+   "sha256": "c00e8a9c8fa12c833537b7c0895a6bcbb7dd0cede27b5670d2e932aaca3d1ab7"
+  },
+  {
+   "path": "painter/mesh_maps/sword_id.png",
+   "bytes": 361316,
+   "sha256": "98566c5c2b75f7bcd4460c8a60f8540a42a7992762967d64785161ef365aaa73"
+  },
+  {
+   "path": "painter/mesh_maps/sword_normal_base.png",
+   "bytes": 9648864,
+   "sha256": "c988705959364e8f264659d35276ae2b3d72be354d305ac444a6c997b376e836"
+  },
+  {
+   "path": "painter/mesh_maps/sword_position.png",
+   "bytes": 1412954,
+   "sha256": "5b1509d44f386faf95375654db1e4414ce08f1a12dbeb95673d4beaa7c6d89ab"
+  },
+  {
+   "path": "painter/mesh_maps/sword_world_space_normals.png",
+   "bytes": 5142253,
+   "sha256": "61e27dc97c8722b0a187fdb56032667401f398f4ef02f222e6ca2f95f2043d8e"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1973798,
+   "sha256": "96555c758184c105379568ea4d41cf19870a765b3e7836493a1eb5ed7c2fa6b1"
+  },
+  {
+   "path": "renders/hilt.png",
+   "bytes": 2268999,
+   "sha256": "3aac6b92644f87dfee32ea76ff48959c5c5ae6a8c6c779d3abcefb0bf12e660b"
+  },
+  {
+   "path": "renders/scabbard.png",
+   "bytes": 2312489,
+   "sha256": "69a560afc16243aa134c8fd1d33a043278955c6f8fbf959d251e6c8bc5817ec5"
+  },
+  {
+   "path": "renders/tips.png",
+   "bytes": 1945528,
+   "sha256": "32cbb182243bc35635389dc389b207415bd73dfa7951ed4390b1f405bd257d31"
+  },
+  {
+   "path": "textures/T_Longsword_Scabbard_BaseColor.png",
+   "bytes": 13204538,
+   "sha256": "2c29052acb0bff9ea6aeec30d05233fd098d7290c115bfce8b213b59e7066cfd"
+  },
+  {
+   "path": "textures/T_Longsword_Scabbard_Height.png",
+   "bytes": 17812715,
+   "sha256": "5ad8e024650d5e249ce9cafdb7ec9ca132deabdf1d640c974307deac4ee38359"
+  },
+  {
+   "path": "textures/T_Longsword_Scabbard_Normal.png",
+   "bytes": 19262165,
+   "sha256": "7d101ddc5d7e637a0897db63df85ff402627d58455e75df05338f248e80397ac"
+  },
+  {
+   "path": "textures/T_Longsword_Scabbard_ORM.png",
+   "bytes": 12084364,
+   "sha256": "c5e46aa86820dee27b8de3f222fd81e8fcf450f1957c4dbb59e3005c58c039d9"
+  },
+  {
+   "path": "textures/T_Longsword_Sword_BaseColor.png",
+   "bytes": 10765387,
+   "sha256": "00573995a82c93ba27f909c4582f35a9ae04867e181b3b023e73d82287de3311"
+  },
+  {
+   "path": "textures/T_Longsword_Sword_Height.png",
+   "bytes": 11593480,
+   "sha256": "4773e1e5e748fe3574d279d34064473bea0033369751935804cadf676b0c8f15"
+  },
+  {
+   "path": "textures/T_Longsword_Sword_Normal.png",
+   "bytes": 15413930,
+   "sha256": "c495009b613c10f7e905fe912357849030b94f7c78b259ebdd073f137627c445"
+  },
+  {
+   "path": "textures/T_Longsword_Sword_ORM.png",
+   "bytes": 10611672,
+   "sha256": "1a66b286ad17c12bb48afc6fc750ed214902e94c162c3f6b1e720bd568a96f2f"
+  }
+ ]
+}

@@ -5,6 +5,10 @@ Detailed 3D props, each with its source recipe and its finished files.
 - [`kit/`](kit): the production source. Start with [SETUP.md](kit/SETUP.md), then [GUIDE.md](kit/GUIDE.md). `kit/assets/<name>/` holds the model source, config and texture recipe of each asset.
 - `assets/<name>/`: the finished files. GLB with 2K textures, FBX LOD0 to LOD2, `textures/` (4K maps), `painter/` (low poly mesh, mesh maps and layer masks for Substance Painter), `renders/`, small `previews/`, and `manifest.json` with the size and SHA-256 of every file.
 
+Once the repository nears 10 GB, the large files of new assets are stored with Git LFS. A normal clone leaves those as small pointer files, so nobody downloads gigabytes by accident. To get the real files of one asset, run
+
+    git lfs pull --exclude="" --include="game-assets/assets/<name>/**"
+
 To add or update assets: `python3 game-assets/tools/publish.py <name> ...`
 
 ## Catalog

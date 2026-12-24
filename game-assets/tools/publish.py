@@ -12,9 +12,11 @@ What goes where:
                               and manifest.json with the size and SHA-256 of each file
 
 Each asset is one commit, and commits are pushed one at a time to stay under GitHub's 2 GB push limit.
-The script stops before the published files pass REPO_LIMIT, because GitHub recommends at most 10 GB per repository.
+GitHub recommends at most 10 GB per repository, so once REPO_LIMIT is reached the outputs of new assets go to Git LFS.
+A .gitattributes file in the asset's folder marks it as an LFS asset; assets already in plain git stay there.
+LFS storage and downloads above GitHub's free 10 GB are billed to the repository owner.
 
-Needs: git, Pillow.
+Needs: git, git-lfs, Pillow.
 Source folder: --src or $ASSET_SRC, holding kit/ and assets/.
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, time
@@ -26,7 +28,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO_DIR = ROOT.parent
 CATALOG = ROOT / "README.md"
 FILE_LIMIT = 100 * 1024**2  # GitHub rejects larger files
-REPO_LIMIT = 9.5e9  # bytes of published outputs
+REPO_LIMIT = 9.5e9  # bytes of outputs in plain git; more goes to LFS
+LFS_RULES = "".join(f"{p} filter=lfs diff=lfs merge=lfs -text\n" for p in ("SM_*", "textures/**", "painter/**", "renders/**"))
 MARK = ("<!-- catalog:start -->", "<!-- catalog:end -->")
 
 
@@ -118,6 +121,10 @@ def in_place(dest, manifest):
             and all((dest / f["path"]).is_file() and (dest / f["path"]).stat().st_size == f["bytes"] for f in manifest["files"]))
 
 
+def uses_lfs(name):
+    return (ROOT / "assets" / name / ".gitattributes").exists()
+
+
 def commit(path, msg, trailer):
     # The outputs are already compressed, so spend no time on compressing them again or looking for deltas.
     run("git", "-c", "core.looseCompression=1", "add", "-A", "--", path)
@@ -129,6 +136,7 @@ def push(branch):
     run("git", "fetch", "-q", "origin")
     known = subprocess.run(["git", "rev-parse", "-q", "--verify", f"origin/{branch}"], cwd=REPO_DIR, capture_output=True).returncode == 0
     for c in run("git", "rev-list", "--reverse", "HEAD", "--not", f"origin/{branch}" if known else "--remotes=origin").split():
+        retry(lambda: run("git", "lfs", "push", "origin", c))
         retry(lambda: run("git", "-c", "pack.compression=1", "-c", "core.bigFileThreshold=1m", "push", "-q", "origin", f"{c}:refs/heads/{branch}"))
         print(f"pushed {run('git', 'log', '-1', '--format=%h %s', c).strip()}", flush=True)
 
@@ -196,16 +204,26 @@ def main():
         check(n, folder, snaps[n], a.min_age)
 
     names = sorted(published | set(todo))
-    total = sum(sum(size for size, _ in snaps[n].values()) if n in snaps
-                else json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names)
-    print(f"{len(names)} assets, {total / 1e9:.2f} GB of outputs in the repository after this run", flush=True)
-    if total > REPO_LIMIT:
-        raise SystemExit("that is over the size limit for one repository, nothing was changed")
+    run("git", "lfs", "install", "--local")
+    size = {n: sum(b for b, _ in snaps[n].values()) if n in snaps
+            else json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names}
+    lfs = {n for n in names if uses_lfs(n)}
+    in_git = sum(size[n] for n in names if n in published and n not in lfs)
+    for n in todo:
+        if n not in published and n not in lfs:
+            if in_git + size[n] > REPO_LIMIT:
+                lfs.add(n)
+            else:
+                in_git += size[n]
+    print(f"{len(names)} assets after this run: {in_git / 1e9:.2f} GB in git, {sum(size[n] for n in lfs) / 1e9:.2f} GB in LFS", flush=True)
 
     for n in todo:
         folder, dest = a.src / "assets" / n, ROOT / "assets" / n
         m = make_manifest(n, folder, snaps[n])
         if not in_place(dest, m):
+            dest.mkdir(parents=True, exist_ok=True)
+            if n in lfs:
+                (dest / ".gitattributes").write_text(LFS_RULES)
             write_outputs(n, folder, dest, m)
             write_previews(n, folder, dest)
             (dest / "manifest.json").write_text(json.dumps(m, indent=1) + "\n")

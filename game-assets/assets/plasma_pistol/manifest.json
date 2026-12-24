@@ -1,0 +1,182 @@
+{
+ "name": "plasma_pistol",
+ "digest": "ae1aeff3ec43804ed56a2d360a5017a93fe75ae8fc8ac919802894447d91a8d7",
+ "total_bytes": 116076532,
+ "files": [
+  {
+   "path": "SM_PlasmaPistol.glb",
+   "bytes": 7737364,
+   "sha256": "d248580ab79f305725342da298791c45c6c83f36fc13ff21dff8dfbc961abff3"
+  },
+  {
+   "path": "SM_PlasmaPistol_LOD0.fbx",
+   "bytes": 1572700,
+   "sha256": "bd493cc8080a8b36cf00c49cdecce00837ddab368b29bf97a63c8ff3aedf93c6"
+  },
+  {
+   "path": "SM_PlasmaPistol_LOD1.fbx",
+   "bytes": 1061948,
+   "sha256": "3032a3d64655cd258005a4441d4e829479649bbf9830f4fd735264dda4fa48e6"
+  },
+  {
+   "path": "SM_PlasmaPistol_LOD2.fbx",
+   "bytes": 615676,
+   "sha256": "577124dcb6c113e839d5684b8c63c41ca695e2ca36b61d2fba57c3dd703c0d10"
+  },
+  {
+   "path": "painter/SM_PlasmaPistol_low.fbx",
+   "bytes": 1572700,
+   "sha256": "bd493cc8080a8b36cf00c49cdecce00837ddab368b29bf97a63c8ff3aedf93c6"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_chip_metal.png",
+   "bytes": 410298,
+   "sha256": "578f7be89703a5f2cf4c7096081a0f24cea1d559697b5c2a04caeb23e562dd50"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_chip_primer.png",
+   "bytes": 433996,
+   "sha256": "796cd9c0b703bcf9ca3dac98b78343ffe49f888b44b946593070f9e465860e90"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_chip_rust.png",
+   "bytes": 443585,
+   "sha256": "12f9ea76d41a0fe25207570588b61180688c4d742f4ae4ad5bcee2f21b46f0bb"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_decals.png",
+   "bytes": 148237,
+   "sha256": "341411fd777580706a31660942358b12f4281f8b809d5ecac3f69b423c53f27e"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_dust.png",
+   "bytes": 3332976,
+   "sha256": "d04e637533c707a2092b808d7d1b1bbc1526a31409d8ebc76d4218a417d20501"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_edge_polish.png",
+   "bytes": 3546059,
+   "sha256": "e529ba7db5096fba1d16105ec33ebb6464c56496c549c5a53da4578f5cdc482f"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_grime.png",
+   "bytes": 3209220,
+   "sha256": "72570ce4b1c906566fb6208243707e855d2ff3547b94ba7bbfd07ad85e558f71"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_hand_grease.png",
+   "bytes": 719434,
+   "sha256": "f49bba16da616123548fcab7f620bb92f737c9f3afa617e5745e054cd4715f70"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_mud.png",
+   "bytes": 249852,
+   "sha256": "5dd80593ac01b2881524764af3098eb0de2421f9a508eb7ff70bf44043a4f7b5"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_panel_lines.png",
+   "bytes": 102567,
+   "sha256": "cd6a7c9ce30d46f96cef7d0654a8db54de58fb888df3ebd4272c8b28d2c70b3c"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_rust.png",
+   "bytes": 439058,
+   "sha256": "1a6f9bf07637810d2349eef873388c893a97fb9d2c8fdedd03757dab6afa5a7e"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_rust_stain.png",
+   "bytes": 345253,
+   "sha256": "ec96b8a5a7cc1ea331fdd724264f57851e78c1b2820092ac92a49f91aecb1245"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_scratches.png",
+   "bytes": 1670092,
+   "sha256": "93af8a25b8daef90cbabe19581ee9a3335650c44afd270f5beddb08e9880cb32"
+  },
+  {
+   "path": "painter/layer_masks/PlasmaPistol_Main_soot.png",
+   "bytes": 155238,
+   "sha256": "db1511647efee41020a78afde447cf667d58c7dc60e8805b5817b5e82a84a2a6"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 3529611,
+   "sha256": "59e9f3706ca62c0718e35a80da647e2228d2bcaf8f71f13b5b85722b94f03cf2"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 5653807,
+   "sha256": "1a4cd1337c196b142860e5eeaf73c6c190ed01d67f3c310019700e0a4250ab01"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 413206,
+   "sha256": "fd69f69afb9ebb38683140895ab7b5bbad241a4c38dd6e22ef6de6706e52fed7"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 8484147,
+   "sha256": "373b7a0d20fbf09ff3ceb05b3750dd2d9b2bc91637f1b9d074dc9fc72a78145f"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 1862654,
+   "sha256": "6cb6a679fc1cadccc46f846e045291a2197cba423d5d3b5ba76ee1e7f216fcd8"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 2443433,
+   "sha256": "816c626a25fa144c9a4a3ebc7504b89741e8b09b6e4aa08ca5392587728c3206"
+  },
+  {
+   "path": "renders/chamber.png",
+   "bytes": 2283980,
+   "sha256": "2294c261bfa22bce66199594c368a5aad09e139eac95aef5b390cb04cf5f038a"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2062981,
+   "sha256": "0da8fcadb094a2c7ef13ff3953f5ed53e4ed01f086ea0498a0932c00da6fe016"
+  },
+  {
+   "path": "renders/muzzle.png",
+   "bytes": 2287161,
+   "sha256": "52e228abe16361a31d2462b4cc41f86c7fe83f6785285ba504d9dac2e6890d4a"
+  },
+  {
+   "path": "renders/rear_display.png",
+   "bytes": 2245847,
+   "sha256": "6b3719ce9ec733d93b0733b58e91d64b64bc916df3bb2ab28049ae554e2ca688"
+  },
+  {
+   "path": "renders/right_side.png",
+   "bytes": 2007737,
+   "sha256": "4bd32f640bd9dfbfb67b9c864d9940b9584ca59e5faac3b6477795404c8422c6"
+  },
+  {
+   "path": "textures/T_PlasmaPistol_Main_BaseColor.png",
+   "bytes": 11295829,
+   "sha256": "56579a24741d57a6dc77eaa005d2bdf32fdcba3454d91d92150831d3a3533901"
+  },
+  {
+   "path": "textures/T_PlasmaPistol_Main_Emissive.png",
+   "bytes": 1180619,
+   "sha256": "c8a04388d970729b71031807aa1e081b2aaaedcd20c8b9e12e29a02fe1da3294"
+  },
+  {
+   "path": "textures/T_PlasmaPistol_Main_Height.png",
+   "bytes": 14275546,
+   "sha256": "5cd41d312682fd4a652ae1373171c55624c6c1bcda8f84cfa1e0699e3c8ab6a4"
+  },
+  {
+   "path": "textures/T_PlasmaPistol_Main_Normal.png",
+   "bytes": 16040854,
+   "sha256": "4d4b42a39abc6ec50c6fbc53bfb764cff87801490bc73085b418a0924774efd4"
+  },
+  {
+   "path": "textures/T_PlasmaPistol_Main_ORM.png",
+   "bytes": 12242867,
+   "sha256": "12cc3945f6fa8b7d43019a4eff77fc0dcb0d68c1968ed8299b672539626d4621"
+  }
+ ]
+}

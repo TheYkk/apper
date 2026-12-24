@@ -1,0 +1,422 @@
+{
+ "name": "longbow",
+ "digest": "f4cb470429f2aeab3b3224224db88eda45476bcad6cafa917a2e13730f4ecdd1",
+ "total_bytes": 209189975,
+ "files": [
+  {
+   "path": "SM_Longbow.glb",
+   "bytes": 11678292,
+   "sha256": "bc8f58c3a56f809f6112d6b0c4bd9c44ca32e86d92ff04786e2db20f5d36445b"
+  },
+  {
+   "path": "SM_Longbow_LOD0.fbx",
+   "bytes": 2530044,
+   "sha256": "6364d4b3a5d645ef92b3dab6769bb9b8be42e35e57bef0c6d4bbf9745468a79e"
+  },
+  {
+   "path": "SM_Longbow_LOD1.fbx",
+   "bytes": 1491228,
+   "sha256": "abff8ca11d7b0bd02826f8d01bbdbbbaed92f47b40502ea7a9cb5ce81f3b95f3"
+  },
+  {
+   "path": "SM_Longbow_LOD2.fbx",
+   "bytes": 867500,
+   "sha256": "b842db169692b70276fde0689f25c4d4b1ed44d08456b621b85f342083db6ade"
+  },
+  {
+   "path": "painter/SM_Longbow_low.fbx",
+   "bytes": 2530044,
+   "sha256": "6364d4b3a5d645ef92b3dab6769bb9b8be42e35e57bef0c6d4bbf9745468a79e"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_arrow_rub.png",
+   "bytes": 91651,
+   "sha256": "0786dfe76ccadc03933b98ffd538ac3028aea036ce1875f1cd90aa681d67570d"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_braid_grooves.png",
+   "bytes": 113888,
+   "sha256": "1c5b99cd075c8b72c3bb820dc15fa297e24a2d9a64b750b411659d0228834c33"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_brand_burn.png",
+   "bytes": 104909,
+   "sha256": "a47270e0a34d7083c467d30e9b6c767f816cd9afc412d00c7ac399048f270230"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_cord_grooves.png",
+   "bytes": 367461,
+   "sha256": "9db556d0e715a6f423927cfaeac59616e408e1403eb6a53ac7a0014b7b9da55c"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_dents.png",
+   "bytes": 89918,
+   "sha256": "67baa35e728587fee35d6bf6df6a579db11e66b0de38fd69b8f73fe2ef7bb16f"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_dried_mud.png",
+   "bytes": 946067,
+   "sha256": "43197e94e4d804d32ee77c16e066a7761a7491edac7012312d58e1a78f5df3e9"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_dust.png",
+   "bytes": 1754672,
+   "sha256": "bbea9c5006c9be8db26fb9e728cb2c69b37771be0a314ab0b38a35373386ab8a"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_edge_polish.png",
+   "bytes": 374149,
+   "sha256": "4d075e3a876e2341a136d547ba10c8d12ff252e3e5ba17e72d2eb8b71f1b5836"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_engraving.png",
+   "bytes": 188230,
+   "sha256": "d48f6ae2e775f1057cc96f48ea61647919461e568d8bc2d8201e96fd51ab35bb"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_fire_scale.png",
+   "bytes": 79050,
+   "sha256": "d79394768f0e791bf3042517606d2cd88686ad9929fe33e5c603961e14a8c039"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_gilding_wear.png",
+   "bytes": 80798,
+   "sha256": "c8738fce6cf2b79e3c35e4bba9b0397a5a1438584fc601ca471e7cb2658ad1bf"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_grime.png",
+   "bytes": 1126011,
+   "sha256": "2765b0ea10f4f7e80e70d02d7e0a4f8c9f066147a19b1241949f1081dfb9c61f"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_hand_grime.png",
+   "bytes": 1030659,
+   "sha256": "59efc5fa9d29820370bd057aec2df29b8d7b53324b0f2cbda9b059a323d04f51"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_ink_vine.png",
+   "bytes": 215317,
+   "sha256": "4aa10eed11a2ad8a40e06ece0fc384f150405c7a371180e6c97cbfa33a55c556"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_leather_creases.png",
+   "bytes": 136364,
+   "sha256": "e836a827861dd42885efb8484ebf79922aa128d556ef0ac166443a97707a497b"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_patina.png",
+   "bytes": 82587,
+   "sha256": "22ec01e88e7f0d348ff29d649a3c16aa702e8e216c1cbd3adc1094e9aeea0e90"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_pin_knots.png",
+   "bytes": 88218,
+   "sha256": "a538c2aed102cb6f17affb7929e824422ef6b94350aab21ac561ddecf7610fd5"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_red_dots.png",
+   "bytes": 111132,
+   "sha256": "339c498ad85d393e37a5c79934fc3c1bd9911dabde9c22724c1e6207cd6078da"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_rust.png",
+   "bytes": 79050,
+   "sha256": "f54be5a943c47545fadd7a1a0ebc128cd50d501dbc031453d11c7afc5bb5a525"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "a2d1418d385059107b23782204bb00ae6182632aff63c1ed428d2bc8e5bc6260"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_scratches.png",
+   "bytes": 1305351,
+   "sha256": "91fcf3d9fc39257c8e385b474388c9a1dd1e77fced722c137fce438d70950d18"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_stitches.png",
+   "bytes": 130723,
+   "sha256": "f1c9b0a7dea65fb137ff7c0aebb82f7744addf36fe9900f38a08138ad83926dd"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_tarnish.png",
+   "bytes": 508630,
+   "sha256": "1def3c0e829db9b7ee7faf2cae284b78fd7ade0c5d56afffe32a42a3637fe31b"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_thread_grooves.png",
+   "bytes": 362056,
+   "sha256": "748f787a84bcc5587d26bc5cb506fdfcb10a7868872dded396b72ba0d7254a5b"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_tooling.png",
+   "bytes": 239873,
+   "sha256": "c88926b3e7fa2d3fbec6bb50110746aa655ed23ab006329f23608878e3799312"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_wool_shadow.png",
+   "bytes": 146209,
+   "sha256": "386b02fb4fd955299f9356fd939057b9d77794366c909978e167c91c13a69957"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Bow_wrap_seams.png",
+   "bytes": 138279,
+   "sha256": "29b6ec4a5da0ee53f22a9721745aa761d36e6143063b74e33a895fafeceaf322"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_braid_grooves.png",
+   "bytes": 115506,
+   "sha256": "181920ac80b0fb0865d84769876c3834102a8d6626fe0832a28ed525e2651363"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_brass_pins.png",
+   "bytes": 111274,
+   "sha256": "4817aa4b3c840968c44eb64becace53c05b0da43fe09a8e3102fcef95d1c9673"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_cord_grooves.png",
+   "bytes": 96538,
+   "sha256": "63541cac7b0d1f5ac15b6435b7c203fee790549f5efe02903a26b31a7d38b6fd"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_crest_paint.png",
+   "bytes": 101212,
+   "sha256": "86f4354022cbb46d811c44fe75d2e9d04a9724c9c62627034cbe762fdfe1b842"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_dried_mud.png",
+   "bytes": 1550788,
+   "sha256": "22334b51a6a4fd2489be939197b8571867a29723ad97cf84bd6b2953261d3686"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_dust.png",
+   "bytes": 2282053,
+   "sha256": "e0787bb8e44841497c191844acb47917833cb5488dfca5b30ee2c0d13f36f8b9"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_edge_polish.png",
+   "bytes": 272152,
+   "sha256": "665bbb0871e5642349e7215e31b2655ba32d2f41444aea32fb2576d81bc2032b"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_feather_bars.png",
+   "bytes": 118924,
+   "sha256": "499a1d85b3cbfb18bd9493966d359236dc9ff659b51cfccf13b8b405f2a75a55"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_feather_quill.png",
+   "bytes": 139423,
+   "sha256": "9c857785533b21250a07b4f7ea961853ea0a84a6671e40e430d52864b62a5e11"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_feather_splits.png",
+   "bytes": 245197,
+   "sha256": "cd8778462b4a711dee086e0213460c903a9013f007a51b97d07a02560f8d53e1"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_fire_scale.png",
+   "bytes": 139023,
+   "sha256": "4e11b3a5044835af4b72e7f6f3e464bce0d8867caf5180301b8056b97e102381"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_gilding_wear.png",
+   "bytes": 124186,
+   "sha256": "f994743f45ae341872e9d99cc0ca210a4307d13a471086d35ea6a969d79825c0"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_gold_leaf.png",
+   "bytes": 89077,
+   "sha256": "db54b76e6053117a880ab2c4c9042fc16138788f199614b994a8f64c688fc9c4"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_grime.png",
+   "bytes": 2575449,
+   "sha256": "d445cae0ab4e33106d736caafabade5fea514fb11af61a2bdf8b60d99be80f77"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_leather_creases.png",
+   "bytes": 596779,
+   "sha256": "b24691485fe5e549bd72a3fb76a5860a521dc4156eb1334124513a3a88a36cfc"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_patina.png",
+   "bytes": 198036,
+   "sha256": "0eee827bef4ab181b1dfc44c5e78e66ff4344f4c22570b9bbe69a048e4db49b4"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_rust.png",
+   "bytes": 169333,
+   "sha256": "9e2149184bd411d08839f9333e90860d112d414e59bf3354304ba018f5668281"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_rust_stain.png",
+   "bytes": 174868,
+   "sha256": "484b2b63a01201efec176226754340855ab91224dc75754cbeb027fb21c6e054"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_scratches.png",
+   "bytes": 2139613,
+   "sha256": "936d93f9d20e9a96f8fa8fbf8a67723d5e70193373bedaea7ce5faf2431de3aa"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_scuffs.png",
+   "bytes": 593785,
+   "sha256": "db0f2869365a287dc6238e6b021202de1ab5861b74ad9b458a361790ce23e222"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_stitches.png",
+   "bytes": 203889,
+   "sha256": "d5d6a7068ef6db16bc25c720212e257c00b53df37042f150312b32abadb97756"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_sun_fade.png",
+   "bytes": 460539,
+   "sha256": "476693d81101724c2b58a59518b612c6405a17ff559e26812851e1a29c92eedc"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_tarnish.png",
+   "bytes": 79050,
+   "sha256": "1039701d422f682b7b2313c2b68325e6267b3af259e6a80142de4e9db6fdc65f"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_tooling.png",
+   "bytes": 1080269,
+   "sha256": "e9dc5156c54b185342fe067b6629a4932f0ef1a29a10f184d04a0eded25fbc10"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_whetstone.png",
+   "bytes": 87486,
+   "sha256": "814e58cfa58d47dc33bc0cc8e251300076f550b0c6069757a4b14fcdad09c120"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_wool_shadow.png",
+   "bytes": 137298,
+   "sha256": "6ca58565071baa78de9111310ead25570eaa20e2a4d89b86112407067cf53554"
+  },
+  {
+   "path": "painter/layer_masks/Longbow_Quiver_wrap_seams.png",
+   "bytes": 93302,
+   "sha256": "767bca632c718bc75127a09cd6c734f19ecd6c3fb34028ad71193bc8742f4888"
+  },
+  {
+   "path": "painter/mesh_maps/bow_ambient_occlusion.png",
+   "bytes": 2162965,
+   "sha256": "0a25816cd19d8afef6329a4fcd0e74102173c869dd3fa47c8d43715c9781e8ae"
+  },
+  {
+   "path": "painter/mesh_maps/bow_curvature.png",
+   "bytes": 5021570,
+   "sha256": "a6c9521b0575947bddd002dac794dba0f6bf19f980ee74427dc0515487f61c3b"
+  },
+  {
+   "path": "painter/mesh_maps/bow_id.png",
+   "bytes": 310594,
+   "sha256": "fd9e0530eaef2d1da4d01869025ab2ce96e08ab09d65ec277b69e3300fdbf2c5"
+  },
+  {
+   "path": "painter/mesh_maps/bow_normal_base.png",
+   "bytes": 8296405,
+   "sha256": "826a2fff8a8b5f53f1c12dde572842b474caeaad1cbc9fe1332acb41f8c69a4b"
+  },
+  {
+   "path": "painter/mesh_maps/bow_position.png",
+   "bytes": 771453,
+   "sha256": "01e1f034ac8d9717c97060a40e7457af46629fdc4584c6558e369d9c76f37093"
+  },
+  {
+   "path": "painter/mesh_maps/bow_world_space_normals.png",
+   "bytes": 3002188,
+   "sha256": "33a6684d7006d7d72beefd23d33f60f0a94aa0754f16aef35952ad357875a253"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_ambient_occlusion.png",
+   "bytes": 4334295,
+   "sha256": "505dc16d81b210e54d64a5220e6dbc6e332a0764b00bc0835f9b4289240a107e"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_curvature.png",
+   "bytes": 5324899,
+   "sha256": "05454e0bf6669c5150d0be0595941381c2942a938db1574ef6954ac78a5bfac5"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_id.png",
+   "bytes": 342595,
+   "sha256": "c962a0546bee8078cae8c4b45ca18292cabc9a072de043e6738b2282f1c180f0"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_normal_base.png",
+   "bytes": 9437109,
+   "sha256": "89679039f9af2fda2e5ef2ed563659268acef2261657fcc1016a0b9854de72fb"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_position.png",
+   "bytes": 1000840,
+   "sha256": "64a709ffbe67f2b4aed53d2baa6572521ceaa7c82654e092fcfa6478e47963c6"
+  },
+  {
+   "path": "painter/mesh_maps/quiver_world_space_normals.png",
+   "bytes": 2843886,
+   "sha256": "42a0827d457af580bdfafd4490314d65be4b6a595a862979e65382a5ee842a01"
+  },
+  {
+   "path": "renders/grip.png",
+   "bytes": 2023440,
+   "sha256": "759bb9e92a4a98f993106e3932aeac330eb9092229699e0df6916af06a06651f"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1857710,
+   "sha256": "0bec29222dc78a91006c563277045f42e9714e5226c16e9e10c744b510b58a55"
+  },
+  {
+   "path": "renders/pouch.png",
+   "bytes": 2386210,
+   "sha256": "18921b390c46fb7b0e5c117522c9e31123468b6cb86641b9cf917f677f254be1"
+  },
+  {
+   "path": "renders/quiver.png",
+   "bytes": 2198455,
+   "sha256": "12c29a4ccbf021020cb16eff4f861a8d3fdfd2725cb6e17396e21132efac350d"
+  },
+  {
+   "path": "textures/T_Longbow_Bow_BaseColor.png",
+   "bytes": 11838767,
+   "sha256": "5e47cff4e7ecf50773a9480a5adb061f71346432551f8da20c171b55b2fbbe9c"
+  },
+  {
+   "path": "textures/T_Longbow_Bow_Height.png",
+   "bytes": 13006070,
+   "sha256": "09816064262fdc5dbd2eeb4d83eccf4fcb487db19000ba9eb369a34f6c4c40d7"
+  },
+  {
+   "path": "textures/T_Longbow_Bow_Normal.png",
+   "bytes": 13708518,
+   "sha256": "36c3392a62c146d6fc89a0887a2e261822d7a47283fbc8fcbb45f8c6a478971a"
+  },
+  {
+   "path": "textures/T_Longbow_Bow_ORM.png",
+   "bytes": 8677747,
+   "sha256": "32c2c1f05d3e0f8bf090f5058a291cac2153156e2fcf871509c75815da9b806c"
+  },
+  {
+   "path": "textures/T_Longbow_Quiver_BaseColor.png",
+   "bytes": 15241089,
+   "sha256": "db1082870f02fdb02c88115b13641adc5ce139a557d4f33084217dc5d181ce43"
+  },
+  {
+   "path": "textures/T_Longbow_Quiver_Height.png",
+   "bytes": 19121441,
+   "sha256": "5db867635c3cf450dd77072300290f3ebab1947fa0dc38ad0b016f6d595f8ef9"
+  },
+  {
+   "path": "textures/T_Longbow_Quiver_Normal.png",
+   "bytes": 19144792,
+   "sha256": "f3dc1873442450a6030218be049948c6cb03573a97e29968afd70dda3a110498"
+  },
+  {
+   "path": "textures/T_Longbow_Quiver_ORM.png",
+   "bytes": 14094478,
+   "sha256": "a722eaf2cb2b680ba7f5df7bf0eac049de17c312092ccc18f4ba828050745cb4"
+  }
+ ]
+}

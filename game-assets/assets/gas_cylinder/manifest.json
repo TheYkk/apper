@@ -1,0 +1,352 @@
+{
+ "name": "gas_cylinder",
+ "digest": "7ebe44e9a316aa51e141a27dd12f3b100034fcc9467046fdb6e7de2bf248ae76",
+ "total_bytes": 210749917,
+ "files": [
+  {
+   "path": "SM_GasCylinder.glb",
+   "bytes": 10579036,
+   "sha256": "f349968276278d1a37b3a729bb6c2d2cda5bba9145b4f3690348b44563628207"
+  },
+  {
+   "path": "SM_GasCylinder_LOD0.fbx",
+   "bytes": 1974908,
+   "sha256": "a94a8548fad37f9f5e492a486bb1e0649f8e4cadb9f202dc068376dbc27351d5"
+  },
+  {
+   "path": "SM_GasCylinder_LOD1.fbx",
+   "bytes": 1185516,
+   "sha256": "0e420102aa6799c93149169f7d906bba0ba866ddf727e92e0d96f7148773e8e3"
+  },
+  {
+   "path": "SM_GasCylinder_LOD2.fbx",
+   "bytes": 681692,
+   "sha256": "4dd64339c5a2e3131963b842314cdb82567bb63d2f7220b2ac69f700a34c46ca"
+  },
+  {
+   "path": "painter/SM_GasCylinder_low.fbx",
+   "bytes": 1974908,
+   "sha256": "a94a8548fad37f9f5e492a486bb1e0649f8e4cadb9f202dc068376dbc27351d5"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_bare_metal.png",
+   "bytes": 450949,
+   "sha256": "791cb51b6169ddbc9d59d9c5595a0637b36dd50afebf9e3929a634a77d9e5605"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_chip_rust.png",
+   "bytes": 584043,
+   "sha256": "ffb96dc80dd45ba98b1853277a02a93c38ac8302b5996aaf60f27111f2a3a6e3"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_coat_1.png",
+   "bytes": 601409,
+   "sha256": "267c8614aaa34453f2d05c26a02ff4edd1fe62814536daf49cf8221213456945"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_coat_2.png",
+   "bytes": 523458,
+   "sha256": "87a7641c4a10fcff13bc64ee1d97e8ebc55a5d9eb7139d43fd3e56d2c75a9ed2"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_coat_3.png",
+   "bytes": 458066,
+   "sha256": "5783577f86fa2cb597accae963eb626e951f55ed6f53349b69bbc04117ca8fb0"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_decals.png",
+   "bytes": 209188,
+   "sha256": "46904229674eeae5c44936d0374588f9cf70f76192cf2250207780a892e19c44"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_deep_scratches.png",
+   "bytes": 370260,
+   "sha256": "b6f12bf42813c38caa0d7f954e4c21d131cce109fccdb05f5d5ec392287295e2"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_dust.png",
+   "bytes": 2522772,
+   "sha256": "5753dd587ee853ef157e5fd419034800d5cbe27b9e9f4ff19b62b0700fec075c"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_edge_polish.png",
+   "bytes": 302261,
+   "sha256": "91ec68d124896ad26682ffb8c507733756b2366abc2be0f7806e2d20a97708f1"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_grime.png",
+   "bytes": 1679704,
+   "sha256": "6a12bc61886abb564043790de08ba841f68931c688619bfaf41f449112ca243f"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_hand_grease.png",
+   "bytes": 436707,
+   "sha256": "01a0807602919e0354f0db538133e72c15dd2fc4c3473dc7acc46315334eb2c3"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_mineral_streaks.png",
+   "bytes": 800356,
+   "sha256": "809759f0b23df6691f3c9058228e5c5ae315801d84392d93950f7b3a9d26c62f"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_paint_runs.png",
+   "bytes": 97142,
+   "sha256": "7c2079c4041485d1d926be073a5a3ee43fcbfb380f7c2062f03b378834299db5"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_rim_wear.png",
+   "bytes": 242028,
+   "sha256": "77ea1a8ed40a25200656f6b0d5d80a6147f204a62b442fb257a5a51545a66b2a"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_rubber_scuffs.png",
+   "bytes": 509768,
+   "sha256": "29fba3424ed64b1e8afcf207d771643f83ddba3c72885ad852880274898ab456"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_rust.png",
+   "bytes": 747934,
+   "sha256": "9113334ed665aa11ad6e6ea900b2c41d0ec781d43197a5ac277386a240f617ce"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_rust_bleed.png",
+   "bytes": 568826,
+   "sha256": "38924979427006735a66a328de2f1ee4163f844299994e264dac2fd070975d04"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_rust_halo.png",
+   "bytes": 1017393,
+   "sha256": "7253d1d0ba9862e7d4af93b535bf28e3c4b79daa055461a7dbdae64e4a259463"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_scratches.png",
+   "bytes": 1309666,
+   "sha256": "868ce920f97c1aba5103eac489783a931df02aa6f6e7977fd4f26bd6b3570a28"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_shoulder_coat.png",
+   "bytes": 131837,
+   "sha256": "e9383d9fdcb879882f4f91da5280d6b22e8d2240f2ec3d03f27e428fa837b7c1"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_sun_fade.png",
+   "bytes": 616347,
+   "sha256": "b740a46a0b93c584309cfd5d53231efcf5afadb42d198c8458423135a3f56be6"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_tag_stains.png",
+   "bytes": 102519,
+   "sha256": "86942221535e3492edbe67aeb6336819206223f6f664edd5eaad51e26d000e12"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Body_water_streaks.png",
+   "bytes": 1460798,
+   "sha256": "fb77c0acaaa305da3944da8b4196eefc6099b11d6c37062edf7c1ae226da083d"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_bare_metal.png",
+   "bytes": 210393,
+   "sha256": "c607ba39ff62e9361e7035302fa26704df000fcd5c3dc7b4c51fdc20d25591af"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_brass_tarnish.png",
+   "bytes": 1154595,
+   "sha256": "477b0d82d2499ec566217a6fc129ff13011883f6ae432dcf5f52ab6ae076e65b"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_chip_rust.png",
+   "bytes": 203373,
+   "sha256": "f0988a99f2385728db536cd29bf801ca85b5e770da41dcf245bd2b27e34b7952"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_coat_1.png",
+   "bytes": 225108,
+   "sha256": "599ad3c6fedfcbde64db96736e94c66deb229683c733da8e2be76b7c333e045f"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_decals.png",
+   "bytes": 174319,
+   "sha256": "199f3beed6fa678959510484a26a8d36d995dc0537c949f40ae6034cd6f84fd8"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_dial_yellowing.png",
+   "bytes": 173478,
+   "sha256": "7cbc39ca54293c3f1269049ee21c500783ee7fea1b4562d928ebc6d280263fe8"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_dust.png",
+   "bytes": 3867352,
+   "sha256": "ef42cbab3ff9c1a27afd03d0a69f65a7d8f62b4903466a27a0cf397a78bfddf3"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_edge_polish.png",
+   "bytes": 2734873,
+   "sha256": "1f578e42948bbf990370282a841bc384f4cbd5d3375909b24e677657498989b9"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_grime.png",
+   "bytes": 3179798,
+   "sha256": "0a9a362af2d09f0014b84d757d886f86db17b240c4f7b68d87f55075b5665a29"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_hose_stripe.png",
+   "bytes": 164729,
+   "sha256": "dab776ffd21a7bb286864134ca277529b00e843e42f483c46b5172e31ea27312"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_plastic_wear.png",
+   "bytes": 435406,
+   "sha256": "5c93c1608c25a899bc24763de61ee481c52dda88652fbc90fe5acc16f6b18c31"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_rubber_bloom.png",
+   "bytes": 496912,
+   "sha256": "f85cc2ef03f4e33e1af584b3dbe2f8e703b167f5b3f32cb001cb29d245624f5c"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_rubber_cracks.png",
+   "bytes": 280768,
+   "sha256": "2ca06eeabe4224a78454645f46534b1345f83c1b38591d98aa9db2a7c371e926"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_rust.png",
+   "bytes": 469235,
+   "sha256": "3507dd50d3dd3e275235e7c2f87966b0b10d0819ed84d3087b021f0ab27a03cd"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_rust_halo.png",
+   "bytes": 191934,
+   "sha256": "3842d9cf8c0a3a1740b567ca81b12c22b9ae1f0c98c3890e62e64c6ead37ca82"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_scratches.png",
+   "bytes": 961170,
+   "sha256": "fbca48cbb427e57885af4946cd738c0fe35d882d36058eedd1618f4aa4573c93"
+  },
+  {
+   "path": "painter/layer_masks/GasCylinder_Fittings_verdigris.png",
+   "bytes": 963143,
+   "sha256": "433a1d48206836e885fe95bdb3610c1e58e5d6012fa46ebacb38826fbdfd8a46"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 2979535,
+   "sha256": "0291b319a39de92135b78a2914347f7bfada2b6cdb7f57644017619c72f69880"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 3270092,
+   "sha256": "750999bee9e4b6328af758831ce977e198e769458eab33a0f5cfd1a9471a7241"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 314377,
+   "sha256": "eb7769ea4d354381dd3296f86762b8d416acb6c1291d27af171bc7cc00129f78"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 7494309,
+   "sha256": "492158e26cfcb379a01797ef2a3951e877e33705c040075b78bff595e52b7cc5"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1168358,
+   "sha256": "f406ddaf4a7151a0ff40d1cfda751c100e0cc304b768c6713a827987b9fcf998"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 2694239,
+   "sha256": "996f1ae74841f2a18286d8f26cfe699e1968ac7a6063ebf16255875f15361898"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_ambient_occlusion.png",
+   "bytes": 4552861,
+   "sha256": "5aeee8efdfa06a4f09661cc6a9b8a1236a73e0ae2c7c08c0d4f51d458e0f8189"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_curvature.png",
+   "bytes": 6756035,
+   "sha256": "2746327ef4d1928e4628d1de6afd15688420f17d4d008b36038cccaff2a1d340"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_id.png",
+   "bytes": 370243,
+   "sha256": "a9e9cff0045cf884d21a240118f35594140b1f97c73bcfe1e88742aa68afb334"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_normal_base.png",
+   "bytes": 10102906,
+   "sha256": "6b22c60026ef3d434010822037c76e0c204fe42f4a5688c420f1bd40c13d0656"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_position.png",
+   "bytes": 1609608,
+   "sha256": "b1ca941f2efd37c0a05cdb99f1c8e8b1c5bd6135d0152bd18d83e8368aed0faf"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_world_space_normals.png",
+   "bytes": 4325752,
+   "sha256": "44db5d99d837d9c7f5451786b2abbd1a4ff55379ccc12b797745b0f9711b7cac"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 1848407,
+   "sha256": "bc98c0242ef24aeb44dedb25eed143099ea6a1a9e00345fa7561d4409d58f55e"
+  },
+  {
+   "path": "renders/close_label.png",
+   "bytes": 1805143,
+   "sha256": "509e740f1f83e05d78fe7bbcdcfb09b6dd9257e20fc842f05ea2d3a747672b93"
+  },
+  {
+   "path": "renders/close_regulator.png",
+   "bytes": 1957019,
+   "sha256": "dc765bd4a42134d9ffa0280bae01fc86d666bab0c9a4b533bd4ad92183d732a6"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1612804,
+   "sha256": "687c9809b93e03507c0758fa9433427c364a35159c5de05efd14557040722d25"
+  },
+  {
+   "path": "textures/T_GasCylinder_Body_BaseColor.png",
+   "bytes": 10964399,
+   "sha256": "8bf74414c322e2b47e6e2fc30b020f7e18af2f56f1f1ba3fa73607cd4ba562a0"
+  },
+  {
+   "path": "textures/T_GasCylinder_Body_Height.png",
+   "bytes": 15362019,
+   "sha256": "87efe0c829f90e7ee4ed5593a097cdac0dc3c3be769bab53cd448bed2eccc662"
+  },
+  {
+   "path": "textures/T_GasCylinder_Body_Normal.png",
+   "bytes": 12374879,
+   "sha256": "f06ad06d0e55d20f9e3f562b1ae8e1eafd7db1df7298b79122e0dc4a23ab74d0"
+  },
+  {
+   "path": "textures/T_GasCylinder_Body_ORM.png",
+   "bytes": 10724314,
+   "sha256": "77199ec05b40f827f2251f6d64e73384926cdf5f27b112e49ddb8ad304d8d3d7"
+  },
+  {
+   "path": "textures/T_GasCylinder_Fittings_BaseColor.png",
+   "bytes": 13269914,
+   "sha256": "9f40d179910426f71bae55488da03df0f36b18193dc07d8b12023e2efb9648e4"
+  },
+  {
+   "path": "textures/T_GasCylinder_Fittings_Height.png",
+   "bytes": 15306589,
+   "sha256": "fb6888ef33a393c14f845b23940adfefe2986aebed584f26642e23011d3e984a"
+  },
+  {
+   "path": "textures/T_GasCylinder_Fittings_Normal.png",
+   "bytes": 16107754,
+   "sha256": "bdc40bd2a62a0070ec13848244dffa02cc563913d555a8eca8ecacb4c5a32d02"
+  },
+  {
+   "path": "textures/T_GasCylinder_Fittings_ORM.png",
+   "bytes": 15752284,
+   "sha256": "6835b1bed158ce9115e5777728b8c4f6175ff78b92eaa7a649eacb49c1b2d3f6"
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "name": "workbench",
+ "digest": "a50ca19d04ecc2aa3789b7d12b55ac387e8e9c1e15df7be6398f4c1fee8ae50e",
+ "total_bytes": 228314584,
+ "files": [
+  {
+   "path": "SM_Workbench.glb",
+   "bytes": 13963388,
+   "sha256": "9b48315abe2724d3e2348bcbdd71a0306f8058539d5da312248000dd4b8972f7"
+  },
+  {
+   "path": "SM_Workbench_LOD0.fbx",
+   "bytes": 2722892,
+   "sha256": "ea522d0f921ef441d3b84c92cc6c610e19297efc878b4f53ab061057e68b9c6c"
+  },
+  {
+   "path": "SM_Workbench_LOD1.fbx",
+   "bytes": 1761516,
+   "sha256": "e5f4ecb2aac67d1aa975ff2376a66210616fc7fae0196dc84ec7bd626ddf2783"
+  },
+  {
+   "path": "SM_Workbench_LOD2.fbx",
+   "bytes": 1020108,
+   "sha256": "47acbf5e63e5971cde2038dcae5a53e85084e69eb89cca59981b64b09e3b8dd1"
+  },
+  {
+   "path": "painter/SM_Workbench_low.fbx",
+   "bytes": 2722892,
+   "sha256": "ea522d0f921ef441d3b84c92cc6c610e19297efc878b4f53ab061057e68b9c6c"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_chip_metal.png",
+   "bytes": 472400,
+   "sha256": "e7fd33410da423555129930213816712cc83167987442b8b53b3889e6dac130c"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_chip_primer.png",
+   "bytes": 534422,
+   "sha256": "bd81aabafc84eae6ea9bdf2f7be97112325c5ecb0e3fecb43c3896a017775b73"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_chip_rust.png",
+   "bytes": 517722,
+   "sha256": "f359f9632cd351da2e687f8437f2a9ed606c08a1ff129c82b3abed44f2b57b69"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_decals.png",
+   "bytes": 151144,
+   "sha256": "1972e3c00e1396e929e750df0bc2697878d650feed9542046e609d863e8d59cf"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_dust.png",
+   "bytes": 3887921,
+   "sha256": "85eb59666d1bc86c8ea29b62164afaf2359b889b2bb2d27b446c2c402ef3a444"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_edge_polish.png",
+   "bytes": 2414086,
+   "sha256": "475fd691c1e2409175806f85cfa32fc72a0b223714295ea5b37f5f28c67fa220"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_grime.png",
+   "bytes": 2672048,
+   "sha256": "dc248c43a3b05cacb81dfcb4bd4905ac8b004927d7a86b6da137b7a8a6ed3553"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_hand_grime.png",
+   "bytes": 249765,
+   "sha256": "ae8a501d0d7d92993df60120d1371e4c6f49d87f4df425d9e5f0c4b5a605cc9b"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_heat_tint.png",
+   "bytes": 151077,
+   "sha256": "5a04e1b6a3401daf9d60b59bbdc177e68bc0e1c6cf31193adf39d62d2b4adc62"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_labels.png",
+   "bytes": 112859,
+   "sha256": "8b990ec1d575a99311cd4883da073543c01913770dc1ca3f9e1e5afe34391949"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_oil.png",
+   "bytes": 400236,
+   "sha256": "698b8de5d022309cf3ad2b6b9b6d1bb8532e86a90198a3ef152bcbd770889809"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_paint.png",
+   "bytes": 213703,
+   "sha256": "f0c10a1a9e677d62b73f0be120bfcafa4162a95939a4e8abf02964b2832f9090"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_polished.png",
+   "bytes": 214247,
+   "sha256": "61069a124f948da58fbada28695b0db08bb497c64e87e1dcd89996d711fa2e5b"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_rust.png",
+   "bytes": 1587819,
+   "sha256": "6927d48d4661b5697d15677e5d4f05d921a7c7b987b984c8d0f688527ebab16f"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_rust_runs.png",
+   "bytes": 670658,
+   "sha256": "6a5341c4f5d1d8331d30416c6b90016581c573151bb302513105a942d623340d"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_rust_stain.png",
+   "bytes": 760901,
+   "sha256": "d1caa700cf181cd5d14300f1308d60042c5bc2c5f235e6aebf65a950cc21ec5d"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_sawdust.png",
+   "bytes": 286892,
+   "sha256": "7e28d559e6dc6706b223a6bff71a3b00bde6ed67cf2faec4743baedf3e4ad80f"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_scratches.png",
+   "bytes": 1913062,
+   "sha256": "af8fd9864049909fc82b379cd10fea72c056a5b2b5571aeba2442d4b11a3e5e7"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_verdigris.png",
+   "bytes": 103453,
+   "sha256": "fe874e9790e252ca0eaec0ac962179d1a3b69cdd68dec37fcb32a958249dbac8"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Metal_water_runs.png",
+   "bytes": 408464,
+   "sha256": "c10f533e241b4c425546c091d5939f22bab7f929bddbd682da915d0a2bf6f31c"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_burns.png",
+   "bytes": 87359,
+   "sha256": "4136055c660bbfb45aea8d28e75a8aeebc5cd13f26f0ac50cfd5cb2b3e24124a"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_chip_metal.png",
+   "bytes": 102513,
+   "sha256": "22351095ab88a233a1d7be598ba7cae2a13744eae2a9af7d2c716bba76305f28"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_chip_primer.png",
+   "bytes": 104875,
+   "sha256": "04b4699efcbb0cf8c08aa9a28ccd0d697e4ccb20a6ad59da1849ddaddd0b9506"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "fc846d0fe9a6ad3b7ced4b523864e6033071ce8495a701578a3969d2d15cb64a"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_cracks.png",
+   "bytes": 564740,
+   "sha256": "c435e02053fa74c4979225a4fa78164cbe119e4508f2ea4ff6f650a79560e07d"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_damp.png",
+   "bytes": 220887,
+   "sha256": "963457b2629ca4e5bb083b1b6a00de0658d793ae463f04c4e864ea0ad783dcb6"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_decals.png",
+   "bytes": 114126,
+   "sha256": "263301289d60491a8450c091de52e759897ce6f28ae04787355c88d58f885757"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_dents.png",
+   "bytes": 103296,
+   "sha256": "6325fca8a853f3b49a47db06ef3e059853e6c2b20ff1ae97a7363776bd3b2ca4"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_drill_holes.png",
+   "bytes": 81624,
+   "sha256": "4a9f0a404daf6ac0a0a1ff26125173a676ac1500fa125eca0406299dfa97d528"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_dust.png",
+   "bytes": 2686315,
+   "sha256": "f739d909ecca91668497c527a6499d74b74efdb221e792a62bdefbe8960e9549"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_edge_chips.png",
+   "bytes": 446701,
+   "sha256": "1e00d3bb7b5cdecc62bd2b32cc2aad32225acbad8d1af0a89913faedb447fb24"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_end_grain.png",
+   "bytes": 103068,
+   "sha256": "4c586a44f3eb26ff04e593510ac60c79d017894aab0f0cd2ee4e2a8188c09945"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_grime.png",
+   "bytes": 1985745,
+   "sha256": "c29a17ed52b99aeeb03d64ffa53e1258f03895cae6b53d761879c8c7479550bd"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_hand_grime.png",
+   "bytes": 103237,
+   "sha256": "212fbf9f8ebbf05c714213a301327fb18968e2a435f5bf43ea86308e6519a77d"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_iron_stain.png",
+   "bytes": 168978,
+   "sha256": "affec8e781256c62a6ff7595ad439a291e916967bfb1fdbf07828798be977493"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_knots.png",
+   "bytes": 140236,
+   "sha256": "513b122a045a65e74d7ede94477bf2e2cb2c1c2031f8d9bc6cfce2c4199ede8e"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_oil.png",
+   "bytes": 298748,
+   "sha256": "824683e98637f9cde83e372f01ff87552918a4b423489a5611d77071981c873e"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_old_grease.png",
+   "bytes": 234737,
+   "sha256": "4a06ac444420840866c48dbf914bcfb0ad7a4b0a40bab34ec9356c5fcb5d52d2"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_paint.png",
+   "bytes": 130902,
+   "sha256": "be1396dbd8602049b1426991d52d0ffad8dec8a4002a4390cab32f445ad0c085"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_pale_wear.png",
+   "bytes": 255717,
+   "sha256": "6b6e45450a66f5bb9e9e15e3df96d41e351db745436f58a103ef7141444dd9a1"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_peg_holes.png",
+   "bytes": 130029,
+   "sha256": "27271310c8dfcb6c414a1ba03fdf483c403be5f5a11cc5961e5b029d35196b7b"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_ring_stains.png",
+   "bytes": 133790,
+   "sha256": "251bccd7c126b2cc807d65b20695c2bde465e074712bc80b1fb4cd270f5c7c6b"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_runs.png",
+   "bytes": 358813,
+   "sha256": "c87c7db6d91ba163e44a92415ec4f62d2b9018cbff4e668919fdc0b1dd5b0c10"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "5757715d84290867d0f2d98adc9c29b0a6e6c5000cedfd1ee8d41a08ca9b8613"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_saw_cuts.png",
+   "bytes": 150981,
+   "sha256": "7b76fafeb9fe3a89dc0c9dea7116e0195342f24e87f697ad338f6b932d11eed1"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_sawdust.png",
+   "bytes": 1862016,
+   "sha256": "579e5d1d349270e5a8abcb7bff107eb08c8ee203e4490629a9092b2db63b0fa1"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_scratches.png",
+   "bytes": 1477338,
+   "sha256": "5344959a2eb890222fd8f767911ff8ed9d4d1af5d19711b4bd3428d13ede4cbd"
+  },
+  {
+   "path": "painter/layer_masks/Workbench_Wood_worn_edges.png",
+   "bytes": 1276414,
+   "sha256": "88665952f5d54addff9d142e9e52746a83e217027e10a0eeeb688904d07ba6f4"
+  },
+  {
+   "path": "painter/mesh_maps/metal_ambient_occlusion.png",
+   "bytes": 3471644,
+   "sha256": "2b63dce565bf07b4956f1eac6e8ef86f97f3e4ec9b2ed1846a0e888b9843c5c2"
+  },
+  {
+   "path": "painter/mesh_maps/metal_curvature.png",
+   "bytes": 5094475,
+   "sha256": "ad412d364898b47d20d9df967900dadbff1f402e860bd6f34dda13bc02134ac8"
+  },
+  {
+   "path": "painter/mesh_maps/metal_id.png",
+   "bytes": 416786,
+   "sha256": "3ce7b42694809da4637056cbf532654cee3d370a1041d8a5589214c07e0b806b"
+  },
+  {
+   "path": "painter/mesh_maps/metal_normal_base.png",
+   "bytes": 8439655,
+   "sha256": "eff62bd07092b789993e779e9be91cfc7fc1af8a77446e7f277af66729484fef"
+  },
+  {
+   "path": "painter/mesh_maps/metal_position.png",
+   "bytes": 1771686,
+   "sha256": "e320a1abba7bfdd694b34369c293791ee23da3c1b61c964348d539eeacd219d6"
+  },
+  {
+   "path": "painter/mesh_maps/metal_world_space_normals.png",
+   "bytes": 3307352,
+   "sha256": "d1e40602ca8d19f1066e49838084092dd92456fb804bbc4042089017809672d5"
+  },
+  {
+   "path": "painter/mesh_maps/wood_ambient_occlusion.png",
+   "bytes": 4661825,
+   "sha256": "b21f14ca353ecaece78e42074387e78a3791be05c270c765fa45742d5e34dad0"
+  },
+  {
+   "path": "painter/mesh_maps/wood_curvature.png",
+   "bytes": 3849825,
+   "sha256": "9dc45ca9b7ae50b8ae298c362c4542efe6a5f44b7abc982486f124670541867c"
+  },
+  {
+   "path": "painter/mesh_maps/wood_id.png",
+   "bytes": 269475,
+   "sha256": "3a5c7e231611c52f210ab990e369022eb9f272c9210fa34ec636c37eb0b70653"
+  },
+  {
+   "path": "painter/mesh_maps/wood_normal_base.png",
+   "bytes": 4087410,
+   "sha256": "3133e7c4ff10718ce55af61ad7ac21d9ca625f8c107ddcc06fdb686baec75088"
+  },
+  {
+   "path": "painter/mesh_maps/wood_position.png",
+   "bytes": 596906,
+   "sha256": "d9f913872c7f9d377d75add86c7b0f08a8b079bb450a9006923fac55f717ac12"
+  },
+  {
+   "path": "painter/mesh_maps/wood_world_space_normals.png",
+   "bytes": 330923,
+   "sha256": "a2987ae3a65a9ea1a0f7f88dfe4645e220445d2ad80e3bebadf8a16f360d82b9"
+  },
+  {
+   "path": "renders/close_0.png",
+   "bytes": 1977945,
+   "sha256": "3d27d4795a5bb0e03017fe1896be625ee4b54025d146475740cdedddbb272f71"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1859517,
+   "sha256": "19a7ef8c2acdd02abc4334253ca192991c1d8fdf9c12aabae7628233a5043e2b"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1938103,
+   "sha256": "5d34a68ef5fc59dabb38a357794b20e25698c336f4e476a3b239e576453cec64"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1642925,
+   "sha256": "51b3d6f04f5cda33ad2a89f2839e20bb99be9ae0e2c71566c4631fcc6fb78d42"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2685116,
+   "sha256": "6c2b3e258062879d98f3bdb6df0eda878423fb58528e02086c1c88fec00017d2"
+  },
+  {
+   "path": "textures/T_Workbench_Metal_BaseColor.png",
+   "bytes": 13654961,
+   "sha256": "19360e34081f265d31d27a70acacc3cf6b84a8dfdb6336f537dd6f19c0cc5782"
+  },
+  {
+   "path": "textures/T_Workbench_Metal_Height.png",
+   "bytes": 13394815,
+   "sha256": "942740c2a8d36e6cf4bf275e2b7cb6b1410ad77b32c52f7a3f3c7318f4c6fdbd"
+  },
+  {
+   "path": "textures/T_Workbench_Metal_Normal.png",
+   "bytes": 14932409,
+   "sha256": "2191800a55614a1d6d6250a1f0e75f87579f740fe4182ffc79193da2c5ca70aa"
+  },
+  {
+   "path": "textures/T_Workbench_Metal_ORM.png",
+   "bytes": 13817155,
+   "sha256": "6a456d288957a7d810ebfa69a0e9ec09ba0b23ef0fec65d5f74b1a684be212bc"
+  },
+  {
+   "path": "textures/T_Workbench_Wood_BaseColor.png",
+   "bytes": 21057447,
+   "sha256": "8a855d022a4ece57124b7e5ac4e0a7295450cc6c7997f35cde1b9a2c1f3188b2"
+  },
+  {
+   "path": "textures/T_Workbench_Wood_Height.png",
+   "bytes": 19389498,
+   "sha256": "e1ffb5602a1a15efa03ef42d559074132b6df0fa1c1885d3078b32ac93bb95bc"
+  },
+  {
+   "path": "textures/T_Workbench_Wood_Normal.png",
+   "bytes": 17124426,
+   "sha256": "1eeb67600aaea0146b2fc58704b6d0b7bb8f9dd53fc1e998d4d194de22e5b9ee"
+  },
+  {
+   "path": "textures/T_Workbench_Wood_ORM.png",
+   "bytes": 15147345,
+   "sha256": "d5c095bdc3b88d6832397e262969fd4956bfe86570a24f1d7794b6f1e696670a"
+  }
+ ]
+}

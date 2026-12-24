@@ -1,0 +1,42 @@
+{
+ "sets": {
+  "wood": "^(top_|leg|apron|rail_top|rail_mid|stile|stretch|slat|brace|knee|post_|spacer|peg_|drw_|runner|toolrail|offcut|saw_handle|hammer_handle|pencil|vise_pad)",
+  "metal": ".*"
+ },
+ "uv_scale": {
+  "drw_bottom_r": 1.0,
+  "(apron_back|brace)": 0.7,
+  "lamp_cable": 0.45,
+  "lamp_spring": 0.5,
+  "(hook|loose|nut|washer|wscrew)": 1.0,
+  "lamp_arm": 0.7,
+  "top_": 2.4,
+  "drw_front": 1.8,
+  "(peg_board)": 1.15,
+  "(peg_trim|toolrail|saw_handle|hammer_handle|pencil|vise_pad)": 1.5,
+  "(drw_side|drw_back|drw_bottom|runner|brace|spacer|post_)": 0.7,
+  "(vise_fixed|vise_jawplate|vise_moving|vise_base|vise_swivel)": 1.35,
+  "(vise)": 1.2,
+  "(ruler|label|cupplate|oilcan|tin_|tape)": 1.5,
+  "(wrench|hammer_head|pliers|driver)": 1.4,
+  "saw_blade": 1.15,
+  "(plate|shoe|gusset)": 1.0,
+  "(bolt|wscrew)": 1.0,
+  "(paintcan)": 0.9,
+  "tbox": 0.85,
+  "lamp_shade": 1.1,
+  "peg_board": 1.9,
+  "slat": 1.05,
+  "stretch": 0.9
+ },
+ "bevel_radius": 0.001,
+ "edge_radius": 0.003,
+ "ao_dist": 0.15,
+ "cav_dist": 0.012,
+ "spp_ao": 10,
+ "spp_nrm": 5,
+ "spp_edge": 4,
+ "margin": 0.0009,
+ "concave_max": 1,
+ "sharp_angle": 33
+}

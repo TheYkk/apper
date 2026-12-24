@@ -1,0 +1,387 @@
+{
+ "name": "mailbox",
+ "digest": "ce428ac5ddf36cec1cc32b7f5e9639f0a0017f612434a8e47f701a76b05cce8e",
+ "total_bytes": 201301439,
+ "files": [
+  {
+   "path": "SM_Mailbox.glb",
+   "bytes": 10278672,
+   "sha256": "629cdf57634d935f8055049269ed962cbf7e81f84a253bf7af3ddbeb8334bd41"
+  },
+  {
+   "path": "SM_Mailbox_LOD0.fbx",
+   "bytes": 1204108,
+   "sha256": "3e40db2f56290c5236832f059a2f1122d658a57a6c42a1aedaf31ddaa94dfdc3"
+  },
+  {
+   "path": "SM_Mailbox_LOD1.fbx",
+   "bytes": 756748,
+   "sha256": "edc96f32f93d7ddaefcb64c004ffb250ea0e994138a8db64185cc1bbe9c657b9"
+  },
+  {
+   "path": "SM_Mailbox_LOD2.fbx",
+   "bytes": 467660,
+   "sha256": "7759229e1656dbad352f7d43e3391bce9c354100b53394eb9a35395580b66ecf"
+  },
+  {
+   "path": "painter/SM_Mailbox_low.fbx",
+   "bytes": 1204108,
+   "sha256": "3e40db2f56290c5236832f059a2f1122d658a57a6c42a1aedaf31ddaa94dfdc3"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_bare_metal.png",
+   "bytes": 300773,
+   "sha256": "6a7d93667395289e29231c2b2ae1a4558be4c6633c2427f3fe05c99bfeb0bd24"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_card_yellowing.png",
+   "bytes": 238188,
+   "sha256": "07c2a0154275ceb430f656ffd82984ba0ab533bd5122135e96d0c02bfd638236"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_chip_rust.png",
+   "bytes": 390373,
+   "sha256": "9697c53146371bb5c9e19f7286e1c922e36739bf97ab0b53f49d9aa24235365b"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_coat_1.png",
+   "bytes": 440506,
+   "sha256": "8766e0f632d2f6174ff916645ee1a2334f33b03ecfc73f4d8e25377ee39acfa9"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_coat_2.png",
+   "bytes": 374088,
+   "sha256": "2a20da2d8c6bfe21ee0f32dad223726a497a88de27bb1d657a66273a42088858"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_coat_3.png",
+   "bytes": 315568,
+   "sha256": "40b6b8ac8fa452b6ebeb535b09848a93e4f22e01fcb9ebe860231d90e1172e51"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_decals.png",
+   "bytes": 176124,
+   "sha256": "e9592915ecc7619043c35cad68fc7108a3b90a48fec47cd45a0195257b1373d5"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_deep_scratches.png",
+   "bytes": 689180,
+   "sha256": "e525ba6b8a82f310399a710f969c34ee76d1e9119c5453b003e39f6c3e6798c1"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_dust.png",
+   "bytes": 3028702,
+   "sha256": "45ab17f352be9d2513563d4db87aab2f4acab2e740f09ca3619decaa0af9e6bd"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_edge_polish.png",
+   "bytes": 941094,
+   "sha256": "5ade1b20b464ad2b05c86ed470815142409fc339c171bcdf9f3a88b81990d589"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_grime.png",
+   "bytes": 3143696,
+   "sha256": "6f10f69a1ea19da636bd8d4f6057a97f3305e7a3c04b8a395d9c5d1817b93736"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_hand_grease.png",
+   "bytes": 274454,
+   "sha256": "001ebf1e8a90bb284c16a6031f37c3426b690ce355d4ea7414a4fa1c4d99f709"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_hand_polish.png",
+   "bytes": 84241,
+   "sha256": "2423f666e9dce7d1df275ce2099bace02690149439494cd77c1784e12718c4e0"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_key_scratches.png",
+   "bytes": 103025,
+   "sha256": "32761c0aabd1370a699c182468ec0bb75aa28658c7283dc1e7de4a8515f07c8f"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_mineral_streaks.png",
+   "bytes": 541386,
+   "sha256": "6908f18cfcdcbb78f1c619eeee5c7f3e70e9e5f9eccd70346761f84f2c5bf23c"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_perspex_cracks.png",
+   "bytes": 97937,
+   "sha256": "31e89b6b0ff2b3a29b2aafef1f1830efa36bde6440b1a2cc74d0e23f663a537c"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_pry_marks.png",
+   "bytes": 128665,
+   "sha256": "806cf40baddb0deed9d1ec96765e99559e72aabff7f9ee5bf7420ce6a88eaf7f"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_rust.png",
+   "bytes": 928457,
+   "sha256": "79b18f8d478309aee5d5d6d37c0197ce8e2e101878525ba8666178b071dc8beb"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_rust_bleed.png",
+   "bytes": 383674,
+   "sha256": "7fdfe691d81bb0b0006dea12ff1f018924fce2ef8c1422f6a02ba672be3763f6"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_rust_halo.png",
+   "bytes": 731698,
+   "sha256": "5219536a0b19d73c1fd8d2e62b8de4d56928f318ead47760c66bd75f0561fb39"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_scratches.png",
+   "bytes": 1015967,
+   "sha256": "7fec8e937a713c62a592516c656bc2dc08e017443509d33e71183778c28269fc"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_splash_dirt.png",
+   "bytes": 1295333,
+   "sha256": "1611b40e6e668af2ca74e061f2cb70387fea5554bb2d1cf528e5c47da5bed373"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_sun_fade.png",
+   "bytes": 518257,
+   "sha256": "b5cd27e0363c1ed5a27163fc64c9a4d2140b8f01b231225e525c7017bc756c56"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_verdigris.png",
+   "bytes": 94377,
+   "sha256": "8e331df809cc8246beba51a64180cc6a5a294bb8636059050cef1c4c780994c4"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Front_water_streaks.png",
+   "bytes": 957548,
+   "sha256": "b05f4c36ce016d4bc9d391b99022a44989e4cbaea8e30ece7e2aa480025ab923"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_aggregate.png",
+   "bytes": 251494,
+   "sha256": "2cbf99e46a8ddac66fef27fac8e7268d8fb237c2989fd5ade0836bff208fe46d"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_bare_metal.png",
+   "bytes": 286211,
+   "sha256": "1d374256fb87c5cb2bfb37ffe3d7dca358d4344c2d7fe34d8379499cd2505c77"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_chip_rust.png",
+   "bytes": 373377,
+   "sha256": "a17d40259ba33d71cfd7e90d5390d778efe551eff3f13f5fb69bf7a1e4051c03"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_coat_1.png",
+   "bytes": 398575,
+   "sha256": "e04929d2b65139dd7e594762b36bf9ca6584c57a7aeea26a27760bdcbc1985bc"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_coat_2.png",
+   "bytes": 340571,
+   "sha256": "3591e30ff06e7fe1ab60b1fde0dbf83717c60f6e9f2c03c5e2349c2e3a6d95fc"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_coat_3.png",
+   "bytes": 298949,
+   "sha256": "e762d0701626aa9129f41601a6d072285ec80e4143d4dff9612a9df974175069"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_cracks.png",
+   "bytes": 136511,
+   "sha256": "41984a79130b9b5a67d9350612f13e51b498a2d06ffb0f4d3de7a0c14b4e7106"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_decals.png",
+   "bytes": 263556,
+   "sha256": "2a5b5b6602ac6414c8ca6f787ce98ce463583f5a2e4f7511cc935fd8b2bc5de7"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_deep_scratches.png",
+   "bytes": 778878,
+   "sha256": "898cb84ef1676930278d2c4cd2d3ce87e6aff0fd35256e816ad04acbf3fd6c02"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_droppings.png",
+   "bytes": 83335,
+   "sha256": "674484a3b299e8e7cc772b24dd11c026fcfed5b4d71b7da04019ffd92ad2f2aa"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_dust.png",
+   "bytes": 2698230,
+   "sha256": "c46ae1610cd55f20263c6da78034d3f155fe887875b8b9a787c5a9989c2f9e1b"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_grime.png",
+   "bytes": 1689392,
+   "sha256": "d0fcb37a60e8db68db0c850971fd370209199f315902b69b6cea2ec6bfde5317"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_mineral_streaks.png",
+   "bytes": 743533,
+   "sha256": "c429384602ec393a8ae62b6400138e62fffe575433b401c1901afc7377ac47c6"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_moss.png",
+   "bytes": 378457,
+   "sha256": "4c070988e4a255e2338cfa55fed2b9db7d2a0e946ea0098ca991e7d09dee9962"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_rim_wear.png",
+   "bytes": 276095,
+   "sha256": "2a0ed12f808502b67b02843d89746ca9df9d85d5dfe03bd24afb4471e070826d"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_rust.png",
+   "bytes": 847409,
+   "sha256": "818c6ec8e014495533f5caea99e3a835c79af2cff6adfea54aa50908963c17d8"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_rust_bleed.png",
+   "bytes": 375888,
+   "sha256": "e75f09c9fcf43db6002649b5090c5ff90f37abfbcc12c1e109fca1e2190c0401"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_rust_halo.png",
+   "bytes": 760645,
+   "sha256": "333209c65f403ce5340044060c058813439d3142e9749d424654aab643306098"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_scratches.png",
+   "bytes": 1666530,
+   "sha256": "89981a6b392aee29af9d877cd29d02226be75e3e1cca1c1430a8eb007b62cba3"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_splash_dirt.png",
+   "bytes": 2165478,
+   "sha256": "e7ead20d480011e3f09ec34d53879a592e06f45a567945b4007344a97039bce3"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_sun_fade.png",
+   "bytes": 1111350,
+   "sha256": "fa6d8274f6fa0c7be1bb7d4ea3edffcb55bc7beef17529cdfc0f30c4b8b3c33d"
+  },
+  {
+   "path": "painter/layer_masks/Mailbox_Shell_water_streaks.png",
+   "bytes": 1306437,
+   "sha256": "3de62ed45c81a0f0ad531c0d081ee44917d9d0972f7d633fb413206b3aef8955"
+  },
+  {
+   "path": "painter/mesh_maps/front_ambient_occlusion.png",
+   "bytes": 4259206,
+   "sha256": "7c2b7c5d94067fafc023c0932c6295ded76aae35c1058593e5e6ababec40a797"
+  },
+  {
+   "path": "painter/mesh_maps/front_curvature.png",
+   "bytes": 4614684,
+   "sha256": "32a821975e16a915767cca2ca1a1301cf897d11a1786d844150ce5b09554d93f"
+  },
+  {
+   "path": "painter/mesh_maps/front_id.png",
+   "bytes": 281687,
+   "sha256": "925371321a26f019d1339da4d4974bcc03ba4d545b3add6101c2e37957e18105"
+  },
+  {
+   "path": "painter/mesh_maps/front_normal_base.png",
+   "bytes": 6492752,
+   "sha256": "79db9c2fa27a77ebf75d5e70307ddf3e06f93819e7dd5966bad386bc238cab19"
+  },
+  {
+   "path": "painter/mesh_maps/front_position.png",
+   "bytes": 701989,
+   "sha256": "8d0380fc9b9e3a9c951baa5d91fe0d83911e760005e9b32cbf7b6f6c12dd8024"
+  },
+  {
+   "path": "painter/mesh_maps/front_world_space_normals.png",
+   "bytes": 1264946,
+   "sha256": "61f511a7d27c48385446ee9ef947a1df6340650e4bbf0c4681e7d1209c3cc69f"
+  },
+  {
+   "path": "painter/mesh_maps/shell_ambient_occlusion.png",
+   "bytes": 3061722,
+   "sha256": "cfaca158b130e3e3a2a8cb7b400f9036f085cc5fa04feebb78bb16c51b7e147d"
+  },
+  {
+   "path": "painter/mesh_maps/shell_curvature.png",
+   "bytes": 3100760,
+   "sha256": "cb3cf63b98f2215a85e12723367e0c0ba06f91cad44395d05a3414c733303500"
+  },
+  {
+   "path": "painter/mesh_maps/shell_id.png",
+   "bytes": 254572,
+   "sha256": "72f810a63fde7ca847dd4a48d948fa7caf181d6d4f40be784244e5c561f5d0ef"
+  },
+  {
+   "path": "painter/mesh_maps/shell_normal_base.png",
+   "bytes": 2656460,
+   "sha256": "aabb9d403598ef37f7899ebf7589697a93e927fbf4f43215ddd4eeceb245c5e6"
+  },
+  {
+   "path": "painter/mesh_maps/shell_position.png",
+   "bytes": 487904,
+   "sha256": "7d5bb026f737d999c0d865a19d6facdc9e4bca51f0d9f8cbac260bde3c2c684b"
+  },
+  {
+   "path": "painter/mesh_maps/shell_world_space_normals.png",
+   "bytes": 585190,
+   "sha256": "e8f045ed93cd3ee7b91ea19c90786a25345ed8c12efbebd3b451007e8eab52a9"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 1893267,
+   "sha256": "f2ff68f46dd105901dd8804f070c2d1864de093ae1b4485b7c95e7485432e01f"
+  },
+  {
+   "path": "renders/close_front.png",
+   "bytes": 2053683,
+   "sha256": "814d890867eea46d92a888aad237a2e8bdd0099361c7ac6cba1c2821fb6a1356"
+  },
+  {
+   "path": "renders/close_info.png",
+   "bytes": 1977200,
+   "sha256": "d71584931bc0a6e8d3869fd1b3ef23dd3143bb410ccb40544801f655ede7ff0b"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1980025,
+   "sha256": "b40da33d3dd6e4e6ddc327d31ab572351f3fd62b0db781f8d04aab5c7b02e35d"
+  },
+  {
+   "path": "textures/T_Mailbox_Front_BaseColor.png",
+   "bytes": 13486441,
+   "sha256": "a3e068dae0e2deb9411ce0ecdb61724cebb6c0924f0896c0bd5fc377016208ce"
+  },
+  {
+   "path": "textures/T_Mailbox_Front_Height.png",
+   "bytes": 16953142,
+   "sha256": "a41cf5629269cac358b717a1b0ad8c26857ca05177eb3007d0307eac5c4bad7b"
+  },
+  {
+   "path": "textures/T_Mailbox_Front_Normal.png",
+   "bytes": 13288817,
+   "sha256": "e30df9ebeccb462bce90a4f395d4f579184d514febdd86ee0e6bbc5dbae1c026"
+  },
+  {
+   "path": "textures/T_Mailbox_Front_ORM.png",
+   "bytes": 14345922,
+   "sha256": "5803b2bdb15a97933180a083d89d7fd9f6b78b1f359b7459afa70650f901f48c"
+  },
+  {
+   "path": "textures/T_Mailbox_Shell_BaseColor.png",
+   "bytes": 14982589,
+   "sha256": "9efe836a8589fde8961f87c8b0cb859fc02c307c32c08b6d60950c5d2b03af5d"
+  },
+  {
+   "path": "textures/T_Mailbox_Shell_Height.png",
+   "bytes": 19597755,
+   "sha256": "f83c0fbc2494e6da086f8c52777a050ba3552e55cb184ff5af79084c4b3caa76"
+  },
+  {
+   "path": "textures/T_Mailbox_Shell_Normal.png",
+   "bytes": 12241971,
+   "sha256": "2b17327f01bb48919c14f30c1d5af2e3d12e56849154692bfedb39e526a6eac6"
+  },
+  {
+   "path": "textures/T_Mailbox_Shell_ORM.png",
+   "bytes": 12403247,
+   "sha256": "f03113509ac790dc6cdc709224e409f542ec604c73b102002d0ba138ac827724"
+  }
+ ]
+}

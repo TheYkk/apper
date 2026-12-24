@@ -1,0 +1,210 @@
+# Portable generator, metres, Z up, front = -Y
+def arcxz(cx, cz, r, a0, a1, y, n=5) = [(cx + r*cos((a0 + (a1-a0)*i/n)*pi/180), y, cz + r*sin((a0 + (a1-a0)*i/n)*pi/180)) for i in range(n+1)]
+def ringx(n, r, x, y, z, ph=0) = [(x, y + r*cos(2*pi*i/n + ph), z + r*sin(2*pi*i/n + ph)) for i in range(n)]
+def ringy(n, r, x, y, z, ph=0) = [(x + r*cos(2*pi*i/n + ph), y, z + r*sin(2*pi*i/n + ph)) for i in range(n)]
+def ringz(n, r, x, y, z, ph=0) = [(x + r*cos(2*pi*i/n + ph), y + r*sin(2*pi*i/n + ph), z) for i in range(n)]
+def rod(pts, r, s=12) = sweep(circle2d(r, segs=s), pts)
+def rbox(w, d, h, r, x, y, z, s=2) = box(w, d, h) | bevel(all, r, segs=s) | move(x, y, z)
+
+# ---------- fasteners (prototype points along +Z) ----------
+_bolt = cyl(0.0095, 0.0016, segs=16, z0=0) | add(cyl(0.0068, 0.0060, segs=6, z0=0.0012)) | add(cyl(0.0048, 0.0014, segs=12, z0=0.0068)) | mat("zinc", metallic=1)
+_cap = cyl(0.0050, 0.0040, segs=14, z0=0) | cut(cyl(0.0026, 0.004, segs=6, z0=0.0020)) | mat("steel_dark", metallic=1)
+_pan = cyl(0.0042, 0.0014, segs=14, z0=0) | add(cone(0.0042, 0.0028, 0.0010, segs=14) | align_z0(0.0014)) | cut(box(0.0050, 0.0009, 0.0016, at=(0,0,0.0022))) | cut(box(0.0009, 0.0050, 0.0016, at=(0,0,0.0022))) | mat("zinc", metallic=1)
+_rivet = sphere(0.0026, segs=10, rings=6) | scale(1,1,0.7) | mat("aluminium", metallic=1)
+
+# ---------- frame ----------
+_R = 0.0145
+def hoop_top(y) = rod([(0.335, y, 0.30)] + arcxz(0.260, 0.460, 0.075, 0, 90, y) + arcxz(-0.260, 0.460, 0.075, 90, 180, y) + [(-0.335, y, 0.30)], 0.0145, 14)
+def hoop_bot(y) = rod([(0.335, y, 0.30)] + arcxz(0.275, 0.092, 0.060, 0, -90, y) + arcxz(-0.275, 0.092, 0.060, -90, -180, y) + [(-0.335, y, 0.30)], 0.0145, 14)
+frame_ft = hoop_top(-0.255) | mat("frame_paint")
+frame_bt = hoop_top(0.255) | mat("frame_paint")
+frame_fb = hoop_bot(-0.255) | mat("frame_paint")
+frame_bb = hoop_bot(0.255) | mat("frame_paint")
+_sleeve = pipe(0.0178, 0.0140, 0.052, segs=18)
+sleeves = union([_sleeve | move(x, y, 0.30) for (x,y) in [(0.335,-0.255),(0.335,0.255),(-0.335,-0.255),(-0.335,0.255)]]) | mat("frame_paint")
+cross_hi_r = cyl(0.0125, 0.51, segs=14, axis="y", at=(0.335, 0, 0.415)) | mat("frame_paint")
+cross_hi_l = cyl(0.0125, 0.51, segs=14, axis="y", at=(-0.335, 0, 0.415)) | mat("frame_paint")
+cross_lo_r = cyl(0.0125, 0.51, segs=14, axis="y", at=(0.300, 0, 0.037)) | mat("frame_paint")
+cross_lo_l = cyl(0.0125, 0.51, segs=14, axis="y", at=(-0.300, 0, 0.037)) | mat("frame_paint")
+# weld beads
+welds = union([torus(0.0135, 0.0028, segs=16, rings=6) | rot(90,0,0) | move(x, y, z) for (x,y,z) in [(0.335,-0.2415,0.415),(0.335,0.2415,0.415),(-0.335,-0.2415,0.415),(-0.335,0.2415,0.415),(0.300,-0.2415,0.037),(0.300,0.2415,0.037),(-0.300,-0.2415,0.037),(-0.300,0.2415,0.037)]]) | mat("frame_paint")
+# C channel engine rails with slotted holes
+def rail(x) = box(0.070, 0.50, 0.026, at=(x, 0, 0.060)) | cut(box(0.062, 0.52, 0.026, at=(x, 0, 0.056))) | cut(cyl(0.008, 0.05, segs=16), at=[(x, y, 0.07) for y in [-0.19,-0.03,0.03,0.19]]) | cut(box(0.014, 0.06, 0.05, at=(x,-0.19,0.07))) | cut(box(0.014, 0.06, 0.05, at=(x,0.19,0.07)))
+rail_r = rail(0.195) | mat("frame_paint")
+rail_l = rail(-0.195) | mat("frame_paint")
+_foot = cyl(0.024, 0.018, segs=20, z0=0) | bevel(bottom_rim, 0.003, segs=2) | add(cyl(0.017, 0.010, segs=20, z0=0.017)) | mat("rubber")
+feet = inst(_foot, at=[(0.225,-0.255,0),(0.225,0.255,0),(-0.225,-0.255,0),(-0.225,0.255,0)], name="feet")
+_mount = cyl(0.021, 0.010, segs=18, z0=0) | add(cyl(0.017, 0.012, segs=18, z0=0.009)) | add(cyl(0.021, 0.009, segs=18, z0=0.020)) | mat("rubber")
+mounts = inst(_mount, at=[(0.195,-0.075,0.072),(0.195,0.075,0.072),(-0.195,-0.075,0.072),(-0.195,0.075,0.072)], name="mounts")
+# folding carry handles, both ends
+def handle(s, y) = rod([(s*0.335, y-0.055, 0.415),(s*0.372, y-0.055, 0.408),(s*0.383, y-0.050, 0.405),(s*0.387, y-0.040, 0.404),(s*0.387, y+0.040, 0.404),(s*0.383, y+0.050, 0.405),(s*0.372, y+0.055, 0.408),(s*0.335, y+0.055, 0.415)], 0.0065, 10)
+handle_r = handle(1, 0) | mat("zinc", metallic=1)
+handle_l = handle(-1, 0) | mat("zinc", metallic=1)
+_grip = revolve([(0,-0.040),(0.0110,-0.040),(0.0125,-0.037)] + [((0.0125 if i % 2 == 0 else 0.0108), -0.033 + i*0.0045) for i in range(15)] + [(0.0125,0.037),(0.0110,0.040),(0,0.040)], segs=16) | rot(90,0,0) | mat("rubber")
+grips = inst(_grip, at=[(0.387,0,0.404),(-0.387,0,0.404)], name="grips")
+
+# ---------- fuel tank ----------
+tank_up = box(0.560, 0.400, 0.075) | bevel(vertical, 0.050, segs=5) | bevel(top_rim, 0.022, segs=3) | cut(box(0.300, 0.012, 0.012, at=(-0.075, 0.120, 0.0375)) | bevel(vertical, 0.0055, segs=3)) | cut(box(0.300, 0.012, 0.012, at=(-0.075, 0.150, 0.0375)) | bevel(vertical, 0.0055, segs=3)) | cut(box(0.300, 0.012, 0.012, at=(-0.075, -0.120, 0.0375)) | bevel(vertical, 0.0055, segs=3)) | cut(box(0.300, 0.012, 0.012, at=(-0.075, -0.150, 0.0375)) | bevel(vertical, 0.0055, segs=3)) | move(0, 0, 0.4725) | mat("body_paint")
+tank_lo = box(0.560, 0.400, 0.060) | bevel(vertical, 0.050, segs=5) | bevel(bottom_rim, 0.018, segs=3) | move(0, 0, 0.405) | mat("body_paint")
+tank_seam = box(0.588, 0.428, 0.0050) | bevel(vertical, 0.062, segs=5) | move(0, 0, 0.4350) | mat("body_paint")
+filler = cyl(0.040, 0.010, segs=32, at=(0.170, 0, 0.513)) | mat("zinc", metallic=1)
+fuel_cap = cyl(0.036, 0.022, segs=36, z0=0) | bevel(top_rim, 0.004, segs=2) | cut(box(0.006, 0.004, 0.03), at=ringz(18, 0.0370, 0, 0, 0.008)) | add(box(0.058, 0.013, 0.010, at=(0,0,0.025)) | bevel(top_rim, 0.003, segs=2)) | move(0.170, 0, 0.5165) | mat("black_plastic")
+cap_chain = rod(bezier([(0.205,0.010,0.524),(0.235,0.030,0.528),(0.245,0.060,0.516),(0.225,0.085,0.5115)], segs=14), 0.0016, 6) | mat("zinc", metallic=1)
+fuel_gauge = pipe(0.027, 0.0205, 0.010, segs=28, at=(0.045, 0, 0.514)) | mat("black_plastic")
+fuel_gauge_dial = cyl(0.0215, 0.004, segs=28, at=(0.045, 0, 0.5120)) | mat("gauge_face")
+fuel_gauge_needle = box(0.0016, 0.024, 0.0012, at=(0.045,0.002,0.5148)) | mat("red_plastic")
+_ear = box(0.045, 0.030, 0.004) | bevel(vertical, 0.008, segs=2) | cut(cyl(0.0045,0.02,segs=12))
+tank_ears = union([_ear | move(x, y, 0.4350) for (x,y) in [(0.200,-0.222),(-0.200,-0.222),(0.200,0.222),(-0.200,0.222)]]) | mat("body_paint")
+tank_rails = union([cyl(0.0115, 0.650, segs=14, axis="x", at=(0, y, 0.4060)) for y in [-0.262, 0.262]]) | mat("frame_paint")
+tank_tabs = union([box(0.034, 0.052, 0.004, at=(x, s*0.236, 0.4205)) | bevel(vertical, 0.006, segs=2) for x in [0.200,-0.200] for s in [-1,1]]) | mat("frame_paint")
+panel_hangers = union([box(0.024, 0.0035, 0.060, at=(x, -0.2495, 0.385)) for x in [-0.260, 0.030]]) | mat("frame_paint")
+bolts_hanger = inst(_bolt, at=[(x,-0.2512,0.362) for x in [-0.260,0.030]], rot=[(90,0,0),(90,0,0)], name="bolts_hanger")
+_grom = cyl(0.010, 0.0085, segs=14) | mat("rubber")
+grommets = inst(_grom, at=[(0.200,-0.224,0.4285),(-0.200,-0.224,0.4285),(0.200,0.224,0.4285),(-0.200,0.224,0.4285)], name="grommets")
+bolts_tank = inst(_bolt, at=[(0.200,-0.224,0.4368),(-0.200,-0.224,0.4368),(0.200,0.224,0.4368),(-0.200,0.224,0.4368)], name="bolts_tank")
+
+# ---------- engine ----------
+crankcase = box(0.170, 0.200, 0.150) | bevel(all, 0.014, segs=2) | move(0.140, 0, 0.187) | mat("cast_alu", metallic=1)
+crank_ribs = union([box(0.006, 0.212, 0.110, at=(0.085 + i*0.022, 0, 0.180)) for i in range(6)]) | mat("cast_alu", metallic=1)
+sump = box(0.190, 0.220, 0.022) | bevel(vertical, 0.012, segs=2) | move(0.140, 0, 0.1125) | mat("cast_alu", metallic=1)
+_lug = cyl(0.018, 0.016, segs=16) | cut(cyl(0.005,0.04,segs=10))
+engine_lugs = union([_lug | move(0.195, y, 0.109) for y in [-0.112, 0.112]]) | mat("cast_alu", metallic=1)
+bolts_lugs = inst(_bolt, at=[(0.195,-0.112,0.117),(0.195,0.112,0.117)], name="bolts_lugs")
+side_cover = cyl(0.093, 0.014, segs=36, axis="x", at=(0.228, 0, 0.200)) | add(cyl(0.013, 0.014, segs=12, axis="x"), at=ringx(8, 0.090, 0.228, 0, 0.200, 0.39)) | mat("cast_alu", metallic=1)
+bolts_cover = inst(_cap, at=ringx(8, 0.094, 0.2348, 0, 0.200, 0.39), rot=[(0,90,0) for i in range(8)], name="bolts_cover")
+oil_drain = cyl(0.013, 0.008, segs=16, axis="y", at=(0.105,-0.112,0.117)) | add(cyl(0.0095, 0.012, segs=6, axis="y", at=(0.105,-0.120,0.117))) | mat("zinc", metallic=1)
+oil_fill = cyl(0.016, 0.034, segs=20, axis="y", at=(0.185,-0.110,0.150)) | mat("cast_alu", metallic=1)
+oil_cap = cyl(0.0185, 0.014, segs=24, axis="y", at=(0.185,-0.133,0.150)) | cut(box(0.004,0.03,0.004), at=ringy(12, 0.0190, 0.185,-0.133,0.150)) | add(box(0.030,0.012,0.007, at=(0.185,-0.143,0.150))) | mat("yellow_plastic")
+# recoil starter
+shroud = cyl(0.108, 0.046, segs=40, axis="x", at=(0.258, 0, 0.200)) | bevel(outer_rim, 0.008, segs=2) | mat("body_paint")
+shroud_neck = box(0.046, 0.150, 0.090) | bevel(all, 0.008, segs=2) | move(0.257, 0.050, 0.285) | mat("body_paint")
+recoil = cyl(0.080, 0.024, segs=36, axis="x", at=(0.289, 0, 0.200)) | cut(box(0.05, 0.034, 0.0075) | bevel(all,0.0010), at=[(0.300, 0, 0.200)] ) | mat("black_plastic")
+_slot = box(0.040, 0.030, 0.0055)
+recoil_cage = cyl(0.080, 0.022, segs=36, axis="x") | cut([_slot | move(0, 0.055, 0) | rot(i*20, 0, 0) for i in range(18)]) | move(0.300, 0, 0.200) | mat("black_plastic")
+recoil_hub = cyl(0.034, 0.010, segs=28, axis="x", at=(0.313, 0, 0.200)) | mat("body_paint")
+recoil_hub2 = cyl(0.012, 0.008, segs=6, axis="x", at=(0.319, 0, 0.200)) | mat("zinc", metallic=1)
+bolts_recoil = inst(_bolt, at=ringx(6, 0.096, 0.2808, 0, 0.200, 0.52), rot=[(0,90,0) for i in range(6)], name="bolts_recoil")
+pull_port = cyl(0.014, 0.022, segs=16, axis="y", at=(0.292,-0.084,0.236)) | mat("black_plastic")
+pull_rope = cyl(0.0024, 0.030, segs=8, axis="y", at=(0.292,-0.105,0.236)) | mat("rope")
+pull_handle = box(0.020, 0.018, 0.092) | bevel(all, 0.007, segs=3) | cut(box(0.03,0.004,0.004), at=[(0,-0.010, -0.030 + i*0.012) for i in range(6)]) | move(0.292, -0.124, 0.236) | mat("rubber")
+
+# cylinder block, built upright then tilted to +Y (rear)
+def tilt(m) = m | rot(-58, 0, 0) | move(0.140, 0.055, 0.225)
+_fin = box(0.128, 0.122, 0.0030) | bevel(vertical, 0.014, segs=2)
+cyl_core = tilt(cyl(0.045, 0.110, segs=24, z0=0)) | mat("cast_alu", metallic=1)
+cyl_fins = union([tilt(_fin | move(0, 0, 0.018 + i*0.0085)) for i in range(8)]) | mat("cast_alu", metallic=1)
+head_plate = tilt(box(0.122, 0.116, 0.012) | bevel(vertical, 0.014, segs=2) | move(0,0,0.0900)) | mat("cast_alu", metallic=1)
+head_fins = union([tilt(box(0.0030, 0.108, 0.026, at=(-0.054 + i*0.0090, 0, 0.106))) for i in range(13)]) | mat("cast_alu", metallic=1)
+valve_cover = tilt(box(0.086, 0.074, 0.030) | bevel(vertical, 0.012, segs=3) | bevel(top_rim, 0.005, segs=2) | move(0,0,0.126)) | mat("black_paint")
+valve_flange = tilt(box(0.098, 0.086, 0.004) | bevel(vertical, 0.014, segs=2) | move(0,0,0.118)) | mat("black_paint")
+spark_hex = tilt(cyl(0.0095, 0.014, segs=6, axis="x", at=(-0.066, 0.018, 0.100))) | mat("zinc", metallic=1)
+spark_ceramic = tilt(cyl(0.0058, 0.020, segs=14, axis="x", at=(-0.080, 0.018, 0.100))) | mat("ceramic")
+spark_boot = tilt(cyl(0.0095, 0.030, segs=14, axis="x", at=(-0.098, 0.018, 0.100)) | add(sphere(0.0105, segs=14, rings=8, at=(-0.112, 0.018, 0.100)))) | mat("rubber")
+air_duct = box(0.150, 0.150, 0.004) | bevel(vertical, 0.012, segs=2) | rot(-58,0,0) | move(0.140, 0.080, 0.330) | mat("black_paint")
+
+# carburettor + air filter
+intake = cyl(0.016, 0.085, segs=18, axis="y", at=(0.150,-0.060,0.285)) | mat("cast_alu", metallic=1)
+carb = box(0.050, 0.046, 0.044) | bevel(all, 0.006, segs=2) | move(0.150,-0.090,0.288) | mat("cast_alu", metallic=1)
+carb_bowl = cyl(0.020, 0.028, segs=20, at=(0.150,-0.090,0.256)) | bevel(bottom_rim, 0.004, segs=2) | mat("brass", metallic=1)
+carb_nut = cyl(0.0065, 0.007, segs=6, at=(0.150,-0.090,0.239)) | mat("zinc", metallic=1)
+choke = box(0.004, 0.010, 0.040, at=(0.178,-0.095,0.306)) | add(sphere(0.0075, segs=12, rings=8, at=(0.178,-0.095,0.328))) | mat("red_plastic")
+airbox = box(0.150, 0.070, 0.112) | bevel(all, 0.016, segs=3) | move(0.180, -0.155, 0.300) | mat("black_plastic")
+airbox_seam = box(0.158, 0.005, 0.120) | rot(90,0,0) | bevel(vertical, 0.018, segs=3) | rot(-90,0,0) | move(0.180,-0.165,0.300) | mat("black_plastic")
+airbox_ribs = union([box(0.110, 0.008, 0.0045, at=(0.180,-0.1890,0.268 + i*0.0105)) for i in range(7)]) | mat("black_plastic")
+airbox_knob = cyl(0.013, 0.014, segs=20, axis="y", at=(0.180,-0.198,0.300)) | cut(box(0.0035,0.03,0.0035), at=ringy(10, 0.0135, 0.180,-0.198,0.300)) | mat("black_plastic")
+airbox_clips = union([box(0.014, 0.020, 0.028, at=(0.180 + s*0.079,-0.164,0.300)) | bevel(all,0.002) for s in [-1,1]]) | mat("zinc", metallic=1)
+
+# ---------- alternator ----------
+alt_core = cyl(0.086, 0.150, segs=36, axis="x", at=(-0.105, 0, 0.187)) | mat("steel_dark", metallic=1)
+alt_lams = union([cyl(0.0915, 0.0032, segs=36, axis="x", at=(-0.165 + i*0.0072, 0, 0.187)) for i in range(17)]) | mat("steel_dark", metallic=1)
+alt_adapter = revolve([(0,0),(0.100,0),(0.100,0.016),(0.094,0.030),(0.090,0.048),(0,0.048)], segs=36) | cut([box(0.030,0.020,0.022) | move(0.095,0,0.034) | rot(0,0,i*36) for i in range(10)]) | rot(0,-90,0) | move(0.055,0,0.187) | mat("cast_alu", metallic=1)
+alt_bell = revolve([(0,0),(0.097,0),(0.097,0.022),(0.090,0.040),(0.070,0.052),(0.030,0.056),(0,0.056)], segs=36) | cut([box(0.034,0.0085,0.050) | move(0.064,0,0.048) | rot(0,0,i*22.5) for i in range(16)]) | rot(0,-90,0) | move(-0.178,0,0.187) | mat("cast_alu", metallic=1)
+alt_fan = cyl(0.074, 0.006, segs=28, axis="x", at=(-0.196,0,0.187)) | mat("black_plastic")
+alt_bearing = cyl(0.024, 0.010, segs=24, axis="x", at=(-0.237,0,0.187)) | mat("steel_dark", metallic=1)
+alt_studs = union([cyl(0.0040, 0.215, segs=8, axis="x", at=p) for p in ringx(4, 0.0955, -0.090, 0, 0.187, 0.785)]) | mat("zinc", metallic=1)
+bolts_alt = inst(_bolt, at=ringx(4, 0.0955, -0.2005, 0, 0.187, 0.785), rot=[(0,-90,0) for i in range(4)], name="bolts_alt")
+alt_foot = box(0.060, 0.170, 0.012, at=(-0.195,0,0.102)) | add(box(0.040, 0.100, 0.030, at=(-0.195,0,0.108))) | mat("cast_alu", metallic=1)
+bolts_altfoot = inst(_bolt, at=[(-0.195,-0.075,0.108),(-0.195,0.075,0.108)], name="bolts_altfoot")
+
+# ---------- muffler (rear) ----------
+muffler = box(0.230, 0.090, 0.105) | bevel(all, 0.020, segs=3) | move(-0.105, 0.178, 0.290) | mat("exhaust", metallic=1)
+muffler_seam = box(0.238, 0.004, 0.113) | rot(90,0,0) | bevel(vertical, 0.022, segs=3) | rot(-90,0,0) | move(-0.105,0.178,0.290) | mat("exhaust", metallic=1)
+_holes = [cyl(0.0052, 0.03, segs=8, axis="y", at=(-0.195 + i*0.0150 + (0.0075 if j % 2 == 1 else 0), 0.238, 0.256 + j*0.0135)) for i in range(12) for j in range(6)]
+heat_shield = box(0.210, 0.0024, 0.100, at=(-0.105,0.238,0.290)) | cut(_holes) | add(box(0.210,0.018,0.0024, at=(-0.105,0.2300,0.3405))) | add(box(0.210,0.018,0.0024, at=(-0.105,0.2300,0.2395))) | mat("heat_shield", metallic=1)
+bolts_shield = inst(_bolt, at=[(-0.202,0.2392,0.247),(-0.008,0.2392,0.247),(-0.202,0.2392,0.333),(-0.008,0.2392,0.333)], rot=[(-90,0,0) for i in range(4)], name="bolts_shield")
+exhaust_pipe = rod(bezier([(0.105,0.150,0.262),(0.060,0.175,0.235),(0.020,0.182,0.262),(-0.010,0.180,0.285)], segs=12), 0.0145, 14) | mat("exhaust", metallic=1)
+exhaust_flange = box(0.050,0.010,0.040) | bevel(all,0.004) | rot(0,0,-60) | move(0.100,0.155,0.262) | mat("exhaust", metallic=1)
+tailpipe = pipe(0.0165, 0.0135, 0.050, segs=20, axis="x", at=(-0.240,0.178,0.262)) | mat("exhaust", metallic=1)
+tail_clamp = pipe(0.0195, 0.0160, 0.010, segs=20, axis="x", at=(-0.243,0.178,0.262)) | add(box(0.010,0.008,0.016,at=(-0.243,0.178,0.286))) | mat("zinc", metallic=1)
+muffler_strap = box(0.024,0.004,0.150, at=(-0.170,0.128,0.235)) | add(box(0.024,0.050,0.004, at=(-0.170,0.106,0.161))) | mat("black_paint")
+
+# ---------- control panel (front) ----------
+_px = -0.115
+panel_box = box(0.380, 0.070, 0.262) | bevel(all, 0.007, segs=2) | cut(box(0.356, 0.010, 0.238, at=(0,-0.035,0)) | bevel(all,0.003)) | move(_px, -0.205, 0.236) | mat("body_paint")
+panel_face = box(0.354, 0.004, 0.236, at=(_px, -0.2340, 0.236)) | mat("panel_dark")
+_vent = box(0.0042, 0.05, 0.034)
+panel_sides = box(0.0030, 0.050, 0.190, at=(-0.3055,-0.203,0.236)) | cut([box(0.02, 0.034, 0.0050, at=(-0.3055,-0.203,0.165 + i*0.0130)) for i in range(12)]) | mat("black_plastic")
+# schuko sockets
+def socket(x, z) = cyl(0.0270, 0.012, segs=28, axis="y", at=(x,-0.241,z)) | add(box(0.060,0.007,0.060, at=(x,-0.2385,z)) | bevel(all,0.0025)) | cut(cyl(0.0205, 0.018, segs=28, axis="y", at=(x,-0.243,z))) | cut(cyl(0.0026, 0.03, segs=10, axis="y"), at=[(x-0.0095,-0.234,z),(x+0.0095,-0.234,z)])
+sock_a = socket(-0.255, 0.176) | mat("black_plastic")
+sock_b = socket(-0.185, 0.176) | mat("black_plastic")
+_lid = cyl(0.0265, 0.007, segs=28, axis="y") | bevel(all, 0.0018) | add(box(0.018,0.007,0.010, at=(0,0,-0.027))) | add(box(0.036,0.003,0.004, at=(0,-0.0045,0.006))) | add(box(0.036,0.003,0.004, at=(0,-0.0045,-0.006))) | mat("blue_plastic")
+lid_b = _lid | move(-0.185,-0.2508,0.176)
+lid_a = _lid | rot(-112,0,0) | move(-0.255,-0.2620,0.2105)
+hinge_ab = union([cyl(0.0034, 0.040, segs=10, axis="x", at=(x,-0.2470,0.2060)) for x in [-0.255,-0.185]]) | mat("zinc", metallic=1)
+sock_earth = union([box(0.004,0.006,0.0022, at=(-0.255,-0.241,0.176 + s*0.0192)) for s in [-1,1]]) | mat("brass", metallic=1)
+# CEE 32A round socket
+cee = cyl(0.036, 0.034, segs=30, axis="y", at=(-0.100,-0.252,0.176)) | bevel(outer_rim, 0.003) | add(box(0.082,0.008,0.082, at=(-0.100,-0.239,0.176)) | bevel(all,0.003)) | mat("blue_plastic")
+cee_lid = cyl(0.038, 0.007, segs=30, axis="y", at=(-0.100,-0.2720,0.176)) | bevel(all,0.002) | add(box(0.024,0.007,0.014,at=(-0.100,-0.272,0.136))) | add(cyl(0.022,0.004,segs=24,axis="y",at=(-0.100,-0.2765,0.176))) | mat("blue_plastic")
+cee_hinge = cyl(0.0042,0.046,segs=10,axis="x",at=(-0.100,-0.2660,0.2165)) | add(box(0.030,0.020,0.006,at=(-0.100,-0.258,0.2165))) | mat("blue_plastic")
+# voltmeter
+gauge_bezel = pipe(0.0310, 0.0262, 0.014, segs=32, axis="y", at=(-0.250,-0.2415,0.285)) | mat("black_plastic")
+gauge_dial = cyl(0.0268, 0.005, segs=32, axis="y", at=(-0.250,-0.2380,0.285)) | mat("gauge_face")
+gauge_needle = box(0.0014,0.0012,0.026) | rot(0,28,0) | move(-0.2440,-0.2412,0.2900) | mat("red_plastic")
+gauge_pin = cyl(0.0040,0.004,segs=12,axis="y",at=(-0.250,-0.2420,0.279)) | mat("black_plastic")
+# hour meter
+hour_meter = box(0.052,0.012,0.030) | bevel(all,0.002) | cut(box(0.036,0.008,0.014,at=(0,-0.005,0))) | move(-0.170,-0.2405,0.296) | mat("black_plastic")
+# breakers
+_brk = box(0.026,0.014,0.044) | bevel(all,0.0015) | cut(box(0.014,0.010,0.020,at=(0,-0.006,0)))
+breakers = union([_brk | move(-0.115 + i*0.030,-0.2415,0.290) for i in range(3)]) | mat("grey_plastic")
+brk_levers = union([box(0.011,0.014,0.008) | bevel(all,0.0012) | rot(24 if i < 2 else -24,0,0) | move(-0.115 + i*0.030,-0.2465,0.293 if i < 2 else 0.287) for i in range(3)]) | mat("red_plastic")
+# key switch
+key_bezel = cyl(0.0160,0.010,segs=24,axis="y",at=(0.032,-0.240,0.290)) | bevel(outer_rim,0.002) | mat("zinc", metallic=1)
+key = cyl(0.0075,0.010,segs=14,axis="y",at=(0.032,-0.248,0.290)) | add(box(0.0030,0.026,0.020,at=(0.032,-0.262,0.290)) | bevel(all,0.001)) | mat("steel_dark", metallic=1)
+key_tag = box(0.0040,0.004,0.036) | bevel(all,0.0012) | move(0.032,-0.268,0.264) | mat("red_plastic")
+# 12V posts + ground
+_wing = cyl(0.0078,0.012,segs=12,axis="y") | cut(box(0.0022,0.03,0.0022), at=ringy(8,0.0080,0,0,0)) | add(cyl(0.0035,0.024,segs=10,axis="y"))
+post_pos = _wing | move(-0.022,-0.243,0.166) | mat("red_plastic")
+post_neg = _wing | move(0.004,-0.243,0.166) | mat("black_plastic")
+ground = cyl(0.0040,0.030,segs=10,axis="y",at=(0.042,-0.248,0.166)) | add(cyl(0.0090,0.007,segs=6,axis="y",at=(0.042,-0.242,0.166))) | add(box(0.034,0.004,0.010,at=(0.042,-0.252,0.166)) | bevel(all,0.0015)) | mat("brass", metallic=1)
+lamps = union([cyl(0.0052,0.008,segs=14,axis="y",at=(-0.020 + i*0.018,-0.239,0.236)) for i in range(3)]) | mat("zinc", metallic=1)
+_lens = sphere(0.0044,segs=12,rings=8)
+lamp_g = _lens | move(-0.020,-0.2430,0.236) | mat("led_green")
+lamp_a = _lens | move(-0.002,-0.2430,0.236) | mat("led_amber")
+lamp_r = _lens | move(0.016,-0.2430,0.236) | mat("led_red")
+screws_panel = inst(_pan, at=[(_px + sx*0.168,-0.2360,0.236 + sz*0.109) for sx in [-1,-0.33,0.33,1] for sz in [-1,1]] + [(-0.281,-0.2420,0.150),(-0.229,-0.2420,0.202),(-0.211,-0.2420,0.150),(-0.159,-0.2420,0.202),(-0.133,-0.2430,0.143),(-0.067,-0.2430,0.143),(-0.133,-0.2430,0.209),(-0.067,-0.2430,0.209)], rot=[(90,0,0) for i in range(16)], name="screws_panel")
+panel_brackets = union([box(0.030,0.020,0.024,at=(x,-0.238,z)) | bevel(all,0.002) for (x,z) in [(-0.315,0.150),(-0.315,0.320)]]) | mat("frame_paint")
+data_plate = box(0.062,0.0012,0.027,at=(-0.018,-0.2362,0.1335)) | mat("aluminium", metallic=1)
+
+# ---------- hoses, cables ----------
+fuel_tap = box(0.018,0.018,0.024,at=(0.070,-0.130,0.366)) | add(cyl(0.006,0.020,segs=10,at=(0.070,-0.130,0.350))) | add(box(0.008,0.026,0.006,at=(0.070,-0.146,0.366))) | mat("brass", metallic=1)
+fuel_hose = rod(bezier([(0.070,-0.130,0.344),(0.070,-0.130,0.300),(0.090,-0.120,0.270),(0.128,-0.092,0.284)], segs=16), 0.0048, 10) | mat("rubber")
+ign_cable = rod(bezier([(0.030,0.118,0.292),(0.010,0.080,0.345),(0.060,0.010,0.350),(0.110,-0.010,0.300),(0.130,-0.040,0.262)], segs=20), 0.0036, 8) | mat("rubber")
+_n = 34
+loom = sweep(circle2d(0.0066, segs=10), bezier([(0.060,-0.180,0.140),(0.085,-0.150,0.120),(0.090,-0.130,0.180),(0.100,-0.100,0.200)], segs=34), scales=[(1.0 if i % 2 == 0 else 0.82) for i in range(35)]) | mat("black_plastic")
+coil = box(0.040,0.034,0.030) | bevel(all,0.003) | move(0.130,-0.050,0.262) | mat("black_plastic")
+hose_clamps = union([pipe(0.0062,0.0046,0.005,segs=12,at=(0.070,-0.130,0.340))]) | mat("zinc", metallic=1)
+
+bolts_sleeve = inst(_bolt, at=[(x,-0.2728,z) for x in [0.335,-0.335] for z in [0.285,0.315]], rot=[(90,0,0) for i in range(4)], name="bolts_sleeve")
+bolts_sleeve_b = inst(_bolt, at=[(x,0.2728,z) for x in [0.335,-0.335] for z in [0.285,0.315]], rot=[(-90,0,0) for i in range(4)], name="bolts_sleeve_b")
+
+# ---------- linkage, springs, small extras ----------
+gov_arm = box(0.004, 0.012, 0.060, at=(0.108,-0.108,0.245)) | bevel(all, 0.0012) | add(cyl(0.007,0.012,segs=12,axis="x",at=(0.108,-0.108,0.220))) | mat("zinc", metallic=1)
+gov_rod = rod([(0.108,-0.112,0.270),(0.118,-0.118,0.284),(0.170,-0.112,0.290)], 0.0014, 6) | mat("zinc", metallic=1)
+gov_spring = rod([(0.112 + 0.0011*i, -0.106 + 0.0036*cos(i*pi/3), 0.268 + 0.0036*sin(i*pi/3)) for i in range(49)], 0.0007, 5) | mat("steel_dark", metallic=1)
+eng_plate = box(0.050, 0.0014, 0.026, at=(0.142,-0.1068,0.205)) | mat("aluminium", metallic=1)
+rivets = inst(_rivet, at=[(0.120,-0.1075,0.205),(0.164,-0.1075,0.205),(-0.0465,-0.2368,0.1335),(0.0105,-0.2368,0.1335)], rot=[(90,0,0) for i in range(4)], name="rivets")
+bolts_valve = inst(_cap, at=[(0.140 + sx*0.036, 0.055 + 0.1410*sin(58*pi/180) + sy*0.030*cos(58*pi/180), 0.225 + 0.1410*cos(58*pi/180) - sy*0.030*sin(58*pi/180)) for sx in [-1,1] for sy in [-1,1]], rot=[(-58,0,0) for i in range(4)], name="bolts_valve")
+bolts_shroud = inst(_bolt, at=[(0.2800,0.105,0.310),(0.2800,0.0,0.318)], rot=[(0,90,0),(0,90,0)], name="bolts_shroud")
+cable_ties = union([pipe(0.0152+0.0012, 0.0140, 0.005, segs=14, axis="x", at=(x,-0.255,0.0322)) | add(box(0.006,0.005,0.007,at=(x,-0.255,0.0500))) for x in [-0.10,0.12]]) | mat("black_plastic")
+cable_low = rod(bezier([(-0.300,-0.180,0.140),(-0.330,-0.215,0.090),(-0.200,-0.243,0.050),(-0.100,-0.245,0.052),(0.120,-0.245,0.052),(0.180,-0.200,0.075),(0.150,-0.115,0.125)], segs=28), 0.0042, 8) | mat("rubber")

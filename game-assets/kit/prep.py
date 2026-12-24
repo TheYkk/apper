@@ -15,7 +15,8 @@ for o in objs:                       # single user, world space
     if M.determinant()<0: o.data.flip_normals()
 mats=sorted({o.data.materials[0].name.split('.')[0] for o in objs}); parts=[]
 SHARP=math.radians(cfg.get('sharp_angle',38))
-allv=[];allf=[];n=0
+MOV=cfg.get('moving',{}); grp=lambda pn:next((k for k,v in MOV.items() if re.match(v['rx'],pn.split('.')[0])),'')      # opt-in: parts that move, see package.py
+geo={}
 for o in objs:
     bm=bmesh.new(); bm.from_mesh(o.data); bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=1e-6)
     bmesh.ops.dissolve_degenerate(bm,edges=bm.edges,dist=1e-6)
@@ -23,8 +24,8 @@ for o in objs:
     bm.to_mesh(o.data); bm.free()
     if o.data.has_custom_normals: 
         bpy.context.view_layer.objects.active=o; bpy.ops.mesh.customdata_custom_splitnormals_clear()
-    vs=[v.co[:] for v in o.data.vertices]; allv+=vs; allf+=[[i+n for i in p.vertices] for p in o.data.polygons]; n+=len(vs)
-bvh=BVHTree.FromPolygons(allv,allf)
+    gv,gf=geo.setdefault(grp(o.name),([],[])); n=len(gv); gv+=[v.co[:] for v in o.data.vertices]; gf+=[[i+n for i in p.vertices] for p in o.data.polygons]
+bvhs={k:BVHTree.FromPolygons(*g) for k,g in geo.items()}      # faces count as hidden only behind parts that move with them
 nr=[Vector(p.normal) for o in objs for p in o.data.polygons]
 rng=np.random.default_rng(1); D=rng.normal(size=(64,3)); D/=np.linalg.norm(D,axis=1)[:,None]; D=[Vector(d) for d in D]
 def inside(p,nn):
@@ -37,17 +38,23 @@ def inside(p,nn):
         k+=1
         if k>=10: return True
     return True
+SAFE=cfg.get('cull')=='safe'        # opt-in: a long face with hidden corners but a visible stretch is kept
+def edges_hidden(f,c):
+    V=[v.co for v in f.verts]; n=len(V)
+    return all(inside(V[i].lerp(V[(i+1)%n],q).lerp(c,.08),f.normal) for i in range(n) if (V[i]-V[(i+1)%n]).length>.012 for q in (.12,.25,.38,.5,.62,.75,.88))
 cull=0;tot=0
 for o in objs:
-    bm=bmesh.new(); bm.from_mesh(o.data); dele=[]
+    bm=bmesh.new(); bm.from_mesh(o.data); dele=[]; bvh=bvhs[grp(o.name)]
     for f in bm.faces:
         tot+=1; c=f.calc_center_median(); 
-        if inside(c,f.normal) and all(inside(v.co.lerp(c,.06),f.normal) for v in f.verts): dele.append(f)
+        if inside(c,f.normal) and all(inside(v.co.lerp(c,.06),f.normal) for v in f.verts) and (not SAFE or edges_hidden(f,c)): dele.append(f)
+    drop=[v for rx,v in cfg.get('drop',{}).items() if re.match(rx,o.name)]      # opt-in {part regex: [x,y,z,min dot]}: faces pointing this way never show
+    if drop: dele=list(set(dele)|{f for f in bm.faces for v in drop if f.normal.dot(Vector(v[:3]).normalized())>v[3]})
     cull+=len(dele); bmesh.ops.delete(bm,geom=dele,context='FACES'); bm.to_mesh(o.data); bm.free()
 log("faces",tot,"culled hidden",cull)
 sets=cfg['sets']; bysets={k:[] for k in sets}
 for o in objs:
-    if not o.data.polygons: continue
+    if not o.data.polygons: log('HIDDEN PART REMOVED',o.name); bpy.data.objects.remove(o); continue      # fully hidden part: an empty mesh would crash render.py
     pn=o.name.split('.')[0]; parts.append(o.name); mid=mats.index(o.data.materials[0].name.split('.')[0])+1
     for nm,typ,val in(('mat_id','FLOAT',mid),('part_id','FLOAT',len(parts))):
         a=o.data.attributes.new(nm,typ,'FACE'); a.data.foreach_set('value',[float(val)]*len(o.data.polygons))
@@ -269,6 +276,7 @@ sc.render.engine='CYCLES'; sc.cycles.use_adaptive_sampling=False; sc.render.bake
 info={'mats':mats,'parts':parts,'size':SIZE,'sets':{}}
 R=cfg.get('bevel_radius',0.0012)
 for o in joined:
+    for g in joined: g.hide_render=g is not o and g.name in cfg.get('ao_hide',[])+cfg.get('see_through',[])      # opt-in: sets (glass, loose covers) that must not shade the others
     k=o.name; m=o.data.materials[0]; nt=m.node_tree; nt.nodes.clear(); N=nt.nodes.new; L=nt.links.new
     outn=N('ShaderNodeOutputMaterial'); em=N('ShaderNodeEmission'); geo=N('ShaderNodeNewGeometry'); L(em.outputs[0],outn.inputs[0])
     img=N('ShaderNodeTexImage'); nt.nodes.active=img
@@ -294,4 +302,5 @@ for o in joined:
     ar=np.empty(len(me.polygons),np.float32); me.polygons.foreach_get('area',ar)
     d1=uv[:,1]-uv[:,0]; d2=uv[:,2]-uv[:,0]; uva=np.abs(d1[:,0]*d2[:,1]-d1[:,1]*d2[:,0])/2
     info['sets'][k]={'texel_m':float(math.sqrt(ar.sum()/uva.sum())/SIZE),'uv_fill':float(uva.sum()),'tris':len(ar)}; log(info['sets'][k])
+if MOV: info['moving']={k:v['rx'] for k,v in MOV.items()}      # package.py checks that the groups are still the same
 json.dump(info,open(f'{out}/info.json','w'))

@@ -44,3 +44,22 @@ Texture patches in the wrong place on cones, cords, springs or long curved parts
 (works with or without `"pack":"compact"`; off by default): such islands are halved until clean. Islands with under 0.4% overlap are left alone.
 Audit finished models with `~/work/venv/bin/python ~/kit/uvaudit.py <file.glb>`: it lists doubly covered area and where it sits on the model.
 Identical parts that share UVs on purpose (tyre lugs, chain links) also count as overlap there and are fine.
+
+More config.json options for `bake` (all off by default):
+- `"cull":"safe"`: keeps long faces whose corners are hidden but whose middle shows. Use it when you see black wedges or gaps where parts meet.
+- `"ao_hide":["glass"]`: texture sets that must not shade the other sets while baking (clear glass, removable covers).
+- `"drop":{"<part regex>":[x,y,z,min_dot]}`: removes faces pointing that way, e.g. `{"base":[0,0,-1,0.9]}` for an underside on the ground. The hole shows if the prop can be picked up or tipped.
+Parts that are completely buried in others are now deleted automatically (they used to crash the render).
+Raised or engraved letters: use `glyphs.py` (`word("PULL",.02,.0015)`), not `text3d`, which looks pixelated. Needs `pip install fonttools`.
+
+Moving parts (doors, triggers, wheels, robot joints): add to config.json, before the bake,
+`"moving":{"Door":{"rx":"^door","pivot":[x,y,z]},"Handle":{"rx":"^handle","pivot":[x,y,z],"parent":"Door"}}`. Pivots are in metres in model space, the first match wins.
+- Each group is exported as its own mesh (`SM_<Prefix>_<Group>_<Set>_LODn`) with its origin on the pivot. Groups without a parent hang on the body, which is everything that matches no group.
+- Faces are culled as hidden only behind parts of the same group, so nothing is missing when a part moves. This costs a little texture space.
+- After changing which parts belong to a group, run bake, tex and package again (package stops with an error if you forget). Changing only a pivot or parent needs just package.
+- Bakes use the modelled pose: a door modelled closed gets a dark inside. Model it open, or put it in its own texture set and list that set in `ao_hide`.
+- Check pivots, parents and overlap between meshes with `~/work/venv/bin/python <kit>/assets/scifi_kit2/audit.py <file.glb>`.
+
+Glass, holograms and light beams: have texture.py save `T_<Prefix>_<Set>_Opacity.png` for a separate see-through set, and list the set in `ao_hide` (`see_through` means the same).
+- Opacity alone renders as glass with reflections. Opacity together with Emissive renders as light: opacity is used directly, without reflections.
+- So keep glowing parts out of a glass set, or the glass loses its reflections. The GLB gets the opacity as base colour alpha.

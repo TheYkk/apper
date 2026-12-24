@@ -1,0 +1,30 @@
+{
+"sets": {
+"mast": "^(mast|lift|cyl_clamps|chain|pulley|hose|tilt|carr|backrest|bolts_back|fork)",
+"wheels": "^(tyre|lugs|ribs|rim|hub|nuts|axle|bolts_axle|knuck|steer_|drive|belly|exhaust|fender|bolts_flap|frame_core|horn)",
+"body": "^(frame|step|cowl|bolts_cowl|floor|bolts_floor|hood|screws_hood|cw|grille|fan|tow|guard|bolts_guard|plate|fuel_box|mirror|tail|reverse|loom|lpg|bolts_cradle)",
+"cabin": ".*"
+},
+"uv_scale": {
+"(frame_core|mast_inner|belly|cw_core|grille_back|hood_ventback|axle|drive|lift_cyl)": 0.55,
+"(chain|mast_hoses|loom|lpg_hose)": 0.6,
+"(lugs|ribs|tyre)": 0.8,
+"mast_outer": 0.8,
+"(pod|key|plate_load|lpg_gauge|tail|ext_gauge)": 2.0,
+"(cw$|hood$|frame_side|lpg_tank)": 1.1,
+"(seat|belt|armrest)": 0.9,
+"(wheel_|stalk|lever|estop|ext_body|headlight|beacon)": 1.3,
+"rim": 1.1
+},
+"bevel_radius": 0.0022,
+"edge_radius": 0.006,
+"ao_dist": 0.3,
+"cav_dist": 0.022,
+"margin": 0.0006,
+"concave_max": 1,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"stack_any": "(lugs|chain_t|nuts|step_teeth)",
+"stack_n": 5
+}

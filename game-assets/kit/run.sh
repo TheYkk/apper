@@ -9,5 +9,5 @@ case $ST in
  bake) $L $PY $K/prep.py base.glb bk $D/config.json ${3:-1024} 2>&1 | grep -vE "$F";;
  tex) for s in $(python3 -c "import json;print(*json.load(open('$D/config.json'))['sets'])"); do $L $PY $D/texture.py bk tex $s $3 2>&1 | tail -20; done;;
  shot) W=$3; SPP=$4; shift 4; rm -f r*.png; $L $PY $K/render.py bk/prep.blend tex $PRE r.png $W $SPP "$@" 2>&1 | grep -E "Error|error:"; ls $O/r*.png;;
- package) $L $PY $K/package.py $A $PRE bk tex /mnt/project-files/assets/$A 2>&1 | grep -E "LOD|Error|error:"; $L $PY $K/lods.py $PRE bk /mnt/project-files/assets/$A 2>&1 | grep -E "^LOD|Error"; du -sh /mnt/project-files/assets/$A/;;
+ package) $L $PY $K/package.py $A $PRE bk tex /mnt/project-files/assets/$A 2>&1 | grep -E "LOD|Error|error:" && $L $PY $K/lods.py $PRE bk /mnt/project-files/assets/$A 2>&1 | grep -E "^LOD|Error"; du -sh /mnt/project-files/assets/$A/;;
 esac

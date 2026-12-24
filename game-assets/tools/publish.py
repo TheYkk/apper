@@ -141,9 +141,12 @@ def push(branch):
         print(f"pushed {run('git', 'log', '-1', '--format=%h %s', c).strip()}", flush=True)
 
 
-def sync_kit(src, names):
+def sync_kit(src, names, hold=()):
     """Copy the shared kit plus the recipes of published assets. Recipes still in progress stay out."""
-    dest = ROOT / "kit"
+    dest, kept = ROOT / "kit", ROOT / ".kit-hold"
+    shutil.rmtree(kept, ignore_errors=True)
+    for n in hold:
+        shutil.copytree(dest / "assets" / n, kept / n)
     shutil.rmtree(dest, ignore_errors=True)
     unpublished = {p.name for p in (src / "kit/assets").iterdir()
                    if p.is_dir() and (p / f"{p.name}.sculta").exists() and p.name not in names}
@@ -154,6 +157,10 @@ def sync_kit(src, names):
         return skip | unpublished if Path(d) == src / "kit/assets" else skip
 
     shutil.copytree(src / "kit", dest, ignore=ignore)
+    for n in hold:
+        shutil.rmtree(dest / "assets" / n, ignore_errors=True)
+        shutil.copytree(kept / n, dest / "assets" / n)
+    shutil.rmtree(kept, ignore_errors=True)
     for p in dest.rglob("*"):
         if p.is_file():
             p.chmod(0o755 if p.suffix == ".sh" else 0o644)
@@ -183,6 +190,7 @@ def main():
     ap.add_argument("--all-published", action="store_true", help="include every asset already in the catalog")
     ap.add_argument("--src", type=Path, default=Path(os.environ.get("ASSET_SRC", "/mnt/project-files")))
     ap.add_argument("--min-age", type=float, default=5, help="minutes an asset must be unchanged (default 5)")
+    ap.add_argument("--hold", nargs="*", default=[], metavar="NAME", help="leave the published recipe of these assets as it is")
     ap.add_argument("--trailer", default="", help="text added to the end of the commit message")
     a = ap.parse_args()
     published = {p.parent.name for p in (ROOT / "assets").glob("*/manifest.json")}
@@ -229,7 +237,7 @@ def main():
             (dest / "manifest.json").write_text(json.dumps(m, indent=1) + "\n")
         commit(f"game-assets/assets/{n}", f"Publish {n.replace('_', ' ')}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", a.trailer)
         print(f"{n}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", flush=True)
-    sync_kit(a.src, names)
+    sync_kit(a.src, names, a.hold)
     write_catalog(names)
     commit("game-assets", "Update the game asset kit and catalog", a.trailer)
     push(branch)

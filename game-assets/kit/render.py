@@ -16,6 +16,11 @@ for o in [o for o in sc.objects if o.type=='MESH']:
     L(T('BaseColor',False).outputs[0],b.inputs['Base Color']); s=N('ShaderNodeSeparateColor'); L(T('ORM').outputs[0],s.inputs[0]); L(s.outputs[1],b.inputs['Roughness']); L(s.outputs[2],b.inputs['Metallic'])
     e=T('Emissive',False)
     if e: L(e.outputs[0],b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value=2.5
+    op=T('Opacity')
+    if op and e: L(op.outputs[0],b.inputs['Alpha']); b.inputs['Specular IOR Level'].default_value=0      # hologram or light beam: no surface to reflect
+    elif op:      # thin glass: painted dirt plus fresnel reflection, light passes straight through
+        fr=N('ShaderNodeFresnel'); fr.inputs[0].default_value=1.45; mx=N('ShaderNodeMath'); mx.operation='MAXIMUM'; L(op.outputs[0],mx.inputs[0]); L(fr.outputs[0],mx.inputs[1]); L(mx.outputs[0],b.inputs['Alpha'])
+    if op: sc.cycles.transparent_max_bounces=16
 c=(lo+hi)/2; R=(hi-lo).length/2
 bpy.ops.mesh.primitive_plane_add(size=R*60,location=(c.x,c.y,lo.z)); g=bpy.context.object; gm=bpy.data.materials.new('g'); gm.use_nodes=True; g.data.materials.append(gm); p=gm.node_tree.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(.16,.165,.175,1); p.inputs['Roughness'].default_value=.55
 w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; nt=w.node_tree; ev=nt.nodes.new('ShaderNodeTexEnvironment'); ev.image=bpy.data.images.load(os.path.expanduser('~/lib/hdri/studio_small_09.hdr')); mp=nt.nodes.new('ShaderNodeMapping'); tc=nt.nodes.new('ShaderNodeTexCoord'); nt.links.new(tc.outputs['Generated'],mp.inputs[0]); nt.links.new(mp.outputs[0],ev.inputs[0]); nt.links.new(ev.outputs[0],nt.nodes['Background'].inputs[0]); nt.nodes['Background'].inputs[1].default_value=.55

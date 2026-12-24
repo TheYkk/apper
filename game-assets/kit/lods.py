@@ -1,6 +1,8 @@
 """lods.py Prefix bk dest : LOD1/LOD2 FBX with rebuilt normals"""
-import bpy,sys,os,math
-pre,bk,dest=sys.argv[1:4]; bpy.ops.wm.open_mainfile(filepath=os.path.abspath(f'{bk}/prep.blend')); sc=bpy.context.scene; ms=[o for o in sc.objects if o.type=='MESH']
+import bpy,sys,os,math,json
+pre,bk,dest=sys.argv[1:4]
+if json.load(open(f'{bk}/info.json')).get('moving'): print('LOD1/2 with moving parts are already done by package.py'); sys.exit()
+bpy.ops.wm.open_mainfile(filepath=os.path.abspath(f'{bk}/prep.blend')); sc=bpy.context.scene; ms=[o for o in sc.objects if o.type=='MESH']
 for i,r in((1,.5),(2,.25)):
     l=[]
     for o in ms:

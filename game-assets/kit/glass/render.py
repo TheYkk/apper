@@ -17,7 +17,8 @@ for o in [o for o in sc.objects if o.type=='MESH']:
     e=T('Emissive',False)
     if e: L(e.outputs[0],b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value=2.5
     q=T('Opacity')
-    if q:                                    # alpha glass: keep reflections on the clear areas
+    if q and T('Emissive',False): L(q.outputs[0],b.inputs['Alpha']); b.inputs['Specular IOR Level'].default_value=0      # hologram or light beam: no surface to reflect
+    elif q:                                  # alpha glass: keep reflections on the clear areas
         tr=N('ShaderNodeBsdfTransparent'); mx=N('ShaderNodeMixShader'); fr=N('ShaderNodeFresnel'); fr.inputs[0].default_value=1.45; ma=N('ShaderNodeMath'); ma.operation='MAXIMUM'
         L(q.outputs[0],ma.inputs[0]); L(fr.outputs[0],ma.inputs[1]); L(ma.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(b.outputs[0],mx.inputs[2]); L(mx.outputs[0],u.inputs[0])
 c=(lo+hi)/2; R=(hi-lo).length/2

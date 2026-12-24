@@ -6,3 +6,9 @@
 - `refinal.sh asset`: 4K bake, textures, package and LODs in the right order. It calls `~/kit/prep_new.py`, which is this folder's `prep_split.py`.
 - `ws.sh`, `wrender.py`: renders on slate. `cu.py`: clay closeups.
 Copy these into a local `~/kit/` next to texkit.py before running.
+
+## Added with longsword, battle_axe, longbow, pistol, assault_rifle
+- `wx.py`: more layered materials and marks (gilding, enamel, gems, wire wrap, stitches, strips, polymer, stipple, G10, lenses, stamped marks, stars, ink text).
+- `clay.sh`, `it.sh`, `tris.py`: model, clay closeups, quick 1K test bake and textures, triangle counts. Do not run `it.sh` on an asset whose 4K files are done, it overwrites them.
+- `retex.sh asset`: textures and package again from the existing 4K bake. `sheet.sh`: quick contact sheet. `final4.sh asset hero v1 v2 v3`: the four final renders.
+- These sets use the kit `prep.py` with `"split":true`, not `prep_split.py`.

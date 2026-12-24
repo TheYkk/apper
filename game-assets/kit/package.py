@@ -1,15 +1,17 @@
 """package.py name Prefix bk tex dest : GLB (2K maps), FBX LOD0-2, 4K maps, Painter mesh maps
 config.json "moving": {"Door":{"rx":"^door","pivot":[x,y,z],"parent":"Other"}} (metres, first match wins, parent optional) exports those parts as
-their own meshes with the origin on the pivot. Everything else is the body; groups without a parent hang on it."""
-import bpy,bmesh,sys,os,shutil,json,glob,re,math
+their own meshes with the origin on the pivot. Everything else is the body; groups without a parent hang on it.
+Optional "rot":[x,y,z] (degrees, model space) turns the local axes, e.g. so that a door modelled ajar has rotation 0 when closed."""
+import bpy,bmesh,sys,os,shutil,json,glob,re,math,tempfile
 import numpy as np
 from PIL import Image
-from mathutils import Matrix,Vector
+from mathutils import Matrix,Euler
 name,pre,bk,tex,dest=sys.argv[1:6]; Image.MAX_IMAGE_PIXELS=None
 for d in('textures','painter/mesh_maps','painter/layer_masks'): os.makedirs(f'{dest}/{d}',exist_ok=True)
-for f in glob.glob(f'{tex}/T_*.png'): shutil.copy(f,f'{dest}/textures/')
-for f in glob.glob(f'{tex}/masks/*.png'): shutil.copy(f,f'{dest}/painter/layer_masks/')
-info=json.load(open(f'{bk}/info.json')); cf=os.path.expanduser(f'~/kit/assets/{name}/config.json'); MOV=json.load(open(cf)).get('moving',{}) if os.path.exists(cf) else {}
+for f in glob.glob(f'{tex}/T_*.png'): shutil.copyfile(f,f'{dest}/textures/{os.path.basename(f)}')
+for f in glob.glob(f'{tex}/masks/*.png'): shutil.copyfile(f,f'{dest}/painter/layer_masks/{os.path.basename(f)}')
+info=json.load(open(f'{bk}/info.json')); cf=os.path.expanduser(f'~/kit/assets/{name}/config.json'); CF=json.load(open(cf)) if os.path.exists(cf) else {}; MOV=CF.get('moving',{})
+if 'pivots' in CF: print('Error: "pivots" is ignored here, use "moving" (see GUIDE.md)')
 if {k:v['rx'] for k,v in MOV.items()}!=info.get('moving',{}): sys.exit('Error: the "moving" groups in config.json changed since the last bake: run bake, tex and package again')
 for k,v in MOV.items():
     ch=[k]
@@ -17,7 +19,7 @@ for k,v in MOV.items():
         q=MOV[ch[-1]].get('parent','')
         if q and q not in MOV or q in ch: sys.exit(f'Error: moving group {k}: parent {q} is unknown or goes in a circle')
         ch.append(q)
-rng=np.random.default_rng(4); pal=(rng.random((64,3))*.8+.2); pal[0]=0
+rng=np.random.default_rng(4); pal=(rng.random((256,3))*.8+.2); pal[0]=0
 from scipy import ndimage as ndi
 for k in info['sets']:
     L=lambda n:np.load(f'{bk}/{k}_{n}.npy',mmap_mode='r'); ids=np.asarray(L('ids')); m=ids[...,1]>.5
@@ -26,8 +28,8 @@ for k in info['sets']:
     ao=np.asarray(L('ao')); N=np.asarray(L('nrm'))-2; e=np.asarray(L('edge'))-2; P=np.asarray(L('pos'))-10
     sv(np.asarray(L('tnrm')),'normal_base'); sv(ao[...,0],'ambient_occlusion'); sv(np.stack([N[...,0],N[...,2],-N[...,1]],-1)*.5+.5,'world_space_normals'); sv(pal[ids[...,0].round().astype(int)],'id')
     sv(.5+np.clip(np.sqrt(((e-N)**2).sum(-1))/1.1,0,.5)*(ao[...,1]>.6)-.5*np.clip(1-ao[...,1],0,1),'curvature'); lo=P[m].min(0);hi=P[m].max(0); q=(P-lo)/(hi-lo).max(); sv(np.stack([q[...,0],q[...,2],1-q[...,1]],-1),'position')
-bpy.ops.wm.open_mainfile(filepath=os.path.abspath(f'{bk}/prep.blend')); sc=bpy.context.scene; tmp=f'{dest}/_t'; os.makedirs(tmp,exist_ok=True)
-ms=[o for o in sc.objects if o.type=='MESH']; IMG='JPEG'; pieces=[]
+bpy.ops.wm.open_mainfile(filepath=os.path.abspath(f'{bk}/prep.blend')); sc=bpy.context.scene; tmp=tempfile.mkdtemp()
+ms=[o for o in sc.objects if o.type=='MESH']; IMG=os.environ.get('IMG','JPEG'); pieces=[]
 for o in ms:
     K=o.name.capitalize(); m=o.data.materials[0]; m.name=f'M_{pre}_{K}'; nt=m.node_tree; nt.nodes.clear(); A=nt.nodes.new; C=nt.links.new; b=A('ShaderNodeBsdfPrincipled'); u=A('ShaderNodeOutputMaterial'); C(b.outputs[0],u.inputs[0])
     def T(n,srgb=False):
@@ -56,7 +58,7 @@ for o in ms:
             bmesh.ops.delete(bm,geom=[bm.faces[i] for i in np.flatnonzero(G!=gk)],context='FACES'); bm.to_mesh(c.data); bm.free()
             for a in list(c.data.attributes):
                 if a.name in('mat_id','part_id','texel'): c.data.attributes.remove(a)
-            pv=Vector(MOV[gk].get('pivot',(0,0,0))) if gk else Vector(); c.data.transform(Matrix.Translation(-pv)); pieces.append((c,gk,K,pv))
+            g=MOV.get(gk,{}); W=Matrix.Translation(g.get('pivot',(0,0,0)))@Euler([math.radians(x) for x in g.get('rot',(0,0,0))]).to_matrix().to_4x4(); c.data.transform(W.inverted()); pieces.append((c,gk,K,W))
     for a in list(o.data.attributes):
         if a.name in('mat_id','part_id','texel'): o.data.attributes.remove(a)
 def sel(l):
@@ -67,16 +69,16 @@ if MOV:
 def moving_lod(i,r):
     "copies of the pieces, reduced to ratio r, placed on their pivots and parented"
     l=[]; first={}
-    for c0,gk,K,pv in pieces:
+    for c0,gk,K,W in pieces:
         c=c0.copy(); c.data=c0.data.copy(); sc.collection.objects.link(c); c.name='_'.join(x for x in('SM',pre,gk,K if len(ms)>1 or not gk else '',f'LOD{i}') if x); c.data.name=c.name
         if r<1:
             sel([c]); bpy.ops.mesh.customdata_custom_splitnormals_clear(); d=c.modifiers.new('d','DECIMATE'); d.ratio=r; bpy.ops.object.modifier_apply(modifier='d')
             bpy.ops.object.shade_smooth_by_angle(angle=math.radians(38)); w=c.modifiers.new('w','WEIGHTED_NORMAL'); w.keep_sharp=True; w.weight=80; bpy.ops.object.modifier_apply(modifier='w')
-        l.append((c,gk,pv)); first.setdefault(gk,(c,pv))
-    for c,gk,pv in l:      # other texture sets of a group hang on its first mesh, groups on their parent
+        l.append((c,gk,W)); first.setdefault(gk,(c,W))
+    for c,gk,W in l:      # other texture sets of a group hang on its first mesh, groups on their parent
         P,q=first[gk]
-        if P is c: P,q=first.get(MOV[gk].get('parent',''),(None,Vector())) if gk else (None,Vector())
-        c.parent=P; c.location=pv-q
+        if P is c: P,q=first.get(MOV[gk].get('parent',''),(None,Matrix())) if gk else (None,Matrix())
+        c.parent=P; c.matrix_basis=q.inverted()@W
     bpy.context.view_layer.update(); return [c for c,_,_ in l]
 for i,r in enumerate((1,.5,.25)):
     l=moving_lod(i,r) if MOV else []
@@ -86,6 +88,6 @@ for i,r in enumerate((1,.5,.25)):
         l.append(c)
     print('LOD',i,sum(len(c.data.polygons) for c in l)); sel(l)
     bpy.ops.export_scene.fbx(filepath=f'{dest}/SM_{pre}_LOD{i}.fbx',use_selection=True,mesh_smooth_type='OFF',use_tspace=True,path_mode='STRIP',axis_up='Y',axis_forward='-Z')
-    if i==0: bpy.ops.export_scene.gltf(filepath=f'{dest}/SM_{pre}.glb',use_selection=True,export_image_format=IMG,export_tangents=True); shutil.copy(f'{dest}/SM_{pre}_LOD0.fbx',f'{dest}/painter/SM_{pre}_low.fbx')
+    if i==0: bpy.ops.export_scene.gltf(filepath=f'{dest}/SM_{pre}.glb',use_selection=True,export_image_format=IMG,export_tangents=True); shutil.copyfile(f'{dest}/SM_{pre}_LOD0.fbx',f'{dest}/painter/SM_{pre}_low.fbx')
     for c in l: bpy.data.objects.remove(c)
 shutil.rmtree(tmp)

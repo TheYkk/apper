@@ -1,10 +1,11 @@
 # glass/ : optional extension for props with see-through glass
 
-Nothing in the main kit is changed. Setup on a machine that already has the kit in `~/kit` and `~/lib`:
+Setup on a machine that already has the kit in `~/kit` and `~/lib`:
 
     cp -r /mnt/project-files/kit/glass ~/kit/glass; ln -s glass/propkit.py ~/kit/propkit.py
     cp -r ~/kit/glass/fonts2 ~/lib/fonts2; cp ~/kit/glass/tex/* ~/lib/tex/; chmod +x ~/kit/glass/*.sh
 
+- `prep.py` and `package.py` here run the shared ones in `~/kit`, so `pack`, `split`, `cull`, `drop` and `moving` work for glass props too. Copy the main kit and this folder together.
 - Put the panes in their own texture set called `glass` in config.json (`"sets":{"glass":"^oven_glass", ...}` first).
   Only that set gets `T_<Name>_Glass_Opacity.png`; the AO bake hides the panes from the other sets.
 - In texture.py handle `setn=='glass'` first: paint dirt, prints and decals, build an alpha array, then `save_opacity(...)`. See `assets/stove/texture.py`.

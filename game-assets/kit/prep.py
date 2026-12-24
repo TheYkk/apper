@@ -276,7 +276,7 @@ sc.render.engine='CYCLES'; sc.cycles.use_adaptive_sampling=False; sc.render.bake
 info={'mats':mats,'parts':parts,'size':SIZE,'sets':{}}
 R=cfg.get('bevel_radius',0.0012)
 for o in joined:
-    for g in joined: g.hide_render=g is not o and g.name in cfg.get('ao_hide',[])+cfg.get('see_through',[])      # opt-in: sets (glass, loose covers) that must not shade the others
+    for g in joined: g.hide_render=g is not o and g.name in cfg.get('ao_hide',[])+cfg.get('see_through',[])+os.environ.get('AO_HIDE','').split()      # opt-in: sets (glass, loose covers) that must not shade the others
     k=o.name; m=o.data.materials[0]; nt=m.node_tree; nt.nodes.clear(); N=nt.nodes.new; L=nt.links.new
     outn=N('ShaderNodeOutputMaterial'); em=N('ShaderNodeEmission'); geo=N('ShaderNodeNewGeometry'); L(em.outputs[0],outn.inputs[0])
     img=N('ShaderNodeTexImage'); nt.nodes.active=img

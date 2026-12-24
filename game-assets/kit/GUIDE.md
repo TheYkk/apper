@@ -56,6 +56,9 @@ Moving parts (doors, triggers, wheels, robot joints): add to config.json, before
 `"moving":{"Door":{"rx":"^door","pivot":[x,y,z]},"Handle":{"rx":"^handle","pivot":[x,y,z],"parent":"Door"}}`. Pivots are in metres in model space, the first match wins.
 - Each group is exported as its own mesh (`SM_<Prefix>_<Group>_<Set>_LODn`) with its origin on the pivot. Groups without a parent hang on the body, which is everything that matches no group.
 - Faces are culled as hidden only behind parts of the same group, so nothing is missing when a part moves. This costs a little texture space.
+- Optional `"rot":[x,y,z]` (degrees, model space) turns the local axes. A door modelled open at -100 degrees with `"rot":[0,0,-100]` has rotation 0 when closed. Give parts on the door (handle) the same `rot`, so they turn around the door's own axes. Example: assets/electrical_panel.
+- Cables between a door and the body cannot bend. Put them in their own group, so a game can hide them when the door leaves the modelled angle.
+- `"pivots"` from the home set scripts is not read here. Use a group whose `rx` matches the set.
 - After changing which parts belong to a group, run bake, tex and package again (package stops with an error if you forget). Changing only a pivot or parent needs just package.
 - Bakes use the modelled pose: a door modelled closed gets a dark inside. Model it open, or put it in its own texture set and list that set in `ao_hide`.
 - Check pivots, parents and overlap between meshes with `~/work/venv/bin/python <kit>/assets/scifi_kit2/audit.py <file.glb>`.

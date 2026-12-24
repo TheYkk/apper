@@ -12,8 +12,8 @@ What goes where:
                               and manifest.json with the size and SHA-256 of each file
 
 Each asset is one commit, and commits are pushed one at a time to stay under GitHub's 2 GB push limit.
-GitHub recommends at most 10 GB per repository, so once REPO_LIMIT is reached the outputs of new assets go to Git LFS.
-A .gitattributes file in the asset's folder marks it as an LFS asset; assets already in plain git stay there.
+GitHub recommends at most 10 GB per repository, so once REPO_LIMIT is reached the outputs of new and changed assets go to Git LFS.
+A .gitattributes file in the asset's folder marks it as an LFS asset; unchanged assets already in plain git stay there.
 LFS storage and downloads above GitHub's free 10 GB are billed to the repository owner.
 
 Needs: git, git-lfs, Pillow.
@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO_DIR = ROOT.parent
 CATALOG = ROOT / "README.md"
 FILE_LIMIT = 100 * 1024**2  # GitHub rejects larger files
-REPO_LIMIT = 9.5e9  # bytes of outputs in plain git; more goes to LFS
+REPO_LIMIT = 9.5e9  # bytes of git history; past this, outputs go to LFS
 LFS_RULES = "".join(f"{p} filter=lfs diff=lfs merge=lfs -text\n" for p in ("SM_*", "textures/**", "painter/**", "renders/**"))
 MARK = ("<!-- catalog:start -->", "<!-- catalog:end -->")
 
@@ -149,7 +149,7 @@ def sync_kit(src, names, hold=()):
         shutil.copytree(dest / "assets" / n, kept / n)
     shutil.rmtree(dest, ignore_errors=True)
     unpublished = {p.name for p in (src / "kit/assets").iterdir()
-                   if p.is_dir() and (p / f"{p.name}.sculta").exists() and p.name not in names}
+                   if p.is_dir() and not p.name.endswith(("_common", "_kit")) and p.name not in names}
     junk = shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store", "*.blend1", "*.lock")
 
     def ignore(d, entries):
@@ -213,25 +213,19 @@ def main():
 
     names = sorted(published | set(todo))
     run("git", "lfs", "install", "--local")
-    size = {n: sum(b for b, _ in snaps[n].values()) if n in snaps
-            else json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names}
-    lfs = {n for n in names if uses_lfs(n)}
-    in_git = sum(size[n] for n in names if n in published and n not in lfs)
-    for n in todo:
-        if n not in published and n not in lfs:
-            if in_git + size[n] > REPO_LIMIT:
-                lfs.add(n)
-            else:
-                in_git += size[n]
-    print(f"{len(names)} assets after this run: {in_git / 1e9:.2f} GB in git, {sum(size[n] for n in lfs) / 1e9:.2f} GB in LFS", flush=True)
+    # What git already holds, old versions included, since replaced files stay in the history.
+    in_git = int(run("git", "rev-list", "--disk-usage", "--objects", "HEAD"))
 
     for n in todo:
         folder, dest = a.src / "assets" / n, ROOT / "assets" / n
         m = make_manifest(n, folder, snaps[n])
         if not in_place(dest, m):
             dest.mkdir(parents=True, exist_ok=True)
-            if n in lfs:
-                (dest / ".gitattributes").write_text(LFS_RULES)
+            if not uses_lfs(n):
+                if in_git + m["total_bytes"] > REPO_LIMIT:
+                    (dest / ".gitattributes").write_text(LFS_RULES)
+                else:
+                    in_git += m["total_bytes"]
             write_outputs(n, folder, dest, m)
             write_previews(n, folder, dest)
             (dest / "manifest.json").write_text(json.dumps(m, indent=1) + "\n")
@@ -239,6 +233,8 @@ def main():
         print(f"{n}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", flush=True)
     sync_kit(a.src, names, a.hold)
     write_catalog(names)
+    lfs = sum(json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names if uses_lfs(n))
+    print(f"{len(names)} assets, {in_git / 1e9:.2f} GB in git history, {lfs / 1e9:.2f} GB of current files in LFS", flush=True)
     commit("game-assets", "Update the game asset kit and catalog", a.trailer)
     push(branch)
     print("done")

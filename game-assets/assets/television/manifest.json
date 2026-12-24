@@ -1,0 +1,467 @@
+{
+ "name": "television",
+ "digest": "bf2dbc4a19445974993922161413dadf08fbe81dfb1db2509ab7c6e0336e0824",
+ "total_bytes": 137633881,
+ "files": [
+  {
+   "path": "SM_Television.glb",
+   "bytes": 9490096,
+   "sha256": "0e6c22a31a23e80726c542d3b9234eaaa240945512ceda6bc012b7c758a4fd21"
+  },
+  {
+   "path": "SM_Television_LOD0.fbx",
+   "bytes": 1300716,
+   "sha256": "d9eac80e3872250203f19fe7e9488fa4dabf77aabeb6933b2ff554061e1d7b55"
+  },
+  {
+   "path": "SM_Television_LOD1.fbx",
+   "bytes": 801276,
+   "sha256": "d436b9ae92c0250c1081c43ba191e9aeb2f348c8908b8368034939a3c0b93d98"
+  },
+  {
+   "path": "SM_Television_LOD2.fbx",
+   "bytes": 466220,
+   "sha256": "995f6715bc3ba1a352e7e79ad238375c2bc8c583729ad9e50cefde0044ccc4d8"
+  },
+  {
+   "path": "painter/SM_Television_low.fbx",
+   "bytes": 1300716,
+   "sha256": "d9eac80e3872250203f19fe7e9488fa4dabf77aabeb6933b2ff554061e1d7b55"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_bare_wood.png",
+   "bytes": 254158,
+   "sha256": "889f4f6f7a2befa8f7c247377c40e072e62f358df97852f5a21b7e34b9530ac7"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "19a1fe62e0e217f4d08783d31e2dce1bf095a7a9f55ada797b44d3aa96b8600d"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "117f94bf4a3412df4fc1c9e4061b7cb5d924abdee40830183776002103ab7119"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "500d7e4eb15fa1b6440ab265599123bd96252b04f8ddc1b68b21ad9d486b8adf"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_chrome_pitting.png",
+   "bytes": 79050,
+   "sha256": "775d6d12497f090c4ff5cdff41e1c7de55c2912056373a06c6aebc9bf3f77fc7"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_cigarette_burns.png",
+   "bytes": 84169,
+   "sha256": "a38a6fdd70fab1b9e3cc200b050de250edc76b1f77f2ce2017c0ee15b40ae92a"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_crazing.png",
+   "bytes": 79050,
+   "sha256": "e9c3b6ddda92393ee044a7ec4e8f11328dda925be1ebb868bc639f88c98f12b8"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_damp_stain.png",
+   "bytes": 149980,
+   "sha256": "b5b17e4f06a1e4cc0e64b0d37d66ec35e81c3a4bacc9249db2fe815a27655fb5"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_decals.png",
+   "bytes": 80806,
+   "sha256": "ca3aecaa1715c139f26d776c30301e9e594c6f1b0ed3879c5fb3929b0e32caa7"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_dust.png",
+   "bytes": 1733982,
+   "sha256": "d6c342e77dcf6e63801773a1730cb5afa8253e5917259c2a5f7d6290cc6f198a"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_edge_polish.png",
+   "bytes": 581314,
+   "sha256": "cf087a94b59c51ca136e400a629507b07dccb616a19413e54b7698a15a80d4bb"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_grime.png",
+   "bytes": 1357393,
+   "sha256": "b9297eea69931d37ae95829ac2499cca66d96b759afc8d903c315ea45d47cac9"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_hardboard_fibre.png",
+   "bytes": 677351,
+   "sha256": "85558ddb4e00349e6e89a64ccd27534c80bea7511d60ed6a4ca135dd73fc9159"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_heat_scorch.png",
+   "bytes": 259902,
+   "sha256": "ebeea1f50311934e087dd6bed6e3914bbb5fe029748df5ea4f975abcc512d4ba"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_lint.png",
+   "bytes": 709505,
+   "sha256": "3e2bc7a14bc00b039bb69d55c2da5b0dcd3b9bf8e48240b55b13d94c6e8f2a38"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_paper_label.png",
+   "bytes": 87478,
+   "sha256": "970956ea0e5235613f0204ed0996ac30f4a0d5bc6db65f903248d88c7909aacc"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_rust.png",
+   "bytes": 130117,
+   "sha256": "756891b3038fb12f7315ced8114035bc5277d83d8f297202d18663894f420b11"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_rust_runs.png",
+   "bytes": 80639,
+   "sha256": "fbbcd582e210a5fd2eed98923d71512e098ee47d7188c6461f11982ee863fa3b"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "080ccb0a3b30f72f5eaa52e391e4d7d5fef74677cd2007cc2f0c405a6cc03633"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_scratches.png",
+   "bytes": 863563,
+   "sha256": "740944a98b725056d27cea91775cb53cc30fe35ad66119ee8cf355801b477a7d"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_scuffs.png",
+   "bytes": 90318,
+   "sha256": "8b72c85055bccf20a699f68411a20060fbc78ab014185e5ec61fb0b829d218ac"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_sun_fade.png",
+   "bytes": 515217,
+   "sha256": "88fcda4bf9bb25e7c80c73c4f2a2920ee5d3fb4d5eed65655efdda5dcd3c6595"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_tarnish.png",
+   "bytes": 320100,
+   "sha256": "a3245813ec62ea79186f0127730fbb8bf68e0740b515fcace33f58fc0c9a25ad"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_varnish_crazing.png",
+   "bytes": 317168,
+   "sha256": "ac7021ebfb5cbc0340581751b45832d352289e6646ede27953c3ed7cdb938810"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_veneer_marks.png",
+   "bytes": 130958,
+   "sha256": "1c8c7df659f7cda2a7e5acae4fed5fb5a72f7ced9cc6b84813c9d15d9f995bd9"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_verdigris.png",
+   "bytes": 126296,
+   "sha256": "a088f7d81ac9ccc9430c15ed5a3be0ee80b8986d371e1fa4660b9ac7f8d34854"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_water_rings.png",
+   "bytes": 110230,
+   "sha256": "3efd9fdf16b115467155922ffa8c200dbdaee28cfe5244fcd4acd7ac4f06c786"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_wood_dents.png",
+   "bytes": 234643,
+   "sha256": "b72796c0eb802d1cfdb85f2163e0cad9bc41f094d848527305dbdf6124584131"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_wood_pores.png",
+   "bytes": 1259652,
+   "sha256": "0b8c701c5d69678d9574a3be4a21f19d4954c4439fb3be6200429c4355ae03f2"
+  },
+  {
+   "path": "painter/layer_masks/Television_Cabinet_yellowing.png",
+   "bytes": 83359,
+   "sha256": "8b04f1ba1834eb2a67ff27ea8e9e9f2e0a840fe5ee0a8e76258b542e972ddd35"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_badge_engraving.png",
+   "bytes": 86226,
+   "sha256": "1acbe2e9b8f59ac48f4d843fd7368bac0a014fdc2385a962c6b2222b7d428686"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_chip_metal.png",
+   "bytes": 121262,
+   "sha256": "e39ec1434005508c76af2e85274ab3633073e6843e99a00d9fa83bb068c4a9a7"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_chip_primer.png",
+   "bytes": 121844,
+   "sha256": "c59a67e92f10cd3adf5fc5f547452e09cd673a94d06158f6d6b6793f2643d0ac"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_chip_rust.png",
+   "bytes": 123521,
+   "sha256": "9a7c8cc2496511d444977677f2f6ae1e3acb2d92ee4edc63b3e3f11ba1e05160"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_chrome_pitting.png",
+   "bytes": 89780,
+   "sha256": "729752f60eedae87f65678e26e519489b91b1e1bb13c61876cbe62bdae87a4ef"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_crazing.png",
+   "bytes": 126646,
+   "sha256": "77d83440042efeb85b31b5cac4755f6bb3d2ce21ef537e91418fe83971a6e7fa"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_crease.png",
+   "bytes": 94071,
+   "sha256": "e46a9f1fef17977a9b8392dd556a8e8f66d1bc3bddf6cb0d9595d8b17912ea6e"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_decals.png",
+   "bytes": 81804,
+   "sha256": "96091e1d4b3b17b86e2eac0f0a3c04b840a9d29011c9651f4be64b6dd203ee26"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_dial_print.png",
+   "bytes": 90219,
+   "sha256": "8f63346a8f174d4c9d5690d8cdbb63fdb0ddc6598c65860de41a0a5cd7c8c41b"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_dust.png",
+   "bytes": 2049704,
+   "sha256": "c7fcf6dfe931337fa6e745faac296c9691425e8c066702f317b6ff4c1ddc02d3"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_edge_polish.png",
+   "bytes": 1599463,
+   "sha256": "ab519d5564091d5694154a2ef9dfe934d0be55bf440b75854b15574aa9a7d257"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_foil_creases.png",
+   "bytes": 101560,
+   "sha256": "3539e9efa83401240b5890d6ac9bdc4955a40681d0c6810fc67dc600c2d65d4a"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_gold_thread.png",
+   "bytes": 90812,
+   "sha256": "bb402d9c64cbaab0de9bb11dd161cc3c19eb738c896f280a7dfde4c6278d0381"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_grime.png",
+   "bytes": 1342059,
+   "sha256": "31d12bcb4a87e4d9d0f2b67d5c1d31b669765b5a07b985575a12d1ea9b14f9ac"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_hand_grease.png",
+   "bytes": 422164,
+   "sha256": "c2ec03c604d539be562843060a25168807665bf77572924055c0dfb048641434"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_hardboard_fibre.png",
+   "bytes": 79050,
+   "sha256": "a5f1d8cbdc8ba4fe1eff27723da7352dab9bed4eee9d9e0c8b919d9a16cdbea4"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_lace_holes.png",
+   "bytes": 104844,
+   "sha256": "c3fecdfb43c9960f70aaf6788747043d75c705962981574a2215b00d8a45cb83"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_magazine_art.png",
+   "bytes": 85089,
+   "sha256": "895e31dac4d66dfde03a75b88a3fe69c7f5e66c19e4bde51bebd74af50365e27"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_mask_dust.png",
+   "bytes": 423537,
+   "sha256": "2b9e5aa47d78cc9055b695cc8b8083e304b23a839e854e671e8fe0d661816822"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_nicotine.png",
+   "bytes": 652255,
+   "sha256": "4f20a343103c60572659bcd336134bfab1ac496b6836dd5cd0eb3e01c93503cb"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_panel_print.png",
+   "bytes": 97392,
+   "sha256": "86960164d02b982d27bfc08f89d82fdea737ba754a19ec36b6a93e8be95264c0"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_photo.png",
+   "bytes": 81990,
+   "sha256": "78dd9c664f19c349469981da58ea1666642bab234bb149987d7aa5195ddb6b59"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_rust.png",
+   "bytes": 79050,
+   "sha256": "23d9108355ddbf2b5cd1319031c4b51fb19ebd284afe7184593c0d15c6dc99c4"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_rust_stain.png",
+   "bytes": 114460,
+   "sha256": "aff36193a5617d34d33b662269a6f40dcca1499ccdbcba967c5c80591122155f"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_scratches.png",
+   "bytes": 886000,
+   "sha256": "f3f5f627bca8e61d8c58d023de17a13d4afefa64b643cf0b8eeb9d87e7551862"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_screen.png",
+   "bytes": 83719,
+   "sha256": "26eafd2f309cbcdeca6f5587a432673765c5333ae1bf5e5dc038bf4e844a482d"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_screen_dust.png",
+   "bytes": 281070,
+   "sha256": "cd506c3c5ccb104edadcf52d2104d308deaa57608c486bf2cd6a46f57209a292"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_stains.png",
+   "bytes": 90428,
+   "sha256": "a82d563576c71f0cbc32b11aa1f9721289ecb3ceee90f0331f9920006317d76f"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_tarnish.png",
+   "bytes": 840797,
+   "sha256": "35c04426106b5e765ad1a45d72fbe8f8b705f6b2b2a868b9985c99a04f585595"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_tea_stain.png",
+   "bytes": 159068,
+   "sha256": "2476ef5f6e3f93321e27656ebbde784e7d6ddfc0c5115ea932aacd3a528e5479"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_verdigris.png",
+   "bytes": 294977,
+   "sha256": "9f9bdc158dffd7399d344054494aca795dcc2ac212cf5957546dea3fc329cee7"
+  },
+  {
+   "path": "painter/layer_masks/Television_Front_yellowing.png",
+   "bytes": 1193720,
+   "sha256": "15c0df19793092080729e551406ed313f6bc8c27cc9ec8f818aa58b6ea911a28"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_ambient_occlusion.png",
+   "bytes": 2372119,
+   "sha256": "969a7dfa6f12b40a3f00f8050819758dd284f9b9a0823f70eb021319a7db472b"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_curvature.png",
+   "bytes": 2078678,
+   "sha256": "b111a98c277a6b59458cb1d899fbd8ed2acedf331314c38e44e7873f3d37e0f9"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_id.png",
+   "bytes": 284723,
+   "sha256": "5d8154fb903c094460439006875030c0dfa3a01d7200b7e7263353dce202d906"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_normal_base.png",
+   "bytes": 2698690,
+   "sha256": "64051d119fc77f077a7e1caccb9433d3b37f91ea8875a0afb93db0e9167ed668"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_position.png",
+   "bytes": 777826,
+   "sha256": "455106f26a2ebf2d2cbe4b1c9ea22a5741c29c3921d19948753633d406f66a8c"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_world_space_normals.png",
+   "bytes": 798683,
+   "sha256": "2f6330780c87995b72237d1de1ab043d14a9cd5cc260ee3d9cd16d0c4a734b8f"
+  },
+  {
+   "path": "painter/mesh_maps/front_ambient_occlusion.png",
+   "bytes": 2726005,
+   "sha256": "cfde6407847596720dbe66edd72c7a51b0795a97ded7ae3ebb728932b3525404"
+  },
+  {
+   "path": "painter/mesh_maps/front_curvature.png",
+   "bytes": 3028839,
+   "sha256": "b513a08b9240c2d00c58a6e76261bf9087ff9aa9cc5a8a7d452076b563457cbc"
+  },
+  {
+   "path": "painter/mesh_maps/front_id.png",
+   "bytes": 331335,
+   "sha256": "f1a6e6e2295a5a244cffca3ca11d399dd6ae6848f888c2233dd89d8838ac2828"
+  },
+  {
+   "path": "painter/mesh_maps/front_normal_base.png",
+   "bytes": 5605600,
+   "sha256": "c6667191142f2ad75cab7ad298e5e5e06b189cc1a2168f2519e09feab0c6200d"
+  },
+  {
+   "path": "painter/mesh_maps/front_position.png",
+   "bytes": 1462226,
+   "sha256": "363ac16fd9c192e87e12421cdc552416afd8d9a6a86200865076137fc8a209c5"
+  },
+  {
+   "path": "painter/mesh_maps/front_world_space_normals.png",
+   "bytes": 1440227,
+   "sha256": "68c0b9963830616b19582e65fd065cf4f68bcdadcc758fe6a07d2cca5311cf56"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1284200,
+   "sha256": "a2122ed40fa5cac46f97d40de2ca7c4436f2b35537d3a23adf831ce09843a894"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1513280,
+   "sha256": "39b5cec797b1324569f8fc343222bc5bcb69c0a45cc3dd1e5b5369426880bdb9"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1215438,
+   "sha256": "415d52242e856b548a166050746806ac6a1959995edea3ac9802f09126c620e5"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2414014,
+   "sha256": "af449de56c0382abbb211c668afe69bcd040d3d5820994c14e7a6c96788e4216"
+  },
+  {
+   "path": "textures/T_Television_Cabinet_BaseColor.png",
+   "bytes": 11896085,
+   "sha256": "d5647f4e1ee0a3bcb74816a8723913ac392e7bbbb588581527019958aa3e5c24"
+  },
+  {
+   "path": "textures/T_Television_Cabinet_Height.png",
+   "bytes": 8149385,
+   "sha256": "d661d70ddbea77ceb93bce3a31cd85e158a5322fa096118929c4e50ce1c58727"
+  },
+  {
+   "path": "textures/T_Television_Cabinet_Normal.png",
+   "bytes": 5786004,
+   "sha256": "078063c05cc255278362894f868401444ed948e53a9a3de65be908d4299d4314"
+  },
+  {
+   "path": "textures/T_Television_Cabinet_ORM.png",
+   "bytes": 8416523,
+   "sha256": "3e32b88e5de383cbf6fc92bd1d0fc1e1812c90984919188a8ecf2843da8e558a"
+  },
+  {
+   "path": "textures/T_Television_Front_BaseColor.png",
+   "bytes": 8221479,
+   "sha256": "71d7ea47a5f8306bdf43b9b99adc79ff830ea4b27fcc8f2191dddcdf3b6485de"
+  },
+  {
+   "path": "textures/T_Television_Front_Emissive.png",
+   "bytes": 1207906,
+   "sha256": "4ae64f5edd29dcd9baf02ac47cd30a0d38f09cc35a50e68dbd0ba8f464b62792"
+  },
+  {
+   "path": "textures/T_Television_Front_Height.png",
+   "bytes": 9350542,
+   "sha256": "496d1f097910ec85788cebfb3ec2f918c0bd0bd3772e287121ed2fb1c3135070"
+  },
+  {
+   "path": "textures/T_Television_Front_Normal.png",
+   "bytes": 9366995,
+   "sha256": "5065e8830d0a4e1f0cad19fb987a77b69f3fc9f88c528da6bc1b8a666c0f5a9f"
+  },
+  {
+   "path": "textures/T_Television_Front_ORM.png",
+   "bytes": 9046876,
+   "sha256": "4f6ed1bf2e7f5c93eabfb44487b923dca7628cdbde9cf5bd0c90705bd7bb0e50"
+  }
+ ]
+}

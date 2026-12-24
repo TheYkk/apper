@@ -1,0 +1,527 @@
+{
+ "name": "desktop_computer",
+ "digest": "cf0d483e0c5758166f78965188988b7c997ea47d184ecc2d0bc294959bd53993",
+ "total_bytes": 288554107,
+ "files": [
+  {
+   "path": "SM_DesktopComputer.glb",
+   "bytes": 13305024,
+   "sha256": "0cda0435135f11108a2fbe4a223f4b9c1b74fa6b724779b51a7cb9e2a62193a0"
+  },
+  {
+   "path": "SM_DesktopComputer_LOD0.fbx",
+   "bytes": 2914988,
+   "sha256": "b7d7342cd68e8df2138ed69b68f7208ce7b1061c881eade887b1a327f0826a75"
+  },
+  {
+   "path": "SM_DesktopComputer_LOD1.fbx",
+   "bytes": 1758044,
+   "sha256": "ae33295446a55d553a216df503eed3469b0d4794ba9d836946bfa5a559c58131"
+  },
+  {
+   "path": "SM_DesktopComputer_LOD2.fbx",
+   "bytes": 1056252,
+   "sha256": "012db85e71794df0add0ddf98ff0979ee9cb1229a647ef15a009e5c5ccec5573"
+  },
+  {
+   "path": "painter/SM_DesktopComputer_low.fbx",
+   "bytes": 2914988,
+   "sha256": "b7d7342cd68e8df2138ed69b68f7208ce7b1061c881eade887b1a327f0826a75"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_badge_engraving.png",
+   "bytes": 86247,
+   "sha256": "ddadc3f0583f4ef0a7789342cd124f69225421cf2388f7eddc5d81bba4de6208"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_base_ring.png",
+   "bytes": 112684,
+   "sha256": "0d90b2880d8a6d8d6a212d2c9a89da94d62aa1c8fad869ee0b5ac9cae485e513"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_chip_metal.png",
+   "bytes": 142365,
+   "sha256": "a914c43166dd8ce5ad3bef54fda6e1db5c64d11217377c19d5d245c126568b5f"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_chip_primer.png",
+   "bytes": 149344,
+   "sha256": "17ef4a138fb58981c62b5fcba9b66982fdf4ad49159591912777a55475e8d3a9"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_chip_rust.png",
+   "bytes": 145691,
+   "sha256": "c6256306e618040a945c69392c470ecb2f45ab58db25059fd53aeb119b2c17da"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_decals.png",
+   "bytes": 79583,
+   "sha256": "8bd2af2ed50cf52c4077a1e4390122a66bac4f4ca3b9cd302569f7a7cfd0c8a3"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_disc_print.png",
+   "bytes": 90321,
+   "sha256": "81131ef6643496b3ffeee31771dc26a820789fe59357700e3cec3ef100e741e3"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_disc_rainbow.png",
+   "bytes": 83793,
+   "sha256": "a8a49547e33a60688febfaca6686b271d99828ca1b4fce1aa356dfb6f36ac7dc"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_display_digits.png",
+   "bytes": 79553,
+   "sha256": "e94b17327beab09b839dc4361bd89b1bd634190142c9ac8a361cb76748393aa1"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_dust.png",
+   "bytes": 3499174,
+   "sha256": "276fa1f8ee73ec87af69e50e80e317cb41cc390b388c48486018b89d2e86d03b"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_edge_polish.png",
+   "bytes": 1460756,
+   "sha256": "a0014eb51603dcf9eec348e1e14b277093c7978002d60f44ec3719a68679d6aa"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_grime.png",
+   "bytes": 2059741,
+   "sha256": "5f0a7d53effd88b0cc721c7b59fb7daf091767174567f621828ccdb9302b7981"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_hand_grease.png",
+   "bytes": 286849,
+   "sha256": "23251e4aa5bbc0d3358fe17786439cf3416a52224740a4fbad70972bb66eeeea"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_labels.png",
+   "bytes": 84891,
+   "sha256": "ed5e8abee2a1dca1b61e76584e97d5d23646c25b97c8aa38d1a9363284462e5c"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_lint.png",
+   "bytes": 536325,
+   "sha256": "7980613f9eebea7b350fb038384d2ba44746017ecf00830ec400600feff0350a"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_print.png",
+   "bytes": 87464,
+   "sha256": "820ee22967628449402c63ce82699766574af94c41c066ea6ae08679572325ed"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_rust.png",
+   "bytes": 271524,
+   "sha256": "1f6850ba6b5d3a4a03e88c6503a1ccadfadf982c50e43cdea11401e839de3d80"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_rust_runs.png",
+   "bytes": 96434,
+   "sha256": "268950a2501371862297902b8c000d7d1941e99eac00bc71511db37abecf4f5b"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_rust_stain.png",
+   "bytes": 138608,
+   "sha256": "4a8c6ab1b997f8cc08f85c4f7b9eafba50206123ae00678c06b45a725e153b1b"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_scratches.png",
+   "bytes": 1526741,
+   "sha256": "4240d23c96db820f4e75007381a7bf42ec87b6e0ff22aa7903ad77ead46cabb8"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_scuffs.png",
+   "bytes": 399702,
+   "sha256": "75fc9fd0e7da3c3099b7a2d78294b15d1268ec2e349f996fc79a9e96a191d763"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_shoe_scuffs.png",
+   "bytes": 291237,
+   "sha256": "98a1814fc73f0abbe96263b9755a89ce5ee85903e18a550d42cf1b027ccc5030"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_vent_grime.png",
+   "bytes": 229846,
+   "sha256": "d7d826c0c6a6237dff1bc2d972b9fcfc255ab468ede18a1e70a4eacc56292345"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Case_yellowing.png",
+   "bytes": 1954389,
+   "sha256": "d88bc5ee110a251902cfd79beae461f4e79c1428794a6993677ca27729ddbdc9"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_badge_engraving.png",
+   "bytes": 82947,
+   "sha256": "088509fd5f05aa9689441c4ead41993014ca467fd38d16857f7c090223ed3610"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_coffee_drops.png",
+   "bytes": 194874,
+   "sha256": "d3c17437e5c7d6d387f4000b770a55d1c32c3b51a903e50fe225d50e2d415f72"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_crumbs.png",
+   "bytes": 105875,
+   "sha256": "fbe524e2ff50de5c8fb4ccd7bab7d5edb0d8172a9d6c8ca3916424c6234bee74"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_decals.png",
+   "bytes": 82980,
+   "sha256": "9c52e39f3ff06e076d22b4021d1c9848c7c94a4f94b1b149b33410aeb0fe3c6b"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_dust.png",
+   "bytes": 3203393,
+   "sha256": "d6c5a46bca8550144c94e0c37dc3505a4bc2212df4176b69838af49cf632d8d2"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_edge_polish.png",
+   "bytes": 2281294,
+   "sha256": "3e7a79013d2a7fcdda88565900a57aad8542b7c38d9fe6d37b0d6a5f7a1ad07f"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_graphite.png",
+   "bytes": 80149,
+   "sha256": "3b3ce55369945df0fbf21e02e6fdb6a8031892b7214175b99dcdee6e98feb653"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_grime.png",
+   "bytes": 1346662,
+   "sha256": "15a2e9233c85823bb32167a43bdbccce6f9220a53f09b6a894b5d64ecaa253e3"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_hand_grease.png",
+   "bytes": 1770222,
+   "sha256": "efdbb1dad853f8d9b6a6aad2c99d69871e1a41b2b0e2ec6fdbd7b7ebeadd3578"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_key_print.png",
+   "bytes": 153049,
+   "sha256": "f474089b1f59916eb85fe5d02b073b011ba941cf25b72918723616c28591a0fc"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_labels.png",
+   "bytes": 81631,
+   "sha256": "42b670a9913e829e545b20364dadbf160ae70a132c0d651ece9cdfa66d86e8f1"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_lint.png",
+   "bytes": 198741,
+   "sha256": "eab9283ff66227aea851edebf3e2503cd925e1340319a7a0582376b6eecd0f68"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_pad_print.png",
+   "bytes": 90288,
+   "sha256": "16cb5b98b931147a9e0f6bde91f1e335dfc49f1508f60365ebc1b7756b01e34a"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_pad_shine.png",
+   "bytes": 185098,
+   "sha256": "163c3670821f27b40066d62552f58af61e6146956de2fdec36216bd7c24ec0e3"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_rust.png",
+   "bytes": 101007,
+   "sha256": "2a517bc5c0073a7378c8d39c52ff2a9d67b9706bc65e23d91ce854b826debfdb"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_scratches.png",
+   "bytes": 1139028,
+   "sha256": "f1228ef52dd09040ce8521619421a35cbcd3a492525f9b04253ac332e2aab5ac"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_scuffs.png",
+   "bytes": 237734,
+   "sha256": "9d53002775b07d952f0c77ba63665c5b09cae1e620de5192b7bb2729b2d67b61"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Input_yellowing.png",
+   "bytes": 2658711,
+   "sha256": "ed26c33e9cb4148db64d826158eba0cd2661c808ad9b392046dadba448b47ba4"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_badge_engraving.png",
+   "bytes": 82360,
+   "sha256": "63e53a5180e1930d9ae8132f48ce24769a1241d5bbf1e92ebca45d721870018f"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_coffee_drips.png",
+   "bytes": 84667,
+   "sha256": "94b22945c0320421d5d43e63bacda459d3ed908b711853a2c3b51955e6699070"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_coffee_ring.png",
+   "bytes": 93734,
+   "sha256": "f989be2a4c5b914f531cfe4eef7320e7176c64e3ed22bc3fa72d154a6e996ec2"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_decals.png",
+   "bytes": 82041,
+   "sha256": "29307bd1b6e483500e8046d4036b4f4a3ba7e24cada0af2ab32dfaf0cb3005e8"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_duck_shade.png",
+   "bytes": 99300,
+   "sha256": "610c95bb8acfe0b6f68b9a24c871e2a4c9fc06732f4eddcda5d1d39bf8725783"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_dust.png",
+   "bytes": 2073387,
+   "sha256": "51d9bda8824eb58b3a3d0f9d7e2231c5052ed4d9bff059971edb5df141f4dbf9"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_edge_polish.png",
+   "bytes": 780079,
+   "sha256": "a9ddb21d14b07b240eaf2a3b160142c67e20ff7c927f37aafde627f5d75f9c28"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_grime.png",
+   "bytes": 2028843,
+   "sha256": "f5d93cf34efb2205babaafb9c34ff2953ee0737c7ed45f41cc409564077b2152"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_hand_grease.png",
+   "bytes": 142910,
+   "sha256": "9e3560f7980bd470a0b7c4b5e8441688cd433203403f6510ce6f131657e09da6"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_labels.png",
+   "bytes": 84844,
+   "sha256": "bd281601d1b9d79191895927f1d357816acf01c262d7487977c46e2bd08c6b1c"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_note.png",
+   "bytes": 86790,
+   "sha256": "ee054d5f40b27c59ef2b7d2cd3d51dcd24c16a67db6df7e7efdb3bf6c73e313f"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_pictogram.png",
+   "bytes": 80089,
+   "sha256": "f07cfc5e31c95d567848d0272b7ea0a6cff27d4207d1fe3cbbd40b2604331bb3"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_rust.png",
+   "bytes": 79050,
+   "sha256": "150a69e34d08df5aa7eeb2344dba376d12ce43506f4932786617fac6fc0f2849"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_scratches.png",
+   "bytes": 1170375,
+   "sha256": "4ea5d7629d7ba6843bbb05cc177bc308d9d240ef123b76f9bcd8d63873f5139c"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_screen.png",
+   "bytes": 83028,
+   "sha256": "5567a88cb01afc33a4b7eb338b439619d6f72879a9077fde1911b57e42a51181"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_screen_dust.png",
+   "bytes": 249359,
+   "sha256": "8354678f18fbc96f1a08a09d58478d621bbf075d89c3b11977f056feb994bd7e"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_scuffs.png",
+   "bytes": 428358,
+   "sha256": "0394cac79df0c6bef30d045e524b7a00e386cc370c11e44477ddff9f8be8c8fe"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_vent_grime.png",
+   "bytes": 539278,
+   "sha256": "549706ac6dc4d2119579a9f5a6bf970eed70899a24eb82fa49868a20add85932"
+  },
+  {
+   "path": "painter/layer_masks/DesktopComputer_Monitor_yellowing.png",
+   "bytes": 1796167,
+   "sha256": "9b0b73ef12f75020a9b549757480205a53e38a7f684bf7732b9626d98cc4bb3a"
+  },
+  {
+   "path": "painter/mesh_maps/case_ambient_occlusion.png",
+   "bytes": 3544016,
+   "sha256": "cb56a1b453402ca5434a8f04d3ea716185e143c39e71ff81871c95f7e29ffe05"
+  },
+  {
+   "path": "painter/mesh_maps/case_curvature.png",
+   "bytes": 4562389,
+   "sha256": "1b8e4b6c903426029255b95da55003d08aebf030089bc118549f353656b51386"
+  },
+  {
+   "path": "painter/mesh_maps/case_id.png",
+   "bytes": 341495,
+   "sha256": "b084414ba8e310d4cfee799458cfa6212fb78f6ebaf261fa0c9985246b8f5980"
+  },
+  {
+   "path": "painter/mesh_maps/case_normal_base.png",
+   "bytes": 5861082,
+   "sha256": "622c80812bdab79fd4deb34be3d62b95e6791c1446a9fc4bd8795baf3acea050"
+  },
+  {
+   "path": "painter/mesh_maps/case_position.png",
+   "bytes": 1325073,
+   "sha256": "96c3352956591ad6644325f7ac911417b23f828638242bca34989913829e9e24"
+  },
+  {
+   "path": "painter/mesh_maps/case_world_space_normals.png",
+   "bytes": 1249629,
+   "sha256": "f2b39e34710709c238d2f57b2975ae8bf35f39f90baf58b456f3f22a91682494"
+  },
+  {
+   "path": "painter/mesh_maps/input_ambient_occlusion.png",
+   "bytes": 3522354,
+   "sha256": "ef0caebc13a1be114740955d4d2eeac29b0400b7bd9163ea1146b0ac9cf7f8b9"
+  },
+  {
+   "path": "painter/mesh_maps/input_curvature.png",
+   "bytes": 5334630,
+   "sha256": "82d1ce9d3e9ce65a8e1dd5a6af147cb30a82d55a84638b76d8c6c7d252d1ee9c"
+  },
+  {
+   "path": "painter/mesh_maps/input_id.png",
+   "bytes": 367354,
+   "sha256": "3a2b8a94cbd856ba21fef20673dd2231965290ed34e539d165a2314e9469678c"
+  },
+  {
+   "path": "painter/mesh_maps/input_normal_base.png",
+   "bytes": 8105478,
+   "sha256": "3568fe28ea51b7880c9281ce42a8022c2b68c4f2b7ef59875fe1b8d44503b1d4"
+  },
+  {
+   "path": "painter/mesh_maps/input_position.png",
+   "bytes": 1704158,
+   "sha256": "24dd0df70ce1591b4f77c48210a7f591bde75c5b3641e425c66749aac6415206"
+  },
+  {
+   "path": "painter/mesh_maps/input_world_space_normals.png",
+   "bytes": 3793377,
+   "sha256": "239d7438b2219e4b67032f635c031bbf7ef0692dfc92d66510454762ca6e1c1d"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_ambient_occlusion.png",
+   "bytes": 2936193,
+   "sha256": "a808b1d1be96f8f7c752bc08a5d8a7bd6c53d08e5e2285498853671ea2a9f24b"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_curvature.png",
+   "bytes": 2933322,
+   "sha256": "8b7c2bf662ade40ed8dc1fa6fef04b1e4b7cf47f883efd02a484292437ddc437"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_id.png",
+   "bytes": 321740,
+   "sha256": "9582844e45e34e5f3091948f97b3690705b7a88d780d46963993634db801e9ac"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_normal_base.png",
+   "bytes": 5369819,
+   "sha256": "59260fea255bf880cec88c7506a7837e0a08f0c8993b4efb97d5f20f7f69ab15"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_position.png",
+   "bytes": 2529299,
+   "sha256": "c1ecd76412ca68deea1e799d3ba06bb94773c17bc2dd7dd0b35086c0a3a34bf0"
+  },
+  {
+   "path": "painter/mesh_maps/monitor_world_space_normals.png",
+   "bytes": 2066049,
+   "sha256": "d15cb0b314265df29e7f3e38cea488a070bb8f63e0d5e15c976862edffc2515e"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 2225956,
+   "sha256": "060ce8131ef8db97496dbbd68ec351f9cc2964ca04b6347b8940d0ec69ffce54"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 2540109,
+   "sha256": "a59b5c0d1033828acd833afac331fe6d2e5e5aa0cd50314db36327335bae166a"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 2237820,
+   "sha256": "cfaad64f9a1b3296ad939b769209b10d29193019023913942e3cf0960274c1eb"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 2679548,
+   "sha256": "8257263c5b9d1c1e07be9ca2c6b4ac61b56ac9aef7732565f7b2de952f4370b9"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2271656,
+   "sha256": "b72e259d1719d7e47f54a13b252b37b23a95508e4a6d66448856f7b50f80eee9"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Case_BaseColor.png",
+   "bytes": 9549440,
+   "sha256": "4bd88698938f188806b3791f620eca684b56da677cd4b810a47cc86f9d842304"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Case_Emissive.png",
+   "bytes": 228285,
+   "sha256": "12a82e2d18179b5ad00f405f2d0e4172ed50b8ade67771ceae84f2c55d7f1f01"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Case_Height.png",
+   "bytes": 19691140,
+   "sha256": "15c5d0ba66893bf33ce68295e9bb0a7314c8035dd4df54e41a6ddd8c9248455e"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Case_Normal.png",
+   "bytes": 16099707,
+   "sha256": "a60aa9c34de848c093ad0064aee5a2fe2d8e0891ce0ea1c32897f61e07e17f5e"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Case_ORM.png",
+   "bytes": 11827228,
+   "sha256": "d03bda3fd1299af3593b6dea1bf6673dbf2e426b3c032d3543a14d64cfba90b5"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Input_BaseColor.png",
+   "bytes": 9143972,
+   "sha256": "d0f90c041080a8be1258342c0f05bd8b51e6f614d716db381aeebc3b7a673db2"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Input_Emissive.png",
+   "bytes": 225493,
+   "sha256": "764ef10635da3df04e15e3201b7c6db7768834dcfda28c39a4cb7cb9da420654"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Input_Height.png",
+   "bytes": 19727674,
+   "sha256": "8716f6e2082abcc6ea8002d269cdfc5369dc4b281a926ae65e2f929bcf58be4f"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Input_Normal.png",
+   "bytes": 17401799,
+   "sha256": "c4c01c694ae540ac740e7efebf0cf048ff1dd61a4b5ac84cf265c2214e7f3c36"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Input_ORM.png",
+   "bytes": 10861187,
+   "sha256": "b5f618b759f268949c82c37f9705fc5b9783a6669e2c265a8c54d42501bcbb1c"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Monitor_BaseColor.png",
+   "bytes": 7620348,
+   "sha256": "cac58435cc956f6713dd9db8b10d112f608c257532cd3f6a791d375e9f763b22"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Monitor_Emissive.png",
+   "bytes": 903251,
+   "sha256": "8f48c55bd7311e44b0e5ae163f52f7ff0afb972771fed54a708af2318909f1ff"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Monitor_Height.png",
+   "bytes": 14799449,
+   "sha256": "fa9e8e124f1f5b74703b74eab89e0913d720ad2cfc4462db49eca042d64261f1"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Monitor_Normal.png",
+   "bytes": 13079183,
+   "sha256": "b549fca37b6bb688a081033e3fe10e4e73ac923d87ed2f7c5c4f735f37adc054"
+  },
+  {
+   "path": "textures/T_DesktopComputer_Monitor_ORM.png",
+   "bytes": 9672505,
+   "sha256": "9de442c31976e6040fd80a8f61fc77ce8ae7e8395b15e0551c4fea2f38a41dab"
+  }
+ ]
+}

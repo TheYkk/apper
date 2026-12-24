@@ -8,15 +8,17 @@ Safe to run again: an asset whose files have not changed is skipped, and an inte
 
 What goes where:
   game-assets/kit/            shared scripts, guides, scans, fonts, and the recipe of each published asset
-  game-assets/assets/<name>/  SM_*.glb, SM_*_LOD0-2.fbx, preview JPEGs, and manifest.json (every output file with size and SHA-256)
+  game-assets/assets/<name>/  every output file (GLB, FBX LODs, 4K maps, Painter files, renders), small preview JPEGs,
+                              and manifest.json with the size and SHA-256 of each file
 
-The 4K maps, Painter files and full size renders are listed in the manifest but not committed: at about 200 MB per asset
-they would push the repository past GitHub's recommended 10 GB after roughly 45 assets.
+Each asset is one commit, and commits are pushed one at a time to stay under GitHub's 2 GB push limit.
+The script stops before the published files pass REPO_LIMIT, because GitHub recommends at most 10 GB per repository.
 
 Needs: git, Pillow.
 Source folder: --src or $ASSET_SRC, holding kit/ and assets/.
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
 
@@ -24,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO_DIR = ROOT.parent
 CATALOG = ROOT / "README.md"
 FILE_LIMIT = 100 * 1024**2  # GitHub rejects larger files
+REPO_LIMIT = 9.5e9  # bytes of published outputs
 MARK = ("<!-- catalog:start -->", "<!-- catalog:end -->")
 
 
@@ -71,7 +74,9 @@ def check(name, folder, snap, min_age):
 
 
 def make_manifest(name, folder, snap):
-    files = [{"path": f, "bytes": s, "sha256": sha256(folder / f)} for f, (s, _) in snap.items()]
+    with ThreadPoolExecutor(8) as pool:
+        sums = pool.map(lambda f: sha256(folder / f), snap)
+        files = [{"path": f, "bytes": s, "sha256": h} for (f, (s, _)), h in zip(snap.items(), sums)]
     if snapshot(folder) != snap:
         raise SystemExit(f"{name}: files changed while they were being read, try again later")
     digest = hashlib.sha256("".join(f"{f['path']} {f['sha256']}\n" for f in files).encode()).hexdigest()
@@ -88,16 +93,44 @@ def write_previews(name, folder, dest):
         im.save(out / f"{p.stem}.jpg", quality=86)
 
 
-def write_models(name, folder, dest, manifest):
+def write_outputs(name, folder, dest, manifest):
+    for part in ("textures", "painter", "renders"):
+        shutil.rmtree(dest / part, ignore_errors=True)
     for old in dest.glob("SM_*"):
         old.unlink()
-    for f in manifest["files"]:
-        if "/" not in f["path"] and f["path"].startswith("SM_"):
-            if f["bytes"] >= FILE_LIMIT:
-                raise SystemExit(f"{name}: {f['path']} is over GitHub's 100 MB file limit")
-            shutil.copyfile(folder / f["path"], dest / f["path"])
-            if sha256(dest / f["path"]) != f["sha256"]:
-                raise SystemExit(f"{name}: {f['path']} changed while it was being copied, try again later")
+
+    def copy(f):
+        src, out = folder / f["path"], dest / f["path"]
+        if f["bytes"] >= FILE_LIMIT:
+            raise SystemExit(f"{name}: {f['path']} is over GitHub's 100 MB file limit")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, out)
+        if sha256(out) != f["sha256"]:
+            raise SystemExit(f"{name}: {f['path']} changed while it was being copied, try again later")
+
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(copy, manifest["files"]))
+
+
+def in_place(dest, manifest):
+    mf = dest / "manifest.json"
+    return (mf.exists() and json.loads(mf.read_text())["digest"] == manifest["digest"]
+            and all((dest / f["path"]).is_file() and (dest / f["path"]).stat().st_size == f["bytes"] for f in manifest["files"]))
+
+
+def commit(path, msg, trailer):
+    # The outputs are already compressed, so spend no time on compressing them again or looking for deltas.
+    run("git", "-c", "core.looseCompression=1", "add", "-A", "--", path)
+    if run("git", "diff", "--cached", "--name-only").strip():
+        run("git", "commit", "-q", "-F", "-", input=msg + (f"\n\n{trailer}" if trailer else "") + "\n")
+
+
+def push(branch):
+    run("git", "fetch", "-q", "origin")
+    known = subprocess.run(["git", "rev-parse", "-q", "--verify", f"origin/{branch}"], cwd=REPO_DIR, capture_output=True).returncode == 0
+    for c in run("git", "rev-list", "--reverse", "HEAD", "--not", f"origin/{branch}" if known else "--remotes=origin").split():
+        retry(lambda: run("git", "-c", "pack.compression=1", "-c", "core.bigFileThreshold=1m", "push", "-q", "origin", f"{c}:refs/heads/{branch}"))
+        print(f"pushed {run('git', 'log', '-1', '--format=%h %s', c).strip()}", flush=True)
 
 
 def sync_kit(src, names):
@@ -119,7 +152,7 @@ def sync_kit(src, names):
 
 
 def write_catalog(names):
-    rows = ["| | Asset | Models |", "|---|---|---|"]
+    rows = ["| | Asset | Models | Textures and source files |", "|---|---|---|---|"]
     for n in names:
         d = ROOT / "assets" / n
         m = json.loads((d / "manifest.json").read_text())
@@ -129,7 +162,8 @@ def write_catalog(names):
         fbx = " · ".join(f"[{l}](assets/{n}/{f['path']})" for l in ("LOD0", "LOD1", "LOD2")
                          for f in m["files"] if f["path"].endswith(f"_{l}.fbx") and "/" not in f["path"])
         rows.append(f'| <img src="assets/{n}/previews/{pic}" width="220"> | [{n.replace("_", " ").capitalize()}](assets/{n}/previews) '
-                    f"| [GLB](assets/{n}/{glb}) · FBX {fbx} |")
+                    f"| [GLB](assets/{n}/{glb}) · FBX {fbx} "
+                    f"| [4K maps](assets/{n}/textures) · [Painter files](assets/{n}/painter) · [Renders](assets/{n}/renders) |")
     text = CATALOG.read_text()
     a, b = text.index(MARK[0]) + len(MARK[0]), text.index(MARK[1])
     CATALOG.write_text(f"{text[:a]}\n{len(names)} assets published.\n\n" + "\n".join(rows) + "\n" + text[b:])
@@ -161,26 +195,26 @@ def main():
         snaps[n] = snapshot(folder)
         check(n, folder, snaps[n], a.min_age)
 
-    manifests = {}
+    names = sorted(published | set(todo))
+    total = sum(sum(size for size, _ in snaps[n].values()) if n in snaps
+                else json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names)
+    print(f"{len(names)} assets, {total / 1e9:.2f} GB of outputs in the repository after this run", flush=True)
+    if total > REPO_LIMIT:
+        raise SystemExit("that is over the size limit for one repository, nothing was changed")
+
     for n in todo:
         folder, dest = a.src / "assets" / n, ROOT / "assets" / n
-        m = manifests[n] = make_manifest(n, folder, snaps[n])
-        mf = dest / "manifest.json"
-        if not mf.exists() or json.loads(mf.read_text())["digest"] != m["digest"]:
+        m = make_manifest(n, folder, snaps[n])
+        if not in_place(dest, m):
+            write_outputs(n, folder, dest, m)
             write_previews(n, folder, dest)
-            write_models(n, folder, dest, m)
-            mf.write_text(json.dumps(m, indent=1) + "\n")
+            (dest / "manifest.json").write_text(json.dumps(m, indent=1) + "\n")
+        commit(f"game-assets/assets/{n}", f"Publish {n.replace('_', ' ')}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", a.trailer)
         print(f"{n}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", flush=True)
-    names = sorted(published | set(todo))
     sync_kit(a.src, names)
     write_catalog(names)
-
-    run("git", "add", "-A", "--", "game-assets")
-    if run("git", "diff", "--cached", "--name-only").strip():
-        msg = "Publish game assets: " + ", ".join(todo)
-        run("git", "commit", "-q", "-F", "-", input=msg + (f"\n\n{a.trailer}" if a.trailer else "") + "\n")
-    retry(lambda: run("git", "push", "-u", "origin", branch))
-    print(f"pushed {run('git', 'rev-parse', '--short', 'HEAD').strip()} to {branch}", flush=True)
+    commit("game-assets", "Update the game asset kit and catalog", a.trailer)
+    push(branch)
     print("done")
 
 

@@ -1,0 +1,512 @@
+{
+ "name": "sniper_rifle",
+ "digest": "bb1697211f3645cda20de9d7e59c341d2ec435280d758aecda5252ea8f20b18c",
+ "total_bytes": 221586838,
+ "files": [
+  {
+   "path": "SM_SniperRifle.glb",
+   "bytes": 12107440,
+   "sha256": "6bc286eba5c9d7d4520cad86ff2d627d13e36a00690b423483239861250d6011"
+  },
+  {
+   "path": "SM_SniperRifle_LOD0.fbx",
+   "bytes": 3424060,
+   "sha256": "fa228191401197c1532dddd0e0c967de094137774de3e6fc5b6ea4c8de4b5c68"
+  },
+  {
+   "path": "SM_SniperRifle_LOD1.fbx",
+   "bytes": 2069180,
+   "sha256": "143b8469108fb48d2a4d86c61cdfc5a062703bc33621c1f3fb09736a0439f3ac"
+  },
+  {
+   "path": "SM_SniperRifle_LOD2.fbx",
+   "bytes": 1186108,
+   "sha256": "22807430003ed50e3b0ac78b20956f4167335590f8013a047a62caeed16616dd"
+  },
+  {
+   "path": "painter/SM_SniperRifle_low.fbx",
+   "bytes": 3424060,
+   "sha256": "fa228191401197c1532dddd0e0c967de094137774de3e6fc5b6ea4c8de4b5c68"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_annealing.png",
+   "bytes": 92618,
+   "sha256": "938644b0b3836de9a395290787593e54fdf68b7415a1753d422a8121327123e9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_bolt_track.png",
+   "bytes": 177623,
+   "sha256": "6a625fe2762dd2595b728b3419a3bb4b15b33bcb4f5d02070f14859fca18f743"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_camo_brown.png",
+   "bytes": 499411,
+   "sha256": "9add897b60fcfb58797398253d77dedd789720f14e45188cfa32624df4e23e57"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_camo_dark.png",
+   "bytes": 426277,
+   "sha256": "ce05c7af341aa902cf386f81550d53e86d044eb1eec7c00d7324cc5816a2186a"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_camo_olive.png",
+   "bytes": 128532,
+   "sha256": "7a9dd6dadb08097f9ff2fc10100e56401051e5b199876312411697e4db9683cd"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_camo_tan.png",
+   "bytes": 618363,
+   "sha256": "718ccaa6dce7e820762ccd6ee7f44304b4e080ce6a64215f43c6e1e5ec317f46"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_coat_thinning.png",
+   "bytes": 692030,
+   "sha256": "7fa5667091de90177292dc44e334c7cbf0c7ebe6e24107cebc2b604132c312a9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_decals.png",
+   "bytes": 79747,
+   "sha256": "b29ee31ffece02997562aee3af99ef0f9c9dd4054a84cfcd8119ac34167941d4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_dried_mud.png",
+   "bytes": 307099,
+   "sha256": "c8ee309a202238902f0f02ba44b4d67119e404a6ba35af7bcde33d56154bd2f9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_dust.png",
+   "bytes": 2381686,
+   "sha256": "5a2592a29dadb96ad97668ac0c35f9ab2d104f26172b5dbc3409579bcc8a4e7c"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_edge_polish.png",
+   "bytes": 345119,
+   "sha256": "7da05e3536bdd3f2e54cc2a44b533a6d7065c98d82e30cf6f8acfd7f29c36296"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_fingerprints.png",
+   "bytes": 154799,
+   "sha256": "8ec78bf513e5911e4b0b48122e13e68a88da7055b3ce447eb1f53a94016aeaa8"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_frayed_threads.png",
+   "bytes": 149631,
+   "sha256": "c85571c814022152c974bff6006986b1400b6e755e069aafd3a01355f3536f5a"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_glass_fibres.png",
+   "bytes": 160743,
+   "sha256": "0651246fa3205d5c26c1e9bad61d037b23929e7c24ccb879492c1cefd45c4dc5"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_grime.png",
+   "bytes": 2322575,
+   "sha256": "f903ee06b98b9a59ea577e40f005091db619e77c3e05adf73105ae5282aa1309"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_grooves.png",
+   "bytes": 149302,
+   "sha256": "0c5b9ba8f47b5019cae87607d8520b8330ac6ce90668c54e72acd4283a92755e"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_hand_grime.png",
+   "bytes": 151091,
+   "sha256": "2a7c4d2d68e9ba6ef45605234b5e55cf08eaf57694c6aef5aa0e523b07582966"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_hand_polish.png",
+   "bytes": 244702,
+   "sha256": "845ccce2e6bf1f71b5d39389243f7fcb0e74ded2214a5cb40cf7b49e2bea802a"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_handle_polish.png",
+   "bytes": 105021,
+   "sha256": "7688ee913f989f41913c28b99225bfbe1394140957ee3e45ce096133475641fc"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_leaf_stencil.png",
+   "bytes": 212109,
+   "sha256": "a7a9a2609e6f9e7b173b8c36a6edfc302dca3d27db656a67ab615b3175d82b8c"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_lens_dust.png",
+   "bytes": 79050,
+   "sha256": "12d8dfd1f721063e85f4ae4c2aea3a58ca2e76e8dcf197c5ef6c55e087855e8f"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_lens_smears.png",
+   "bytes": 79050,
+   "sha256": "7b67e72cae457df8ae60a4a989f1fec55b146ecc3698bc23c9930f3ce03a7468"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_markings.png",
+   "bytes": 101079,
+   "sha256": "bca874214976a5d84edf03ead9bb043d46d90f2ed42684be35cb9b9211b2703f"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_overspray.png",
+   "bytes": 382796,
+   "sha256": "188646daf7cdfecb921ae5065b4a6f84e27d512343290e328e46997656e941ad"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_paint_thinning.png",
+   "bytes": 582803,
+   "sha256": "f47d817688db7c68be5e96e891b57f65d22db81419e223bb6908d0e5e28a31b4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_patina.png",
+   "bytes": 251182,
+   "sha256": "462fe8beefc7219f83a18f1b36ace304406ba8badaa68e23c42d6f6f521fe4e4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_polymer_shine.png",
+   "bytes": 167090,
+   "sha256": "173d897e7a8f8c16b34e19fe7112766cde798a72039cf00f5ad45e807c694272"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_rust.png",
+   "bytes": 320330,
+   "sha256": "b2ad7ed527c9ee74d1c2088e900c70686a866a3ea66c5231e4842dabce42da71"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_rust_stain.png",
+   "bytes": 541250,
+   "sha256": "0c97644621a0778b66fbd780c78ab5366dec16e7dc8b2ad25b566c5379397099"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_scratches.png",
+   "bytes": 2098776,
+   "sha256": "2b077f98249c3760b9172ef5b7af1dbe69e55b75dceb2cb08b9d07298c533378"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_stencil.png",
+   "bytes": 101544,
+   "sha256": "a49aa324575c694cdf27b196635b29c0ae08f51be981236546776d2eb285bf37"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_stipple_pits.png",
+   "bytes": 338458,
+   "sha256": "898033ecde6919592d63e19e2d7d4a6c0d38117aebcf81ff050e45d224718f6d"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_stitches.png",
+   "bytes": 102508,
+   "sha256": "bbd5e6d92796dc47d2a6435c0d9c465611420b491f689046f57f934fc0759aa0"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_tally_cuts.png",
+   "bytes": 82527,
+   "sha256": "ee70a41f49300fff0ef75b7bf4077e169c564e0f693304cd90df403dc91cd629"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_tarnish.png",
+   "bytes": 161567,
+   "sha256": "6e942fd7b30b37514d37d5f5bc592e8fbe74c31bd5dee46e9635cffa55efc001"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_tip_paint.png",
+   "bytes": 83395,
+   "sha256": "7e5127e92f07c41bae4ff591da0d79f9590c25d5f3570721882521f96ccbd999"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_webbing.png",
+   "bytes": 92495,
+   "sha256": "31aa78e341e988d96b109404b3642ea03282c5594bce3161b921bebd3a7c8b36"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Body_worn_to_laminate.png",
+   "bytes": 232209,
+   "sha256": "de99b8b77fec1c7cbd9f05bec81000ab1cd2116c3d7c3c5dd3b6692d5dbe816b"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_burlap.png",
+   "bytes": 109482,
+   "sha256": "c05a80903c315bba80fde7a5355a097db0028335b91365fb04896a31ae271011"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_camo_brown.png",
+   "bytes": 197709,
+   "sha256": "80a4f1a634f79f8725c5ca0fcd59cd4334c64840eac9facc00bac5305e873ff4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_camo_dark.png",
+   "bytes": 167977,
+   "sha256": "0260760297e4f1d3a916ba2798191c69adad30489fc827c5e390be3d7206639b"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_camo_olive.png",
+   "bytes": 90246,
+   "sha256": "4e4ae412fd978160efbe621f853b39912f454bc67daf26e47a26b1b0650b7f67"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_camo_tan.png",
+   "bytes": 202759,
+   "sha256": "0333fcc3a0a3bcec2e5d5f0c053b333ade1f3b283159fc8a021d944d424ced20"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_coat_thinning.png",
+   "bytes": 1710187,
+   "sha256": "047c1dc93232d1f627c214bfa89bd1201f33ef686b2a0c4938a357d01f8e2c6f"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_dirty_edge.png",
+   "bytes": 112386,
+   "sha256": "53466038d6078628e1887e7f1d2a9f8fa822f3fce03b505c05d07952ec15aeb9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_dried_mud.png",
+   "bytes": 434984,
+   "sha256": "7d41f98ed9de3d88f56873aea6ca4ba770f33209402122862e7c01204e70514c"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_dust.png",
+   "bytes": 3143768,
+   "sha256": "3a573eaf6841f43fe9f40c985cb5f55423ee707cbaa6d84fe027b7a0244f04c4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_edge_polish.png",
+   "bytes": 528106,
+   "sha256": "57356c2defaca10a55a4fd85abf75f8daae3faf48a5d338c0e95b8790ec53428"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_embroidery.png",
+   "bytes": 84680,
+   "sha256": "9c45873364545c8ac7a55d99abfd2076a8b0913802dc23049567f9857d576177"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_frayed_threads.png",
+   "bytes": 127915,
+   "sha256": "263e317b2ed2696ec0e6389472c3a35f033806ae82b2bc763ac8677e9a76acd1"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_glass_fibres.png",
+   "bytes": 79050,
+   "sha256": "d460fa9f29b6fa10ac60a627165a0bc5a17598e3af25101d9de3558c2ca25ff6"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_grime.png",
+   "bytes": 2958097,
+   "sha256": "46657c6bb99108a4301df06e73226934707bac3c24743f6ed4a596401c6896ee"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_hand_grime.png",
+   "bytes": 79050,
+   "sha256": "1ca2b26ff86fd370bd10a8d66a490647eea0519b5cc8945aea19d8de161f5ee9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_heat_tint.png",
+   "bytes": 341291,
+   "sha256": "e11b64b41f8afd535c0531436f488c43a47ea3721257c5a35a7ffb2e654413f9"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_leaf_stencil.png",
+   "bytes": 120094,
+   "sha256": "b5cf82f22e9a8b3a9040b426d83701ed87d1a41cae31c54faf1ded9eeaa25c41"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_lens_dust.png",
+   "bytes": 85118,
+   "sha256": "de2c5c0aa7fcf340688cd7a7176ad756b4a6761057e6dc3329e24567eb1fae54"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_lens_smears.png",
+   "bytes": 83003,
+   "sha256": "7e049b7a378478a672f340a07fab7c9c2f966cc6ee3b45c47335448521e5f34d"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_loose_fibres.png",
+   "bytes": 121050,
+   "sha256": "1733ebaa885ed954a319a84da301c1b41578e4237ed4dfdd0ded296c8c6b89bf"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_markings.png",
+   "bytes": 148101,
+   "sha256": "5533064676780e82ba1c1afda20fc6f5aebd06367533365bfda4c38d59881d11"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_overspray.png",
+   "bytes": 231880,
+   "sha256": "0b61990da1cd65b88599044c54692f03e5c2233ebc3e9b87f1e769526db469ce"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_paint_thinning.png",
+   "bytes": 79050,
+   "sha256": "a150acbacc66e3f49d8893c8ac6c9a77b222374d6bae7ab79e1e4979ecf88ab8"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_patina.png",
+   "bytes": 79050,
+   "sha256": "0e11d15348abccf5014f2c11f8a654d4400815d81fae38167427c86b4a170f7c"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_polymer_shine.png",
+   "bytes": 167046,
+   "sha256": "39cca725d66a07746103074e5acae8ca83f3bb284fe8210c17129039d7bcf75b"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_rust.png",
+   "bytes": 459557,
+   "sha256": "529c617403e67b2136226fa6677e5b1717a327edece420ff5580d74d9e7c88cb"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_rust_stain.png",
+   "bytes": 808114,
+   "sha256": "dfb87574eb00ac48b0ad25f2507d17e9a3f09d90766ecdd023af31cb93f46876"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_scratches.png",
+   "bytes": 1978846,
+   "sha256": "abd4592b68c81538beb8b6e1fb3517532e4fc6f24c248b21b6e7bc4a9e3523de"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_soot.png",
+   "bytes": 105499,
+   "sha256": "0a2af7df6e876b82662fe2f5854824d57162d78574e10c05ec82b3244a9984cd"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_stitches.png",
+   "bytes": 134355,
+   "sha256": "bbf11ab0ffbfd94c9d88f1717df5bd945f95def7c1a16bf7bf0ade076e3d1300"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_tarnish.png",
+   "bytes": 79050,
+   "sha256": "529d3f25fbc28e72d981fcff811f4297b2c136d23ef4492a843bc8103ce4d065"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_weave_gaps.png",
+   "bytes": 250413,
+   "sha256": "a3014a0cf8b819a096a385f7355fa53fa5021e243ac1eef5eefaa2b052125f5c"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_webbing.png",
+   "bytes": 121822,
+   "sha256": "055ac74b5822b78f21c083ac54c521b3df1cabefe228ededf4ebc723e9da85b4"
+  },
+  {
+   "path": "painter/layer_masks/SniperRifle_Optic_worn_to_laminate.png",
+   "bytes": 79050,
+   "sha256": "ed8a4f9121aa1aa1c7d98cb16a0104fcc84115ca7a4a5256fe1e7f76496e8d9a"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 3322598,
+   "sha256": "da29328ee7c3ddf3bc81e74ae9ca8fa4c9fbf133e7a2c7edb85320f02984a3fc"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 4962212,
+   "sha256": "3ae3f4aa21be19849fbb9490096d6220e88c35acb07a75107f3782e848500473"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 345508,
+   "sha256": "ccdfbd7eab3185b01a2b40a336891fbf155583021abec34acee601f441046165"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 7400017,
+   "sha256": "e88233a625bd6b7db2db9dddae43cd67bc0c2fbcb8a68eabba727f106139f1e3"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1061890,
+   "sha256": "370a4df59ec569ff15644e8e67bbe54997ac95f9109171881cd72b6efc9be4a2"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 2731820,
+   "sha256": "ae865b59a58728bb16758b622409036b9cc5ebc87e4e5181e847e7c569cb6eea"
+  },
+  {
+   "path": "painter/mesh_maps/optic_ambient_occlusion.png",
+   "bytes": 3920290,
+   "sha256": "0187eb55e9ce88743194fccbba9eb9390e7e676741f6846171877589a8d132a2"
+  },
+  {
+   "path": "painter/mesh_maps/optic_curvature.png",
+   "bytes": 6494323,
+   "sha256": "41201ccf5e9c4d84b5f7f12330e4d485786bbef08432eeabfb46c36e5d828bbe"
+  },
+  {
+   "path": "painter/mesh_maps/optic_id.png",
+   "bytes": 390287,
+   "sha256": "d44c7ddcb808678bb6d9383974729dcacb60458980638abe30d16e64126453ac"
+  },
+  {
+   "path": "painter/mesh_maps/optic_normal_base.png",
+   "bytes": 10399878,
+   "sha256": "e0af0e5694620c141f2098a48d576b1930b0aeb596d886ae76662b15024f404c"
+  },
+  {
+   "path": "painter/mesh_maps/optic_position.png",
+   "bytes": 1257425,
+   "sha256": "f0e52ce4f634d663dc83a6c3cef485133d79e5db15e0c99114cd978ddcf20cc1"
+  },
+  {
+   "path": "painter/mesh_maps/optic_world_space_normals.png",
+   "bytes": 4108872,
+   "sha256": "7d0da9bf9f0c1c13c2b0afefaec13bb7cb687ba77b50e86efa6fbabdf23b3827"
+  },
+  {
+   "path": "renders/burlap_suppressor.png",
+   "bytes": 2247482,
+   "sha256": "4e86ecf8f049f864b33f5fecaaba1cbb1b338452dffa6153d7ea368386daa38b"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1885845,
+   "sha256": "e34ff486664878ce4cfde0fb084f1b9cdea6ce69ec3f2cd2d812fbd71a889366"
+  },
+  {
+   "path": "renders/scope_and_action.png",
+   "bytes": 2168333,
+   "sha256": "c9760c4fda0909ea4961a1f4bffbe753c48b8aff85d2e8b60ba72ce0572dd9f2"
+  },
+  {
+   "path": "renders/shells_and_stock.png",
+   "bytes": 2139705,
+   "sha256": "d94fb00ca8a1495bd5e93499d6cb2c2a9c2cd1c97f2a947872244a8d53274df4"
+  },
+  {
+   "path": "textures/T_SniperRifle_Body_BaseColor.png",
+   "bytes": 10895317,
+   "sha256": "3027f7e29313a704f93dcae623669bcd4e3d597e762d2e13c39b2ef54d2dd373"
+  },
+  {
+   "path": "textures/T_SniperRifle_Body_Height.png",
+   "bytes": 13013968,
+   "sha256": "2519eeebec8c10586c1b4ac4cd79ebacafbe3af0ba84e70db1deef494d9d9162"
+  },
+  {
+   "path": "textures/T_SniperRifle_Body_Normal.png",
+   "bytes": 13011251,
+   "sha256": "f203c4347cd4b7f0083f0eaf13e3f7041d509d7d2e9bcd28d6eb847dfae02f3f"
+  },
+  {
+   "path": "textures/T_SniperRifle_Body_ORM.png",
+   "bytes": 11611307,
+   "sha256": "6895467b81e01ce2ce69acec6891fc4feb75dccfc7b8cb455064e6e6190cb6ff"
+  },
+  {
+   "path": "textures/T_SniperRifle_Optic_BaseColor.png",
+   "bytes": 13899685,
+   "sha256": "df58b8ed748e887c2dbd06bf4924b26cf77534aab19e697dc64bbd47269bca42"
+  },
+  {
+   "path": "textures/T_SniperRifle_Optic_Height.png",
+   "bytes": 18389700,
+   "sha256": "03c12994c03a9b5bc91e0e4991a15cb58ba2a462199c39e2b9299242ab6e1c35"
+  },
+  {
+   "path": "textures/T_SniperRifle_Optic_Normal.png",
+   "bytes": 19076982,
+   "sha256": "e8d01eadb520728d21ef6e82b61d7709302ec0f0341587ba0d5bc1d5b766964b"
+  },
+  {
+   "path": "textures/T_SniperRifle_Optic_ORM.png",
+   "bytes": 13945923,
+   "sha256": "e7ff3b8fb639dad59f5314d5a359a91be60646c9b71340eedab4863fac9edede"
+  }
+ ]
+}

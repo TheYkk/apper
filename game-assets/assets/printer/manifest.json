@@ -1,0 +1,392 @@
+{
+ "name": "printer",
+ "digest": "f56dcdbdbdfe38506cbdf92eaac1a65ee4dc1c814b692f90e40e8850d7d6eb7f",
+ "total_bytes": 171049003,
+ "files": [
+  {
+   "path": "SM_Printer.glb",
+   "bytes": 8167612,
+   "sha256": "350ebfaff215354fc3db9574a322db9e273f30464bcd5f54c6bfe186696ceab0"
+  },
+  {
+   "path": "SM_Printer_LOD0.fbx",
+   "bytes": 1603068,
+   "sha256": "c5ecbc559b13ee2d1e1d5303b3ae4b7ca2f785cb6e6414e6389ccaa50589d0f5"
+  },
+  {
+   "path": "SM_Printer_LOD1.fbx",
+   "bytes": 990684,
+   "sha256": "d9fe134e0b0d1902dd77e7b66c62c3a1b1363c21c9f869ff1f16b7cd0b633451"
+  },
+  {
+   "path": "SM_Printer_LOD2.fbx",
+   "bytes": 590716,
+   "sha256": "f5677b3abdb934027a2e4d3ad379b9cf52e6daf4168008161b8451e6e19e2ed0"
+  },
+  {
+   "path": "painter/SM_Printer_low.fbx",
+   "bytes": 1603068,
+   "sha256": "c5ecbc559b13ee2d1e1d5303b3ae4b7ca2f785cb6e6414e6389ccaa50589d0f5"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_badge_engraving.png",
+   "bytes": 87343,
+   "sha256": "b1f1fd7603104879c8a2fa473f488822afdafc381f431516ae423b9e2018df81"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_chip_metal.png",
+   "bytes": 92513,
+   "sha256": "5b2b46745150c658796d9d3ef48fc1e0f5b3a09b6af07ea50bd7f2bb0850bf58"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_chip_primer.png",
+   "bytes": 95882,
+   "sha256": "75bbad38cf7e5016104ab715c62835831b23706a89bd11182b7a747009008ccf"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_chip_rust.png",
+   "bytes": 89680,
+   "sha256": "e70b8d842b10296506f9eecd7a2650070a7a1caffa8e64a2023b11a7a1d3f1f2"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_decals.png",
+   "bytes": 88368,
+   "sha256": "105bbb855531e96e326a0cf055256b4f407b456171f5ba2b4fb90439cdd1b9af"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_dust.png",
+   "bytes": 1606659,
+   "sha256": "f8f8e0278cd076a2d3435edaaea71c1073c8a4479751b00edc73adcf874d5239"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_edge_polish.png",
+   "bytes": 1026395,
+   "sha256": "256e44a63c45f2c22850ff95a578c6fbb33875c6ca88194160ce052191eddb04"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_grime.png",
+   "bytes": 1802854,
+   "sha256": "dda5faab0f951d92f68442ee633f28dd72f7bc28f0abfda31cabcc7d4cd7c531"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_hand_grease.png",
+   "bytes": 426286,
+   "sha256": "7046b5ab48ea90859705298db19144fac47f62cece1c17a5d32e3529d2ceae88"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_key_print.png",
+   "bytes": 97793,
+   "sha256": "0cc5dcb1d431d1cfbd91407cb20f4d55fcde865d435f841ad54d8d6f6d57567c"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_labels.png",
+   "bytes": 86729,
+   "sha256": "502f331637fa6afc652f925a2dcdeb694e1f18389519b9264b748e43d7ca74ea"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_lcd.png",
+   "bytes": 80759,
+   "sha256": "8ed5afadb73eeea0b79183b7ad759650ef5d52a510aa27d145023460f2084490"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_lint.png",
+   "bytes": 449403,
+   "sha256": "444c437b4fcd422e3ad0d66e748982a23eba5f220856ea03b6b4491f0db1463d"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_note.png",
+   "bytes": 81105,
+   "sha256": "0eb28ba315d7a4635662165fd05dfc12966d11221a71c4d993cf5a037d3c5065"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_panel_print.png",
+   "bytes": 103737,
+   "sha256": "05e3682427475330d6a7f159a1e63b8f91c8578c4a523f0c4a59633a9dcd647e"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_paper_dust.png",
+   "bytes": 109079,
+   "sha256": "764ad1034a77c573842c927ab8872594766a1d0ad9617e1de0f365eb12d9592f"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_print.png",
+   "bytes": 103488,
+   "sha256": "948247c5b1f3f1de9075a3eae1b280b7ff864f7ffc688c5fef99462eb378ba34"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_rust.png",
+   "bytes": 241290,
+   "sha256": "aa7451deb850ff7b35c106b1c68274e7c306dad53ab78bb83c16cf710c345e27"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_rust_runs.png",
+   "bytes": 80221,
+   "sha256": "48b6cd8dec528a97b789f4d92d499027d25e5d5e779fb6f34cb1a2b89739999e"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_rust_stain.png",
+   "bytes": 96402,
+   "sha256": "6deae6a778bdec65376900b817cc5862b05f6d24f399ad1157307080bc8e918a"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_scratches.png",
+   "bytes": 770243,
+   "sha256": "b634985d3afd3d67f698eafc3a8e1f9675ec6f149220abac951dab3074dcf43c"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_scuffs.png",
+   "bytes": 212326,
+   "sha256": "38757f92fef317dd6380d406700b8efca1e377f214255a629b996e524785f7a7"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_toner_smear.png",
+   "bytes": 180994,
+   "sha256": "a6da77cdc169d4e81d65353ab9e95120156176fcd33eafdeaefd65aa32e086f2"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_vent_grime.png",
+   "bytes": 119903,
+   "sha256": "b2fa01a3a22af9534688f6a776bcf572ab796ee5c6cb4f4226843bd2eb72faa5"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Parts_yellowing.png",
+   "bytes": 631636,
+   "sha256": "60e49d45835ec19a36d755d28e46ad66f228681dbe1c5cf636c93c2e2185dbe4"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "167eca7e167fa0f1ff636356111983185540f79697c601a4e54cba078c40fc70"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "2ad082e3b1bb3b4fc170257d61954bb96c88fa30be470a73874d84252ef24e2d"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "242c71e4b9ad2c545148009ed6502c231d9a6aeba4c8f3cb066a58978187f169"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_coffee_drops.png",
+   "bytes": 99409,
+   "sha256": "1aecb65cabbac44a333d08c4b0000a40806c9bc11ce1ff0c7ff6a5debfcf7e52"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_coffee_ring.png",
+   "bytes": 85659,
+   "sha256": "022db0ca9cb7fda7e4ff7ec98f00e9cd043435e52648e9d3ece41b131fb98eff"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_dust.png",
+   "bytes": 3134874,
+   "sha256": "4a71bb739c3128e0cf75b7c358d80747c77a43d71bd9f821f9b899d1b3a38e6d"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_edge_polish.png",
+   "bytes": 234655,
+   "sha256": "968b06ca509640e9a45053d77a43ba3a9b68c5d4cae38d8d31fcdcc4577c8fca"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_grime.png",
+   "bytes": 2779064,
+   "sha256": "a8e4d59e7ef7b11629d291bdb72f103861cfcd66bec20ff866cdf056e7075292"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_hand_grease.png",
+   "bytes": 498404,
+   "sha256": "48931a1fffb5d55f0d35b213733451e4a501476840f1f74af491ae2de7d83b18"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_labels.png",
+   "bytes": 82014,
+   "sha256": "47d4fb2567d637efd87c7b5cbdd3c830e4158cb85ff7a3a0b98256d3c7a3afa6"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_pen_marks.png",
+   "bytes": 81589,
+   "sha256": "ada77ef177bc67211d909f0fd50e7ce88d1f2cd91bf5ebdddb137d632e2a9b1e"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_pictogram.png",
+   "bytes": 82428,
+   "sha256": "91719531902932d0d2c75c818722bec4d6aedf38f48be7daa36ff6991127e297"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_rust.png",
+   "bytes": 84025,
+   "sha256": "4d179d42fad693faff42c09937db94f253620ded889b65ab071225f53011919a"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_rust_runs.png",
+   "bytes": 82741,
+   "sha256": "2906261ffd718a1e1e7f1ceb2952429b309b97f2b54e165918aadc377b220152"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "afe37845b89560a39f2db6de5153ad9d4e2e7a93993842beee047feb948ee18c"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_scratches.png",
+   "bytes": 2193927,
+   "sha256": "ac47ad64d94cf61aedd52a0734459323dccf1445d528cea4ee5c7ffa1cc892e2"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_scuffs.png",
+   "bytes": 936455,
+   "sha256": "32f23f428695529516e3c63d429f2169398cc350f72172e3003539504a41d5b5"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_shoe_scuffs.png",
+   "bytes": 258340,
+   "sha256": "cbdd365309a39eab2949416fd6fa05767b6212be44d1cc47f721811a5696884f"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_toner.png",
+   "bytes": 788240,
+   "sha256": "8924c617d5103e4d49c8bf3e207dae78b0884e37d40987cc309bb450061d9881"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_toner_fingerprints.png",
+   "bytes": 83476,
+   "sha256": "53ee6a20c46268e907688d9f29ef876a6aa2afb6bff4336ec18d135d0ca76f5e"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_vent_grime.png",
+   "bytes": 142849,
+   "sha256": "979e517df8afc90e0f23f0bd6f5bf615010ecd500ef08974e1bab1f70bde9b28"
+  },
+  {
+   "path": "painter/layer_masks/Printer_Shell_yellowing.png",
+   "bytes": 2818684,
+   "sha256": "3682252022a60756e118ff8913714ad7c0ab0f6d03f4235412a890c1545f785e"
+  },
+  {
+   "path": "painter/mesh_maps/parts_ambient_occlusion.png",
+   "bytes": 2930097,
+   "sha256": "1e698f09a0dad88ac02c730d064888b9a8c7d2311fafa667edaa0a7f527d4a70"
+  },
+  {
+   "path": "painter/mesh_maps/parts_curvature.png",
+   "bytes": 4393958,
+   "sha256": "1d85b44471750e2584a9d5bf20d9b62bf37b0a4b764c53b88ce0967b81b66d2c"
+  },
+  {
+   "path": "painter/mesh_maps/parts_id.png",
+   "bytes": 319748,
+   "sha256": "e98a21c9698c90032379a9d22ecb189af64ccbe222bbbd5325def3c91ef0c694"
+  },
+  {
+   "path": "painter/mesh_maps/parts_normal_base.png",
+   "bytes": 5906269,
+   "sha256": "f7684fc3a200c1da085ea39e8cdca1f3ec415113a9f34238ce2a9371f8ed077b"
+  },
+  {
+   "path": "painter/mesh_maps/parts_position.png",
+   "bytes": 1033787,
+   "sha256": "027b92602663b22e484d3310a0867d6b2e509ba6b633579a10571724091df23e"
+  },
+  {
+   "path": "painter/mesh_maps/parts_world_space_normals.png",
+   "bytes": 1488442,
+   "sha256": "d3ae78dde4f8979f0229f5b12ee208942a61cb92117845cb83e0bd01c5aa98f2"
+  },
+  {
+   "path": "painter/mesh_maps/shell_ambient_occlusion.png",
+   "bytes": 3036151,
+   "sha256": "7403a8bb04e08e02084b7742d878d440dacce5dd4e58c7f85cc2521629a56fe2"
+  },
+  {
+   "path": "painter/mesh_maps/shell_curvature.png",
+   "bytes": 2981232,
+   "sha256": "831cd498f4d936a6c96ffe5a0e0fc5bb961f627d99630816abad2dc27be44167"
+  },
+  {
+   "path": "painter/mesh_maps/shell_id.png",
+   "bytes": 261577,
+   "sha256": "ce8069451d4f5ffbd320bd08477a51a9e72aae145b0fccaf20e69c8fa338b53e"
+  },
+  {
+   "path": "painter/mesh_maps/shell_normal_base.png",
+   "bytes": 3695519,
+   "sha256": "1562b1dbd8ce36dddbbc12ec81fd94ebdce682ba95723b7cec15db48ec08a9a5"
+  },
+  {
+   "path": "painter/mesh_maps/shell_position.png",
+   "bytes": 1545512,
+   "sha256": "ab29c90129f872915979b04aae743a4751900dafdec510ecdcffe467394f9cea"
+  },
+  {
+   "path": "painter/mesh_maps/shell_world_space_normals.png",
+   "bytes": 1290479,
+   "sha256": "bce2c160d0b540516d3895e7c49c4fcbcb865cac1af19c641498465d5d7230b2"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1297494,
+   "sha256": "a8adb5155d9c8e73c9427bc4d89082d8c7f0fc6be97ff927aa0071c2312cfdba"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1222398,
+   "sha256": "3dd62d325bed67cab4db40d1cfdd44b01938ffbf1f5f15b0fc5a2625855fd0ad"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1217473,
+   "sha256": "af1ea1dc590a7fa575a69121542ab9d7aaf66b8deac7c913b1faf99d894c843f"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1889189,
+   "sha256": "043529381b7f4430b930f209cf5d46c5fc8dfb499292c805a1eb40c2c15776a7"
+  },
+  {
+   "path": "textures/T_Printer_Parts_BaseColor.png",
+   "bytes": 10408367,
+   "sha256": "ab7912cb57e854a2b3265a8e3ce7e9fe7132144773c1015442a6f2d9aaf7f933"
+  },
+  {
+   "path": "textures/T_Printer_Parts_Emissive.png",
+   "bytes": 268737,
+   "sha256": "c0f6de5768790d27250054c50743c83043ee7246ea0de1d6c9276e0a1b21e106"
+  },
+  {
+   "path": "textures/T_Printer_Parts_Height.png",
+   "bytes": 17496699,
+   "sha256": "371122b616a3c95e4b72d5c8d16187f19c9968f14173bea2aad4671e354d8bdb"
+  },
+  {
+   "path": "textures/T_Printer_Parts_Normal.png",
+   "bytes": 11631998,
+   "sha256": "8b9be9c0e2d9a49bc9646b597c6aecce8a289ff05fee88cce24ed19af4c5262a"
+  },
+  {
+   "path": "textures/T_Printer_Parts_ORM.png",
+   "bytes": 9445821,
+   "sha256": "faf33a7ae91d80391e310735b84f8f80ea9e2386a0c5ef2320d28d23d02a1140"
+  },
+  {
+   "path": "textures/T_Printer_Shell_BaseColor.png",
+   "bytes": 10027777,
+   "sha256": "dc62015ee8746891ddf9f94aebfb7afc393e159c8a029844f73e0901f50c336e"
+  },
+  {
+   "path": "textures/T_Printer_Shell_Height.png",
+   "bytes": 16634543,
+   "sha256": "e50738b7cc6d4913583f8889485a07668c592747ff17725e2e22e914d1c6ec58"
+  },
+  {
+   "path": "textures/T_Printer_Shell_Normal.png",
+   "bytes": 13024713,
+   "sha256": "6952d8de0771e692ae0283d1967b9d59e1b3ae736b43223c9e56795cab63d6f4"
+  },
+  {
+   "path": "textures/T_Printer_Shell_ORM.png",
+   "bytes": 11101754,
+   "sha256": "e15d03a53b9c72fc713abeca695868b1abc7971f8a3b47f1702792859e4f3403"
+  }
+ ]
+}

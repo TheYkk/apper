@@ -149,7 +149,8 @@ def sync_kit(src, names, hold=()):
         shutil.copytree(dest / "assets" / n, kept / n)
     shutil.rmtree(dest, ignore_errors=True)
     unpublished = {p.name for p in (src / "kit/assets").iterdir()
-                   if p.is_dir() and not p.name.endswith(("_common", "_kit")) and p.name not in names}
+                   if p.is_dir() and p.name not in names and ((p / f"{p.name}.sculta").exists()
+                   or not (p.name.endswith("_common") or (p / "README.md").exists()))}  # helper folders are kept
     junk = shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store", "*.blend1", "*.lock")
 
     def ignore(d, entries):

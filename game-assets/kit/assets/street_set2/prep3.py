@@ -56,7 +56,7 @@ else:
     log("faces",tot,"culled hidden",cull)
     sets=cfg['sets']; bysets={k:[] for k in sets}
     for o in objs:
-        if not o.data.polygons: continue
+        if not o.data.polygons: bpy.data.objects.remove(o); continue
         pn=o.name.split('.')[0]; parts.append(o.name); mid=mats.index(o.data.materials[0].name.split('.')[0])+1
         for nm,typ,val in(('mat_id','FLOAT',mid),('part_id','FLOAT',len(parts))):
             a=o.data.attributes.new(nm,typ,'FACE'); a.data.foreach_set('value',[float(val)]*len(o.data.polygons))

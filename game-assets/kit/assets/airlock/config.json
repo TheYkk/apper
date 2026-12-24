@@ -1,0 +1,3 @@
+{"sets":{"doorleft":"^d_(.*_l$|hub|wheel|(bolts_[fb]|win_bolts)_([0-9]|1[01])$)","doorright":"^d_","frame":"^f_","details":".*"},
+"uv_scale":{"(x_sign_scr|x_panel_scr$|x_dials|x_keys)":2.0,"(d_up|d_lo|d_mid|f_header|f_col)":1.2,"(f_core|f_top_beam|f_side|f_sill|d_leaf|x_jack_hose|x_box_back)":0.6,"(f_lip|f_tread)":0.9,"(x_tray|x_pipes|f_seal)":0.8,"x_plate":1.8},
+"bevel_radius":0.0018,"edge_radius":0.0050,"ao_dist":0.20,"cav_dist":0.015,"margin":0.0010,"concave_max":30000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

@@ -1,0 +1,3 @@
+# assemble the Godot folder from the build output
+S=/home/user/br; B=$S/proj/bridges; mkdir -p $B/textures $B/shaders; cp $S/src/bridge_lod.gd $B/; cp $S/src/bridge_layers.gdshader $B/shaders/; cp -r $S/out2/* $B/
+for f in $S/tex/*; do n=$(basename $f); cp -u $f $B/textures/; nm=0; [[ $n == *_nrm.jpg ]] && nm=1; [ -f $B/textures/$n.import ] || printf '[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://bridges/textures/%s"\n\n[params]\n\ncompress/mode=2\ncompress/high_quality=false\ncompress/normal_map=%s\nmipmaps/generate=true\ndetect_3d/compress_to=0\n' $n $((nm==1?1:2)) > $B/textures/$n.import; done

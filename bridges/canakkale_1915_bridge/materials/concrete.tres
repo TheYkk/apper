@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://bridges/shaders/bridge_layers.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://bridges/textures/concrete_alb.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://bridges/textures/concrete_nrm.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://bridges/textures/concrete_orm.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://bridges/textures/grunge.png" id="5"]
+[ext_resource type="Texture2D" path="res://bridges/textures/rust_alb.jpg" id="6"]
+
+[resource]
+resource_name = "concrete"
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orm_tex = ExtResource("4")
+shader_parameter/grunge_tex = ExtResource("5")
+shader_parameter/rust_tex = ExtResource("6")
+shader_parameter/edge_width = 0.06
+shader_parameter/edge_amount = 0.6
+shader_parameter/edge_color = Color(0.74, 0.72, 0.67, 1)
+shader_parameter/leak_amount = 0.62
+shader_parameter/leak_color = Color(0.24, 0.23, 0.21, 1)
+shader_parameter/dirt_amount = 0.6
+shader_parameter/tile_break = 1.0
+shader_parameter/macro_variation = 0.17
+shader_parameter/tide_top = 1.8
+shader_parameter/tint = Color(0.902, 0.8902, 0.8627, 1)

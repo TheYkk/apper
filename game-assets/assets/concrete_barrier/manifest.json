@@ -1,0 +1,582 @@
+{
+ "name": "concrete_barrier",
+ "digest": "e728e44d3b47260941242d9c086ad4705fac28ebd597719eb0ad3d379a3960f7",
+ "total_bytes": 311813169,
+ "files": [
+  {
+   "path": "SM_ConcreteBarrier.glb",
+   "bytes": 17544080,
+   "sha256": "21291a194b4481b8fd000c0b883834f1ae763b90f3a72c4eff0c628c30837449"
+  },
+  {
+   "path": "SM_ConcreteBarrier_LOD0.fbx",
+   "bytes": 3477868,
+   "sha256": "0f4e685a82fbeca755a8abe8fb5b39cebe2183dfd48a8bc28a351dcce9b6969d"
+  },
+  {
+   "path": "SM_ConcreteBarrier_LOD1.fbx",
+   "bytes": 2056684,
+   "sha256": "df64721cd8dbf103f99069d295c105ce5945a2b1e2682b9909ea12402371ef41"
+  },
+  {
+   "path": "SM_ConcreteBarrier_LOD2.fbx",
+   "bytes": 1185196,
+   "sha256": "06091c0de160a4e03bf9cfe6f3e9d45668bbc9abf23c163a073900426c0aef63"
+  },
+  {
+   "path": "painter/SM_ConcreteBarrier_low.fbx",
+   "bytes": 3477868,
+   "sha256": "0f4e685a82fbeca755a8abe8fb5b39cebe2183dfd48a8bc28a351dcce9b6969d"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_aggregate.png",
+   "bytes": 516263,
+   "sha256": "8c2e843430ea3796a224aa6e757cc9077dd7238116a125e4d75dfc98b6e2e4d7"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_air_holes.png",
+   "bytes": 384273,
+   "sha256": "3c8233193d2f3a4d1c4424dfbbe78ccb2a0789d8be8c1ede7df46d5f077cbaf2"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_car_paint.png",
+   "bytes": 141923,
+   "sha256": "422d8a8f443e249df5be78058eb22db5b0efbd46d7e8669dc55b16de8b12af86"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_car_scrapes.png",
+   "bytes": 225339,
+   "sha256": "8a2d9834a6da130ce4cae7e36db158e1282e4ac3a2298f2365859ca421abbfa2"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_cracks.png",
+   "bytes": 359821,
+   "sha256": "a0a00017e1afca4c005fb4b991aab239ba9548e6183288fbc1de89dfe5fac4d5"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_decals.png",
+   "bytes": 215596,
+   "sha256": "65d2f7172d411d39395efac956879b29651575aff1d292cda0d779f03707ab88"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_dust.png",
+   "bytes": 1396367,
+   "sha256": "bac36a1525869fea6925fa8496d89a06c44f3f7655fe72c11c8cfe15ce111bb0"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_efflorescence.png",
+   "bytes": 983600,
+   "sha256": "a10b24efd138a0226882ef6f5f5f412a819ec8bfbebf9dfc876023fd8ca10262"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_grime.png",
+   "bytes": 694195,
+   "sha256": "c4d6003ef1779fe43670ff3eff58c045dd0f32a7e19b03d9474567312f920c53"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_hazard_black.png",
+   "bytes": 300187,
+   "sha256": "01d369cc7af35e07fa0728e3e4cd4591888472dfefb05ac1c49015b0a8bd0542"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_hazard_yellow.png",
+   "bytes": 314876,
+   "sha256": "97b75a863434b1c01f8d4d074dffba60336932ec21e04bcb892f86f18071120f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_laitance.png",
+   "bytes": 1088098,
+   "sha256": "8c0e3e196a47ff4757a25992d55cb5e27fa04c84472f96bf00a53adbc33ecd2f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_lichen.png",
+   "bytes": 207699,
+   "sha256": "7b0746ff31bc4085c31138ff11790ed48cc7a645f860aa0e52839844eb394b03"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_lime_weep.png",
+   "bytes": 520056,
+   "sha256": "79b010972796b7b5b9976aeb7331e4884331329292ffbb4416488481dc67aac5"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_moss.png",
+   "bytes": 1782572,
+   "sha256": "72f10cef1552c39c1278fd32a035cbbb87a7752d3b7618a21b5335b05d2cdf60"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_paint_drips.png",
+   "bytes": 163721,
+   "sha256": "394acf551d12ae3879308bda83ef42dd11813ad6c9fd3e34aa507208923fbbd8"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_pocket_silt.png",
+   "bytes": 94679,
+   "sha256": "85c7e93e316a31408da51855a8953fc9727f99ad3e24ced8bc888d7d98d96ac8"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_pour_line.png",
+   "bytes": 175450,
+   "sha256": "c6ef4cf89b3b3fb68a26e57ba80091a02148774b017332778744d2ad29a83c7f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_pulled_stones.png",
+   "bytes": 147017,
+   "sha256": "ce05b3d66efb0db9ef86b17e50f704a57ff6a055aef16bb2a379e9c03165a247"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_road_splash.png",
+   "bytes": 2022644,
+   "sha256": "ad65009a22d62234d685b7fa0fa97fa1567d9fc7dc9985c182bcc306660300b2"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_rust_bleed.png",
+   "bytes": 396276,
+   "sha256": "6c284dc45a9f441270110a926627ea1582562045c3554f61048bec712a59a282"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_scratches.png",
+   "bytes": 1280958,
+   "sha256": "f7e567fcc45d39b40ad42950b7e371ec0c2dbe27a20b2f2933be74c9e7147f74"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_shutter_joints.png",
+   "bytes": 158686,
+   "sha256": "188347c7bf6673d6a7bde126156a4d1f602fa3002617787686329cdee837f95d"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_top_paint.png",
+   "bytes": 171571,
+   "sha256": "552453621691d44f3bbdc1133b104b402d06ede1e886c342a32a9db08c5e8b79"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_top_soot.png",
+   "bytes": 580870,
+   "sha256": "e4b137d91d749be024b0954c6cc18a9df1882f35b45dbca3d529a23209126bb0"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_tyre_marks.png",
+   "bytes": 605084,
+   "sha256": "f8d283775c9c127de256c05364c28794c64b4bcd1a055c6cf921d1b7e5c2276c"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Barrier_water_streaks.png",
+   "bytes": 2620337,
+   "sha256": "badd3956f28da47dcb485d3c25d8a4c285e7cff5810c768c7b0a65cff1fc2947"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_board_scratches.png",
+   "bytes": 385658,
+   "sha256": "21ce7e929e98e98367f61cc4acf386cf9633dd95422a04ffbc4ed92f7ba55bb3"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_chain_polish.png",
+   "bytes": 374907,
+   "sha256": "8bc0d8a7295ebe47790af6bd448d3db864448430b5bb523f7014d4c6518f7692"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_concrete_rests.png",
+   "bytes": 701936,
+   "sha256": "07223e0b99449b2bd3ed038fe5c71a2aac99d0fa128e052754ad301983117d66"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_damp_edge.png",
+   "bytes": 333533,
+   "sha256": "73f5eb0d928c9d798bd8b148db9565d44cd609c2b6e764b65266bbef132e1816"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_decals.png",
+   "bytes": 109587,
+   "sha256": "232839c8d350a6f2ce408d230d5cd1812f4ac5d9754dfaafc30e49af68de4b20"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_dust.png",
+   "bytes": 2229867,
+   "sha256": "6d99b96f145875f758412f1633ca5a66e889e31cfa404f0182100dafe39cf976"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_edge_polish.png",
+   "bytes": 557115,
+   "sha256": "91c3a8e0bc15f1c3b6a8368b0f4b707524abf9ed12b16b275bef5029ce6a4e8d"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_film_torn.png",
+   "bytes": 329135,
+   "sha256": "2de0f218ae101b542e10614267371d2aa4115e64e80d0d949e1393e264e5bfd3"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_glue_rests.png",
+   "bytes": 235387,
+   "sha256": "cf7b6c01de280314919b17a7bdf27feb4dd900a0b362a33022376488f4f54d92"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_grey_weathering.png",
+   "bytes": 260413,
+   "sha256": "95e3ca94029d6a8f9fd2c08528d224e5c04b30ca0ed02681e67599d5c261aeff"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_grime.png",
+   "bytes": 2374658,
+   "sha256": "b5b841f398aaad95d7b3801a507009ead54d0f7abb7a1548abf863636720cb78"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_lens_cracks.png",
+   "bytes": 150172,
+   "sha256": "b6685fdcf6cf0921a52c3828133ff6f9374b02fd882bb037060d25a95d33781c"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_lens_dirt.png",
+   "bytes": 475808,
+   "sha256": "9f10a0ce4c15c6135ae4eb6f92e6780a658755f7fd4d680ce325a9c2aec07eb3"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_lichen.png",
+   "bytes": 108380,
+   "sha256": "bc7b79a01a4575a6c5c9100a79b08f4777bee346ec07f099bca5ffcafe708033"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_pin_paint.png",
+   "bytes": 110878,
+   "sha256": "6fae09d0fa3a8768b39a690ae5ff223d0f078495db3bf21ccb3a6e4b6a235dbe"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_rib_polish.png",
+   "bytes": 1785290,
+   "sha256": "fe308a970c20aa15e2861077f4095ac9de913c4fb73daf33ae0491eb1352bb92"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_rust.png",
+   "bytes": 1017458,
+   "sha256": "e0e0a83fce2b4741d35c8da07fb1140ccc69e012f263aa55fbe7eb5bb8374b67"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_rust_bleed.png",
+   "bytes": 97275,
+   "sha256": "eebb2b64cb86a9f27337c6866eb9614e2c0753a0de98a0050022ce4718675f56"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_scratches.png",
+   "bytes": 1269526,
+   "sha256": "0961b84137e4b7d9d00b9a07731ae1ac097b25ae250f987be56af903c2f00e98"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_sun_fade.png",
+   "bytes": 260986,
+   "sha256": "a726ecf14351af6eb331fb339ffeafea16c7513e1bd66bf388a408a54d2b10fc"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_tarnish.png",
+   "bytes": 79050,
+   "sha256": "f78d5bb35566ee91faab3b76f37ad7edbe8ea8c7977a2bed9c60e248ed236166"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_verdigris.png",
+   "bytes": 79050,
+   "sha256": "04e6fc246329ed971dc329187f4e82b801647a1e4640d503ab51312c7571e3c7"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_water_streaks.png",
+   "bytes": 1025572,
+   "sha256": "c59c357dc2edcb2c01fca3f98fd2edf0e77ec3d0dbe2b61f918f8eb23dce3999"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_white_rust.png",
+   "bytes": 660098,
+   "sha256": "9fdffb624cb27dd855004d05fce21d779048f1e69d7d1685a6a88d9242578ffe"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Fittings_zinc_dull.png",
+   "bytes": 458603,
+   "sha256": "74e7a022d28fb7fc2183ee33c62450a5d0ff305279b5498890b9129d87f5b22f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_aggregate.png",
+   "bytes": 700779,
+   "sha256": "301378c33fff1726e6eed4148540a1b66246c8be6e7f536a259b977517a4a70c"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_bag_dirt.png",
+   "bytes": 1002563,
+   "sha256": "e82f228c5ae186c196cb3db3f5b1adee1d2cb8ea1a68cfce47aa21db3b5eb1d9"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_bag_mud.png",
+   "bytes": 877913,
+   "sha256": "7d4c5459f76d353a9ca8482e683f91cad78c8ae0af65fc4262ae32ba6612e6ef"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_bag_runs.png",
+   "bytes": 811141,
+   "sha256": "2559bfc06772d453d18b0c45e93454aee77a12660591bc9df36fbb8c0128da9f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_bag_stitch.png",
+   "bytes": 107430,
+   "sha256": "5c37935014f79e0d32c5dec5e6b55af7da070cc17bcc091a57245e9e57b8993f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_blight.png",
+   "bytes": 398784,
+   "sha256": "6d0f0520c104cbb3301f20a78dcb61a1711eec7e12bc9f5ddc773f61810f1588"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_can_dirt.png",
+   "bytes": 242911,
+   "sha256": "770a543be737e9e84eff97870cc45713a1da15051e3b47311c31c670706cea47"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_can_paint_loss.png",
+   "bytes": 233222,
+   "sha256": "767fd97002909eb4475d31fd3d3cf8b16101a95a8e02faf87a64d73a80acad5c"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_cast_face.png",
+   "bytes": 261811,
+   "sha256": "acc58df1dae5a8f1870b6e320b2d6f133fa07837e57a88681df752d33839ddc5"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_decals.png",
+   "bytes": 173404,
+   "sha256": "c10828707cc1062402b5672a117230003a21d2fcbb6dfb67f41835d7e3eb193c"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_dry_tips.png",
+   "bytes": 310855,
+   "sha256": "31405a54570b3417c8b5c41e58aca2a0e884f37e6508748ce31416ccfc0bd7c7"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_dust.png",
+   "bytes": 2960003,
+   "sha256": "feb9d91629158aad51022f6d99185dabd1217b1194104799eee502baf526d498"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_folds.png",
+   "bytes": 537487,
+   "sha256": "2a72c30721f2bdc2a01dae140d8b300e39837c63d13548de95b072038391c951"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_frayed_yarn.png",
+   "bytes": 236289,
+   "sha256": "1788603d1603e96dbcfe3826e9071bf795599c7ac05d378976e6832ba17c9ea4"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_grime.png",
+   "bytes": 1468372,
+   "sha256": "17f350ee221a74cff9018fc8a888cca09cf5d8068ad21e107b7a0d70c3194372"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_leaf_spots.png",
+   "bytes": 398315,
+   "sha256": "8c217fba28a380e728dda4174a1ee2ce2952422b7effea72314e707164be33ac"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_leaf_veins.png",
+   "bytes": 345446,
+   "sha256": "eb5d72b182e144df7fb701d14075c913ac71ea93306d946f8f9a99b20daaf98f"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_moss.png",
+   "bytes": 429286,
+   "sha256": "f86a19bd23f8de0c694b1ba568300f319897360e8d93b8c0fead789dfa9c13ed"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_pulled_stones.png",
+   "bytes": 173759,
+   "sha256": "1497523dc7a89ea8fee783e6a56b8d45b250c491e1ab36d12f0f25ba8cff4124"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_sun_fade.png",
+   "bytes": 704178,
+   "sha256": "48dfacd66c943b7e13812c1de4e2d1e60129638a8c4881a88edfeae6fd58f4e5"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_tear.png",
+   "bytes": 124099,
+   "sha256": "9a148589a5fb44e9656b09e55c9fe4408d937ea73dc0ef288eb4f03291ceff65"
+  },
+  {
+   "path": "painter/layer_masks/ConcreteBarrier_Ground_wet_foot.png",
+   "bytes": 378424,
+   "sha256": "b5b896bfe0276f5036d3d6ea06b74a6ea37c172aa2e7dd5a21b2771eb23dbfba"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_ambient_occlusion.png",
+   "bytes": 2875666,
+   "sha256": "72414993e3cc29633c3c26a36eed1aaa91050eec8307266a7d28f84952640aa8"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_curvature.png",
+   "bytes": 2163767,
+   "sha256": "6004014da33d95ceb1a1e901d00fc1e1f139a2d8fb17e71e54b55c00adcd910f"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_id.png",
+   "bytes": 241905,
+   "sha256": "974b882483a571ea59eb8997d47a5a78f8c4e2bf9d4404738618396ffb8d45c6"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_normal_base.png",
+   "bytes": 5958823,
+   "sha256": "2c80d709ee18637f01d22c3c170179abd1b0b237256030e2a7a7a3bc59ff74a9"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_position.png",
+   "bytes": 1075136,
+   "sha256": "6b60a8c7aefcc0a109f59ab5c3bcc1ea54bcf89157c1550c97ca03addb983d2d"
+  },
+  {
+   "path": "painter/mesh_maps/barrier_world_space_normals.png",
+   "bytes": 2247931,
+   "sha256": "4a7826884dea52db29418dd45fbf0580185e4163509fe27e9b89d3d6b1d819e9"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_ambient_occlusion.png",
+   "bytes": 3940572,
+   "sha256": "b8716ac8bbdae7e7c3b9331487957fbbff315db69d99979576d84a31103f96a8"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_curvature.png",
+   "bytes": 4787155,
+   "sha256": "76a0f22898795d9c1cf45036610eaa1bdbf8cbff62990b503b39a4c7b4ce4c83"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_id.png",
+   "bytes": 325599,
+   "sha256": "9045448ba78a88913ca7fe16578a8986de541f0499c69e527bb35b9fe8bd49fb"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_normal_base.png",
+   "bytes": 7221732,
+   "sha256": "9cb98df89e6c370f8a8fba3bb490341a08d60923d7c617df97284db95d76423c"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_position.png",
+   "bytes": 843948,
+   "sha256": "d9fc54ae3b276a789fedbb5e50ef27a210e50131480edcafdb636cac909dd78f"
+  },
+  {
+   "path": "painter/mesh_maps/fittings_world_space_normals.png",
+   "bytes": 2603446,
+   "sha256": "ab17205b85306fcefb856e28568b2a65f816cc006b634f56cb8aa538971b2070"
+  },
+  {
+   "path": "painter/mesh_maps/ground_ambient_occlusion.png",
+   "bytes": 4227644,
+   "sha256": "1bcde87fcf43544191f20759053f72a624d4a3238983bc7b5f92c6b20d0e8750"
+  },
+  {
+   "path": "painter/mesh_maps/ground_curvature.png",
+   "bytes": 5816598,
+   "sha256": "d8f2b6d516c0f2ea7681558ebf67d94bcb5b196fa232e9572604620ae0ba086f"
+  },
+  {
+   "path": "painter/mesh_maps/ground_id.png",
+   "bytes": 342243,
+   "sha256": "d055ec2476be320aa1e8b50b7eb867f23e5e5e4a3b6c4de08fb181cb7142b0f5"
+  },
+  {
+   "path": "painter/mesh_maps/ground_normal_base.png",
+   "bytes": 10069979,
+   "sha256": "901553c8c9e2ec7429422c5303e50058ac2c5770208efcc5f51373141a097ab3"
+  },
+  {
+   "path": "painter/mesh_maps/ground_position.png",
+   "bytes": 1325238,
+   "sha256": "4176563f49bc61d159e13a1c1bc3582a5ac42d471c415aa2b876a592df65513c"
+  },
+  {
+   "path": "painter/mesh_maps/ground_world_space_normals.png",
+   "bytes": 6134707,
+   "sha256": "4c312e3ed41762c21e917eb00951ec9055abaace9f8562bf85e320c7bb9285ef"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1395825,
+   "sha256": "3b76be3e036bb15985becf8c4b03b517453655282a2243219f971ff607649e2c"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1479732,
+   "sha256": "6cbad627716f53edd90e7e6c36d54b7f60013cfdb1b3fdb1c6f33b34f68e4bbc"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1268198,
+   "sha256": "3f9424408b89dbf9c5388b08f458155f5fe377c71544f05034357136c0b34c7c"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1415918,
+   "sha256": "407a4256757a88afefc8784827aada240d608e51e88137ccd0069805bd76b13a"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1244369,
+   "sha256": "5e903d540e7511796e013c53d4e2ce61c7a9ba0f66d8760a8d0b285a7649be53"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Barrier_BaseColor.png",
+   "bytes": 13713350,
+   "sha256": "fbde0dd1f38a54b773389ad3debe2cf9eeb7f0f34b35e6a907557fe7d3df7d40"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Barrier_Height.png",
+   "bytes": 15243436,
+   "sha256": "dad55f8c84c7526bf0e625be6da676dc580a9e5d54433c842703aad2c2ec95f3"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Barrier_Normal.png",
+   "bytes": 14275064,
+   "sha256": "ffdd1d26c3f1611622fa9e38e83973ad7b5cbbada27a31b5d0ada2915c4533c4"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Barrier_ORM.png",
+   "bytes": 9168164,
+   "sha256": "78c15dfe3a0999b6e9615702fec0fcdf0d55953abbe184585ceea6861a881639"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Fittings_BaseColor.png",
+   "bytes": 15369384,
+   "sha256": "b11800c5d90d4ee88340fa1d6466a22aaca050b060c66b9c8b9924a2f506db2c"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Fittings_Emissive.png",
+   "bytes": 908889,
+   "sha256": "f1cc11defd7a3411bc88ec4b7761323ea083b311719a3d01411be08d0b42f28b"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Fittings_Height.png",
+   "bytes": 16794490,
+   "sha256": "357078c2dff28b83fa0c943ac8582da024f71e876cdc9ed34c29164a46bec2a2"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Fittings_Normal.png",
+   "bytes": 16502448,
+   "sha256": "6475ad3d8f986ef507efa7bf03a8a85df6f68511713f5645d999f39ab933c8ec"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Fittings_ORM.png",
+   "bytes": 13645681,
+   "sha256": "2a905163e816e00c6c540612bdd979ab1fc169d6f8b5d6cd771f28ebd0b7e6b4"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Ground_BaseColor.png",
+   "bytes": 9896546,
+   "sha256": "8d428233ef037295651f7579ae0be27ff075c38d1617605a9f5dbc21d1ff12e3"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Ground_Height.png",
+   "bytes": 13129503,
+   "sha256": "beebfeca4f4da7cf41fefe85fea88220fe5f7be5dc959b932e3b5ad92edc995b"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Ground_Normal.png",
+   "bytes": 19708219,
+   "sha256": "4653207005c73b5aac1e0ce05e40169a4ec7496e5766d1b8fe3bd2d080ef8f77"
+  },
+  {
+   "path": "textures/T_ConcreteBarrier_Ground_ORM.png",
+   "bytes": 10815197,
+   "sha256": "60cb031c6ca23ffdf53dbb59eb330a6f172c43714f4083160e56adfa56485b15"
+  }
+ ]
+}

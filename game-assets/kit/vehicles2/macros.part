@@ -1,0 +1,8 @@
+# ===== extra macros for vehicles2 =====
+def cyx(r, x0, x1, y, z, s=32) = cyl(r, x1-x0, segs=s, z0=0) | rot(0,90,0) | move(x0,y,z)
+def cyy(r, y0, y1, x, z, s=32) = cyl(r, y1-y0, segs=s, z0=0) | rot(-90,0,0) | move(x,y0,z)
+def cyz(r, z0, z1, x, y, s=32) = cyl(r, z1-z0, segs=s, z0=z0) | move(x,y,0)
+def revy(p, s=48) = revolve(p, segs=s) | rot(90,0,0)
+def pr(m) = union([m, m | scale(-1,1,1)])
+_hex8 = cyl(0.0068, 0.0030, segs=12, z0=-0.0006) | add(cyl(0.0052, 0.0052, segs=6, z0=0.0016)) | mat("steel_dark")
+_dz = cyl(0.0085, 0.0014, segs=14, z0=-0.0004) | add(box(0.0095,0.0022,0.0012,at=(0,0,0.0014))) | mat("zinc")

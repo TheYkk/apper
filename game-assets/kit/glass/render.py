@@ -19,8 +19,9 @@ for o in [o for o in sc.objects if o.type=='MESH']:
     q=T('Opacity')
     if q and T('Emissive',False): L(q.outputs[0],b.inputs['Alpha']); b.inputs['Specular IOR Level'].default_value=0      # hologram or light beam: no surface to reflect
     elif q:                                  # alpha glass: keep reflections on the clear areas
-        tr=N('ShaderNodeBsdfTransparent'); mx=N('ShaderNodeMixShader'); fr=N('ShaderNodeFresnel'); fr.inputs[0].default_value=1.45; ma=N('ShaderNodeMath'); ma.operation='MAXIMUM'
-        L(q.outputs[0],ma.inputs[0]); L(fr.outputs[0],ma.inputs[1]); L(ma.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(b.outputs[0],mx.inputs[2]); L(mx.outputs[0],u.inputs[0])
+        tr=N('ShaderNodeBsdfTransparent'); mx=N('ShaderNodeMixShader'); fr=N('ShaderNodeFresnel'); fr.inputs[0].default_value=1.45; ge=N('ShaderNodeNewGeometry'); fo=N('ShaderNodeMath'); fo.operation='SUBTRACT'; fo.inputs[0].default_value=1; L(ge.outputs['Backfacing'],fo.inputs[1]); ff=N('ShaderNodeMath'); ff.operation='MULTIPLY'; L(fr.outputs[0],ff.inputs[0]); L(fo.outputs[0],ff.inputs[1])      # no fresnel from inside: total reflection there turns thick panes black
+        ma=N('ShaderNodeMath'); ma.operation='MAXIMUM'
+        L(q.outputs[0],ma.inputs[0]); L(ff.outputs[0],ma.inputs[1]); L(ma.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(b.outputs[0],mx.inputs[2]); L(mx.outputs[0],u.inputs[0])
 c=(lo+hi)/2; R=(hi-lo).length/2
 bpy.ops.mesh.primitive_plane_add(size=R*60,location=(c.x,c.y,lo.z)); g=bpy.context.object; gm=bpy.data.materials.new('g'); gm.use_nodes=True; g.data.materials.append(gm); p=gm.node_tree.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(.16,.165,.175,1); p.inputs['Roughness'].default_value=.55
 w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; nt=w.node_tree; ev=nt.nodes.new('ShaderNodeTexEnvironment'); ev.image=bpy.data.images.load(os.path.expanduser('~/lib/hdri/studio_small_09.hdr')); mp=nt.nodes.new('ShaderNodeMapping'); tc=nt.nodes.new('ShaderNodeTexCoord'); nt.links.new(tc.outputs['Generated'],mp.inputs[0]); nt.links.new(mp.outputs[0],ev.inputs[0]); nt.links.new(ev.outputs[0],nt.nodes['Background'].inputs[0]); nt.nodes['Background'].inputs[1].default_value=float(os.environ.get('ENV','.55'))

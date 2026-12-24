@@ -51,3 +51,6 @@ def mound(name,x,y,R,h,seed,mat='soil',n=24):
     L=[]
     for k,(q,z) in enumerate(((1.,.0),(.93,.16),(.80,.42),(.60,.72),(.36,.93),(.10,1.))): L.append((z*h+(k==0)*0,[(x+R*q*(1+.34*(fb(cd(360*i/n)*2+5,sd(360*i/n)*2+5,k*.25,seed)-.5)*(1-.0*k))*cd(360*i/n),y+R*q*(1+.34*(fb(cd(360*i/n)*2+5,sd(360*i/n)*2+5,k*.25,seed)-.5))*sd(360*i/n)) for i in range(n)]))
     loops(name,L,mat)
+def frame4(q,w,y0,y1,post='',c=.006):
+    "square frame (half size q, bar width w) as four mitred bars: packs far better in UV space than a ring with a big empty middle"
+    b=q-w; T=[(-q+c,-q),(q-c,-q),(q-c/2,-q+c/2),(b,-b),(-b,-b),(-q+c/2,-q+c/2)]; return 'union(['+','.join(f'extrude2d({P2([(x*cd(a)-y*sd(a),x*sd(a)+y*cd(a)) for x,y in T])},{y0},{y1})' for a in(0,90,180,270))+'])'+post

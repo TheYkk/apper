@@ -1,0 +1,507 @@
+{
+ "name": "holo_display",
+ "digest": "d069caf7d34bc648e45f6c9e557ac49b22c02c5857f3ed478ec6af67ad11d918",
+ "total_bytes": 335100817,
+ "files": [
+  {
+   "path": "SM_HoloDisplay.glb",
+   "bytes": 22502828,
+   "sha256": "d7f5bb1a6f27db83902b69de93c9ab816fe37b802631ae2093f10a233e892581"
+  },
+  {
+   "path": "SM_HoloDisplay_LOD0.fbx",
+   "bytes": 3949180,
+   "sha256": "2ff748e2363e08fb62ffe8c0946a393c447e07ecbe262431be27a52fd02aadc5"
+  },
+  {
+   "path": "SM_HoloDisplay_LOD1.fbx",
+   "bytes": 2460540,
+   "sha256": "2cbe7b1bfe1807cf461de54f3ef6b939b5b21daacf3e0b65111280e873adf3a9"
+  },
+  {
+   "path": "SM_HoloDisplay_LOD2.fbx",
+   "bytes": 1388012,
+   "sha256": "62685a319e0424d15b0f55b3391382aa821af529e46c99e4311ea18504f1749a"
+  },
+  {
+   "path": "painter/SM_HoloDisplay_low.fbx",
+   "bytes": 3949180,
+   "sha256": "2ff748e2363e08fb62ffe8c0946a393c447e07ecbe262431be27a52fd02aadc5"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Holo_decals.png",
+   "bytes": 167279,
+   "sha256": "a4f50596370ffb7aa97a709c0ba5b4db1e3808270ab099b8fca129848409f13d"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Holo_hologram_lines.png",
+   "bytes": 1572587,
+   "sha256": "fd4e8faf3a57c26aaa29ee09fea9af586fdec0a767edca4508779db489b672eb"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_chip_metal.png",
+   "bytes": 463309,
+   "sha256": "0cf5b52615c0361f87a11cc03c0b41745e20ca272f0397198ed8b2dfd7319d09"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_chip_primer.png",
+   "bytes": 519892,
+   "sha256": "100c7e26e0c1ff2258c63a1d0ad4fd38920cd3c731ffbddc4cc7c6b30c0f490a"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_chip_rust.png",
+   "bytes": 489800,
+   "sha256": "bd1f21f01a960e0b11e0a9501abfbad7eb2b27dd5dcc605f7a85f952b3b2416a"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_decals.png",
+   "bytes": 155107,
+   "sha256": "384cb22e2466201bf2744e1033f657f3b68aab947e9b2427afc8fec687f513b8"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_dust.png",
+   "bytes": 4985734,
+   "sha256": "784f56d2f0d4eec780f80ac1ec23bdcaa02168eb1c1de77f0f75a2f2fde1c516"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_edge_polish.png",
+   "bytes": 2192213,
+   "sha256": "914dc5abdaabef8773c2a554df8c93ad42155dced7a297160eb3392e2a6b0a8a"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_grime.png",
+   "bytes": 3883849,
+   "sha256": "be5c3e6712df8e79caff6432e2f9b0acb94cf49f6b960a2d9f37526eeef8e3af"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_hand_grease.png",
+   "bytes": 127655,
+   "sha256": "532a92d2cf56b26072dcfaaf33e45aa23d289ad830226d2a6258ab3c9cfdb813"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_oil.png",
+   "bytes": 123868,
+   "sha256": "64962e432d78a3495cff385ad58f78e7df4082eaa60acfabefbb5a751e3c327f"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_panel_lines.png",
+   "bytes": 97458,
+   "sha256": "2e997f8e2d3faad83a4b3085513b4bb7c7200ff76f8b15d4d4ab1f80267b4e43"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_rust.png",
+   "bytes": 275205,
+   "sha256": "bff8cc38909a6c4a9b68f8cffb535c509d5a60a35111143ec9537be99ed37a3c"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_rust_runs.png",
+   "bytes": 647937,
+   "sha256": "ce6b2544c1f6deee5df8f1f76467acd67bbfdb1386b7d753447cefb751e2ca0b"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_rust_stain.png",
+   "bytes": 583881,
+   "sha256": "0126fbc180221f182a9993815d27bcee96b3b6813280eda3692bd634af994fec"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_scratches.png",
+   "bytes": 2360786,
+   "sha256": "481e8ccb1ce0cea449b84ac945f4f2fc86a0abc01828981449070cd42da6afd7"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Pedestal_water_runs.png",
+   "bytes": 773583,
+   "sha256": "3230a532824afe67d421a4afc6b78e9ba5494f25aa84aa71ecef097cc7d52d60"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_chip_metal.png",
+   "bytes": 247381,
+   "sha256": "cbeb5fb3f273873053272a98831425d5b83c0eda778edff8cb7b96e2b3c0370c"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_chip_primer.png",
+   "bytes": 274869,
+   "sha256": "d18d703f5573951ae6186c87e3554eed4b0b28a3ed3be995c316f378a185d71a"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_chip_rust.png",
+   "bytes": 254582,
+   "sha256": "022afaaa2e15f69a96506fcace5c71d24e06b1e8302d0eb5a725276520647f28"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_decals.png",
+   "bytes": 105182,
+   "sha256": "a99aa7f865f28363e7986cb23e5670906f464d258214b8bffb54c91c861c34ea"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_dust.png",
+   "bytes": 3629126,
+   "sha256": "b2ce82e95be7a3c5b3d6dcd6a81b5f3598fd7df0c4a41758c66279c24eb444dd"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_edge_polish.png",
+   "bytes": 3417538,
+   "sha256": "f1ec72ab14db914175b82c606353ebb46f505320d632ce1b7e03a88fc869355b"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_grime.png",
+   "bytes": 3723142,
+   "sha256": "12a8d884fe96e8c06c8f7e219d40895619867e99f8d115f554fb1911decdcf14"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_hand_grease.png",
+   "bytes": 79050,
+   "sha256": "f8c56493b5173d87b3279c3092851023cf51534880caa1851f7961e7f44aba09"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_panel_lines.png",
+   "bytes": 79050,
+   "sha256": "9517a05e9147a857da4bf4437d3a0803992b173391ed167e36efea9efde91fbd"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_rust.png",
+   "bytes": 603956,
+   "sha256": "a80a19623f884030e5c645f05a80b14c419fa91a9a8e5ec0104c9e8c38ec44b6"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_rust_runs.png",
+   "bytes": 241870,
+   "sha256": "93ad6b95350ea814d03396a412f6fcc5452dce4d6096338926a22db11662a51e"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_rust_stain.png",
+   "bytes": 288658,
+   "sha256": "7895df9e9020e1fcecdffc3e6763f01e1663b1347af8bf1b95429a4efe473ffc"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_scratches.png",
+   "bytes": 1799525,
+   "sha256": "0aac9ada9ee03eedec81def3cfcb8f61cf21c51f1545598290759bd63b12db43"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Projector_water_runs.png",
+   "bytes": 293485,
+   "sha256": "66804f33a5ba76c7b1528ebd50cf7e2096a8c21822cef07f31eeedabc125d6a7"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_chip_metal.png",
+   "bytes": 332969,
+   "sha256": "9d4e94b6c7a0dfbb19d7d9e535db81903a22a616e54045cdaf16fae8a19dfbb6"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_chip_primer.png",
+   "bytes": 361471,
+   "sha256": "bbda610191baa112a76d539912cac819077b41a32ea093bb38cd11540fb2932c"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_chip_rust.png",
+   "bytes": 348751,
+   "sha256": "b0e8f4c5c4a365053c64a574ddfee1bbbb8cc7fd8e80ff82bf478f1b61f41b84"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_decals.png",
+   "bytes": 171362,
+   "sha256": "5502734b02bd9b47020d0054742aa5a9e2898343eca261d2f7cd5a6d1d083b96"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_dust.png",
+   "bytes": 2718023,
+   "sha256": "6ff33680b59777acc63de5317ba801a956e8dffd07828f1aefe744c53f39d162"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_edge_polish.png",
+   "bytes": 1553880,
+   "sha256": "5db3aa66730eaf175f2c08e68354ca7627652c3667cd0b9a6bc89076ef989139"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_grime.png",
+   "bytes": 3648895,
+   "sha256": "eb0942d706c6979510b49eff4287dae06dbdc840af56e2e8f1755242c50d6079"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_hand_grease.png",
+   "bytes": 806412,
+   "sha256": "7a8ee33677725fe7a801d7a6fd6a27c03f6b3ee61ff47c8c647fcebfbe4146c7"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_panel_lines.png",
+   "bytes": 114546,
+   "sha256": "89217ca714c1d70691e4b8b9cb8c966a03ee0552c9045239a23a31227135b8ec"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_rust.png",
+   "bytes": 161246,
+   "sha256": "4cc6f7940ccd2866a5002c7ec696a2cd0c2bb219f99a5225bf9e967d041166b2"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_rust_runs.png",
+   "bytes": 375419,
+   "sha256": "f4d2c0681fcbbf6efcc323e1ed7ebbd860465e9d47d989e62840565afb7710c7"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_rust_stain.png",
+   "bytes": 357323,
+   "sha256": "ea8c6a483b89edde4bda2c148500eebecc217bc3e75f1fbbfe21c3cb972905e2"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_scratches.png",
+   "bytes": 1799944,
+   "sha256": "7c81536311f236d03e0622b4df3a0a8f6fcb1b6ba57cdfcf95b823ac7912fe96"
+  },
+  {
+   "path": "painter/layer_masks/HoloDisplay_Table_water_runs.png",
+   "bytes": 463335,
+   "sha256": "58111955234570063cc402b729fb65af8ce2b4ad78dd33f22b017e7ddb403e11"
+  },
+  {
+   "path": "painter/mesh_maps/holo_ambient_occlusion.png",
+   "bytes": 1142483,
+   "sha256": "2f011ac8f4289cb8351c875c66b0e9336f5c637c01b37bb89c6484c38cfc6138"
+  },
+  {
+   "path": "painter/mesh_maps/holo_curvature.png",
+   "bytes": 1087706,
+   "sha256": "fe1181fde3b4ac53d6cf1bb7b2c6966c2c3d4bee0880130e9d66e1a4aa212735"
+  },
+  {
+   "path": "painter/mesh_maps/holo_id.png",
+   "bytes": 295354,
+   "sha256": "44ddecf08943d65efbd1353b9f85fc653eda6b0088b8104be8c91d22b2239c70"
+  },
+  {
+   "path": "painter/mesh_maps/holo_normal_base.png",
+   "bytes": 2765989,
+   "sha256": "5a01813fb1ea6b36148c94f0c57ea405e4b1720ed2cf448e31854883b3f6b902"
+  },
+  {
+   "path": "painter/mesh_maps/holo_position.png",
+   "bytes": 1316480,
+   "sha256": "66e219657c789d215f1d340d91111a14ca88996e8ad7fa81bf2009327f51a8db"
+  },
+  {
+   "path": "painter/mesh_maps/holo_world_space_normals.png",
+   "bytes": 1436331,
+   "sha256": "e692026460ee20c3e04e41a27797846145cf7bd4db95ba92b30fba8f41577455"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_ambient_occlusion.png",
+   "bytes": 3992883,
+   "sha256": "585a6a18bd0ac1d4e16a5916f4e42c4fe87cff5b23208d3cbf5aed86e30dcb70"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_curvature.png",
+   "bytes": 3538226,
+   "sha256": "a6ca04de555b6f8eaeb6be025f3671b404de2121f0f75e41ca00c1abe7d50989"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_id.png",
+   "bytes": 293626,
+   "sha256": "0d26f3229de4b5cd51230c2bd264355cfb1348a89c12868e5cb12f2abb3b37c3"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_normal_base.png",
+   "bytes": 5222957,
+   "sha256": "2bd41773ab80cdcf3ae8124d5961b36ee3d7c9bbff700356b50e5762203b9832"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_position.png",
+   "bytes": 1853984,
+   "sha256": "a3ad0bf075317fa86b8216902ab933311d02e0ddd5fc7ae031a621fdb061bdff"
+  },
+  {
+   "path": "painter/mesh_maps/pedestal_world_space_normals.png",
+   "bytes": 1402362,
+   "sha256": "7bb95790545dea43fc75889d4263dec2e8dba7b75d54b482e009666d76542bfa"
+  },
+  {
+   "path": "painter/mesh_maps/projector_ambient_occlusion.png",
+   "bytes": 3691239,
+   "sha256": "18507bc4b9c92e7442e1ce062dff0b78400e62fb24e830a1f38961d8842724b3"
+  },
+  {
+   "path": "painter/mesh_maps/projector_curvature.png",
+   "bytes": 5548821,
+   "sha256": "39fa10610971ce7813e91ecee83b11394cf11b04fd254dfc1299fe1bedd7ab8a"
+  },
+  {
+   "path": "painter/mesh_maps/projector_id.png",
+   "bytes": 352918,
+   "sha256": "b6269c6f99fb1f7f5762219c41a0c36af111cef8db7aa1f34f6f139064653400"
+  },
+  {
+   "path": "painter/mesh_maps/projector_normal_base.png",
+   "bytes": 9395516,
+   "sha256": "eedf0374676e03674f609faa111940f20d1c0bd34226ff9bb3db3ed92ac2c3e3"
+  },
+  {
+   "path": "painter/mesh_maps/projector_position.png",
+   "bytes": 2197810,
+   "sha256": "f6fb11bb1e61c14598954170515649021f948122b67cc4044f541489c49d2162"
+  },
+  {
+   "path": "painter/mesh_maps/projector_world_space_normals.png",
+   "bytes": 3179715,
+   "sha256": "d7d98d62cf0dac1efba96a4bb924dc113e4ee3106078d469e1a15ee947d671bf"
+  },
+  {
+   "path": "painter/mesh_maps/table_ambient_occlusion.png",
+   "bytes": 4293224,
+   "sha256": "8a26cbb56563a927e485b6c64de6cffb706cf25fba577176a5b8b88e1df0d088"
+  },
+  {
+   "path": "painter/mesh_maps/table_curvature.png",
+   "bytes": 3362101,
+   "sha256": "ff0ad433328318212de03f10c84192473b209acd19e6c4a7644823b760a3a6fa"
+  },
+  {
+   "path": "painter/mesh_maps/table_id.png",
+   "bytes": 313341,
+   "sha256": "b9096a8c29cdb9772a062b869b3447aacf3283ebf1c9f1e1e4ef2cf0b18cd359"
+  },
+  {
+   "path": "painter/mesh_maps/table_normal_base.png",
+   "bytes": 5369125,
+   "sha256": "b3d06fb0c50ac788c17997c2b3999a715421d05f553ce8b8b708cf189cd91eb2"
+  },
+  {
+   "path": "painter/mesh_maps/table_position.png",
+   "bytes": 2810021,
+   "sha256": "a166361ad68bb6f47b06d6e830d5b34e2424df928cab7081f40cc629dc7a120e"
+  },
+  {
+   "path": "painter/mesh_maps/table_world_space_normals.png",
+   "bytes": 1614984,
+   "sha256": "d8dc58b9867a56d436a81d877f5575724c43fd374feaf5c49185eaf399243316"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2171198,
+   "sha256": "39e78a91f47b1e008f14a959635e2608adc61a180e2357beea98390fe064948b"
+  },
+  {
+   "path": "renders/controls.png",
+   "bytes": 2966479,
+   "sha256": "c080183c7bd8bcce95e1d31230f74670cdae8e7832c0ec74c3fabc6a6c1ea229"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2188781,
+   "sha256": "1f16a103c99681b71d74df96b8dbe8d36504322280b2304c20f9f573d5e81059"
+  },
+  {
+   "path": "renders/hologram.png",
+   "bytes": 2411788,
+   "sha256": "4fae4a939d49103a9f264671dea4dd72796f69f01f7780796a34f261edd27870"
+  },
+  {
+   "path": "renders/projector.png",
+   "bytes": 2985609,
+   "sha256": "459cb8ce5ca1bf16c369a85f0737fc8e2b4c63f43574796d3cf2bfbfecae5e54"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_BaseColor.png",
+   "bytes": 2098871,
+   "sha256": "230fb00e01ca4e5bd5cd0dafcb23ae35accf642a503e8bd71c78ed70fea52cb2"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_Emissive.png",
+   "bytes": 2936681,
+   "sha256": "61ad2c14df69b936c6b07e3fa6d8fc84e713aa3737047f27fc3bbc41d907d2a4"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_Height.png",
+   "bytes": 152245,
+   "sha256": "985f09ada0d77bfbf47c3e532df17bba887885d99a5706f78b4f5fa911c5cf1e"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_Normal.png",
+   "bytes": 2766082,
+   "sha256": "a073fbc51399a5376dd7ffd1c9022850b5ca3be0483d332c79c6d365933542a8"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_ORM.png",
+   "bytes": 1737579,
+   "sha256": "589688beec79b7303a8c56e05a24d0a7b454887adca9ce77335c56f72bc4f671"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Holo_Opacity.png",
+   "bytes": 1572587,
+   "sha256": "4447d0fb166952f55e7cab8a9152449a027a55b306e10df8599dadb7a0ac3aab"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Pedestal_BaseColor.png",
+   "bytes": 13363110,
+   "sha256": "fe2aa7788c204386f774a99e3c4efacde2481f40908890e308b2178b3a522eea"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Pedestal_Emissive.png",
+   "bytes": 242230,
+   "sha256": "f9dcc50e1e92670d35174c379b634769e65cc198bfff967c520b7624c7ae8db4"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Pedestal_Height.png",
+   "bytes": 17463060,
+   "sha256": "cb7cf1378f2952cf2d9b589f2fd54420b26826fe74b13a50a8673e3b027981d6"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Pedestal_Normal.png",
+   "bytes": 11620153,
+   "sha256": "67c3c6ee2944aa722edd4d0f95ab7c13c9023e26fe37f5bb0bae2e199ee08f64"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Pedestal_ORM.png",
+   "bytes": 13987835,
+   "sha256": "fe9d743e1114573a2dca30b6c3e9e963e0f0a14953fbacc027bb12772793cffe"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Projector_BaseColor.png",
+   "bytes": 11935207,
+   "sha256": "4bcda6bcec3054e725eda14a25d561a990a24254cc5c9a8ab2a6f1924a9a1b73"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Projector_Emissive.png",
+   "bytes": 1301929,
+   "sha256": "5c8e303d5591ec09f24bf13100d292d0c9b08e38b3b689b6073800d9770545a9"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Projector_Height.png",
+   "bytes": 16069456,
+   "sha256": "29081f07f1039055a116d972e6dfe48b7b4bafdfb2e371c5a851b4f1c1f68dfe"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Projector_Normal.png",
+   "bytes": 13382527,
+   "sha256": "2b98ec7c3b96b59fec322a103e49ffdf37af3a593a29137a14fec87f1a77437c"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Projector_ORM.png",
+   "bytes": 13818333,
+   "sha256": "8b698eac8305aebed096bd08853bc0f7affa879bd7b159e41b7136dd7b60d175"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Table_BaseColor.png",
+   "bytes": 9865075,
+   "sha256": "cb47bed3b3576c039555d128328b5b22c71ba21938e0f5ac3f1c69d5a8e62ea5"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Table_Emissive.png",
+   "bytes": 820371,
+   "sha256": "89a4250f4c3b9119a0e1ef69b43258b8bf4f15dc5c02ece604d27ff6e78b438e"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Table_Height.png",
+   "bytes": 15831821,
+   "sha256": "a7c31fc32225015fe59fad888954cebd76e16aeee47fa6d970877efbadbd229b"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Table_Normal.png",
+   "bytes": 10856407,
+   "sha256": "14e8456ba1f27208ec0a0bf18b6ef325466719f1c3c9ebc69c060f1a3e47f6ea"
+  },
+  {
+   "path": "textures/T_HoloDisplay_Table_ORM.png",
+   "bytes": 12157334,
+   "sha256": "aea55b301a6f3359b554981c20ef733d55385ab910f7a82bde48015880ea1a23"
+  }
+ ]
+}

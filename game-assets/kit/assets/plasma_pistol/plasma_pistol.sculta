@@ -1,0 +1,120 @@
+units("mm")
+def fsl(p, y0, y1, b) = extrude2d(p, -y1, -y0) | bevel(top_rim, b) | rot(90, 0, 0)
+def bsl(p, y0, y1, b) = extrude2d(p, -y1, -y0) | bevel(bottom_rim, b) | rot(90, 0, 0)
+def osl(p, y0, y1, b) = extrude2d(p, -y1, -y0) | bevel(outer_rim, b) | rot(90, 0, 0)
+def sl(p, y0, y1) = extrude2d(p, -y1, -y0) | rot(90, 0, 0)
+def ax(prof, x, y, z, n=24) = revolve(prof, segs=n) | rot(0, 90, 0) | move(x, y, z)
+def tb(p, r, n=14, s=8) = sweep(circle2d(r, segs=s), bezier(p, segs=n))
+def corr(p, r, n=30, s=10) = sweep(circle2d(r, segs=s), bezier(p, segs=n), scales=[(1.0 if i % 2 == 0 else 0.84) for i in range(n+1)])
+def rrp(w, h, r, x, z, s=3) = rect2d(w, h, at=(x,z), r=r, segs=s)
+def cx(r, h, x, y, z, n=24) = cyl(r, h, segs=n, axis="x", at=(x,y,z))
+def cy(r, h, x, y, z, n=20) = cyl(r, h, segs=n, axis="y", at=(x,y,z))
+# Plasma pistol. Millimetres, Z up, muzzle = +X, operator side seen from -Y. Bore axis z=148, stands on the grip base
+_hex = cyl(2.5, 1.5, segs=14, z0=0) | bevel(top_rim, 0.35) | cut(cyl(1.35, 1.5, segs=6, z0=0.6)) | mat("steel_dark", metallic=1)
+_trx = cyl(1.8, 0.9, segs=12, z0=0) | bevel(top_rim, 0.25) | cut([box(2.1, 0.55, 1.0, at=(0,0,0.9)) | rot(0,0,i*60) for i in range(3)]) | mat("steel", metallic=1)
+_pin = cyl(2.6, 1.2, segs=16, z0=0) | bevel(top_rim, 0.4) | mat("steel", metallic=1)
+
+# ---------- upper shell, two halves over a dark core ----------
+_up = [(-118,120),(60,120),(76,133),(76,160),(64,174),(-66,174),(-94,168),(-118,152)]
+_win = [(4,133),(56,133),(62,139),(62,157),(56,163),(4,163),(-2,157),(-2,139)]
+_fin = [(-42,134),(-12,134),(-9,137),(-9,159),(-12,162),(-42,162),(-45,159),(-45,137)]
+shell_l = fsl(_up, -17, -8, 2.4) | cut([sl(_win,-40,0), sl(_fin,-40,0)]) | mat("paint_light")
+shell_r = bsl(_up, 8, 17, 2.4) | cut([sl(_win,0,40), sl(_fin,0,40)]) | mat("paint_light")
+shell_core = sl([(-115,122),(58,122),(73,135),(73,158),(62,171),(-66,171),(-93,165),(-115,150)], -9.5, 9.5) | cut(sl([(2,135),(58,135),(58,161),(2,161)], -40, 40)) | mat("gunmetal", metallic=1)
+win_frame_l = fsl(_win | offset2d(2.4), -18.6, -13, 0.7) | cut(sl(_win | offset2d(-1.4), -40, 0)) | mat("steel_dark", metallic=1)
+win_frame_r = bsl(_win | offset2d(2.4), 13, 18.6, 0.7) | cut(sl(_win | offset2d(-1.4), 0, 40)) | mat("steel_dark", metallic=1)
+win_bars = union([box(2.2, 3.0, 30, at=(x,s*16.4,148)) | bevel(all, 0.5) for x in [17.5,42.5] for s in [-1,1]]) | mat("steel_dark", metallic=1)
+chamber_tube = cx(8.2, 62, 30, 0, 148, 24) | mat("plasma")
+chamber_coils = union([pipe(11.2, 8.0, 2.8, segs=24, axis="x", at=(3.5 + i*5.9, 0, 148)) for i in range(10)]) | mat("copper", metallic=1)
+chamber_rods = union([cyl(1.2, 60, segs=8, axis="x", at=(30, s*11.6, z)) for s in [-1,1] for z in [138.5,157.5]]) | mat("chrome", metallic=1)
+chamber_caps = union([box(5, 25, 27, at=(x,0,148)) | bevel(all, 1) for x in [0.6,59.4]]) | mat("black_plastic")
+sink_fins = union([box(1.5, 7.0, 27, at=(-41.5 + i*3.6, s*13.2, 148)) for i in range(9) for s in [-1,1]]) | mat("alu", metallic=1)
+sink_pipe = union([cyl(1.7, 36, segs=10, axis="x", at=(-27, s*14.0, z)) for s in [-1,1] for z in [141,148,155]]) | mat("copper", metallic=1)
+
+# side screen, charging handle, selector
+scr_frame = fsl(rrp(46, 24, 3, -82, 149), -20.2, -15, 1.0) | cut(sl(rrp(39, 17, 1.4, -82, 149), -40, -18.6)) | mat("black_plastic")
+scr_face = sl(rrp(40, 18, 1, -82, 149), -19.0, -16) | mat("screen")
+scr_btns = union([cy(1.7, 2.0, -99 + i*5.2, -17.6, 131.5, 12) for i in range(4)]) | mat("btn_grey")
+vents_r = union([bsl([(-102 + i*8,136),(-98 + i*8,136),(-90 + i*8,160),(-94 + i*8,160)], 16.4, 17.7, 0.4) for i in range(5)]) | mat("steel_dark", metallic=1)
+charge_track = bsl(rrp(46, 6, 2.4, -78, 168), 9, 14.4, 0.5) | mat("steel_dark", metallic=1)
+selector_disc = union([cy(6.4, 3.0, -64, s*14.2, 114, 24) for s in [-1,1]]) | mat("steel_dark", metallic=1)
+selector_lever = union([osl([(-66,111.4),(-48,112.4),(-46,114.4),(-48,116.4),(-66,117)], s*16.6-1.4, s*16.6+1.4, 0.6) for s in [-1,1]]) | mat("accent")
+
+# ---------- top rib, sights, shooter display ----------
+rib = osl([(-64,172),(72,172),(76,176),(74,181),(-60,181),(-64,178)], -7.5, 7.5, 1.0) | cut([box(9, 6.4, 20, at=(-40 + i*14, 0, 182)) | bevel(vertical, 2.4, segs=2) for i in range(7)]) | mat("paint_dark")
+rib_glow = box(112, 5.4, 2.0, at=(2,0,176)) | mat("plasma_soft")
+rib_rails = union([box(3.4, 2.2, 3.6, at=(-54 + i*7, s*8.0, 177)) | bevel(all, 0.5) for i in range(18) for s in [-1,1]]) | mat("gunmetal", metallic=1)
+sight_front = osl([(64,180),(76,180),(75,190),(71,190)], -1.8, 1.8, 0.4) | mat("steel_dark", metallic=1)
+sight_front_guard = union([osl([(61,180),(78,180),(76,188),(68,191),(64,188)], s*5.6-1, s*5.6+1, 0.4) for s in [-1,1]]) | mat("steel_dark", metallic=1)
+sight_dot = union([cx(1.1, 1.2, 70.6, 0, 187.6, 10), cx(1.1, 1.2, -78.2, -5.2, 188, 10), cx(1.1, 1.2, -78.2, 5.2, 188, 10)]) | mat("led_green")
+sight_rear = osl([(-78,172),(-62,172),(-64,184),(-70,192),(-78,192)], -10, 10, 1.0) | cut(box(30, 5.0, 12, at=(-72,0,191))) | mat("steel_dark", metallic=1)
+oled_box = osl([(-112,164),(-84,170),(-82,182),(-90,186),(-114,170)], -9.5, 9.5, 1.0) | mat("black_plastic")
+oled_face = sl([(-111.28,172.42),(-93.28,184.42),(-92.7,183.6),(-110.7,171.6)], -7.6, 7.6) | mat("screen2")
+
+# ---------- energy cell plugged in at the rear ----------
+cell_socket = ax([(0,0),(15.6,0),(16.4,1),(16.4,9),(15.0,11),(0,11)], -126, 0, 138, 28) | mat("steel_dark", metallic=1)
+cell_can = cx(12.4, 26, -136, 0, 138, 28) | mat("plasma_soft")
+cell_cage = union([box(26, 3.4, 3.4, at=(-136, 13.2*cos(i*pi/3), 138 + 13.2*sin(i*pi/3))) | bevel(all, 0.6) for i in range(6)]) | mat("steel_dark", metallic=1)
+cell_ring = pipe(15.4, 12, 2.6, segs=28, axis="x", at=(-137,0,138)) | mat("steel", metallic=1)
+cell_cap = ax([(0,0),(12.4,0),(15.2,2.4),(15.8,4),(15.8,11),(0,11)], -156, 0, 138, 28) | cut([box(16, 2.4, 5, at=(0,0,16.4)) | rot(i*30,0,0) | move(-152,0,138) for i in range(12)]) | mat("accent")
+cell_handle = sweep(rect2d(4.6, 2.6), bezier([(-155,0,146),(-170,0,147),(-170,0,129),(-155,0,130)], segs=12)) | mat("steel", metallic=1)
+
+# ---------- barrel: octagonal shroud over the accelerator ----------
+barrel_core = cx(5.6, 100, 122, 0, 148, 20) | mat("plasma")
+barrel_coils = union([pipe(10.6, 5.4, 3.2, segs=22, axis="x", at=(84 + i*6.4, 0, 148)) for i in range(12)]) | mat("copper", metallic=1)
+barrel_collar = ax([(0,0),(20,0),(21.4,1.4),(21.4,8),(20,9.4),(0,9.4)], 74, 0, 148, 8) | rot(0,0,0) | mat("steel_dark", metallic=1)
+def oct(ro, ri, l) = pipe(ro, ri, l, segs=8) | rot(0,0,22.5) | bevel(outer_rim, 0.9)
+shroud = oct(18.6, 13.4, 74) | cut([box(60, 6.4, 14.5) | bevel(all, 2) | rot(0,0,a) | move(0, 0, -25 + i*18.6) for i in range(4) for a in [0,45,90,135]]) | rot(0,90,0) | move(120,0,148) | mat("paint_light")
+shroud_bands = union([oct(20.0, 17.0, 4.0) | rot(0,90,0) | move(x,0,148) for x in [86,120.0,154]]) | mat("paint_dark")
+shroud_fins = union([box(68, 1.6, 5.0, at=(120, 0, 19.4)) | bevel(all, 0.5) | rot(a,0,0) | move(0,0,148) for a in [22.5,-22.5]]) | mat("alu", metallic=1)
+muz_body = ax([(0,0),(17,0),(19.6,3),(20.4,5),(20.4,14),(18,18),(14.6,20),(14.6,26),(10.4,26),(10.4,12),(0,12)], 157, 0, 148, 28) | cut([box(9, 3.2, 10) | move(171, 0, 20) | rot(i*45, 0, 0) | move(0,0,148) for i in range(8)]) | mat("gunmetal", metallic=1)
+muz_ring = pipe(21.4, 17, 4.2, segs=28, axis="x", at=(163.6,0,148)) | mat("accent")
+muz_glow = pipe(14.0, 6, 1.8, segs=28, axis="x", at=(170.2,0,148)) | mat("plasma")
+muz_lens = sphere(9.0, segs=22, rings=10) | scale(0.5,1,1) | move(172.4,0,148) | mat("plasma")
+muz_prongs = union([osl([(0,0),(14,0.6),(27,-4.6),(30,-4.4),(30,-2.4),(16,5.4),(0,5.4)], -3.2, 3.2, 0.7) | move(171, 0, 14.6) | rot(a, 0, 0) | move(0,0,148) for a in [0,120,240]]) | mat("steel", metallic=1)
+muz_tips = union([sphere(2.3, segs=12, rings=8) | move(200.4, 0, 11.4) | rot(a, 0, 0) | move(0,0,148) for a in [0,120,240]]) | mat("copper", metallic=1)
+bolts_muz = inst(_trx, at=[(166.5 + 1.8, 20.3*cos(2*pi*(i+0.5)/8), 148 + 20.3*sin(2*pi*(i+0.5)/8)) for i in range(8)], rot=[(45*i + 22.5 - 90 + 0,0,0) for i in range(8)], name="bolts_muz")
+
+# ---------- coolant bottle under the barrel ----------
+dust_cover = osl([(20,125),(80,125),(154,125),(158,121),(150,117),(84,117),(74,108),(20,108)], -10, 10, 1.6) | mat("polymer")
+bottle = ax([(0,0),(5,0),(8.4,1.6),(10,4.6),(10,62),(8.6,66),(5.4,68.6),(3.4,69),(0,69)], 82, 0, 106, 26) | mat("bottle")
+bottle_bands = union([pipe(11.3, 9.4, 4.4, segs=26, axis="x", at=(x,0,106)) for x in [92,138]]) | mat("steel_dark", metallic=1)
+bottle_brk = union([box(6, 12, 12, at=(x,0,116)) | bevel(all, 1) for x in [92,138]]) | mat("steel_dark", metallic=1)
+bottle_valve = ax([(0,0),(4,0),(4,3),(5.6,4),(5.6,9),(3.4,10),(3.4,14),(0,14)], 150, 0, 106, 12) | mat("brass", metallic=1)
+bottle_knob = ax([(0,0),(5.4,0),(6.4,1),(6.4,5),(5.4,6),(0,6)], 162, 0, 106, 10) | mat("accent")
+gauge_body = ax([(0,0),(7.6,0),(8.4,1),(8.4,5),(7.6,6),(6.8,6),(6.8,5),(0,5)], 0, 0, 0, 26) | rot(0,0,-90) | move(116,-9.4,106) | mat("brass", metallic=1)
+gauge_face = cy(6.8, 1.0, 116, -14.3, 106, 26) | mat("gauge")
+hose_cool = corr([(152,-4,103),(158,-18,96),(120,-17,90),(84,-19,96),(62,-15,112)], 2.6, 46, 10) | mat("cable_black")
+hose_ends = union([cy(3.6, 6, 153, -5.6, 103, 6), cy(3.8, 5, 62, -13.4, 113, 6)]) | mat("brass", metallic=1)
+wire_a = tb([(70,-12,122),(62,-22,122),(30,-21,118),(4,-19,121),(-18,-13,118)], 1.3, 20, 8) | mat("accent_cable")
+wire_b = tb([(70,-12,119.6),(60,-23,118),(30,-22,114.6),(4,-20,117),(-18,-13,115)], 1.3, 20, 8) | mat("cable_blue")
+wire_clip = union([box(4, 8, 9, at=(x,-17,117.4)) | bevel(all, 1) for x in [34,4]]) | mat("black_plastic")
+
+# ---------- frame, trigger ----------
+frame = osl([(-114,126),(76,126),(76,112),(64,107),(-2,107),(-8,103),(-56,103),(-60,96),(-106,96),(-117,108)], -13, 13, 1.6) | mat("polymer")
+frame_plate = union([(fsl([(-52,119),(66,119),(66,113),(60,109.4),(-46,109.4),(-52,113)], -14.8, -12, 0.7) if s < 0 else bsl([(-52,119),(66,119),(66,113),(60,109.4),(-46,109.4),(-52,113)], 12, 14.8, 0.7)) for s in [-1,1]]) | mat("paint_dark")
+trigger_guard = sweep(rect2d(9, 3.0), [(4,0,107),(6,0,96),(4,0,84),(-3,0,75),(-12,0,71),(-40,0,71),(-52,0,74),(-62,0,82)]) | mat("polymer")
+trigger = osl([(-36,104),(-26,104),(-27,94),(-31,86),(-38,80),(-41,81.4),(-36,89),(-35,97)], -3.4, 3.4, 0.9) | mat("accent")
+trigger_safe = osl([(-29.6,99),(-26.4,99),(-27.6,92),(-31,86.6),(-33,88)], -1.2, 1.2, 0.3) | mat("steel", metallic=1)
+mag_catch = union([cy(4.4, 4, -56, s*14, 98, 18) for s in [-1,1]]) | mat("steel_dark", metallic=1)
+
+# ---------- grip ----------
+grip = loft([(6, rect2d(47, 24, at=(-106,0), r=9.5, segs=4)),(26, rect2d(45, 24.4, at=(-102,0), r=9.8, segs=4)),(56, rect2d(47, 25.4, at=(-95,0), r=10.4, segs=4)),(82, rect2d(45, 25, at=(-88,0), r=10, segs=4)),(100, rect2d(50, 25, at=(-86,0), r=9, segs=4))]) | mat("polymer")
+_gp = [(-117,14),(-95,14),(-91,20),(-77,76),(-75,88),(-98,88),(-103,82),(-119,20)]
+grip_panels = union([osl(_gp, s*12.9-1.5, s*12.9+1.5, 0.8) for s in [-1,1]]) | mat("rubber")
+grip_badge = union([cy(5.4, 2.0, -89, s*14.4, 78, 22) for s in [-1,1]]) | mat("brass", metallic=1)
+grip_front = union([box(3.4, 17, 3.2) | bevel(all, 1.0) | rot(0,14,0) | move(-81.6 + i*2.0, 0, 18 + i*8.4) for i in range(8)]) | mat("rubber")
+grip_back = union([box(3.0, 15, 3.0) | bevel(all, 0.9) | rot(0,14,0) | move(-127.2 + i*1.9, 0, 18 + i*7.4) for i in range(9)]) | mat("rubber")
+beaver = osl([(-112,100),(-126,103),(-131,100),(-124,95),(-110,88)], -9, 9, 1.4) | mat("polymer")
+grip_base = loft([(0, rect2d(53, 28, at=(-107,0), r=8, segs=4)),(3, rect2d(56, 31, at=(-107,0), r=9, segs=4)),(9, rect2d(55, 30, at=(-106,0), r=9, segs=4)),(12, rect2d(50, 26, at=(-105,0), r=8.6, segs=4))]) | mat("rubber")
+base_leds = union([box(5.0, 2, 3.0, at=(-122 + i*7.4, -15.0, 6)) | bevel(all, 0.4) for i in range(5)]) | mat("charge_led")
+lanyard = torus(5.4, 1.1, segs=20, rings=8) | rot(0,0,0) | move(-137,0,6) | mat("steel", metallic=1)
+
+# ---------- fasteners ----------
+bolts_shell_l = inst(_hex, at=[(x,-17,z) for (x,z) in [(-111,130),(-111,150),(-52,168),(68,136),(68,158),(-3,169),(-50,129)]], rot=[(90,0,0) for i in range(7)], name="bolts_shell_l")
+bolts_shell_r = inst(_hex, at=[(x,17,z) for (x,z) in [(-111,130),(-111,150),(-52,168),(68,136),(68,158),(-3,169),(-50,129)]], rot=[(-90,0,0) for i in range(7)], name="bolts_shell_r")
+screws_win = inst(_trx, at=[(x,s*18.5,z) for s in [-1,1] for (x,z) in [(0.4,135.0),(59.6,135.0),(0.4,161),(59.6,161)]], rot=[(-90*s,0,0) for s in [-1,1] for i in range(4)], name="screws_win")
+screws_scr = inst(_trx, at=[(x,-20.1,z) for (x,z) in [(-103,139.2),(-61,139.2),(-103,158.8),(-61,158.8)]], rot=[(90,0,0) for i in range(4)], name="screws_scr")
+pins_frame = inst(_pin, at=[(x,s*13.0,z) for s in [-1,1] for (x,z) in [(-76,104),(-104,118),(-20,104.6)]], rot=[(-90*s,0,0) for s in [-1,1] for i in range(3)], name="pins_frame")
+screws_grip = inst(_hex, at=[(x,s*14.3,z) for s in [-1,1] for (x,z) in [(-106,22)]], rot=[(-90*s,0,0) for s in [-1,1]], name="screws_grip")
+screws_plate = inst(_trx, at=[(x,s*14.7,114.4) for s in [-1,1] for x in [-46,18,58]], rot=[(-90*s,0,0) for s in [-1,1] for i in range(3)], name="screws_plate")

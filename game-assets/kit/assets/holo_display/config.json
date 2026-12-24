@@ -1,0 +1,5 @@
+{"sets":{"table":"^t_","projector":"^(w_|a_)","pedestal":"^p_","holo":"^h\\d_"},
+"uv_scale":{"(t_scr_|t_meter_f)":2.0,"(t_pan$|t_keys|t_bez|t_estop|p_hatch$|p_back)":1.4,"h6_":2.6,"h1_globe":1.5,"h(2|3)_":1.6,"h7_":0.6,"(w_wall|w_coil$|w_floor|t_under$|a_cable|p_loom|p_core|p_foot$|t_rail$)":0.65,"(w_wires|w_ring_b_r|p_vents)":0.7},
+"pack":"compact","split":true,"see_through":["holo"],
+"moving":{"HoloCore":{"rx":"^h1_core","pivot":[0,0,1.42],"parent":"HoloGlobe"},"HoloGlobe":{"rx":"^h1_","pivot":[0,0,1.42]},"HoloOrbitA":{"rx":"^h2_","pivot":[0,0,1.42]},"HoloOrbitB":{"rx":"^h3_","pivot":[0,0,1.42]},"HoloShip":{"rx":"^h4_","pivot":[-0.225,-0.215,1.40]},"HoloMoon":{"rx":"^h5_","pivot":[0.268,-0.135,1.56]},"HoloPanels":{"rx":"^h6_","pivot":[0,0,1.42]},"HoloBeam":{"rx":"^h7_","pivot":[0,0,1.0]}},
+"bevel_radius":0.0012,"edge_radius":0.0034,"ao_dist":0.12,"cav_dist":0.010,"margin":0.0009,"concave_max":30000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

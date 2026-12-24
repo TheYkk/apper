@@ -1,0 +1,5 @@
+{"sets":{"pad":"^b_","pylons":"^y_","ring":"^(r_|q_)","aux":"^(c_|u_)","beam":"^e\\d_"},
+"uv_scale":{"(c_screen|c_palm_f|u_gauge_f)":2.4,"(c_head|c_btns|c_estop|c_post_pl|c_palm$|c_key|c_bump)":1.6,"(u_front|u_door|u_brk|u_tank$)":1.2,"(b_tiles|b_sect|b_ramp$|b_ramp_side|y_body)":1.1,"(b_deck|b_pad$|b_foot$|y_loom|y_coils|y_fins|y_strip|u_fins|u_base|c_cable|r_top_pipe|q_wires|u_hose$)":0.6,"e4":0.5},
+"pack":"compact","split":true,"see_through":["beam"],
+"moving":{"RingRotor":{"rx":"^q_","pivot":[0,0,2.436]},"BeamOuter":{"rx":"^e1_","pivot":[0,0,0.2]},"BeamInner":{"rx":"^e2_","pivot":[0,0,0.2]},"BeamRings":{"rx":"^e3_","pivot":[0,0,0.2]},"BeamSparks":{"rx":"^e4_","pivot":[0,0,0.2]},"Console":{"rx":"^c_(?!cable)","pivot":[1.2,-1.48,0]},"PowerUnit":{"rx":"^u_(?!hose)","pivot":[0,1.56,0]}},
+"bevel_radius":0.0020,"edge_radius":0.0055,"ao_dist":0.20,"cav_dist":0.016,"margin":0.0009,"concave_max":30000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

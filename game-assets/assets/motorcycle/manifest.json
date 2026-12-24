@@ -1,0 +1,552 @@
+{
+ "name": "motorcycle",
+ "digest": "dd185f8b975edf2c40618174ae26cb6959fb93aae0e966009bde049438fcdf7c",
+ "total_bytes": 405539307,
+ "files": [
+  {
+   "path": "SM_Motorcycle.glb",
+   "bytes": 23539616,
+   "sha256": "0ccc322d7795d6aafc7f44f1ccb85053fe4f72b7e699cce2232da1129a2f4a5a"
+  },
+  {
+   "path": "SM_Motorcycle_LOD0.fbx",
+   "bytes": 8076140,
+   "sha256": "1f0d9635449ac04677ab0862a6887fbd913712877f334c5d2bd130e707bdcbae"
+  },
+  {
+   "path": "SM_Motorcycle_LOD1.fbx",
+   "bytes": 5258204,
+   "sha256": "a5520924e47cc6e5280d95c9bde353ee96720f813b18f28ed71c69475cc9725a"
+  },
+  {
+   "path": "SM_Motorcycle_LOD2.fbx",
+   "bytes": 2883068,
+   "sha256": "8187285c6a66d48577b94cff82822eeca21cb372569b021ca566c3311414b477"
+  },
+  {
+   "path": "painter/SM_Motorcycle_low.fbx",
+   "bytes": 8076140,
+   "sha256": "1f0d9635449ac04677ab0862a6887fbd913712877f334c5d2bd130e707bdcbae"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_chip_metal.png",
+   "bytes": 241249,
+   "sha256": "c0161e418e00b751f28e31d21ee63c70d79dcd5a9964c0b9b5adf118bb6cb564"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_chip_primer.png",
+   "bytes": 257046,
+   "sha256": "a8061555d934472003b439dd6ca0567399226a4615c8c4aab365ebd71cc83b47"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_chip_rust.png",
+   "bytes": 264323,
+   "sha256": "7ef840a6fde535ead4dec665306c00e3e6aa2b48b79a609b0d1d7a2e78f118ad"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_decals.png",
+   "bytes": 143037,
+   "sha256": "ec2709b9c603ae6087d3e76493051e1c81e46ae02ec627f313efff545ae4f075"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_dust.png",
+   "bytes": 3329645,
+   "sha256": "f4a78375a6bac2b2a3f81c196a0cf128bf6fa56990e4ad84c2493f1e4034f209"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_edge_polish.png",
+   "bytes": 549837,
+   "sha256": "7c1a6af53f7568e309512a8ba8ec7f643ce16a553685b26027ea38e890ea3ed1"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_grime.png",
+   "bytes": 3362600,
+   "sha256": "c1337de6aadbfc678cc1e91b89394be830c062591f002caedf2d0dd2356aab93"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_leather_cracks.png",
+   "bytes": 660300,
+   "sha256": "502e76c99165072354408e7011400d2a6fe63d2b655112ebf25b5689609f9aff"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_leather_edge.png",
+   "bytes": 774017,
+   "sha256": "eb01153b604cf23e1d3dbed92ae80fe2696ff57c5234dfd57f0c55e411a230e5"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_leather_patina.png",
+   "bytes": 540466,
+   "sha256": "25124d9a4a67aeb6ddfd605d192c136d2cfdf393fbe6a3be5dcd052fd6ea9883"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_mud.png",
+   "bytes": 492679,
+   "sha256": "a3e701e5e9101045094c1a1097a075348f91b5b27aa2ebe7d77dd7aa849cd230"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "cc9e4a684ac451bcfbb02bd5dd6f1bb83b234d0cb5cf7eea16a4212edae49c72"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_pinstripe.png",
+   "bytes": 145572,
+   "sha256": "18eeecc7ddab42fd87ef5ba9aef0912ddfe1ea48c0333d88c8f0c0d63d1f5179"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_pitting.png",
+   "bytes": 165764,
+   "sha256": "09bb545f02553f5fb2a7c62e3b7e344d543497b43c3610f18b5953847f075b82"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_rubber_cracks.png",
+   "bytes": 153911,
+   "sha256": "0c5fb1e3efd8b9c6ac4bcebb14062d81148204a7d895b3db060ab5380d997619"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_rust.png",
+   "bytes": 82173,
+   "sha256": "ee0309fd60ac36e2832ab71968abf24f954ac901076d4293298e6f88749d35a0"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_rust_stain.png",
+   "bytes": 232279,
+   "sha256": "04e05639dc21aa0e7da67f407de800793065e8ba792a1ac132d055fe4bd3db5f"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_scratches.png",
+   "bytes": 1534431,
+   "sha256": "58ad8662dde64e9424ff5ba3debe5b6ccf8c7b6dc8d8db254ff55832133ce34f"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_seat_seams.png",
+   "bytes": 118962,
+   "sha256": "d32ec4894f2a90be9812b5aed8301d1a30a26ffe5514b867125b0fb86a3ebe63"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_splash.png",
+   "bytes": 137072,
+   "sha256": "e09bb66fb927c7f2858b3790b80ce75cbe4e67e05783acbf5b45bdda03f7e35e"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_stitching.png",
+   "bytes": 114818,
+   "sha256": "6ab01da4d8c2cbc0b5594fc417d3f9ce24e0a581a76f08081d3c9d2ff7a37987"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_sun_fade.png",
+   "bytes": 273889,
+   "sha256": "60d830c3aad48cc29d56c127b04d71b883337c23dbd88625199afa864d99d0b6"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "c42c3d2d4c9e02c6ad4f6a9b9c0b7b6176b0d0d4876da9e04d74df3a90202b76"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_two_tone.png",
+   "bytes": 128295,
+   "sha256": "4288a6705ae03539149e3647de904eb8953c5ec625227a2d267c44adeb73a61e"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Body_uv_fade.png",
+   "bytes": 171500,
+   "sha256": "3565dfeff16195cfadee89f65753573511e5d96a3a51e21bf9510f4d6051a5c6"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_chip_metal.png",
+   "bytes": 281864,
+   "sha256": "1f599fa077349fec32b375bc38acacec445950b6dc652633a2abe49b17716aba"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_chip_primer.png",
+   "bytes": 298419,
+   "sha256": "5e9974f4aa5d21d32b084a933b2d54dd857bbac737acf88e423208e50eac670c"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_chip_rust.png",
+   "bytes": 313527,
+   "sha256": "577c3bcf4fbb5d981d440f48487c6fb1b5c8f9cb61380a9257d0ad0af7ea3ee3"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_decals.png",
+   "bytes": 87811,
+   "sha256": "c1b0446bbb3f8d140122729d76fd6080ae56cffa3cc565e81a6def8a26c3e5bb"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_disc_swept.png",
+   "bytes": 791530,
+   "sha256": "2b4f58461ce1bccc34b102fb72b684f9722c0fe9a82f76132f56bfb9ba7e49ae"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_dust.png",
+   "bytes": 4939332,
+   "sha256": "f8631907b1c4a46c61ba6499d89164f5ccae8c94d22ca19832ba984c46e33127"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_edge_polish.png",
+   "bytes": 2937489,
+   "sha256": "f659e038d8934c9d7ab915165838934f99a2e877b7566a05b2c519ebb6b193da"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_grime.png",
+   "bytes": 4590278,
+   "sha256": "8e8f998918ac4cdae41abebceacc8c3f604d60d0a27a9a9e72480ea02dcb4d9a"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_mud.png",
+   "bytes": 742022,
+   "sha256": "60a6ba2a90005e316b3570572c08d178f6c4e2829810b1076f3b5382f9969db1"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_oil.png",
+   "bytes": 146674,
+   "sha256": "b929180531ba03682489fc664eb9789060bf563cc13e5bf0e79e9ba57c0d56c0"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_oxide.png",
+   "bytes": 377745,
+   "sha256": "7caf28eaf6196293424cdd21b4d96f5c65e5942c03dddfbf0c326286326af1bb"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_pitting.png",
+   "bytes": 428500,
+   "sha256": "8bb3b5c008e440bff827755150941cc3ba0225c26041b89957b4aeb57995a32e"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_rubber_cracks.png",
+   "bytes": 733519,
+   "sha256": "8ec78d6ec9251c8ff498af024574f76d7d70fb22d7817eec7e58edbc8c5f93f2"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_rust.png",
+   "bytes": 259160,
+   "sha256": "7f05d9cc33a7a4de746ebc736ba9d32724a48d2ff82e97231003cd2383d3ad7c"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_rust_stain.png",
+   "bytes": 286527,
+   "sha256": "02389d9ac70b2f80e9a53e24efdc6baef786942499fe00cc66f7bdff26c5f570"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_scratches.png",
+   "bytes": 726323,
+   "sha256": "557396d9585699a5be1dfc0ee665ed8bbcaacf9df15e63700f476511f8d52935"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_splash.png",
+   "bytes": 2850348,
+   "sha256": "ad88f95ec3d8f713ef3a581ac37e132468a7cf7d6c560fb22cb36019e2835e28"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "fb03268e6b1ec3d60366d07b510382f24ad95cfac971814f0422d5543f2900e6"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_tread_dust.png",
+   "bytes": 705478,
+   "sha256": "2b4a04588715eb41d24252aeb96f5596955a683f11d88843616632c798473757"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Chassis_uv_fade.png",
+   "bytes": 80137,
+   "sha256": "5c0c4f0ac66e44f91bb17272ffa3d0fd5cdac37734fffea297671f1c511807d5"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_chain_grease.png",
+   "bytes": 288771,
+   "sha256": "c96a82ad2ee72da260a59ad451e52c4518efa5d3c2bcd86bdff9f9948d529d46"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_chip_metal.png",
+   "bytes": 189451,
+   "sha256": "b9758c87007d6c0fe6d87766dcb58ccd134d05925e9f6909dade23b003295992"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_chip_primer.png",
+   "bytes": 198393,
+   "sha256": "32c239e6c83f3544446104db1e14d477f113b901e625b9b0517884e5768f56a5"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_chip_rust.png",
+   "bytes": 211735,
+   "sha256": "5d285bfcd66426abbaa090dbdead2e01a4c3a1909fba20f643f1f0d1ec1c3f8e"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_decals.png",
+   "bytes": 92248,
+   "sha256": "fdb2f3543e683bead3f45e287f3a485444f54f56a1a932b6be79fb36edddd883"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_dust.png",
+   "bytes": 4856251,
+   "sha256": "449f1859c0effb851546ed8dffb9cea000581d0ef4bb621503cf7787074b8c4c"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_edge_polish.png",
+   "bytes": 2015776,
+   "sha256": "d239c26a1ca9e9e7edac1b837f487d6bd3ec8fb32851ab24f7dff5518530c43d"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_fin_stain.png",
+   "bytes": 1597834,
+   "sha256": "aa62c821694f45704638a1493d6e86499e6395ee5ae3079ba3fd836ece250fbb"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_grime.png",
+   "bytes": 3862319,
+   "sha256": "632bce157355680b612587990809b751456ba6a98def8158c87a9318173fea51"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_heat_tint.png",
+   "bytes": 164085,
+   "sha256": "d3a1dbdb0d98d2a3a95e6946a7c260d49159d30339c9fbd5fcf4cf3d51e4ad31"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_mud.png",
+   "bytes": 79050,
+   "sha256": "1ac369e64c43a46cf245c2f8fdb8750f6ddd49185c1904f896990ff49ef13c2a"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_oil.png",
+   "bytes": 340862,
+   "sha256": "f3fc835244d075c76b04dd4f3be62d7e4ad363451312eb6878d453215cbc623c"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_oxide.png",
+   "bytes": 2035991,
+   "sha256": "57177da1fc31d21a50df963de931fbca9dfcd4da3c87e547aeff861f0db41f14"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_pitting.png",
+   "bytes": 460343,
+   "sha256": "92466f02175c2449e8367f5ecf8e76dfee797f0fc0e8b23ae48746ffddc9bb37"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_rubber_cracks.png",
+   "bytes": 193576,
+   "sha256": "3c1476b07340c6f0e1586e5ba68e13806a5e4adf197b684ef91162a5d0b81a8c"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_rust.png",
+   "bytes": 580020,
+   "sha256": "68c4ffb472cddc6fc03e4960e11211170bceee401818d22d27253f1ac95dbf2f"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_rust_stain.png",
+   "bytes": 174221,
+   "sha256": "08cb018266671423a93308fc3cadf9f2f59904db7576ab5feadd74336ecdeadc"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_scratches.png",
+   "bytes": 1653526,
+   "sha256": "046be10cebfbc9f2450c70e04c8be16eb08dc5b109830d55615b94952a1dd914"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_splash.png",
+   "bytes": 1667752,
+   "sha256": "6f32eea575dd641ee9293b2def5fc79ed7dd56d2b71bec0b515e416f7ae9c670"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_sun_fade.png",
+   "bytes": 79823,
+   "sha256": "3d7a815e6fd2edbe3efb9d26503783329cfcfd3ade15a1755ca2ac8d40773094"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "afc06cbe96d475427615e333d26604d9a4386c7fcb839d1df70d782f72a552f2"
+  },
+  {
+   "path": "painter/layer_masks/Motorcycle_Engine_uv_fade.png",
+   "bytes": 91616,
+   "sha256": "a00ce533792712bd552d2ad6447fce03f0f6d3617c182b4498ab13636a8581b9"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4817627,
+   "sha256": "c62ddb76a1d62af3696518e0ca50553a2c6ce4bb478e79ce4c210271ab5c5046"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 5252116,
+   "sha256": "766a7959ab0c0a9c470c2c0067d0c478ce557ad8eee83774165ee1a0afdb294a"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 363021,
+   "sha256": "0bd2143e671583af4b1f1effa142a096c7a35b82b51324ff7b74650bccedd00c"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 9460943,
+   "sha256": "6b44c01f65951f89e3126130a4afb970414312c9a7d64528db2cbc334a72c7ef"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1621385,
+   "sha256": "ea485e0cbe1b36775ce00d4fab2ee4c26a25b55470064fe29b19cbf091b36d3e"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 4013955,
+   "sha256": "5e09307c0947c36df0081d48616951bef305931083302367ff4de74fead3dba1"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_ambient_occlusion.png",
+   "bytes": 5522328,
+   "sha256": "e912248c4cb5393cc864ef2d1b72c9a8fbdfc367e4ab412405eaa8d0f9347ac7"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_curvature.png",
+   "bytes": 8081152,
+   "sha256": "2ec45a35885cecfd884178b5512c7d99ea19de629e51ecce65b07bf95062bcad"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_id.png",
+   "bytes": 456781,
+   "sha256": "c5b1e2412c355d5c63288e9d4098d1faf0b0e445111c31b2dea877f769a3b55c"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_normal_base.png",
+   "bytes": 12314383,
+   "sha256": "3476a023ffb7efd16a9e9757efbef05208e886e1de55005222b9a2c044920843"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_position.png",
+   "bytes": 2318111,
+   "sha256": "d14ad92f4f57fc308e8a4823b1adc5db9397b8c104d31a338a2a68e54fbe6d95"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_world_space_normals.png",
+   "bytes": 5252428,
+   "sha256": "951d052161b2cfd86b25860ba0de618e071a78e9c2ed2a6c6dbc3bc07d93ce48"
+  },
+  {
+   "path": "painter/mesh_maps/engine_ambient_occlusion.png",
+   "bytes": 4996015,
+   "sha256": "0d8efa0c06440d9c1f0e413607a1b9957487215415f6af760d80b34f7baa17f5"
+  },
+  {
+   "path": "painter/mesh_maps/engine_curvature.png",
+   "bytes": 7072783,
+   "sha256": "d95a5e9e0fd1c069a53d36ca88de17c7d26d181860517fc5c7e406b7402bf7cf"
+  },
+  {
+   "path": "painter/mesh_maps/engine_id.png",
+   "bytes": 349796,
+   "sha256": "f14b81776a024547b80ceaca0d8bbbc66637b105300a90582c5037f4949128f9"
+  },
+  {
+   "path": "painter/mesh_maps/engine_normal_base.png",
+   "bytes": 9961670,
+   "sha256": "1bca965ae59e384ebdb46c85cb8840301f3628c3e5fbd84c09e4df6246fec51f"
+  },
+  {
+   "path": "painter/mesh_maps/engine_position.png",
+   "bytes": 1740739,
+   "sha256": "0474e5cbe5652e0114e3bf55444d46b12b9bc41e7c374c9aaab05234719a4ef3"
+  },
+  {
+   "path": "painter/mesh_maps/engine_world_space_normals.png",
+   "bytes": 2794986,
+   "sha256": "dd187abba3ea9a3de543aba914c6a24adb025aba4418889f5c6e158af87e4d51"
+  },
+  {
+   "path": "renders/engine.png",
+   "bytes": 2310144,
+   "sha256": "9a26288b2080a799135827e07be4c4289e01e5859cb6ca385788540806e1ff92"
+  },
+  {
+   "path": "renders/gauges.png",
+   "bytes": 1950759,
+   "sha256": "3799593f6c51d569091fc329500432bb48b74d0f6de4eb31dba62eb6e7de0d8f"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2596821,
+   "sha256": "ef09ce561bdf5930f4f615d9494fffbc9c413aa4ab8e6486d31ad91f131d851b"
+  },
+  {
+   "path": "renders/primary.png",
+   "bytes": 2282880,
+   "sha256": "e4006ce3ba74dbf63c5cce8e115d7f7c7a41219ed9ad35dfbd75deb53932ec52"
+  },
+  {
+   "path": "renders/right.png",
+   "bytes": 2596359,
+   "sha256": "4decbe28095d9e96ff6303281e7aa0d26970b61f0c9325f8227e529ba672b95d"
+  },
+  {
+   "path": "renders/seat.png",
+   "bytes": 2327196,
+   "sha256": "8e8cba065f16d294dd785a60c5bde5646f5819a67b03de3ced1492d58567b35c"
+  },
+  {
+   "path": "textures/T_Motorcycle_Body_BaseColor.png",
+   "bytes": 11276176,
+   "sha256": "ef8bf96ada6edb66b7bcc4a391db0dfe76d493e0fa900a528555d585ecfa55dc"
+  },
+  {
+   "path": "textures/T_Motorcycle_Body_Emissive.png",
+   "bytes": 296924,
+   "sha256": "bfd2f58c1c3a128bb5bb7cdae07cc4a555ebeaf8bf82caca49c4978fe0f9c654"
+  },
+  {
+   "path": "textures/T_Motorcycle_Body_Height.png",
+   "bytes": 15834400,
+   "sha256": "65b6148e0e0aeb2ef6ccd8797c0f95a2c1a2e07910e131bd055d406d66b45a49"
+  },
+  {
+   "path": "textures/T_Motorcycle_Body_Normal.png",
+   "bytes": 16005633,
+   "sha256": "3d49f499a03f4995174b05069bba9920595194a86c31f8191aec82599da02c7c"
+  },
+  {
+   "path": "textures/T_Motorcycle_Body_ORM.png",
+   "bytes": 14254519,
+   "sha256": "647f9c4560525449d88e25fed64f3e3ac6bddb69913c87644dc475a722a374ea"
+  },
+  {
+   "path": "textures/T_Motorcycle_Chassis_BaseColor.png",
+   "bytes": 14953297,
+   "sha256": "f94c54322ee02a1c9c196483b4e1ec2a6d5d3fde5e807665c8fc85c3e390eab9"
+  },
+  {
+   "path": "textures/T_Motorcycle_Chassis_Height.png",
+   "bytes": 18119903,
+   "sha256": "08fb8a5acdebe8de826cb1fac391a0f0ee5425add574845f83fe2df2e33aefd4"
+  },
+  {
+   "path": "textures/T_Motorcycle_Chassis_Normal.png",
+   "bytes": 17751037,
+   "sha256": "cb5793a9e85930d584021bc0dcbca10a6d6080f8018e91092393a02c2627f865"
+  },
+  {
+   "path": "textures/T_Motorcycle_Chassis_ORM.png",
+   "bytes": 18912529,
+   "sha256": "510990557e7c37e0eabec2e9a68c3c2aa3060bbfe220b3e0fe345faa8f1cb0dd"
+  },
+  {
+   "path": "textures/T_Motorcycle_Engine_BaseColor.png",
+   "bytes": 14973575,
+   "sha256": "69da3a72b1868ff50d000f2b3c19a2686e5994e470b187bd6b2819012a796bb0"
+  },
+  {
+   "path": "textures/T_Motorcycle_Engine_Height.png",
+   "bytes": 19984112,
+   "sha256": "3598954bf6da3cb05ce8d11ce50b2dc9b02d5b778bfbc4f2b7334a070025f038"
+  },
+  {
+   "path": "textures/T_Motorcycle_Engine_Normal.png",
+   "bytes": 18745908,
+   "sha256": "8b78be11b8815bd6bc1c0a6790f97c87d3d9211b2d1ef8086f8e234e0bcafe81"
+  },
+  {
+   "path": "textures/T_Motorcycle_Engine_ORM.png",
+   "bytes": 19543357,
+   "sha256": "63ba5a088f9c4e557b5fef0b71084ca80d0d5ee14d56f92ac36a0a6dd85d393c"
+  }
+ ]
+}

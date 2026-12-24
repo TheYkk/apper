@@ -1,0 +1,102 @@
+{
+ "canakkale_1915_bridge": {
+  "name": "1915 Çanakkale Bridge",
+  "lat": 40.339677,
+  "lon": 26.636822,
+  "heading_of_plus_x_deg": 123.4,
+  "plus_x_points_to": "Asia (Lapseki)",
+  "y0_is": "sea level",
+  "main_span_m": 2023,
+  "source": "OpenStreetMap outline"
+ },
+ "15_july_martyrs_bridge": {
+  "name": "15 July Martyrs (Bosphorus) Bridge",
+  "lat": 41.045579,
+  "lon": 29.034302,
+  "heading_of_plus_x_deg": 141.8,
+  "plus_x_points_to": "Asia (Beylerbeyi)",
+  "y0_is": "sea level",
+  "main_span_m": 1074,
+  "source": "OpenStreetMap outline"
+ },
+ "yavuz_sultan_selim_bridge": {
+  "name": "Yavuz Sultan Selim Bridge",
+  "lat": 41.203069,
+  "lon": 29.11174,
+  "heading_of_plus_x_deg": 121.0,
+  "plus_x_points_to": "Asia",
+  "y0_is": "sea level",
+  "main_span_m": 1408,
+  "source": "OpenStreetMap outline"
+ },
+ "varda_viaduct": {
+  "name": "Varda Viaduct",
+  "lat": 37.243,
+  "lon": 34.97684,
+  "heading_of_plus_x_deg": null,
+  "plus_x_points_to": "one end; heading not confirmed, the viaduct runs roughly north-south",
+  "y0_is": "valley floor",
+  "main_span_m": 30,
+  "source": "Wikipedia coordinates"
+ },
+ "malabadi_bridge": {
+  "name": "Malabadi Bridge",
+  "lat": 38.153522,
+  "lon": 41.20377,
+  "heading_of_plus_x_deg": 25.9,
+  "plus_x_points_to": "north-east bank",
+  "y0_is": "low water level",
+  "main_span_m": 40.86,
+  "source": "OpenStreetMap outline"
+ },
+ "golden_gate_bridge": {
+  "name": "Golden Gate Bridge",
+  "lat": 37.819752,
+  "lon": -122.478611,
+  "heading_of_plus_x_deg": 354.7,
+  "plus_x_points_to": "north (Marin)",
+  "y0_is": "sea level",
+  "main_span_m": 1280.2,
+  "source": "OpenStreetMap outline"
+ },
+ "sydney_harbour_bridge": {
+  "name": "Sydney Harbour Bridge",
+  "lat": -33.852457,
+  "lon": 151.210778,
+  "heading_of_plus_x_deg": 207.5,
+  "plus_x_points_to": "south (Dawes Point), so the rail tracks fall on the west side",
+  "y0_is": "sea level",
+  "main_span_m": 503,
+  "source": "OpenStreetMap outline"
+ },
+ "tower_bridge": {
+  "name": "Tower Bridge",
+  "lat": 51.505517,
+  "lon": -0.075366,
+  "heading_of_plus_x_deg": 22.9,
+  "plus_x_points_to": "north bank",
+  "y0_is": "high water level",
+  "main_span_m": 61,
+  "source": "OpenStreetMap outline"
+ },
+ "millau_viaduct": {
+  "name": "Millau Viaduct",
+  "lat": 44.079969,
+  "lon": 3.022341,
+  "heading_of_plus_x_deg": 173.75,
+  "plus_x_points_to": "south (Larzac)",
+  "y0_is": "base of pier P2",
+  "main_span_m": 342,
+  "source": "OpenStreetMap outline"
+ },
+ "forth_bridge": {
+  "name": "Forth Bridge",
+  "lat": 56.000976,
+  "lon": -3.388833,
+  "heading_of_plus_x_deg": 345.0,
+  "plus_x_points_to": "north (Fife)",
+  "y0_is": "high water level",
+  "main_span_m": 521.2,
+  "source": "OpenStreetMap outline"
+ }
+}

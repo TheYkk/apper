@@ -1,0 +1,15 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="halisaha_model.gd" id="s"]
+[ext_resource type="PackedScene" path="halisaha_07_mini_stadyum_LOD0.glb" id="0"]
+[ext_resource type="PackedScene" path="halisaha_07_mini_stadyum_LOD1.glb" id="1"]
+[ext_resource type="PackedScene" path="halisaha_07_mini_stadyum_LOD2.glb" id="2"]
+
+[node name="halisaha_07_mini_stadyum" type="Node3D"]
+script = ExtResource("s")
+
+[node name="LOD0" parent="." instance=ExtResource("0")]
+
+[node name="LOD1" parent="." instance=ExtResource("1")]
+
+[node name="LOD2" parent="." instance=ExtResource("2")]

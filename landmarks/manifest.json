@@ -1,0 +1,1784 @@
+[
+ {
+  "id": "anitkabir",
+  "name": "Anıtkabir",
+  "place": "Ankara, Turkey",
+  "lat": 39.925106,
+  "lon": 32.837121,
+  "heading": 232.4,
+  "godot_rotation_y": 307.6,
+  "heading_source": "outline",
+  "height_m": 32.2,
+  "footprint_m": [
+   451.7,
+   219.6
+  ],
+  "foundation_below_ground_m": 4.9,
+  "lods": [
+   {
+    "file": "anitkabir/anitkabir.glb",
+    "triangles": 49470,
+    "texture": 4096
+   },
+   {
+    "file": "anitkabir/anitkabir_lod1.glb",
+    "triangles": 29234,
+    "texture": 2048
+   },
+   {
+    "file": "anitkabir/anitkabir_lod2.glb",
+    "triangles": 5612,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "atakule",
+  "name": "Atakule",
+  "place": "Ankara, Turkey",
+  "lat": 39.886135,
+  "lon": 32.856137,
+  "heading": 180,
+  "godot_rotation_y": 0,
+  "heading_source": "outline",
+  "height_m": 125.0,
+  "footprint_m": [
+   181.8,
+   150.6
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "atakule/atakule.glb",
+    "triangles": 20843,
+    "texture": 4096
+   },
+   {
+    "file": "atakule/atakule_lod1.glb",
+    "triangles": 13122,
+    "texture": 2048
+   },
+   {
+    "file": "atakule/atakule_lod2.glb",
+    "triangles": 3570,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "kocatepe_mosque",
+  "name": "Kocatepe Mosque",
+  "place": "Ankara, Turkey",
+  "lat": 39.91661,
+  "lon": 32.860752,
+  "heading": 339.5,
+  "godot_rotation_y": 200.5,
+  "heading_source": "outline",
+  "height_m": 91.9,
+  "footprint_m": [
+   113.0,
+   142.5
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "kocatepe_mosque/kocatepe_mosque.glb",
+    "triangles": 111721,
+    "texture": 4096
+   },
+   {
+    "file": "kocatepe_mosque/kocatepe_mosque_lod1.glb",
+    "triangles": 44498,
+    "texture": 2048
+   },
+   {
+    "file": "kocatepe_mosque/kocatepe_mosque_lod2.glb",
+    "triangles": 11997,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "tbmm",
+  "name": "Grand National Assembly (TBMM)",
+  "place": "Ankara, Turkey",
+  "lat": 39.911802,
+  "lon": 32.851076,
+  "heading": 13.1,
+  "godot_rotation_y": 166.9,
+  "heading_source": "outline and photo",
+  "height_m": 32.0,
+  "footprint_m": [
+   266.8,
+   209.4
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "tbmm/tbmm.glb",
+    "triangles": 41922,
+    "texture": 4096
+   },
+   {
+    "file": "tbmm/tbmm_lod1.glb",
+    "triangles": 41917,
+    "texture": 2048
+   },
+   {
+    "file": "tbmm/tbmm_lod2.glb",
+    "triangles": 7655,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "presidential_complex",
+  "name": "Presidential Complex",
+  "place": "Ankara, Turkey",
+  "lat": 39.930947,
+  "lon": 32.799069,
+  "heading": 66.3,
+  "godot_rotation_y": 113.7,
+  "heading_source": "outline",
+  "height_m": 36.5,
+  "footprint_m": [
+   170.0,
+   150.0
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "presidential_complex/presidential_complex.glb",
+    "triangles": 14507,
+    "texture": 4096
+   },
+   {
+    "file": "presidential_complex/presidential_complex_lod1.glb",
+    "triangles": 13679,
+    "texture": 2048
+   },
+   {
+    "file": "presidential_complex/presidential_complex_lod2.glb",
+    "triangles": 5345,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "hagia_sophia",
+  "name": "Hagia Sophia",
+  "place": "Istanbul, Turkey",
+  "lat": 41.008514,
+  "lon": 28.97999,
+  "heading": 303.9,
+  "godot_rotation_y": 236.1,
+  "heading_source": "outline",
+  "height_m": 62.0,
+  "footprint_m": [
+   104.0,
+   122.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "hagia_sophia/hagia_sophia.glb",
+    "triangles": 52262,
+    "texture": 4096
+   },
+   {
+    "file": "hagia_sophia/hagia_sophia_lod1.glb",
+    "triangles": 25352,
+    "texture": 2048
+   },
+   {
+    "file": "hagia_sophia/hagia_sophia_lod2.glb",
+    "triangles": 7788,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "blue_mosque",
+  "name": "Blue Mosque",
+  "place": "Istanbul, Turkey",
+  "lat": 41.005283,
+  "lon": 28.976824,
+  "heading": 313.6,
+  "godot_rotation_y": 226.4,
+  "heading_source": "outline",
+  "height_m": 66.3,
+  "footprint_m": [
+   78.0,
+   136.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "blue_mosque/blue_mosque.glb",
+    "triangles": 142647,
+    "texture": 4096
+   },
+   {
+    "file": "blue_mosque/blue_mosque_lod1.glb",
+    "triangles": 59159,
+    "texture": 2048
+   },
+   {
+    "file": "blue_mosque/blue_mosque_lod2.glb",
+    "triangles": 17002,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "suleymaniye_mosque",
+  "name": "Süleymaniye Mosque",
+  "place": "Istanbul, Turkey",
+  "lat": 41.016118,
+  "lon": 28.963971,
+  "heading": 317.6,
+  "godot_rotation_y": 222.4,
+  "heading_source": "outline",
+  "height_m": 76.3,
+  "footprint_m": [
+   96.0,
+   150.0
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "suleymaniye_mosque/suleymaniye_mosque.glb",
+    "triangles": 138898,
+    "texture": 4096
+   },
+   {
+    "file": "suleymaniye_mosque/suleymaniye_mosque_lod1.glb",
+    "triangles": 57013,
+    "texture": 2048
+   },
+   {
+    "file": "suleymaniye_mosque/suleymaniye_mosque_lod2.glb",
+    "triangles": 17384,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "camlica_mosque",
+  "name": "Çamlıca Mosque",
+  "place": "Istanbul, Turkey",
+  "lat": 41.034313,
+  "lon": 29.070411,
+  "heading": 331.6,
+  "godot_rotation_y": 208.4,
+  "heading_source": "outline",
+  "height_m": 110.3,
+  "footprint_m": [
+   191.0,
+   208.5
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "camlica_mosque/camlica_mosque.glb",
+    "triangles": 154206,
+    "texture": 4096
+   },
+   {
+    "file": "camlica_mosque/camlica_mosque_lod1.glb",
+    "triangles": 63746,
+    "texture": 2048
+   },
+   {
+    "file": "camlica_mosque/camlica_mosque_lod2.glb",
+    "triangles": 22304,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "ortakoy_mosque",
+  "name": "Ortaköy Mosque",
+  "place": "Istanbul, Turkey",
+  "lat": 41.047284,
+  "lon": 29.026827,
+  "heading": 321.3,
+  "godot_rotation_y": 218.7,
+  "heading_source": "outline",
+  "height_m": 43.4,
+  "footprint_m": [
+   30.0,
+   46.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "ortakoy_mosque/ortakoy_mosque.glb",
+    "triangles": 49510,
+    "texture": 4096
+   },
+   {
+    "file": "ortakoy_mosque/ortakoy_mosque_lod1.glb",
+    "triangles": 13770,
+    "texture": 2048
+   },
+   {
+    "file": "ortakoy_mosque/ortakoy_mosque_lod2.glb",
+    "triangles": 4092,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "galata_tower",
+  "name": "Galata Tower",
+  "place": "Istanbul, Turkey",
+  "lat": 41.025634,
+  "lon": 28.974214,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round",
+  "height_m": 66.9,
+  "footprint_m": [
+   27.0,
+   27.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "galata_tower/galata_tower.glb",
+    "triangles": 11839,
+    "texture": 4096
+   },
+   {
+    "file": "galata_tower/galata_tower_lod1.glb",
+    "triangles": 7935,
+    "texture": 2048
+   },
+   {
+    "file": "galata_tower/galata_tower_lod2.glb",
+    "triangles": 1791,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "maidens_tower",
+  "name": "Maiden's Tower",
+  "place": "Istanbul, Turkey",
+  "lat": 41.021094,
+  "lon": 29.004115,
+  "heading": 260.9,
+  "godot_rotation_y": 279.1,
+  "heading_source": "axis from outline, side assumed",
+  "height_m": 34.0,
+  "footprint_m": [
+   61.5,
+   37.6
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "maidens_tower/maidens_tower.glb",
+    "triangles": 17762,
+    "texture": 4096
+   },
+   {
+    "file": "maidens_tower/maidens_tower_lod1.glb",
+    "triangles": 9974,
+    "texture": 2048
+   },
+   {
+    "file": "maidens_tower/maidens_tower_lod2.glb",
+    "triangles": 1464,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "dolmabahce_palace",
+  "name": "Dolmabahçe Palace",
+  "place": "Istanbul, Turkey",
+  "lat": 41.03909,
+  "lon": 29.000551,
+  "heading": 158.4,
+  "godot_rotation_y": 21.6,
+  "heading_source": "outline",
+  "height_m": 33.9,
+  "footprint_m": [
+   292.4,
+   66.8
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "dolmabahce_palace/dolmabahce_palace.glb",
+    "triangles": 190701,
+    "texture": 4096
+   },
+   {
+    "file": "dolmabahce_palace/dolmabahce_palace_lod1.glb",
+    "triangles": 54869,
+    "texture": 2048
+   },
+   {
+    "file": "dolmabahce_palace/dolmabahce_palace_lod2.glb",
+    "triangles": 17372,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "camlica_tower",
+  "name": "Çamlıca Tower",
+  "place": "Istanbul, Turkey",
+  "lat": 41.016372,
+  "lon": 29.065541,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round",
+  "height_m": 369.0,
+  "footprint_m": [
+   116.0,
+   98.6
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "camlica_tower/camlica_tower.glb",
+    "triangles": 31667,
+    "texture": 4096
+   },
+   {
+    "file": "camlica_tower/camlica_tower_lod1.glb",
+    "triangles": 18705,
+    "texture": 2048
+   },
+   {
+    "file": "camlica_tower/camlica_tower_lod2.glb",
+    "triangles": 6274,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "istanbul_sapphire",
+  "name": "Istanbul Sapphire",
+  "place": "Istanbul, Turkey",
+  "lat": 41.084994,
+  "lon": 29.005953,
+  "heading": 177.4,
+  "godot_rotation_y": 2.6,
+  "heading_source": "outline",
+  "height_m": 261.0,
+  "footprint_m": [
+   146.0,
+   62.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "istanbul_sapphire/istanbul_sapphire.glb",
+    "triangles": 5605,
+    "texture": 4096
+   },
+   {
+    "file": "istanbul_sapphire/istanbul_sapphire_lod1.glb",
+    "triangles": 1243,
+    "texture": 2048
+   },
+   {
+    "file": "istanbul_sapphire/istanbul_sapphire_lod2.glb",
+    "triangles": 529,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "haydarpasa_station",
+  "name": "Haydarpaşa Station",
+  "place": "Istanbul, Turkey",
+  "lat": 40.99623,
+  "lon": 29.01874,
+  "heading": 233.7,
+  "godot_rotation_y": 306.3,
+  "heading_source": "outline",
+  "height_m": 39.8,
+  "footprint_m": [
+   90.0,
+   104.0
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "haydarpasa_station/haydarpasa_station.glb",
+    "triangles": 55873,
+    "texture": 4096
+   },
+   {
+    "file": "haydarpasa_station/haydarpasa_station_lod1.glb",
+    "triangles": 36969,
+    "texture": 2048
+   },
+   {
+    "file": "haydarpasa_station/haydarpasa_station_lod2.glb",
+    "triangles": 7133,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "rumeli_fortress",
+  "name": "Rumeli Fortress",
+  "place": "Istanbul, Turkey",
+  "lat": 41.084746,
+  "lon": 29.056135,
+  "heading": 95.2,
+  "godot_rotation_y": 84.8,
+  "heading_source": "outline",
+  "height_m": 72.4,
+  "footprint_m": [
+   251.0,
+   128.5
+  ],
+  "foundation_below_ground_m": 13.0,
+  "lods": [
+   {
+    "file": "rumeli_fortress/rumeli_fortress.glb",
+    "triangles": 23530,
+    "texture": 4096
+   },
+   {
+    "file": "rumeli_fortress/rumeli_fortress_lod1.glb",
+    "triangles": 16923,
+    "texture": 2048
+   },
+   {
+    "file": "rumeli_fortress/rumeli_fortress_lod2.glb",
+    "triangles": 3278,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "valens_aqueduct",
+  "name": "Aqueduct of Valens",
+  "place": "Istanbul, Turkey",
+  "lat": 41.016161,
+  "lon": 28.955175,
+  "heading": 214.9,
+  "godot_rotation_y": 325.1,
+  "heading_source": "outline (same from both sides)",
+  "height_m": 29.7,
+  "footprint_m": [
+   600.0,
+   16.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "valens_aqueduct/valens_aqueduct.glb",
+    "triangles": 19042,
+    "texture": 4096
+   },
+   {
+    "file": "valens_aqueduct/valens_aqueduct_lod1.glb",
+    "triangles": 15806,
+    "texture": 2048
+   },
+   {
+    "file": "valens_aqueduct/valens_aqueduct_lod2.glb",
+    "triangles": 10519,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "istanbul_airport_tower",
+  "name": "Istanbul Airport Control Tower",
+  "place": "Istanbul, Turkey",
+  "lat": 41.284057,
+  "lon": 28.71763,
+  "heading": 84.7,
+  "godot_rotation_y": 95.3,
+  "heading_source": "axis from outline, side assumed",
+  "height_m": 96.0,
+  "footprint_m": [
+   96.0,
+   82.6
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "istanbul_airport_tower/istanbul_airport_tower.glb",
+    "triangles": 12201,
+    "texture": 4096
+   },
+   {
+    "file": "istanbul_airport_tower/istanbul_airport_tower_lod1.glb",
+    "triangles": 5667,
+    "texture": 2048
+   },
+   {
+    "file": "istanbul_airport_tower/istanbul_airport_tower_lod2.glb",
+    "triangles": 2286,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "selimiye_mosque",
+  "name": "Selimiye Mosque",
+  "place": "Edirne, Turkey",
+  "lat": 41.677997,
+  "lon": 26.559288,
+  "heading": 320,
+  "godot_rotation_y": 220,
+  "heading_source": "outline",
+  "height_m": 73.7,
+  "footprint_m": [
+   84.0,
+   128.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "selimiye_mosque/selimiye_mosque.glb",
+    "triangles": 96541,
+    "texture": 4096
+   },
+   {
+    "file": "selimiye_mosque/selimiye_mosque_lod1.glb",
+    "triangles": 43831,
+    "texture": 2048
+   },
+   {
+    "file": "selimiye_mosque/selimiye_mosque_lod2.glb",
+    "triangles": 13383,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "bursa_ulu_cami",
+  "name": "Ulu Cami",
+  "place": "Bursa, Turkey",
+  "lat": 40.1839,
+  "lon": 29.061885,
+  "heading": 353.6,
+  "godot_rotation_y": 186.4,
+  "heading_source": "outline",
+  "height_m": 48.4,
+  "footprint_m": [
+   86.0,
+   78.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "bursa_ulu_cami/bursa_ulu_cami.glb",
+    "triangles": 74666,
+    "texture": 4096
+   },
+   {
+    "file": "bursa_ulu_cami/bursa_ulu_cami_lod1.glb",
+    "triangles": 30958,
+    "texture": 2048
+   },
+   {
+    "file": "bursa_ulu_cami/bursa_ulu_cami_lod2.glb",
+    "triangles": 7442,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "canakkale_martyrs_memorial",
+  "name": "Çanakkale Martyrs' Memorial",
+  "place": "Çanakkale, Turkey",
+  "lat": 40.049816,
+  "lon": 26.218374,
+  "heading": 66.4,
+  "godot_rotation_y": 113.6,
+  "heading_source": "four-way symmetric",
+  "height_m": 41.7,
+  "footprint_m": [
+   49.1,
+   94.5
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "canakkale_martyrs_memorial/canakkale_martyrs_memorial.glb",
+    "triangles": 10272,
+    "texture": 4096
+   },
+   {
+    "file": "canakkale_martyrs_memorial/canakkale_martyrs_memorial_lod1.glb",
+    "triangles": 10218,
+    "texture": 2048
+   },
+   {
+    "file": "canakkale_martyrs_memorial/canakkale_martyrs_memorial_lod2.glb",
+    "triangles": 573,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "library_of_celsus",
+  "name": "Library of Celsus",
+  "place": "Ephesus, Turkey",
+  "lat": 37.939207,
+  "lon": 27.340875,
+  "heading": 104.2,
+  "godot_rotation_y": 75.8,
+  "heading_source": "outline",
+  "height_m": 18.0,
+  "footprint_m": [
+   28.0,
+   23.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "library_of_celsus/library_of_celsus.glb",
+    "triangles": 18293,
+    "texture": 4096
+   },
+   {
+    "file": "library_of_celsus/library_of_celsus_lod1.glb",
+    "triangles": 3972,
+    "texture": 2048
+   },
+   {
+    "file": "library_of_celsus/library_of_celsus_lod2.glb",
+    "triangles": 436,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "izmir_clock_tower",
+  "name": "İzmir Clock Tower",
+  "place": "İzmir, Turkey",
+  "lat": 38.418877,
+  "lon": 27.128696,
+  "heading": 25.3,
+  "godot_rotation_y": 154.7,
+  "heading_source": "outline (same from all sides)",
+  "height_m": 25.1,
+  "footprint_m": [
+   15.1,
+   15.1
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "izmir_clock_tower/izmir_clock_tower.glb",
+    "triangles": 30599,
+    "texture": 4096
+   },
+   {
+    "file": "izmir_clock_tower/izmir_clock_tower_lod1.glb",
+    "triangles": 8238,
+    "texture": 2048
+   },
+   {
+    "file": "izmir_clock_tower/izmir_clock_tower_lod2.glb",
+    "triangles": 358,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "aspendos_theatre",
+  "name": "Aspendos Theatre",
+  "place": "Antalya, Turkey",
+  "lat": 36.93897,
+  "lon": 31.172382,
+  "heading": 90.9,
+  "godot_rotation_y": 89.1,
+  "heading_source": "outline",
+  "height_m": 27.6,
+  "footprint_m": [
+   110.0,
+   66.5
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "aspendos_theatre/aspendos_theatre.glb",
+    "triangles": 38579,
+    "texture": 4096
+   },
+   {
+    "file": "aspendos_theatre/aspendos_theatre_lod1.glb",
+    "triangles": 11170,
+    "texture": 2048
+   },
+   {
+    "file": "aspendos_theatre/aspendos_theatre_lod2.glb",
+    "triangles": 3901,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "hadrians_gate",
+  "name": "Hadrian's Gate",
+  "place": "Antalya, Turkey",
+  "lat": 36.885268,
+  "lon": 30.708552,
+  "heading": 48.2,
+  "godot_rotation_y": 131.8,
+  "heading_source": "outline",
+  "height_m": 17.7,
+  "footprint_m": [
+   46.4,
+   16.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "hadrians_gate/hadrians_gate.glb",
+    "triangles": 13266,
+    "texture": 4096
+   },
+   {
+    "file": "hadrians_gate/hadrians_gate_lod1.glb",
+    "triangles": 3205,
+    "texture": 2048
+   },
+   {
+    "file": "hadrians_gate/hadrians_gate_lod2.glb",
+    "triangles": 667,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "alanya_red_tower",
+  "name": "Red Tower",
+  "place": "Alanya, Turkey",
+  "lat": 36.536395,
+  "lon": 31.998251,
+  "heading": 59,
+  "godot_rotation_y": 121,
+  "heading_source": "outline (octagon)",
+  "height_m": 34.9,
+  "footprint_m": [
+   38.8,
+   38.8
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "alanya_red_tower/alanya_red_tower.glb",
+    "triangles": 1704,
+    "texture": 4096
+   },
+   {
+    "file": "alanya_red_tower/alanya_red_tower_lod1.glb",
+    "triangles": 1525,
+    "texture": 2048
+   },
+   {
+    "file": "alanya_red_tower/alanya_red_tower_lod2.glb",
+    "triangles": 567,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "mevlana_museum",
+  "name": "Mevlana Museum",
+  "place": "Konya, Turkey",
+  "lat": 37.870694,
+  "lon": 32.504806,
+  "heading": 268.3,
+  "godot_rotation_y": 271.7,
+  "heading_source": "outline",
+  "height_m": 35.9,
+  "footprint_m": [
+   74.0,
+   84.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "mevlana_museum/mevlana_museum.glb",
+    "triangles": 62434,
+    "texture": 4096
+   },
+   {
+    "file": "mevlana_museum/mevlana_museum_lod1.glb",
+    "triangles": 29502,
+    "texture": 2048
+   },
+   {
+    "file": "mevlana_museum/mevlana_museum_lod2.glb",
+    "triangles": 7317,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "cifte_minareli_medrese",
+  "name": "Çifte Minareli Medrese",
+  "place": "Erzurum, Turkey",
+  "lat": 39.905662,
+  "lon": 41.278382,
+  "heading": 348.6,
+  "godot_rotation_y": 191.4,
+  "heading_source": "outline",
+  "height_m": 25.6,
+  "footprint_m": [
+   54.0,
+   81.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "cifte_minareli_medrese/cifte_minareli_medrese.glb",
+    "triangles": 12685,
+    "texture": 4096
+   },
+   {
+    "file": "cifte_minareli_medrese/cifte_minareli_medrese_lod1.glb",
+    "triangles": 7946,
+    "texture": 2048
+   },
+   {
+    "file": "cifte_minareli_medrese/cifte_minareli_medrese_lod2.glb",
+    "triangles": 4494,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "ishak_pasha_palace",
+  "name": "Ishak Pasha Palace",
+  "place": "Doğubayazıt, Turkey",
+  "lat": 39.520357,
+  "lon": 44.129052,
+  "heading": 205.1,
+  "godot_rotation_y": 334.9,
+  "heading_source": "outline",
+  "height_m": 36.1,
+  "footprint_m": [
+   132.2,
+   76.7
+  ],
+  "foundation_below_ground_m": 16.0,
+  "lods": [
+   {
+    "file": "ishak_pasha_palace/ishak_pasha_palace.glb",
+    "triangles": 29415,
+    "texture": 4096
+   },
+   {
+    "file": "ishak_pasha_palace/ishak_pasha_palace_lod1.glb",
+    "triangles": 19665,
+    "texture": 2048
+   },
+   {
+    "file": "ishak_pasha_palace/ishak_pasha_palace_lod2.glb",
+    "triangles": 4806,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "eiffel_tower",
+  "name": "Eiffel Tower",
+  "place": "Paris, France",
+  "lat": 48.85826,
+  "lon": 2.2945,
+  "heading": 44.1,
+  "godot_rotation_y": 135.9,
+  "heading_source": "outline",
+  "height_m": 330.0,
+  "footprint_m": [
+   131.0,
+   131.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "eiffel_tower/eiffel_tower.glb",
+    "triangles": 69227,
+    "texture": 4096
+   },
+   {
+    "file": "eiffel_tower/eiffel_tower_lod1.glb",
+    "triangles": 21727,
+    "texture": 2048
+   },
+   {
+    "file": "eiffel_tower/eiffel_tower_lod2.glb",
+    "triangles": 10696,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "arc_de_triomphe",
+  "name": "Arc de Triomphe",
+  "place": "Paris, France",
+  "lat": 48.873779,
+  "lon": 2.295039,
+  "heading": 115.2,
+  "godot_rotation_y": 64.8,
+  "heading_source": "outline",
+  "height_m": 49.7,
+  "footprint_m": [
+   120.0,
+   120.0
+  ],
+  "foundation_below_ground_m": 2.0,
+  "lods": [
+   {
+    "file": "arc_de_triomphe/arc_de_triomphe.glb",
+    "triangles": 26389,
+    "texture": 4096
+   },
+   {
+    "file": "arc_de_triomphe/arc_de_triomphe_lod1.glb",
+    "triangles": 7958,
+    "texture": 2048
+   },
+   {
+    "file": "arc_de_triomphe/arc_de_triomphe_lod2.glb",
+    "triangles": 5525,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "elizabeth_tower_big_ben",
+  "name": "Elizabeth Tower (Big Ben)",
+  "place": "London, UK",
+  "lat": 51.500701,
+  "lon": -0.124573,
+  "heading": 6.3,
+  "godot_rotation_y": 173.7,
+  "heading_source": "outline",
+  "height_m": 96.3,
+  "footprint_m": [
+   30.0,
+   30.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "elizabeth_tower_big_ben/elizabeth_tower_big_ben.glb",
+    "triangles": 28543,
+    "texture": 4096
+   },
+   {
+    "file": "elizabeth_tower_big_ben/elizabeth_tower_big_ben_lod1.glb",
+    "triangles": 7324,
+    "texture": 2048
+   },
+   {
+    "file": "elizabeth_tower_big_ben/elizabeth_tower_big_ben_lod2.glb",
+    "triangles": 2811,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "colosseum",
+  "name": "Colosseum",
+  "place": "Rome, Italy",
+  "lat": 41.89021,
+  "lon": 12.49223,
+  "heading": 201,
+  "godot_rotation_y": 339,
+  "heading_source": "outline",
+  "height_m": 48.0,
+  "footprint_m": [
+   211.7,
+   177.8
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "colosseum/colosseum.glb",
+    "triangles": 70230,
+    "texture": 4096
+   },
+   {
+    "file": "colosseum/colosseum_lod1.glb",
+    "triangles": 42893,
+    "texture": 2048
+   },
+   {
+    "file": "colosseum/colosseum_lod2.glb",
+    "triangles": 19594,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "leaning_tower_of_pisa",
+  "name": "Leaning Tower of Pisa",
+  "place": "Pisa, Italy",
+  "lat": 43.723007,
+  "lon": 10.396633,
+  "heading": 270,
+  "godot_rotation_y": 270,
+  "heading_source": "set so the tower leans south",
+  "height_m": 55.5,
+  "footprint_m": [
+   28.0,
+   28.0
+  ],
+  "foundation_below_ground_m": 3.1,
+  "lods": [
+   {
+    "file": "leaning_tower_of_pisa/leaning_tower_of_pisa.glb",
+    "triangles": 157208,
+    "texture": 4096
+   },
+   {
+    "file": "leaning_tower_of_pisa/leaning_tower_of_pisa_lod1.glb",
+    "triangles": 23138,
+    "texture": 2048
+   },
+   {
+    "file": "leaning_tower_of_pisa/leaning_tower_of_pisa_lod2.glb",
+    "triangles": 2652,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "brandenburg_gate",
+  "name": "Brandenburg Gate",
+  "place": "Berlin, Germany",
+  "lat": 52.516275,
+  "lon": 13.377702,
+  "heading": 83.4,
+  "godot_rotation_y": 96.6,
+  "heading_source": "outline",
+  "height_m": 26.4,
+  "footprint_m": [
+   100.0,
+   30.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "brandenburg_gate/brandenburg_gate.glb",
+    "triangles": 25405,
+    "texture": 4096
+   },
+   {
+    "file": "brandenburg_gate/brandenburg_gate_lod1.glb",
+    "triangles": 6339,
+    "texture": 2048
+   },
+   {
+    "file": "brandenburg_gate/brandenburg_gate_lod2.glb",
+    "triangles": 1732,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "parthenon",
+  "name": "Parthenon",
+  "place": "Athens, Greece",
+  "lat": 37.971503,
+  "lon": 23.726618,
+  "heading": 77.1,
+  "godot_rotation_y": 102.9,
+  "heading_source": "outline",
+  "height_m": 19.3,
+  "footprint_m": [
+   33.8,
+   72.4
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "parthenon/parthenon.glb",
+    "triangles": 50365,
+    "texture": 4096
+   },
+   {
+    "file": "parthenon/parthenon_lod1.glb",
+    "triangles": 9403,
+    "texture": 2048
+   },
+   {
+    "file": "parthenon/parthenon_lod2.glb",
+    "triangles": 3128,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "saint_basils_cathedral",
+  "name": "Saint Basil's Cathedral",
+  "place": "Moscow, Russia",
+  "lat": 55.752497,
+  "lon": 37.623112,
+  "heading": 328.2,
+  "godot_rotation_y": 211.8,
+  "heading_source": "outline and photo",
+  "height_m": 61.6,
+  "footprint_m": [
+   58.0,
+   58.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "saint_basils_cathedral/saint_basils_cathedral.glb",
+    "triangles": 93251,
+    "texture": 4096
+   },
+   {
+    "file": "saint_basils_cathedral/saint_basils_cathedral_lod1.glb",
+    "triangles": 42828,
+    "texture": 2048
+   },
+   {
+    "file": "saint_basils_cathedral/saint_basils_cathedral_lod2.glb",
+    "triangles": 8421,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "berlin_tv_tower",
+  "name": "Berlin TV Tower",
+  "place": "Berlin, Germany",
+  "lat": 52.52082,
+  "lon": 13.409421,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round",
+  "height_m": 368.0,
+  "footprint_m": [
+   92.0,
+   79.7
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "berlin_tv_tower/berlin_tv_tower.glb",
+    "triangles": 9371,
+    "texture": 4096
+   },
+   {
+    "file": "berlin_tv_tower/berlin_tv_tower_lod1.glb",
+    "triangles": 6554,
+    "texture": 2048
+   },
+   {
+    "file": "berlin_tv_tower/berlin_tv_tower_lod2.glb",
+    "triangles": 1307,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "pyramids_of_giza",
+  "name": "Pyramids of Giza",
+  "place": "Giza, Egypt",
+  "lat": 29.979171,
+  "lon": 31.134216,
+  "heading": 179.8,
+  "godot_rotation_y": 0.2,
+  "heading_source": "outline",
+  "height_m": 138.5,
+  "footprint_m": [
+   1010.0,
+   971.2
+  ],
+  "foundation_below_ground_m": 6.0,
+  "lods": [
+   {
+    "file": "pyramids_of_giza/pyramids_of_giza.glb",
+    "triangles": 39818,
+    "texture": 4096
+   },
+   {
+    "file": "pyramids_of_giza/pyramids_of_giza_lod1.glb",
+    "triangles": 3326,
+    "texture": 2048
+   },
+   {
+    "file": "pyramids_of_giza/pyramids_of_giza_lod2.glb",
+    "triangles": 1335,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "burj_khalifa",
+  "name": "Burj Khalifa",
+  "place": "Dubai, UAE",
+  "lat": 25.19723,
+  "lon": 55.27414,
+  "heading": 187,
+  "godot_rotation_y": 353,
+  "heading_source": "outline",
+  "height_m": 828.0,
+  "footprint_m": [
+   180.1,
+   208.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "burj_khalifa/burj_khalifa.glb",
+    "triangles": 102827,
+    "texture": 4096
+   },
+   {
+    "file": "burj_khalifa/burj_khalifa_lod1.glb",
+    "triangles": 14972,
+    "texture": 2048
+   },
+   {
+    "file": "burj_khalifa/burj_khalifa_lod2.glb",
+    "triangles": 2053,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "burj_al_arab",
+  "name": "Burj Al Arab",
+  "place": "Dubai, UAE",
+  "lat": 25.141459,
+  "lon": 55.185115,
+  "heading": 128.5,
+  "godot_rotation_y": 51.5,
+  "heading_source": "outline",
+  "height_m": 321.0,
+  "footprint_m": [
+   142.6,
+   212.6
+  ],
+  "foundation_below_ground_m": 8.0,
+  "lods": [
+   {
+    "file": "burj_al_arab/burj_al_arab.glb",
+    "triangles": 6912,
+    "texture": 4096
+   },
+   {
+    "file": "burj_al_arab/burj_al_arab_lod1.glb",
+    "triangles": 2824,
+    "texture": 2048
+   },
+   {
+    "file": "burj_al_arab/burj_al_arab_lod2.glb",
+    "triangles": 1662,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "taj_mahal",
+  "name": "Taj Mahal",
+  "place": "Agra, India",
+  "lat": 27.175011,
+  "lon": 78.042088,
+  "heading": 179.6,
+  "godot_rotation_y": 0.4,
+  "heading_source": "outline",
+  "height_m": 71.0,
+  "footprint_m": [
+   300.0,
+   112.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "taj_mahal/taj_mahal.glb",
+    "triangles": 68489,
+    "texture": 4096
+   },
+   {
+    "file": "taj_mahal/taj_mahal_lod1.glb",
+    "triangles": 30142,
+    "texture": 2048
+   },
+   {
+    "file": "taj_mahal/taj_mahal_lod2.glb",
+    "triangles": 14457,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "petronas_towers",
+  "name": "Petronas Towers",
+  "place": "Kuala Lumpur, Malaysia",
+  "lat": 3.158005,
+  "lon": 101.711718,
+  "heading": 319.9,
+  "godot_rotation_y": 220.1,
+  "heading_source": "outline",
+  "height_m": 451.9,
+  "footprint_m": [
+   190.0,
+   110.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "petronas_towers/petronas_towers.glb",
+    "triangles": 115913,
+    "texture": 4096
+   },
+   {
+    "file": "petronas_towers/petronas_towers_lod1.glb",
+    "triangles": 60126,
+    "texture": 2048
+   },
+   {
+    "file": "petronas_towers/petronas_towers_lod2.glb",
+    "triangles": 3226,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "taipei_101",
+  "name": "Taipei 101",
+  "place": "Taipei, Taiwan",
+  "lat": 25.03366,
+  "lon": 121.56486,
+  "heading": 1.2,
+  "godot_rotation_y": 178.8,
+  "heading_source": "outline",
+  "height_m": 508.0,
+  "footprint_m": [
+   150.0,
+   120.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "taipei_101/taipei_101.glb",
+    "triangles": 23316,
+    "texture": 4096
+   },
+   {
+    "file": "taipei_101/taipei_101_lod1.glb",
+    "triangles": 16048,
+    "texture": 2048
+   },
+   {
+    "file": "taipei_101/taipei_101_lod2.glb",
+    "triangles": 4793,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "marina_bay_sands",
+  "name": "Marina Bay Sands",
+  "place": "Singapore",
+  "lat": 1.28369,
+  "lon": 103.860661,
+  "heading": 116.1,
+  "godot_rotation_y": 63.9,
+  "heading_source": "outline",
+  "height_m": 208.1,
+  "footprint_m": [
+   380.0,
+   110.0
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "marina_bay_sands/marina_bay_sands.glb",
+    "triangles": 18862,
+    "texture": 4096
+   },
+   {
+    "file": "marina_bay_sands/marina_bay_sands_lod1.glb",
+    "triangles": 3891,
+    "texture": 2048
+   },
+   {
+    "file": "marina_bay_sands/marina_bay_sands_lod2.glb",
+    "triangles": 1694,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "sydney_opera_house",
+  "name": "Sydney Opera House",
+  "place": "Sydney, Australia",
+  "lat": -33.857108,
+  "lon": 151.215121,
+  "heading": 193.3,
+  "godot_rotation_y": 346.7,
+  "heading_source": "outline",
+  "height_m": 67.5,
+  "footprint_m": [
+   120.0,
+   200.0
+  ],
+  "foundation_below_ground_m": 5.0,
+  "lods": [
+   {
+    "file": "sydney_opera_house/sydney_opera_house.glb",
+    "triangles": 22537,
+    "texture": 4096
+   },
+   {
+    "file": "sydney_opera_house/sydney_opera_house_lod1.glb",
+    "triangles": 3932,
+    "texture": 2048
+   },
+   {
+    "file": "sydney_opera_house/sydney_opera_house_lod2.glb",
+    "triangles": 1299,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "empire_state_building",
+  "name": "Empire State Building",
+  "place": "New York, USA",
+  "lat": 40.748438,
+  "lon": -73.985662,
+  "heading": 28.9,
+  "godot_rotation_y": 151.1,
+  "heading_source": "outline",
+  "height_m": 443.2,
+  "footprint_m": [
+   145.0,
+   72.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "empire_state_building/empire_state_building.glb",
+    "triangles": 14474,
+    "texture": 4096
+   },
+   {
+    "file": "empire_state_building/empire_state_building_lod1.glb",
+    "triangles": 9950,
+    "texture": 2048
+   },
+   {
+    "file": "empire_state_building/empire_state_building_lod2.glb",
+    "triangles": 1631,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "us_capitol",
+  "name": "US Capitol",
+  "place": "Washington DC, USA",
+  "lat": 38.889813,
+  "lon": -77.009002,
+  "heading": 90,
+  "godot_rotation_y": 90,
+  "heading_source": "outline",
+  "height_m": 85.8,
+  "footprint_m": [
+   260.0,
+   140.0
+  ],
+  "foundation_below_ground_m": 4.0,
+  "lods": [
+   {
+    "file": "us_capitol/us_capitol.glb",
+    "triangles": 247289,
+    "texture": 4096
+   },
+   {
+    "file": "us_capitol/us_capitol_lod1.glb",
+    "triangles": 71736,
+    "texture": 2048
+   },
+   {
+    "file": "us_capitol/us_capitol_lod2.glb",
+    "triangles": 21952,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "space_needle",
+  "name": "Space Needle",
+  "place": "Seattle, USA",
+  "lat": 47.620507,
+  "lon": -122.349304,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "assumed",
+  "height_m": 184.4,
+  "footprint_m": [
+   64.0,
+   64.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "space_needle/space_needle.glb",
+    "triangles": 6622,
+    "texture": 4096
+   },
+   {
+    "file": "space_needle/space_needle_lod1.glb",
+    "triangles": 4197,
+    "texture": 2048
+   },
+   {
+    "file": "space_needle/space_needle_lod2.glb",
+    "triangles": 2491,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "cn_tower",
+  "name": "CN Tower",
+  "place": "Toronto, Canada",
+  "lat": 43.642566,
+  "lon": -79.387121,
+  "heading": 106.4,
+  "godot_rotation_y": 73.6,
+  "heading_source": "outline",
+  "height_m": 553.3,
+  "footprint_m": [
+   96.0,
+   96.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "cn_tower/cn_tower.glb",
+    "triangles": 6441,
+    "texture": 4096
+   },
+   {
+    "file": "cn_tower/cn_tower_lod1.glb",
+    "triangles": 4686,
+    "texture": 2048
+   },
+   {
+    "file": "cn_tower/cn_tower_lod2.glb",
+    "triangles": 1960,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "tokyo_tower",
+  "name": "Tokyo Tower",
+  "place": "Tokyo, Japan",
+  "lat": 35.658565,
+  "lon": 139.745421,
+  "heading": 34.2,
+  "godot_rotation_y": 145.8,
+  "heading_source": "outline",
+  "height_m": 332.9,
+  "footprint_m": [
+   94.0,
+   94.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "tokyo_tower/tokyo_tower.glb",
+    "triangles": 21551,
+    "texture": 4096
+   },
+   {
+    "file": "tokyo_tower/tokyo_tower_lod1.glb",
+    "triangles": 11395,
+    "texture": 2048
+   },
+   {
+    "file": "tokyo_tower/tokyo_tower_lod2.glb",
+    "triangles": 6186,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "chichen_itza",
+  "name": "Chichen Itza (El Castillo)",
+  "place": "Yucatán, Mexico",
+  "lat": 20.682995,
+  "lon": -88.568639,
+  "heading": 24.1,
+  "godot_rotation_y": 155.9,
+  "heading_source": "outline",
+  "height_m": 30.9,
+  "footprint_m": [
+   80.0,
+   80.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "chichen_itza/chichen_itza.glb",
+    "triangles": 4122,
+    "texture": 4096
+   },
+   {
+    "file": "chichen_itza/chichen_itza_lod1.glb",
+    "triangles": 3157,
+    "texture": 2048
+   },
+   {
+    "file": "chichen_itza/chichen_itza_lod2.glb",
+    "triangles": 751,
+    "texture": 1024
+   }
+  ]
+ },
+ {
+  "id": "gateway_arch",
+  "name": "Gateway Arch",
+  "place": "St. Louis, USA",
+  "lat": 38.624611,
+  "lon": -90.184972,
+  "heading": 107.6,
+  "godot_rotation_y": 72.4,
+  "heading_source": "outline",
+  "height_m": 192.0,
+  "footprint_m": [
+   230.0,
+   60.0
+  ],
+  "foundation_below_ground_m": 3.0,
+  "lods": [
+   {
+    "file": "gateway_arch/gateway_arch.glb",
+    "triangles": 1731,
+    "texture": 4096
+   },
+   {
+    "file": "gateway_arch/gateway_arch_lod1.glb",
+    "triangles": 294,
+    "texture": 2048
+   },
+   {
+    "file": "gateway_arch/gateway_arch_lod2.glb",
+    "triangles": 138,
+    "texture": 1024
+   }
+  ]
+ }
+]

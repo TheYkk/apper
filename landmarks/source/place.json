@@ -1,0 +1,380 @@
+{
+ "atakule": {
+  "lat": 39.886135,
+  "lon": 32.856137,
+  "heading": 180,
+  "godot_rotation_y": 0,
+  "heading_source": "outline"
+ },
+ "anitkabir": {
+  "lat": 39.925106,
+  "lon": 32.837121,
+  "heading": 232.4,
+  "godot_rotation_y": 307.6,
+  "heading_source": "outline"
+ },
+ "kocatepe_mosque": {
+  "lat": 39.91661,
+  "lon": 32.860752,
+  "heading": 339.5,
+  "godot_rotation_y": 200.5,
+  "heading_source": "outline"
+ },
+ "tbmm": {
+  "lat": 39.911802,
+  "lon": 32.851076,
+  "heading": 13.1,
+  "godot_rotation_y": 166.9,
+  "heading_source": "outline and photo"
+ },
+ "presidential_complex": {
+  "lat": 39.930947,
+  "lon": 32.799069,
+  "heading": 66.3,
+  "godot_rotation_y": 113.7,
+  "heading_source": "outline"
+ },
+ "hagia_sophia": {
+  "lat": 41.008514,
+  "lon": 28.97999,
+  "heading": 303.9,
+  "godot_rotation_y": 236.1,
+  "heading_source": "outline"
+ },
+ "blue_mosque": {
+  "lat": 41.005283,
+  "lon": 28.976824,
+  "heading": 313.6,
+  "godot_rotation_y": 226.4,
+  "heading_source": "outline"
+ },
+ "suleymaniye_mosque": {
+  "lat": 41.016118,
+  "lon": 28.963971,
+  "heading": 317.6,
+  "godot_rotation_y": 222.4,
+  "heading_source": "outline"
+ },
+ "camlica_mosque": {
+  "lat": 41.034313,
+  "lon": 29.070411,
+  "heading": 331.6,
+  "godot_rotation_y": 208.4,
+  "heading_source": "outline"
+ },
+ "ortakoy_mosque": {
+  "lat": 41.047284,
+  "lon": 29.026827,
+  "heading": 321.3,
+  "godot_rotation_y": 218.7,
+  "heading_source": "outline"
+ },
+ "galata_tower": {
+  "lat": 41.025634,
+  "lon": 28.974214,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round"
+ },
+ "maidens_tower": {
+  "lat": 41.021094,
+  "lon": 29.004115,
+  "heading": 260.9,
+  "godot_rotation_y": 279.1,
+  "heading_source": "axis from outline, side assumed"
+ },
+ "dolmabahce_palace": {
+  "lat": 41.03909,
+  "lon": 29.000551,
+  "heading": 158.4,
+  "godot_rotation_y": 21.6,
+  "heading_source": "outline"
+ },
+ "camlica_tower": {
+  "lat": 41.016372,
+  "lon": 29.065541,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round"
+ },
+ "istanbul_sapphire": {
+  "lat": 41.084994,
+  "lon": 29.005953,
+  "heading": 177.4,
+  "godot_rotation_y": 2.6,
+  "heading_source": "outline"
+ },
+ "haydarpasa_station": {
+  "lat": 40.99623,
+  "lon": 29.01874,
+  "heading": 233.7,
+  "godot_rotation_y": 306.3,
+  "heading_source": "outline"
+ },
+ "rumeli_fortress": {
+  "lat": 41.084746,
+  "lon": 29.056135,
+  "heading": 95.2,
+  "godot_rotation_y": 84.8,
+  "heading_source": "outline"
+ },
+ "valens_aqueduct": {
+  "lat": 41.016161,
+  "lon": 28.955175,
+  "heading": 214.9,
+  "godot_rotation_y": 325.1,
+  "heading_source": "outline (same from both sides)"
+ },
+ "istanbul_airport_tower": {
+  "lat": 41.284057,
+  "lon": 28.71763,
+  "heading": 84.7,
+  "godot_rotation_y": 95.3,
+  "heading_source": "axis from outline, side assumed"
+ },
+ "selimiye_mosque": {
+  "lat": 41.677997,
+  "lon": 26.559288,
+  "heading": 320,
+  "godot_rotation_y": 220,
+  "heading_source": "outline"
+ },
+ "bursa_ulu_cami": {
+  "lat": 40.1839,
+  "lon": 29.061885,
+  "heading": 353.6,
+  "godot_rotation_y": 186.4,
+  "heading_source": "outline"
+ },
+ "canakkale_martyrs_memorial": {
+  "lat": 40.049816,
+  "lon": 26.218374,
+  "heading": 66.4,
+  "godot_rotation_y": 113.6,
+  "heading_source": "four-way symmetric"
+ },
+ "library_of_celsus": {
+  "lat": 37.939207,
+  "lon": 27.340875,
+  "heading": 104.2,
+  "godot_rotation_y": 75.8,
+  "heading_source": "outline"
+ },
+ "izmir_clock_tower": {
+  "lat": 38.418877,
+  "lon": 27.128696,
+  "heading": 25.3,
+  "godot_rotation_y": 154.7,
+  "heading_source": "outline (same from all sides)"
+ },
+ "aspendos_theatre": {
+  "lat": 36.93897,
+  "lon": 31.172382,
+  "heading": 90.9,
+  "godot_rotation_y": 89.1,
+  "heading_source": "outline"
+ },
+ "hadrians_gate": {
+  "lat": 36.885268,
+  "lon": 30.708552,
+  "heading": 48.2,
+  "godot_rotation_y": 131.8,
+  "heading_source": "outline"
+ },
+ "alanya_red_tower": {
+  "lat": 36.536395,
+  "lon": 31.998251,
+  "heading": 59,
+  "godot_rotation_y": 121,
+  "heading_source": "outline (octagon)"
+ },
+ "mevlana_museum": {
+  "lat": 37.870694,
+  "lon": 32.504806,
+  "heading": 268.3,
+  "godot_rotation_y": 271.7,
+  "heading_source": "outline"
+ },
+ "cifte_minareli_medrese": {
+  "lat": 39.905662,
+  "lon": 41.278382,
+  "heading": 348.6,
+  "godot_rotation_y": 191.4,
+  "heading_source": "outline"
+ },
+ "ishak_pasha_palace": {
+  "lat": 39.520357,
+  "lon": 44.129052,
+  "heading": 205.1,
+  "godot_rotation_y": 334.9,
+  "heading_source": "outline"
+ },
+ "eiffel_tower": {
+  "lat": 48.85826,
+  "lon": 2.2945,
+  "heading": 44.1,
+  "godot_rotation_y": 135.9,
+  "heading_source": "outline"
+ },
+ "arc_de_triomphe": {
+  "lat": 48.873779,
+  "lon": 2.295039,
+  "heading": 115.2,
+  "godot_rotation_y": 64.8,
+  "heading_source": "outline"
+ },
+ "elizabeth_tower_big_ben": {
+  "lat": 51.500701,
+  "lon": -0.124573,
+  "heading": 6.3,
+  "godot_rotation_y": 173.7,
+  "heading_source": "outline"
+ },
+ "colosseum": {
+  "lat": 41.89021,
+  "lon": 12.49223,
+  "heading": 201,
+  "godot_rotation_y": 339,
+  "heading_source": "outline"
+ },
+ "leaning_tower_of_pisa": {
+  "lat": 43.723007,
+  "lon": 10.396633,
+  "heading": 270,
+  "godot_rotation_y": 270,
+  "heading_source": "set so the tower leans south"
+ },
+ "brandenburg_gate": {
+  "lat": 52.516275,
+  "lon": 13.377702,
+  "heading": 83.4,
+  "godot_rotation_y": 96.6,
+  "heading_source": "outline"
+ },
+ "parthenon": {
+  "lat": 37.971503,
+  "lon": 23.726618,
+  "heading": 77.1,
+  "godot_rotation_y": 102.9,
+  "heading_source": "outline"
+ },
+ "saint_basils_cathedral": {
+  "lat": 55.752497,
+  "lon": 37.623112,
+  "heading": 328.2,
+  "godot_rotation_y": 211.8,
+  "heading_source": "outline and photo"
+ },
+ "berlin_tv_tower": {
+  "lat": 52.52082,
+  "lon": 13.409421,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "round"
+ },
+ "pyramids_of_giza": {
+  "lat": 29.979171,
+  "lon": 31.134216,
+  "heading": 179.8,
+  "godot_rotation_y": 0.2,
+  "heading_source": "outline"
+ },
+ "burj_khalifa": {
+  "lat": 25.19723,
+  "lon": 55.27414,
+  "heading": 187,
+  "godot_rotation_y": 353,
+  "heading_source": "outline"
+ },
+ "burj_al_arab": {
+  "lat": 25.141459,
+  "lon": 55.185115,
+  "heading": 128.5,
+  "godot_rotation_y": 51.5,
+  "heading_source": "outline"
+ },
+ "taj_mahal": {
+  "lat": 27.175011,
+  "lon": 78.042088,
+  "heading": 179.6,
+  "godot_rotation_y": 0.4,
+  "heading_source": "outline"
+ },
+ "petronas_towers": {
+  "lat": 3.158005,
+  "lon": 101.711718,
+  "heading": 319.9,
+  "godot_rotation_y": 220.1,
+  "heading_source": "outline"
+ },
+ "taipei_101": {
+  "lat": 25.03366,
+  "lon": 121.56486,
+  "heading": 1.2,
+  "godot_rotation_y": 178.8,
+  "heading_source": "outline"
+ },
+ "marina_bay_sands": {
+  "lat": 1.28369,
+  "lon": 103.860661,
+  "heading": 116.1,
+  "godot_rotation_y": 63.9,
+  "heading_source": "outline"
+ },
+ "sydney_opera_house": {
+  "lat": -33.857108,
+  "lon": 151.215121,
+  "heading": 193.3,
+  "godot_rotation_y": 346.7,
+  "heading_source": "outline"
+ },
+ "empire_state_building": {
+  "lat": 40.748438,
+  "lon": -73.985662,
+  "heading": 28.9,
+  "godot_rotation_y": 151.1,
+  "heading_source": "outline"
+ },
+ "us_capitol": {
+  "lat": 38.889813,
+  "lon": -77.009002,
+  "heading": 90,
+  "godot_rotation_y": 90,
+  "heading_source": "outline"
+ },
+ "space_needle": {
+  "lat": 47.620507,
+  "lon": -122.349304,
+  "heading": 0,
+  "godot_rotation_y": 180,
+  "heading_source": "assumed"
+ },
+ "cn_tower": {
+  "lat": 43.642566,
+  "lon": -79.387121,
+  "heading": 106.4,
+  "godot_rotation_y": 73.6,
+  "heading_source": "outline"
+ },
+ "tokyo_tower": {
+  "lat": 35.658565,
+  "lon": 139.745421,
+  "heading": 34.2,
+  "godot_rotation_y": 145.8,
+  "heading_source": "outline"
+ },
+ "chichen_itza": {
+  "lat": 20.682995,
+  "lon": -88.568639,
+  "heading": 24.1,
+  "godot_rotation_y": 155.9,
+  "heading_source": "outline"
+ },
+ "gateway_arch": {
+  "lat": 38.624611,
+  "lon": -90.184972,
+  "heading": 107.6,
+  "godot_rotation_y": 72.4,
+  "heading_source": "outline"
+ }
+}

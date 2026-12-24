@@ -1,0 +1,692 @@
+{
+ "name": "tractor",
+ "digest": "736cbad8f8983b4ec712accc3c9dc67b5b6ce875fa444cf5a911fbee52a0284a",
+ "total_bytes": 525925961,
+ "files": [
+  {
+   "path": "SM_Tractor.glb",
+   "bytes": 29585240,
+   "sha256": "c80a482aa05a93fd7cd0c6beba2d0b970419afea3a71a5d9af65753529d58628"
+  },
+  {
+   "path": "SM_Tractor_LOD0.fbx",
+   "bytes": 9048700,
+   "sha256": "16f9c2ea1fdf1ae4a8c67f874474d38dde6d4b3253da37a2f2244041f2cdb6c6"
+  },
+  {
+   "path": "SM_Tractor_LOD1.fbx",
+   "bytes": 5834204,
+   "sha256": "5928b14751b9a2ffa3652a0eafd9a72b5f2910b6840ee8be5b2650c61ce63cdb"
+  },
+  {
+   "path": "SM_Tractor_LOD2.fbx",
+   "bytes": 3376940,
+   "sha256": "d42204bf23ec3ddee32c402839b5d17774f60bd23f51efdeb9d3b51c4948f490"
+  },
+  {
+   "path": "painter/SM_Tractor_low.fbx",
+   "bytes": 9048700,
+   "sha256": "16f9c2ea1fdf1ae4a8c67f874474d38dde6d4b3253da37a2f2244041f2cdb6c6"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_bowl_dust.png",
+   "bytes": 79050,
+   "sha256": "1bbcdf134c0647eeb64bfbbf0fa6b0baecaa68f4686cc1b3927546e7ba1e9a84"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_chip_metal.png",
+   "bytes": 472712,
+   "sha256": "f45e4aab6bfcaae829b13ee6ac627a04b91b6b39f7a8e1458ae7671c88516c7a"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_chip_primer.png",
+   "bytes": 519414,
+   "sha256": "681349285f5bbee1ed3a8d985a8266e90caaf64eb5d335fab278b33bb6a9ac59"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_chip_rust.png",
+   "bytes": 554228,
+   "sha256": "0e946bdef218284022ea10b825b992cb6a1076e9f65e7659cc227fb7e4989344"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_decals.png",
+   "bytes": 137471,
+   "sha256": "9e25f3e0121d716d1aef57e1918fa027311229dcdfff6620eea068aab389876f"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_dust.png",
+   "bytes": 3097348,
+   "sha256": "6c9c7e366400775e7d10ba0856cbedb90874b0602282f12c65b3c0fd11b2b32a"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_edge_polish.png",
+   "bytes": 433286,
+   "sha256": "311e0064ae68ea1aa9ee9db4159b9655b5bda05bc70d0d11e1947f246a782b7f"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_grime.png",
+   "bytes": 3198002,
+   "sha256": "8743676b3dd105c251bed73a9210fbcb1a6428734c8b2ecd305b928a174b9afd"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_hand_polish.png",
+   "bytes": 166216,
+   "sha256": "dbe9a3d8633ce54053f594123f7ad8b33fc1ef7277c7cf96212154f1df55528d"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_mud.png",
+   "bytes": 650241,
+   "sha256": "576981daa2e2a70b60c40b219f71e10914a17a589e99615fa6177cb4ec73225d"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_mud_splatter.png",
+   "bytes": 240222,
+   "sha256": "428cf8b208c6b87c7a73c785c7c57ff0e65e7194c73577cdbacf45333aa0a19b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "ade0eff8717fef5f9b36425f506bef4ba3d0ea2ee1a3515f14369f8eb040b523"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_pinstripe.png",
+   "bytes": 100461,
+   "sha256": "8df7fb6a6f34252cdd4081d4251296e46b347afd9056494fc70d5de9aaa6bc06"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_pitting.png",
+   "bytes": 107854,
+   "sha256": "1d83ffdd5858382898e089da60395b4057d852f46f9ae5fdf3fe0e0e531d1f2c"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_rubber_cracks.png",
+   "bytes": 89726,
+   "sha256": "fe7e9a77febaed0d7b623397a775839d46ee51dc81d9a1b99bf6bc332dd5cc90"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_rust.png",
+   "bytes": 124635,
+   "sha256": "b4e480e440d826ec0d72558b3e5cce73c75c58ec237507da35485dd7258cdfbd"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_rust_runs.png",
+   "bytes": 1946064,
+   "sha256": "5e9c786ee4afd82118bbdb3590dea994e270ad8a4e1b2e47679f94f4c1ebf2da"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_rust_stain.png",
+   "bytes": 648202,
+   "sha256": "460a3862fb05a1065a4ac199e774639845af353835a30f3a908703a59a7a3f01"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_scratches.png",
+   "bytes": 2275917,
+   "sha256": "defc4bb6404b77b9664b3de14645b28db0e97057c93da0d8437f63da46afe9ba"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_seat_cracks.png",
+   "bytes": 148831,
+   "sha256": "4b931f7cd294c1b47011066ba6c0c11c32bb65b3109d8204c8668183187a6638"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_seat_seams.png",
+   "bytes": 102793,
+   "sha256": "921bfde2b905a1ddfffd342b3c50a90acab5f7b467380db47ef98c87edfb13af"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_sun_fade.png",
+   "bytes": 511506,
+   "sha256": "4cd7cf6b50ba0149ac15a0f0db8d78239823de26c35334fde89073ee36e28886"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "f1c44f8764b38de6e837590d954da9867e630cc4009798898f29d79d83626943"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Body_uv_fade.png",
+   "bytes": 141484,
+   "sha256": "1098db158bc120d3db5e2a105966176c3de313510740737cc9aca7b1e21bbfce"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_bowl_dust.png",
+   "bytes": 79050,
+   "sha256": "10c4a2c38abdc72a87c5a62ee1a0f8661572332b16e5663d9569f093208ef838"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_chip_metal.png",
+   "bytes": 339990,
+   "sha256": "048d95f0306e888d08f556a53829e23f82bf65353e55abf1a058ba8bd4fb55e1"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_chip_primer.png",
+   "bytes": 383017,
+   "sha256": "300f70049fe3221eed8c9061fdb52f548abc662f4cd0e2d2b56b40fe76fa6bd1"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_chip_rust.png",
+   "bytes": 390574,
+   "sha256": "6e8977f6c959636f6ac5a45c817e2621e07b564dff7a1cfe9a16a8f94d30bb6d"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_decals.png",
+   "bytes": 89738,
+   "sha256": "80e9be8b0a27bfbff949107e46ad60f0ac62268d1aeb75c25a56402b8de4ea5b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_dust.png",
+   "bytes": 4068390,
+   "sha256": "ec5f058abefc12a4b98f6f2c30cda0b1316e5cb031ed30aad474de70b0351a31"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_edge_polish.png",
+   "bytes": 1383478,
+   "sha256": "4c8ed68a5296d8cc73904f7352ace3fd03430157238ddebcb1e005e0c0fb1b54"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_grime.png",
+   "bytes": 4088959,
+   "sha256": "3c34784516d2f7be6860eda76a09b04742ce9096c34e86e3c736d82c472a4757"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_mud.png",
+   "bytes": 2097871,
+   "sha256": "5c8beacf4412447d5b4d06548e50e677c680e872d6e3141bde90c91fee0ca353"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_oil.png",
+   "bytes": 1146247,
+   "sha256": "6f54f37894c63cc063259684fc3f9a538b72a1759a487bdd26c8719d26fe93e7"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_oxide.png",
+   "bytes": 89582,
+   "sha256": "43905ebd90eee0a6925f5c27a6afef9b02e037580402660f51390524fdb0434d"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_pitting.png",
+   "bytes": 86531,
+   "sha256": "9c952d8a518032bbb025c9a527b94050d44f0a5d12d78317231957c963d7901b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_rubber_cracks.png",
+   "bytes": 115435,
+   "sha256": "85463cb743fb69449b90d119b6e0d571895fec877ff3258568687b4c15e0416b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_rust.png",
+   "bytes": 762682,
+   "sha256": "459d924719256740aeadc79a90f69c6d8b7aee81817007ed7d0f500b050da9dc"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_rust_runs.png",
+   "bytes": 362403,
+   "sha256": "a570c494e9d6506db71c5bea56fa992edb6c0e9a4fc7941882dd59e4bea19b58"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_rust_stain.png",
+   "bytes": 597335,
+   "sha256": "303ccfbf5fce3f177f45f6f3294db6520b7336676f2cd39f33167c50a6b6fe36"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_scratches.png",
+   "bytes": 740246,
+   "sha256": "76c371a36e172b8125d442d59681bc36fc24daf2540417e04fe7c437a4b099ed"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "9e8e80b321f992cc033295f55ed325ef865387ae80d602090132d9a2f3a12c25"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "dbc58bd643b65a3b52c91ab4f5cd7403829591a8fb4812c7b4b84046924eda6d"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_tread_polish.png",
+   "bytes": 175332,
+   "sha256": "329e88fb53dcebe2178a17066a650173d0c7ce7701a36e5c6ecbfa439fdb18df"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Chassis_uv_fade.png",
+   "bytes": 99811,
+   "sha256": "b93f1288523d4cb884921ca72c67555d465b02fdedac40d8eb189de89facf387"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_bowl_dust.png",
+   "bytes": 87586,
+   "sha256": "830819ec6b5623f23c1e84e68edcd2715b639f50caaefa5394e95052f893906f"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_chip_metal.png",
+   "bytes": 244384,
+   "sha256": "044d903dce12306b5da19c198108f4b4a0202f49ede445ceb65205a54700441b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_chip_primer.png",
+   "bytes": 272183,
+   "sha256": "f678cce29d27b0b13c7eddd2c5dffb3317be5000511675d0c7892a9907291252"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_chip_rust.png",
+   "bytes": 265556,
+   "sha256": "f2bf776a4f3f44a21f22fe9040915f895b82acbcb4ad30b8c003074224f9c484"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_decals.png",
+   "bytes": 89340,
+   "sha256": "aacc1da5372cf487769f0e9d2095fddddeff3400de36289efcc74e67b39b2e76"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_dust.png",
+   "bytes": 3883738,
+   "sha256": "d588bad527a5525def4b434854d6767f56be83ff6bc7586df61bee61b649df1e"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_edge_polish.png",
+   "bytes": 1395041,
+   "sha256": "505053ceffd6a566599e09ebf8c7a3337530f372a02a6e180c3033509c1d851a"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_grime.png",
+   "bytes": 5553482,
+   "sha256": "9ab22aa1bd9338ba9164f3b693ef96921f241f64531da989d791f3d693c273f3"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_mud.png",
+   "bytes": 1462753,
+   "sha256": "55d9c93298e891e2a85c986c67b2536b3e12c4d45af70ad99c3a7d6cd6508671"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_oil.png",
+   "bytes": 2443043,
+   "sha256": "8202544267a6da4fe8936d63a9ffcae68442ca830a8965a73c2dccd739f182ad"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_oxide.png",
+   "bytes": 201407,
+   "sha256": "640034319924daf85df8c9bf530c9a09a9ac1036a5d841acee6450e7cddfe90e"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_pitting.png",
+   "bytes": 120950,
+   "sha256": "e9f9a250383803cfc46f84fb60ae3ed92b9a1f747b239036b0eca2b7667754fa"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_rubber_cracks.png",
+   "bytes": 128274,
+   "sha256": "a5aa29fa862065e670cc2e9f9220ee0446e1abf4d53006d66811ac7be9f206d0"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_rust.png",
+   "bytes": 865359,
+   "sha256": "d9f33893cd6df5d56cadcbd84c7870baddaf2d2aee39576c0a90aed37e3ee835"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_rust_runs.png",
+   "bytes": 79050,
+   "sha256": "3f67c5fc703b15b57f1396358813b3f293c6cbafbdfa28ad45e1ecd15060ebdf"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_rust_stain.png",
+   "bytes": 389822,
+   "sha256": "bec49bceda0700d3476f710c24fc49bfc615a32ed6b43d49aa3a11379622cbfe"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_scratches.png",
+   "bytes": 551236,
+   "sha256": "95324d9382b5dcac8fe695b33d1a5d882c1a7160dbef16e1794624cbdacaf968"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "b9e25dbfa51c83416d3ecfdf2b86855506829e6922009c3f529f331bc1863eba"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "8f41e559c08b4ee41019ee7d0fa3340345e57e711b4bdd45975f6726c5cb6a91"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Engine_uv_fade.png",
+   "bytes": 131148,
+   "sha256": "d6bcbd6950058766e6b163b4df5a604af58bdbcbf0daeefd5a15bf0ba268aaa8"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_bowl_dust.png",
+   "bytes": 79050,
+   "sha256": "82ecc63fafedcce4855a974ee0d65be85ac9d862d10637351c4d770d1489e25f"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_chip_metal.png",
+   "bytes": 468787,
+   "sha256": "0f601ebf211852129c72a75f6646e2e24e589f452d7161fd7477b76cbbb60cf8"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_chip_primer.png",
+   "bytes": 495307,
+   "sha256": "181d1e13a1e40d5c8f632e70ad48fd48307e2fe961db184bc340e66152bfd39b"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_chip_rust.png",
+   "bytes": 597089,
+   "sha256": "e3f637ddc4528c3807230c21ccdaa7c56700959ae079908e4719471b01e4d22c"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_dust.png",
+   "bytes": 4962631,
+   "sha256": "f703f88400423933deb4c30b96425b3eae5bb875443e2f0c2e6d699664b7479c"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_edge_polish.png",
+   "bytes": 1816986,
+   "sha256": "df3dc466a221dcb16b353610344253a752be604651af5c4dcbb4a2d576adad4e"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_grime.png",
+   "bytes": 4164082,
+   "sha256": "9e23e36996035f17638f23bdef69aa6badcd7908d698d157228b72f4d2fd13ac"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_mud.png",
+   "bytes": 4986728,
+   "sha256": "8432ceb68d6a2c42413e0adec69f1ff2f4d9e2c3eb1fdd6308db98bf3fb20805"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_oxide.png",
+   "bytes": 79050,
+   "sha256": "5ecadf3d12ef7f713334d7bc6757a1b2fb72a58389bf2346fe859ec3377d66a2"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_packed_soil.png",
+   "bytes": 1061917,
+   "sha256": "e6f6730ff969347936579991a7c91d9cddd7d805d964cca86b8b25fe24ae4d41"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_pitting.png",
+   "bytes": 79050,
+   "sha256": "85cf56ba544c3bda8c6645ba21a39cc1ba4322831b5691702aefa3c73da8e1d5"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_rubber_cracks.png",
+   "bytes": 1209233,
+   "sha256": "cbf9be9edfd041d0c7dc8e1cc3a7b8c274da4941ea6eb51bbe2938cea9926f46"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_rust.png",
+   "bytes": 315582,
+   "sha256": "cbd902290c6ca65cb1e838d6bfea40d6e5b013d6c7525840107ceafad0bdfbad"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_rust_runs.png",
+   "bytes": 79050,
+   "sha256": "1254768b5e3ec59b1303ff32416f66abc86b8a2c8e419ae133ace069baf01b94"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_rust_stain.png",
+   "bytes": 580190,
+   "sha256": "31914236b1bd61d972cb55de1fe37131ae17cb3cc267e00535d53e2c371f8881"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_scratches.png",
+   "bytes": 1646202,
+   "sha256": "d2a847e2d30060806adae533c2b1eed1065c4b5baa039272fb333ebd3f9f2ac7"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "e4ff7062ab6ea6ed7d42711a031a0a84e6f53ef23d652e22c49a51682d83576f"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_tread_dust.png",
+   "bytes": 830682,
+   "sha256": "d554f461462176f4cfe02a79c27d0df3d3e5f1857eab52a9febfa0dedf393f20"
+  },
+  {
+   "path": "painter/layer_masks/Tractor_Wheels_uv_fade.png",
+   "bytes": 79050,
+   "sha256": "ae1b96206025212826ef8c40143bc28c5e42583008b4a1d1aa112916dfba5c7c"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4694919,
+   "sha256": "fc48e72f3c0772ed65d4c866e140f7a3ff243f50cfa7fba68aa5e96deeec95c1"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 4313780,
+   "sha256": "a43b893da7769da1f9d2cda6f9f2d7dfc1934e77fa6bab2e604db50901c8c54d"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 357626,
+   "sha256": "07c562bb4d244ca5452f244295504b2a617454cc6e133eb390c7361867cb840b"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 9107647,
+   "sha256": "812a5cadbab9398b7d17bc57f31898c61c29415cdb0eef1540c8c5522b02e16c"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1336590,
+   "sha256": "5e5553d59f42dca81bb3be6a7d076f1d0788af7796149c3e424c1bd3739b1dc0"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 2675672,
+   "sha256": "297b4dc9850ff5c192394b09caadf8762a541fdfb61b699a651e0f553130f6fa"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_ambient_occlusion.png",
+   "bytes": 5774289,
+   "sha256": "ac57362d1ee3f0d4936aaa448819740ce08f092406322dee73764eb27fa2aacb"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_curvature.png",
+   "bytes": 5705354,
+   "sha256": "4f1bcc6c54527a9c25ab4a9baedb2541f5969b2ce89cfb0976c482f1693229e3"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_id.png",
+   "bytes": 356670,
+   "sha256": "4f1d88b9b1a6ec98856c0ae52abefa729c985b042cba8e99daa74bed19e97e1b"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_normal_base.png",
+   "bytes": 9040913,
+   "sha256": "b418fca42c1f9245d05a43c6bf2fc1b746f38ec98aef64e32c9b4feb51fc1ed6"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_position.png",
+   "bytes": 1470345,
+   "sha256": "3cb80b3a88c40ac399bc93b00cd8790df234d54b9f481cf1b925cad456530060"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_world_space_normals.png",
+   "bytes": 2980226,
+   "sha256": "c36ad8cd21a1c041a6cd2a7ea033a11ec12d3d75e3c312ce14dc8db62a7fc195"
+  },
+  {
+   "path": "painter/mesh_maps/engine_ambient_occlusion.png",
+   "bytes": 4940692,
+   "sha256": "a959a150e8ffb63bf2d19022e5240caac04b77eb57da1ac8290929e5e4250fc8"
+  },
+  {
+   "path": "painter/mesh_maps/engine_curvature.png",
+   "bytes": 5507139,
+   "sha256": "40223d0a65a54f277f50f78097c5ae15ee53f37b2e915a9f27e5ee805b702b5c"
+  },
+  {
+   "path": "painter/mesh_maps/engine_id.png",
+   "bytes": 356782,
+   "sha256": "b16a9e4fc1eb9b8c9aa4d3e9d737ee07ba118a00eaaa2faf7e60e9fcf17036a5"
+  },
+  {
+   "path": "painter/mesh_maps/engine_normal_base.png",
+   "bytes": 7821906,
+   "sha256": "d927409370287d82186cd8407ac42bce7a51b388cab61e5a43307b82e369b3cc"
+  },
+  {
+   "path": "painter/mesh_maps/engine_position.png",
+   "bytes": 1335173,
+   "sha256": "70260192ffede9fef54988dbd5c67afac9d23f947f36119558a36d5f9bcd7d9d"
+  },
+  {
+   "path": "painter/mesh_maps/engine_world_space_normals.png",
+   "bytes": 2625987,
+   "sha256": "67cf6c9a30c9e6d4a590c156830e4a0c8bf2bfd860438fe4bf1b5eab704a9d17"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_ambient_occlusion.png",
+   "bytes": 4829762,
+   "sha256": "24b7d5d64a42eb896d0f3abdeba852a0e89bcf18d96859d12013a1a851512bc2"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_curvature.png",
+   "bytes": 5545294,
+   "sha256": "94fc381e71f540b24a958e57296756a01c272c5bf3fc84dfed4ce331c805ddde"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_id.png",
+   "bytes": 309510,
+   "sha256": "6a296925794961291e8339e27d16f729a00c4104451e4065b88ff8f6eb6f1264"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_normal_base.png",
+   "bytes": 11629393,
+   "sha256": "32a38a7ee69c5b5ac162cecf27db8ace4bf3d488b6a4bcc1dca13a85264abde6"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_position.png",
+   "bytes": 2521192,
+   "sha256": "c90e2da79c8b45bce4da3f8c9c9bf57c64ec42b6bac9f568f6433cbeeda6bb63"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_world_space_normals.png",
+   "bytes": 6166324,
+   "sha256": "b7cb4a35851758739a3cd56fc7f413c30bf484ed276c7f05755b92461d77c94a"
+  },
+  {
+   "path": "renders/dash.png",
+   "bytes": 2585409,
+   "sha256": "022af606b58b00cf359235a176fd1535e2b3bb1ca67a54c06da9c07289ffa345"
+  },
+  {
+   "path": "renders/engine.png",
+   "bytes": 2883086,
+   "sha256": "cda2da3823827f4ce98630c8c957b248a99a97c21219fdb1cb5d85c56579ef98"
+  },
+  {
+   "path": "renders/engine_left.png",
+   "bytes": 2829274,
+   "sha256": "370c29f0f6180ef661009de7ff676debadb41b8ff334594ad68d020c4df0137b"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2422814,
+   "sha256": "698dffeaa9e892d1e3634373e542e46411160357e93c364abdec2eb3e7bc613a"
+  },
+  {
+   "path": "renders/hitch.png",
+   "bytes": 2694902,
+   "sha256": "dedfe5552be334aedfe0acc028fc98acd4c09f3fba612a3dbecb2c90c0ff8ba4"
+  },
+  {
+   "path": "renders/nose.png",
+   "bytes": 2748675,
+   "sha256": "75e6923d08eb8b5812b355c676c4fcd8895c7f27614f8648ffcfabe6bca4ab87"
+  },
+  {
+   "path": "renders/rear.png",
+   "bytes": 2416183,
+   "sha256": "9b5c9bab37fbc560e6919a616f974d37d6d10735baf93a491c14ef300c4780da"
+  },
+  {
+   "path": "textures/T_Tractor_Body_BaseColor.png",
+   "bytes": 12629187,
+   "sha256": "142c61bc8ece1f37ee93e601cd651b8a77823511efc5956891367fee16ccfe17"
+  },
+  {
+   "path": "textures/T_Tractor_Body_Emissive.png",
+   "bytes": 324588,
+   "sha256": "6015b23b601eecb480f595dbb03afe57783290c38e603bfcfe526f2c0b1dbd1d"
+  },
+  {
+   "path": "textures/T_Tractor_Body_Height.png",
+   "bytes": 16525704,
+   "sha256": "a436b7e3d2f649cedd9268fe10ccb14ea56cf7dd7042066b191a9e76456d1b8f"
+  },
+  {
+   "path": "textures/T_Tractor_Body_Normal.png",
+   "bytes": 13511851,
+   "sha256": "009400233cdb8d7cb97271ff8ae67f6c53e7e1d0292c90409ea3f21713ed1948"
+  },
+  {
+   "path": "textures/T_Tractor_Body_ORM.png",
+   "bytes": 14422390,
+   "sha256": "b101965c3cdd900d4a178fcfae618ba9424e8b770babac682aa4cbd542031e77"
+  },
+  {
+   "path": "textures/T_Tractor_Chassis_BaseColor.png",
+   "bytes": 13976769,
+   "sha256": "a4060b147557717642bb7849c3f90d628972b21a50ab9f1e1947ff6b21b140a6"
+  },
+  {
+   "path": "textures/T_Tractor_Chassis_Height.png",
+   "bytes": 20203126,
+   "sha256": "14881a910c9caa1b5a8f27b3c03dd25b596c38284d6bda43b2a67f42086d6597"
+  },
+  {
+   "path": "textures/T_Tractor_Chassis_Normal.png",
+   "bytes": 19682246,
+   "sha256": "9f73c0f0f8238e534f9484f9518078cd28d5b1163f131a33af0f1f330bc27742"
+  },
+  {
+   "path": "textures/T_Tractor_Chassis_ORM.png",
+   "bytes": 18030929,
+   "sha256": "433049c027f8ad3426e1a2ee0858db0993d5febe8072e2a1245e5df96fc8585a"
+  },
+  {
+   "path": "textures/T_Tractor_Engine_BaseColor.png",
+   "bytes": 15053277,
+   "sha256": "812974bd10402cbfcac903ceeb7ecefdff26ecc7c519558d69ca654c709a86f9"
+  },
+  {
+   "path": "textures/T_Tractor_Engine_Height.png",
+   "bytes": 19855401,
+   "sha256": "efea39cbf18b3256cda48d12c0e5cc368f4080e2e1fdea7a22a740aaf25bdd8f"
+  },
+  {
+   "path": "textures/T_Tractor_Engine_Normal.png",
+   "bytes": 18614591,
+   "sha256": "e40ea1c792721cdeb4fad0072f6a8f2e2aae662017d5e0f52261067844bfc7b9"
+  },
+  {
+   "path": "textures/T_Tractor_Engine_ORM.png",
+   "bytes": 16956892,
+   "sha256": "f71384d9efa5613d294fce1fc315618d38776615a3b6d18001ba2c2e8394063a"
+  },
+  {
+   "path": "textures/T_Tractor_Wheels_BaseColor.png",
+   "bytes": 15948329,
+   "sha256": "b60b63612047ef0ffc148e54345927e1e6795fc6ac6fae24aa49d8d830bf45dd"
+  },
+  {
+   "path": "textures/T_Tractor_Wheels_Height.png",
+   "bytes": 20591068,
+   "sha256": "f47d335a6c2a000b614d8eea14489a23689867b3884594421201abbee95885f6"
+  },
+  {
+   "path": "textures/T_Tractor_Wheels_Normal.png",
+   "bytes": 21459697,
+   "sha256": "ec3fd8e03de370b0ddc45c8b8243373b7648d67a12e093eb2cae8e15e491af1a"
+  },
+  {
+   "path": "textures/T_Tractor_Wheels_ORM.png",
+   "bytes": 16171902,
+   "sha256": "925fa5e0e865a87745d4a571d76ab10dac8987ee47e7a3dca6434a14f02aaca2"
+  }
+ ]
+}

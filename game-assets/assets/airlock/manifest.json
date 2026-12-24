@@ -1,0 +1,612 @@
+{
+ "name": "airlock",
+ "digest": "8936090dc21972e07700d26f1ec8c61ac77394033ff6ab1e871b6a781219c400",
+ "total_bytes": 367567000,
+ "files": [
+  {
+   "path": "SM_Airlock.glb",
+   "bytes": 23797576,
+   "sha256": "108e856127dc3d099ce4b62811ebb74a77c42baccc44a2dfc3228fd475089895"
+  },
+  {
+   "path": "SM_Airlock_LOD0.fbx",
+   "bytes": 3645164,
+   "sha256": "a1ffe366c62697e78da4cc9cf0b682920a7f45ffb1cfe42b3692263a76c1d33e"
+  },
+  {
+   "path": "SM_Airlock_LOD1.fbx",
+   "bytes": 2312476,
+   "sha256": "f624d7ec2843abddd8584e457c5dcd6933d3d7ced431e1d7aef639b32a5548de"
+  },
+  {
+   "path": "SM_Airlock_LOD2.fbx",
+   "bytes": 1368220,
+   "sha256": "0279b59fb089a01bd7a29871e650850abbcc5a2562b1d02783b29ea00b17f828"
+  },
+  {
+   "path": "painter/SM_Airlock_low.fbx",
+   "bytes": 3645164,
+   "sha256": "a1ffe366c62697e78da4cc9cf0b682920a7f45ffb1cfe42b3692263a76c1d33e"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_chip_metal.png",
+   "bytes": 248313,
+   "sha256": "9a8c4a5e6fba75185dd1bfe519402ca950cf36d8fff9e327e30f3ad612224e73"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_chip_primer.png",
+   "bytes": 262980,
+   "sha256": "243fe24f46eb303b210772e30896d6d7097812219becaebc1bd5d4cdb696255c"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_chip_rust.png",
+   "bytes": 256013,
+   "sha256": "67ca19cffd37eb2a70b33e90c69c5542172bbbbe2924f38c626e8d6320ed8506"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_decals.png",
+   "bytes": 133425,
+   "sha256": "aab839309b850f322171144af5551734ef3656fcc2ecc9d39bf51bab475b45fb"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_dust.png",
+   "bytes": 2484644,
+   "sha256": "608e2f9b6b407260db608d8d35952e4189d252c39ae25af3c351492e83066d21"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_edge_polish.png",
+   "bytes": 2809668,
+   "sha256": "1ac8c68ab9c1665d08b06a3b2bf25dcb860d6fed222a174617a07458a3bd1b9b"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_grime.png",
+   "bytes": 2685038,
+   "sha256": "d7efb771582437228cca40025fa9bceec273406b0ad2df8e751a88c00a40b448"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_hand_grease.png",
+   "bytes": 191106,
+   "sha256": "8664f3c08cdebd7c7105bc945a6347e405eabc7c3341b965ae96cf03c51ca6b8"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_micro_impacts.png",
+   "bytes": 173863,
+   "sha256": "b941ee43d7f9cf84232f1a4d604dd68dfaa0fe5617edd19b0fd55c8d58e8758d"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_oil.png",
+   "bytes": 147129,
+   "sha256": "6b31f1a344167f714a4ef6184f67b5292214b1dfe3f4d4166de74a71982da739"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_rust.png",
+   "bytes": 570722,
+   "sha256": "4036b403410b9c33214aac89bda6e20b0043e8ac67ff60a126f860f18f150114"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_rust_runs.png",
+   "bytes": 519215,
+   "sha256": "a39b7231f7193dfe39074b1814d59e73040a46252d011fe2858f701b39ba187d"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_rust_stain.png",
+   "bytes": 264807,
+   "sha256": "4953a9d37ee1b2a72ac31fc50273dd37360d84027cea17c882bdd9028ec7d08f"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_scratches.png",
+   "bytes": 1469131,
+   "sha256": "a63c7721e41e150f0cd358292d765e7db0e529a9746e2710c27fa30129f5e6ab"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_soot.png",
+   "bytes": 194362,
+   "sha256": "d962cc8477c79e38fed8584aede8a04fe78661529c04b4af6053a65fd61284fb"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Details_water_runs.png",
+   "bytes": 551402,
+   "sha256": "fb7bb612936d076caca3c635ae71ac21bf62d659d4905d7c891fceba2b57c1ba"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_chip_metal.png",
+   "bytes": 416967,
+   "sha256": "181b4dd82684092fa5833d0c54b44a0155e573bc7a4fa982bdbfa4ed7ee0c0d7"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_chip_primer.png",
+   "bytes": 442077,
+   "sha256": "8fbaa6283675cf3e3b016e14e6381d3e61e812bccda9c2d2e995ae8169b390c7"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_chip_rust.png",
+   "bytes": 489856,
+   "sha256": "47d3f0a329c3e7c0f13fea4ebbd86ec6dac9995d492b0e833c2e134a6b252862"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_decals.png",
+   "bytes": 157745,
+   "sha256": "40e31c9d31e845412821c70de968f6077e90cad545859b43f6f672409dceda96"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_dust.png",
+   "bytes": 2229330,
+   "sha256": "b1e80c2026ce7dfcefa02f67af0fce66aa5be3a15c95bad7d9fb884c7aff6cc5"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_edge_polish.png",
+   "bytes": 2009458,
+   "sha256": "6dd194c59819cf9549eb2332af86bd51d00ed8728b56e7c18f19681f21dc6efd"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_frost.png",
+   "bytes": 151053,
+   "sha256": "55e7b6f21e0b086bcc09e1994bad73d83228f85f9da32016b8b8988e2e3a08c9"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_grime.png",
+   "bytes": 3824893,
+   "sha256": "2303a7c051549a03dc98356a3682d221ddc6c0e4ffb49b5715cc81e5204a5fe6"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_hand_grease.png",
+   "bytes": 500717,
+   "sha256": "92c4f5a6489ad76c38293c1dc1903e013f65e307ee3808941a211d9c63e7e494"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_micro_impacts.png",
+   "bytes": 358870,
+   "sha256": "9453594475b50a5f1211749159718bcc0d9e865f6aeaf6a90b45287736e41348"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_oil.png",
+   "bytes": 197846,
+   "sha256": "69202041420d3f66b7d5813b86522449081e0a60509968d6068723388f8967f7"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_panel_lines.png",
+   "bytes": 96167,
+   "sha256": "1c2321d3f3950443f9deb5414dd19c783ca74fc38b905c2627813f679a699284"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_rust.png",
+   "bytes": 739862,
+   "sha256": "2a50f07abd38017a599f441da4cc998dbe3b03be24ae1a0c353a371d4ed0cbbd"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_rust_runs.png",
+   "bytes": 1092326,
+   "sha256": "d630c0ca3a1d3487586bd26e4ccf086ac0c51005a6ab0a7aead5b823a6bb632f"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_rust_stain.png",
+   "bytes": 484368,
+   "sha256": "9943e49ec90b90e5b20e77603fe8f4a873b9c28a45478ebe230830f9be8e9142"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_scratches.png",
+   "bytes": 2275686,
+   "sha256": "cbf806ad86141900750850f3b9050358066c7f40e0f778cf06bb554a446dcad0"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_soot.png",
+   "bytes": 529930,
+   "sha256": "af06694b35add4048307d18f9b161da4569d33097b61366cc2f1641611547a0c"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorleft_water_runs.png",
+   "bytes": 1214658,
+   "sha256": "6dc844a1becaf22f946faf122360e5c787f572c863b96d929c550af9f20b0a02"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_chip_metal.png",
+   "bytes": 424371,
+   "sha256": "870ca1f5fe2d09bb7861080e9c589b6e3307d6815a01063da4880c79f6a1adb2"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_chip_primer.png",
+   "bytes": 455801,
+   "sha256": "2c1b60b986b85d5c3259b0f2efe3d6e5b24c36c511ec0d2f50a3afc9ff43174f"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_chip_rust.png",
+   "bytes": 513830,
+   "sha256": "acfa43ea41a73967ba07562109f865a473a69d9a677e8d90af2742fdd62e21fe"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_decals.png",
+   "bytes": 153734,
+   "sha256": "02abe3318af0383319270d3c3462fc0708d60ac559452010008aa433f31e67a6"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_dust.png",
+   "bytes": 2452275,
+   "sha256": "ad60e401a8b7a0507e640bbef30b0e26eb864468caf3490904647d2c54c83a8b"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_edge_polish.png",
+   "bytes": 1908714,
+   "sha256": "8acaca1a09a1e53dc2c69e7998d854647fdc326691c6e347a759760f5e122cb9"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_frost.png",
+   "bytes": 170721,
+   "sha256": "cf1ec8563596a798955479c58dd6204c64198fbc94a0226dcfc19e2987caaed7"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_grime.png",
+   "bytes": 4327303,
+   "sha256": "a17ec3a1c6454814c695d067fb887c01f71776224d43693cfe8227f208e00756"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_hand_grease.png",
+   "bytes": 140172,
+   "sha256": "9982d1b6ec3e8b9d44e1388ad71e0a7fb8d3456fa2cb848e613942d6ef771002"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_micro_impacts.png",
+   "bytes": 361311,
+   "sha256": "6a0b49894b1e4743994fda64c309b0e13d19981949f1ecc88ef8ee09b90a02c1"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_panel_lines.png",
+   "bytes": 97777,
+   "sha256": "e72a87385b335ba58d14c0fafd3f6605438e86fe7406ef3c6090da6e76cd6de0"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_rust.png",
+   "bytes": 942342,
+   "sha256": "b2abec9a93d5974aad118c9f51fd0786891ead1bcbaabc737d8bf2bca8a85506"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_rust_runs.png",
+   "bytes": 1041555,
+   "sha256": "d9993ec3034522e8bdd51903871bd74ab829e8dea170995f199ec2637c02c918"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_rust_stain.png",
+   "bytes": 544257,
+   "sha256": "530ee94e3cb3e500af0bbbfb96f4d0535a2c3f14973dc7af3009ae6401eaca20"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_scratches.png",
+   "bytes": 2425031,
+   "sha256": "7022b35ba6e7279dbbfff9dcee6b933ea722387380fbaa09a637b5383bb53699"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_soot.png",
+   "bytes": 528718,
+   "sha256": "287c4d29843c93197cca169e0bebaa33d5835ea91b36f8e07e3f45a0f8aa5874"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Doorright_water_runs.png",
+   "bytes": 1163243,
+   "sha256": "aad25ddc3c9fb60b36bf2775df6c91562f8c644dd62172df576ef489187839f1"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_chip_metal.png",
+   "bytes": 443420,
+   "sha256": "ffabf0f5d5f451433b9840ba49656d56f7824904f80d639c0ad385749ba4fa6c"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_chip_primer.png",
+   "bytes": 500481,
+   "sha256": "44e99c4803e2363ebe61c42f1fcb30a7084a90d882e00df40373f3c7f18be0d3"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_chip_rust.png",
+   "bytes": 485932,
+   "sha256": "e5d38526651ce954e18913b45bc07034eed2019f042cd3be36292a5e5ff89556"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_decals.png",
+   "bytes": 160050,
+   "sha256": "fad97fbaf754563140602367b5215dd6865d3d1ac6ce34eab4c2b1bde9106ada"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_dust.png",
+   "bytes": 3282011,
+   "sha256": "bd9e002e9e8ec966cc6a0391c8dbe91b17eaf2119011dc35fef3696140385de1"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_edge_polish.png",
+   "bytes": 1890047,
+   "sha256": "58d88f61d48bb25b216384ca891204c223968cc8857f4661e1f15755d844d80a"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_grime.png",
+   "bytes": 2715512,
+   "sha256": "950bd3994ab114b6f29ac57dd78fe02a439c0958efb9a258f58e5763a2b9621a"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_hand_grease.png",
+   "bytes": 81651,
+   "sha256": "511d8907f424af5390edf4544cfb82205273734247556b3776cf69e65df17475"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_micro_impacts.png",
+   "bytes": 447030,
+   "sha256": "8b74c79ef4793a4d7a7d6778ce75b11b65b665b3888e60f813c529b5da7ea7f8"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_panel_lines.png",
+   "bytes": 114917,
+   "sha256": "fcc3d19bd8641264289c99f70f577b4403c0cf39d99ef1af59ad334ab4134a26"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_rust.png",
+   "bytes": 289270,
+   "sha256": "c24eb009a7aac95ad16d5983fabd5b4e620fc1e57a0bb201d600ed1c5af7e2b5"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_rust_runs.png",
+   "bytes": 1536643,
+   "sha256": "b482320485790fce0c86dd07b220efd11c07d038ee4a6d3dfdf27d0e540ff695"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_rust_stain.png",
+   "bytes": 612676,
+   "sha256": "e6a9ffb491a97e734aef7131c9c9a5a2cc4d6d453e9c449a430acc224fc3014d"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_scratches.png",
+   "bytes": 2388195,
+   "sha256": "f2515338b083393cc7ad25efc26cb313d9b81f54f2933b68f11e47f4061bfe69"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_soot.png",
+   "bytes": 520895,
+   "sha256": "fade3b7a797b4cab97f4b3be58c47b0139e369f08d97e689518f86bb358c087a"
+  },
+  {
+   "path": "painter/layer_masks/Airlock_Frame_water_runs.png",
+   "bytes": 1770954,
+   "sha256": "4823ede088b330711ddab2cda28fd52525ffd3c195fefc3c7099c7037fbd3d05"
+  },
+  {
+   "path": "painter/mesh_maps/details_ambient_occlusion.png",
+   "bytes": 3232277,
+   "sha256": "01469fdb88f495e661f5fcbd491ba425f347422b1e0eb817028a7c55f99e3e0b"
+  },
+  {
+   "path": "painter/mesh_maps/details_curvature.png",
+   "bytes": 4301409,
+   "sha256": "c10016b3e62040882b86950410a3220039490243b8359246bd145232b3c67d24"
+  },
+  {
+   "path": "painter/mesh_maps/details_id.png",
+   "bytes": 357605,
+   "sha256": "4ef73ef8f1a279c0808618e71ee00a0ecb9c8dc6ad130a64449d439fa2c6d061"
+  },
+  {
+   "path": "painter/mesh_maps/details_normal_base.png",
+   "bytes": 6536234,
+   "sha256": "34bf5651608608aeeabc4ddb6098c448855935c4f8ddc6bb307857a86cc0eac6"
+  },
+  {
+   "path": "painter/mesh_maps/details_position.png",
+   "bytes": 1448744,
+   "sha256": "66dd289d7c03083816cfafa483731599c12606cff4c75862aef07e0bf2659076"
+  },
+  {
+   "path": "painter/mesh_maps/details_world_space_normals.png",
+   "bytes": 2217888,
+   "sha256": "aa7f3ed3d075390e86ed2cca7947e388d453e99aada0f17dfafd778d2653a93e"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_ambient_occlusion.png",
+   "bytes": 4284413,
+   "sha256": "d5056c405cb218b7e584df717e886d031b29ce088f2f6cb5144c7a59fa352299"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_curvature.png",
+   "bytes": 3256068,
+   "sha256": "0bc1de174c15c1b1926b4b15667484638401181a6e5a1ea7bca777f756121d15"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_id.png",
+   "bytes": 311501,
+   "sha256": "5a40bc56185dc3baf8cd8c53bc16f1d322a09fab0d53009ac77aca12c6dc6339"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_normal_base.png",
+   "bytes": 4500719,
+   "sha256": "b12e5f304d57de6c0a5b19e741fa0fb1751d5806fab1d1489b7f223262d51cec"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_position.png",
+   "bytes": 1260564,
+   "sha256": "996ac57ca14438394c63f8b1c9da49d464459f2ccb71ce45d668dbcb80e46d4f"
+  },
+  {
+   "path": "painter/mesh_maps/doorleft_world_space_normals.png",
+   "bytes": 1434444,
+   "sha256": "612b8f91ef645bea91829d59d023c3197810b19bd173205a3117e28abba17f59"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_ambient_occlusion.png",
+   "bytes": 4629557,
+   "sha256": "4e17dfd10fe5529194cc028c1e2fe055782e5e2aab0f969e581c5015b90eb6be"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_curvature.png",
+   "bytes": 3176418,
+   "sha256": "0fceaf1500787c434381ca386f57239ec4d808442bea85f950f7d1a1316fa767"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_id.png",
+   "bytes": 282291,
+   "sha256": "81bc4c4fc307b2d3e1bc2414efcc04cae8a311583f7f350166796487df007aa1"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_normal_base.png",
+   "bytes": 3973993,
+   "sha256": "57801d15177051785ba9947793c76ce7976c221702b28391bace20942fef2d06"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_position.png",
+   "bytes": 788370,
+   "sha256": "a92d17e75be4d8c11a6583c679c911b0d63d89446758922fc43dd90ae0ffe8c2"
+  },
+  {
+   "path": "painter/mesh_maps/doorright_world_space_normals.png",
+   "bytes": 960187,
+   "sha256": "ad838a28b0902af531027b9494b23a931b490d86e33fb390594a6de0d3e4b03d"
+  },
+  {
+   "path": "painter/mesh_maps/frame_ambient_occlusion.png",
+   "bytes": 3429921,
+   "sha256": "0534db3ad92b7487c262ffcc0548ca0876bfd83b67f43b5f4b37bd66ec89ca3e"
+  },
+  {
+   "path": "painter/mesh_maps/frame_curvature.png",
+   "bytes": 3362197,
+   "sha256": "0d889c5601fe3ee1c009811ab6485bb3522550ba456aa4b0ee3a1d50f725d916"
+  },
+  {
+   "path": "painter/mesh_maps/frame_id.png",
+   "bytes": 313128,
+   "sha256": "d94ae98d9849aaafba9f1ca2a60676f58cddd43bb1f040974185a2816312170e"
+  },
+  {
+   "path": "painter/mesh_maps/frame_normal_base.png",
+   "bytes": 4700903,
+   "sha256": "5ea9f1a60a04b888b2392a3444c722f3ee81134026ed49725131e5e4639724c1"
+  },
+  {
+   "path": "painter/mesh_maps/frame_position.png",
+   "bytes": 1331453,
+   "sha256": "54540634409a2d4712a1cb3ba36c743def43865d0cc432f65bd7edda5fdeec63"
+  },
+  {
+   "path": "painter/mesh_maps/frame_world_space_normals.png",
+   "bytes": 878962,
+   "sha256": "5f1210f2ae7442d8d3106c655a88156978c9785ae23eafceea92b558609fd204"
+  },
+  {
+   "path": "renders/front.png",
+   "bytes": 2463382,
+   "sha256": "01a36b88c6ced04bcbfe255499980f62cf5b9182aa3c633cb4090d034e526a67"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2396659,
+   "sha256": "c2aee0f06fc9d7c779cf8957189788fb057be09c287aa4f7215a7b81322702ad"
+  },
+  {
+   "path": "renders/keypad.png",
+   "bytes": 2340858,
+   "sha256": "9b8ff4eaa3dd1312ee1d903d44d1d193a3f6b0f0620d6468ec5f053d1c739b1a"
+  },
+  {
+   "path": "renders/lock_wheel.png",
+   "bytes": 2424007,
+   "sha256": "2bbe287453dafff0df0643ad2938d044aca6fb5d656dc60487ad75549e36896a"
+  },
+  {
+   "path": "renders/vacuum_side.png",
+   "bytes": 2393164,
+   "sha256": "e88bda6eb7067698968bd1bfec0a84a87eb203666d12fa4514af5fc9ad6cbf62"
+  },
+  {
+   "path": "textures/T_Airlock_Details_BaseColor.png",
+   "bytes": 8929222,
+   "sha256": "e8c3e1e77903d6f367cc0ec2b50f923fa03106195dca0e94dfecf84c9d02a1ba"
+  },
+  {
+   "path": "textures/T_Airlock_Details_Emissive.png",
+   "bytes": 1042673,
+   "sha256": "106b51cd5c9a49bb4735f6015f8fc827bd5b819d7373edf3502c852cb0351e5c"
+  },
+  {
+   "path": "textures/T_Airlock_Details_Height.png",
+   "bytes": 11250796,
+   "sha256": "eafa2a74b0f3ba979d6f58552a74b688251867be412c4df7e0bfefafec5e41b2"
+  },
+  {
+   "path": "textures/T_Airlock_Details_Normal.png",
+   "bytes": 10237367,
+   "sha256": "4e11daa1c83e5356d55ab1d0bad96b0b5ae03f8df5d646f73748830b472be6ec"
+  },
+  {
+   "path": "textures/T_Airlock_Details_ORM.png",
+   "bytes": 10217516,
+   "sha256": "2aa801ffa82ef08a15985b291f529b240932e22bdea5fb2144a5de76b1fa436e"
+  },
+  {
+   "path": "textures/T_Airlock_Doorleft_BaseColor.png",
+   "bytes": 11756895,
+   "sha256": "13e802333708e3b4bea02268e092c06c07885ffd8877052f9e25f4297e840bc6"
+  },
+  {
+   "path": "textures/T_Airlock_Doorleft_Emissive.png",
+   "bytes": 303718,
+   "sha256": "fb5e3f670e5a7ac2e3212a3c7bc1e2e6bb384ed84217ba5e3fc18e4a285f7adc"
+  },
+  {
+   "path": "textures/T_Airlock_Doorleft_Height.png",
+   "bytes": 14989847,
+   "sha256": "64a7e75db195c01e0d751d7dcfe426dd8b2834b57454f4ff3be59e7c309da6c2"
+  },
+  {
+   "path": "textures/T_Airlock_Doorleft_Normal.png",
+   "bytes": 10599754,
+   "sha256": "aeccc20bf1b24fc0d019f01a3b490d2e34248f1b01527e5adbe0bdb20ca81ac9"
+  },
+  {
+   "path": "textures/T_Airlock_Doorleft_ORM.png",
+   "bytes": 13737388,
+   "sha256": "edbbc78fe4f70018359ac2796e6d130f41706b815305d57ee42514199c5f29d3"
+  },
+  {
+   "path": "textures/T_Airlock_Doorright_BaseColor.png",
+   "bytes": 12915862,
+   "sha256": "f7810853e04d0c1032c67bb85f2d1412cb3ba6b61f28ebe0cb894ec413ba9d50"
+  },
+  {
+   "path": "textures/T_Airlock_Doorright_Emissive.png",
+   "bytes": 280487,
+   "sha256": "e009344cc5e8a3158ccf39f936eb267239fb1d9219040e52e378820e0236363e"
+  },
+  {
+   "path": "textures/T_Airlock_Doorright_Height.png",
+   "bytes": 16688756,
+   "sha256": "7dd77da69fd5af90582096bd592c556692407786dfd42b105211f7dc2e77026e"
+  },
+  {
+   "path": "textures/T_Airlock_Doorright_Normal.png",
+   "bytes": 10969230,
+   "sha256": "5a5a096f74a2c17bc3135537abd03624ced046612271815454ea654e0fca6d61"
+  },
+  {
+   "path": "textures/T_Airlock_Doorright_ORM.png",
+   "bytes": 15083721,
+   "sha256": "6410e0582111704ec1e2e1816930c7c91912e4f97dcd260d229a8ace6a5b6c42"
+  },
+  {
+   "path": "textures/T_Airlock_Frame_BaseColor.png",
+   "bytes": 11177326,
+   "sha256": "8b395cf9ca43f598c2e6e045c61689d7708c0334bb7d38e4e436586276f7dbdd"
+  },
+  {
+   "path": "textures/T_Airlock_Frame_Emissive.png",
+   "bytes": 253469,
+   "sha256": "500b588fde898324979fda53284480e557234ec52293d7566cc8577b715646b9"
+  },
+  {
+   "path": "textures/T_Airlock_Frame_Height.png",
+   "bytes": 12838394,
+   "sha256": "4a5cb7dbc3ffd10e0c66cd6487deae183874b45c6b1c219d7b5a6865eacc328d"
+  },
+  {
+   "path": "textures/T_Airlock_Frame_Normal.png",
+   "bytes": 9511002,
+   "sha256": "8f8ba0f329b8726aa10b681c30efb75e818a7fa4413589a4ac5698fa947d90cb"
+  },
+  {
+   "path": "textures/T_Airlock_Frame_ORM.png",
+   "bytes": 11963195,
+   "sha256": "c2762fe28049fa06fc2acc86d23b39aa4121963846cb9afe456f69512d11be89"
+  }
+ ]
+}

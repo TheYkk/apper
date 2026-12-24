@@ -141,14 +141,15 @@ for k,os_ in bysets.items():
                 q=p-p.mean(0); _,vec=np.linalg.eigh(q.T@q); q=q@vec; bb=np.prod(q.max(0)-q.min(0)); ua=0
                 for f in fs:
                     w=[l[uv].uv for l in f.loops]; ua+=abs(sum(w[i].x*w[(i+1)%len(w)].y-w[(i+1)%len(w)].x*w[i].y for i in range(len(w))))/2
-                if ua>.42*bb: continue
+                wh=np.sort(q.max(0)-q.min(0)); strip=wh[1]>cfg.get('max_strip',1e9) and wh[1]>6*wh[0]      # opt-in "max_strip" (share of the sheet side, before packing): halve longer thin strips
+                if ua>.42*bb and not strip: continue
                 inner=[e for f in fs for e in f.edges if not e.seam and len(e.link_faces)==2]
                 sharpish=[e for e in inner if e.calc_face_angle(0)>math.radians(14)]
-                if sharpish:      # strips that meet in a corner: separate them along the folds first
+                if sharpish and not strip:      # strips that meet in a corner: separate them along the folds first
                     for e in sharpish: e.seam=True
                     ncut+=len(sharpish); continue
                 flat=all(e.calc_face_angle(0)<.01 for e in inner)
-                if flat and max((e.calc_length() for e in inner),default=0)>.5*np.linalg.norm(sz): continue      # flat plate with long fan triangles
+                if not strip and flat and max((e.calc_length() for e in inner),default=0)>.5*np.linalg.norm(sz): continue      # flat plate with long fan triangles
                 mid=(v3.max(0)+v3.min(0))/2; use=sz>sz.max()*.25; key={f.index:tuple((c3[i]>mid)&use) for i,f in enumerate(fs)}
                 for f in fs:
                     for e in f.edges:
@@ -183,6 +184,7 @@ for k,os_ in bysets.items():
         sel=np.zeros(len(me.polygons),bool); sel[list(redo)]=True; me.polygons.foreach_set('select',sel)
         me.edges.foreach_set('select',[False]*len(me.edges)); me.vertices.foreach_set('select',[False]*len(me.vertices)); me.polygons.foreach_set('select',sel)
         bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.uv.smart_project(angle_limit=math.radians(60),island_margin=0.0); bpy.ops.object.mode_set(mode='OBJECT')
+    if cfg.get('max_strip') and cfg.get('pack')!='compact': log('max_strip needs "pack":"compact", ignored')
     if cfg.get('split'):      # opt-in
         # --- split islands that overlap themselves (coiled cords, cones, long curved strips): halve them by walking distance until clean
         def tri_overlap(P):

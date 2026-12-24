@@ -1,0 +1,1 @@
+{"sets":{"main":".*"},"uv_scale":{"(bore|powder|butt_beads)":0.6,"(lock_plate|side_plate|cock$|butt_cap|butt_boss|thumb_plate|barrel_breech|guard$)":1.25,"ramrod$":0.7},"bevel_radius":0.00025,"edge_radius":0.0009,"ao_dist":0.03,"cav_dist":0.0028,"spp_ao":10,"spp_nrm":5,"spp_edge":4,"margin":0.0006,"concave_max":60000,"pack":"compact","split":true,"cull":"safe"}

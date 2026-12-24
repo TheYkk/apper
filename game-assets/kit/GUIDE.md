@@ -36,6 +36,9 @@ Do not contact the user, do not start more agents.
 UV packing: if `bake` sits for minutes on UVs or reports `uv_fill` under about 0.45, add `"pack":"compact"` to config.json. It cuts sprawling islands
 and packs in seconds, but adds seams. The default is unchanged. Try both without baking:
 `UVONLY=1 ~/work/venv/bin/python ~/kit/prep.py ~/out/<a>/base.glb /tmp/uv ~/kit/assets/<a>/config.json`. Compact usually helps, not always (a chain got worse).
+Compact can also leave a sheet mostly empty when a set has long parts (tubes, rims, frames), so compare the `uv_fill` of both layouts at 1024 before you texture.
+If compact stays low on such a set, add `"max_strip":0.5`: long thin strips (over 6:1) are halved until shorter than that share of the sheet side. It only works
+together with compact and adds seams. The neon sign panel went from .13 to .54, but the generator body got worse (.57 to .42), so use it only where the fill is bad and compare.
 Check overlaps with `~/work/venv/bin/python ~/kit/uvcheck.py ~/out/<a>/bk/prep.blend`.
 UV layouts differ slightly on every bake, so always run `tex` and `package` again after `bake`; never mix textures and meshes from different bakes.
 Manual cuts (`cut_az`, `cut_z`) and UV reuse are in assets/street_common/prep2.py.

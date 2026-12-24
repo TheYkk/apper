@@ -1,0 +1,397 @@
+{
+ "name": "trash_can",
+ "digest": "f1a8a19229552868b8f79583ce353adc0431b92074d925b4e5424aa3710955a6",
+ "total_bytes": 247834636,
+ "files": [
+  {
+   "path": "SM_TrashCan.glb",
+   "bytes": 13547036,
+   "sha256": "07904d86ebc1d6f1223f6d7bf9efda466091e072e3af30519e659f69a9d24d40"
+  },
+  {
+   "path": "SM_TrashCan_LOD0.fbx",
+   "bytes": 2841116,
+   "sha256": "0f8a50cf3096918dc04a73a7e6b7f984144799bef2be5d47b26e79c5b5694a68"
+  },
+  {
+   "path": "SM_TrashCan_LOD1.fbx",
+   "bytes": 1724636,
+   "sha256": "84d07e30c3439a61baf4edfc271792b546e01aeb04c9a162e48cfdffe5936a88"
+  },
+  {
+   "path": "SM_TrashCan_LOD2.fbx",
+   "bytes": 973452,
+   "sha256": "f6a2b496666a41d08a89874e713ea7216f57422d2b3921535ba25486a5fb79ea"
+  },
+  {
+   "path": "painter/SM_TrashCan_low.fbx",
+   "bytes": 2841116,
+   "sha256": "0f8a50cf3096918dc04a73a7e6b7f984144799bef2be5d47b26e79c5b5694a68"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_aggregate.png",
+   "bytes": 152204,
+   "sha256": "708ea2c335bde56a38abe4c1513de4db536f03527600f712f4e863cbca17ebd3"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_bare_metal.png",
+   "bytes": 567425,
+   "sha256": "769698f796a6c63cd046c9c194a9fd778433d3c31e8bb93360e459aa281caa0b"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_chewing_gum.png",
+   "bytes": 81425,
+   "sha256": "0481836108447f217e23a779ff1ed10009bcddf0ced232458ebe2806ffe056bf"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_chip_rust.png",
+   "bytes": 817946,
+   "sha256": "3796f9e331d6896e87d68d6b6251b0932d6001648baab2e3c98c5db99908d88e"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_coat_1.png",
+   "bytes": 753520,
+   "sha256": "85c0f90bc332169c65ff2a8e5fe743d7f49d030953c6946412e345e5cdb75fff"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_coat_2.png",
+   "bytes": 664410,
+   "sha256": "ea5d909d6dd2e6d96f81dde49f4546aba7757e8e45afdfba96d8d4e164720e73"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_coat_3.png",
+   "bytes": 512808,
+   "sha256": "d2409a29e60cee3c5a56441e3f79587068b6cebe6221e8f4ab6853fd69b4866e"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_cracks.png",
+   "bytes": 115856,
+   "sha256": "ba487c1ab0c8a7f023989354508cdce2793228e8041f12bdb7513e09a17c7063"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_decals.png",
+   "bytes": 111905,
+   "sha256": "5eefc2a686f7db76107e16759412b314b6a73dbd368dee3a9b24cc862425c66d"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_deep_scratches.png",
+   "bytes": 738360,
+   "sha256": "2585aa2c03b0a157e33155ddf88823386b7ba04773bb3887f62a3b5451bcb0ea"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_drink_spills.png",
+   "bytes": 580307,
+   "sha256": "1efcfd59f1ce6f596bfa891276b4693130e78dc8413e62c6f63e45b86c11e468"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_drink_stains.png",
+   "bytes": 93935,
+   "sha256": "517cc177e5ac2e90a981742bad5968c69c544564ddb1584bb981d39d9f279a82"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_droppings.png",
+   "bytes": 85394,
+   "sha256": "6512704f2ccff1e80b70a49ee7a9a08e3ba427f186817852fab54f819fa9d5f6"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_dust.png",
+   "bytes": 2678502,
+   "sha256": "2802c38ed2d658efec80610745cab733bd3b99a037c602688e2aee4f4d6db83d"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_edge_polish.png",
+   "bytes": 196424,
+   "sha256": "c9819260bf8b627d05079e72272ec3157ba0102e701c43dcf1d70659104cd6f2"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_enamel_chips.png",
+   "bytes": 147670,
+   "sha256": "5f395e7ce140cb836e0c0f0f7dc20e457cd1ae7adcd44d902fe273497d97940d"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_grime.png",
+   "bytes": 3714942,
+   "sha256": "04328d3a4871578854fece753582d01889cd0920fdd2f60e13958c49e8d23778"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_hand_polish.png",
+   "bytes": 297489,
+   "sha256": "113280a8e6b1d18a13a0aa80e7ae0999998df21ad5f8ada4aa1e4e7e88ae61b1"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_liner_grime.png",
+   "bytes": 709662,
+   "sha256": "75ea54c71ac6df0f19e2b421be8dc0bde903d3a5de171d189c5f73106f80d303"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_mineral_streaks.png",
+   "bytes": 1293428,
+   "sha256": "57273474782b60214c59e36c67954faad6b43c51e8ddd09d972f7b0b04fc853b"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_moss.png",
+   "bytes": 281417,
+   "sha256": "e019f42b3b4158b0d2c9608cc86ee76a972a1fd2be0a7af2823ab4a886f0d7f5"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_rust.png",
+   "bytes": 899765,
+   "sha256": "f252b3be470f9bc9bf8b6ed9ef8ea3a82176282d53c7cf5c33efb98f8d013bec"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_rust_bleed.png",
+   "bytes": 323883,
+   "sha256": "4cf8d60b08c693c156f135f02a5f2ad95f8e14869dd807e6172b1469b7df5376"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_rust_halo.png",
+   "bytes": 1131495,
+   "sha256": "105f4753bc6b0050334dc677c0ebf2241c357b94ba28150e223646c5c6191891"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_scratches.png",
+   "bytes": 2044774,
+   "sha256": "8eab5f29d32a96503c37a158bf00c1e3f4f797c60e755ed2027c2906287516e6"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_shoe_scuffs.png",
+   "bytes": 663957,
+   "sha256": "49c5df6eab625d305b42336acb977d31d7d097163ef70afc7a43f2a249e57ab1"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_splash_mud.png",
+   "bytes": 1912568,
+   "sha256": "3c9fae9863f6c70ebe45ccbaeb3a1bbec1ab3fe16b72394fabf729983ea31ed0"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_sun_fade.png",
+   "bytes": 1484944,
+   "sha256": "bb6fee72bb4304e0ad9855250d619fcabd7dc8a05b2984e6eb9f4d8c1b2ed39a"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_tarnish.png",
+   "bytes": 82418,
+   "sha256": "5bccc584b16a9ffa7aa9b7f817d361caf2e3dce661b36f0a93a0c14f8f56713a"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Bin_water_streaks.png",
+   "bytes": 2390889,
+   "sha256": "fed4f3ccfada829bf468f2ba9d5402e727d52191f02bbc3738ec5a50a7ba269c"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_ash.png",
+   "bytes": 181740,
+   "sha256": "101615f3fc1113acadedcf8f66eb3638bffc0d8f2aebe222cc491fde0313fe29"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_bag_dirt.png",
+   "bytes": 1284622,
+   "sha256": "6bf6876d0979c5114229b562bf20956bdc7d509ee2e2da84811139712cae88f3"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_bag_folds.png",
+   "bytes": 1252995,
+   "sha256": "9ce21720e0f58e2d8cd450723a3d5c67f5daec8fd28238cf3f18776cef4ddd14"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_burnt_paper.png",
+   "bytes": 106299,
+   "sha256": "0c014aae39b6b5c4eb30da4caa947802eac6e0345d32a131d00301b12d4a1b36"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_coffee_stain.png",
+   "bytes": 358821,
+   "sha256": "c1fa8693830f4ec3ade45bef7c7e369264b9f0314e3dd593f3a89c95cea04131"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_decals.png",
+   "bytes": 143199,
+   "sha256": "1a0f245eb700ec71b3bcf4ec95ebd9fd9e0b5e8c6382ad427dc4008d01029a80"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_dust.png",
+   "bytes": 3054100,
+   "sha256": "e3b1a94431d04591959a0d41563a22aeeb913832dbc26f9989bca41ccae05b2c"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_edge_polish.png",
+   "bytes": 351533,
+   "sha256": "83087e5a304ad4122d12e5efb3bdebb5cca310ab52a559c1567515ee5ee57ab3"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_grease_spots.png",
+   "bytes": 261300,
+   "sha256": "f22ce99964d2149cdf9ef0cd935580ee930f449a6ab6f210c5b1bfa0b90d8602"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_grime.png",
+   "bytes": 5040377,
+   "sha256": "ada06f515f518010cfae27ebc8201414df70834070292224c4894fa7f3bf0358"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_newsprint.png",
+   "bytes": 134465,
+   "sha256": "3ca71f24ef68c9688a98b42f9a04f6c86a839faaeea4c382b0cdb2185ad4565c"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_peel_rot.png",
+   "bytes": 151626,
+   "sha256": "703a1c7435f897c1523f29f46b37a6e8b81b2b7c2ce997a9b4d25ba89b7caff4"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_prints.png",
+   "bytes": 284524,
+   "sha256": "57a2f710d018a332ba4a62438d4073848969b830df04e18ea1ebdc2122563f92"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_sauce.png",
+   "bytes": 114729,
+   "sha256": "3ea23975a1c2ba9b0ecdbf45e810dc4b2d8b0df791ce971c0af034695e5a57e6"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_specks.png",
+   "bytes": 1921380,
+   "sha256": "c9b6beb16e40d24ae58a6777f7a99edcf14569706218ac6040db26140612a626"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_tar_film.png",
+   "bytes": 464694,
+   "sha256": "a90e1d8986f9ce7d24e38274e66c0cbe879c7e701b31120d416f10e5aec1d319"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_wet_stains.png",
+   "bytes": 1890531,
+   "sha256": "2e06293fdf177200107f1163e90becfafb20c55d5bf18871b9ee1664597e088a"
+  },
+  {
+   "path": "painter/layer_masks/TrashCan_Trash_wrapper_check.png",
+   "bytes": 105001,
+   "sha256": "9330290b5d35dc755b9d222c2a2a08d1fda9e675423ddcae71634e4fbd4ba01b"
+  },
+  {
+   "path": "painter/mesh_maps/bin_ambient_occlusion.png",
+   "bytes": 4426942,
+   "sha256": "235da4718e31ac06a50d303cc1e2ede154c774b3e22c0b41e614687505d60124"
+  },
+  {
+   "path": "painter/mesh_maps/bin_curvature.png",
+   "bytes": 4314984,
+   "sha256": "8d7b2e423ada5515a108383baf65dbb4671c2fda2ed161fa729cc42c3aa1eb0f"
+  },
+  {
+   "path": "painter/mesh_maps/bin_id.png",
+   "bytes": 292853,
+   "sha256": "ab1867863706d128ecaea11f5bb077ea14fcb642f484067b3bb1bb96601b4e3f"
+  },
+  {
+   "path": "painter/mesh_maps/bin_normal_base.png",
+   "bytes": 8670611,
+   "sha256": "dbecec69a870631e8df256bee3171406145ca967ccc532fa05951f6885d05c02"
+  },
+  {
+   "path": "painter/mesh_maps/bin_position.png",
+   "bytes": 2119203,
+   "sha256": "599986e89ae10d96a6e0f6f236af97f466e02734d32dedfcfd6718ba7644ac07"
+  },
+  {
+   "path": "painter/mesh_maps/bin_world_space_normals.png",
+   "bytes": 3147998,
+   "sha256": "9b8be20704a49375e2d91bcf4d2c059efc313954e7373a037c23209ee703ae84"
+  },
+  {
+   "path": "painter/mesh_maps/trash_ambient_occlusion.png",
+   "bytes": 4405199,
+   "sha256": "b1f92601bca91145af93cec2a9ff174298f0c4dcb724ee0aba93870364c8244d"
+  },
+  {
+   "path": "painter/mesh_maps/trash_curvature.png",
+   "bytes": 5662148,
+   "sha256": "a436fe78f689a4dd7698dd45651b363906bca6b09148222888fda7c990254f0b"
+  },
+  {
+   "path": "painter/mesh_maps/trash_id.png",
+   "bytes": 442427,
+   "sha256": "fa391db20534deaa401c73496dabb4201bd62762e6c341157d692c5104847f38"
+  },
+  {
+   "path": "painter/mesh_maps/trash_normal_base.png",
+   "bytes": 9043733,
+   "sha256": "d131be58d574a567053b45806fde8c9d9eeeacd94686cb2bab04cf4cb3324764"
+  },
+  {
+   "path": "painter/mesh_maps/trash_position.png",
+   "bytes": 2934160,
+   "sha256": "37ae35d6b9f07d7b6cbb3cdff823b82141551f0e98e09b60615edc6073ae11a6"
+  },
+  {
+   "path": "painter/mesh_maps/trash_world_space_normals.png",
+   "bytes": 5404593,
+   "sha256": "ba09557cfa58748341ac6a711c846f7a08be1586d0aac59d00786fa8c481e3f8"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1400046,
+   "sha256": "fc405df3a6ea080b87c2b84f424a52f7bae56f3a18fb99c6b1a3dfb9d56d4cfa"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1406249,
+   "sha256": "d66ac110f99223cc0eb8043ed11389925e3d624509087c9f72a83f9c871b6013"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1501659,
+   "sha256": "cfad5c56822fb4fd340522566cb56c4839dbc523a799aacc8c6175e0bc60e1dd"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1518091,
+   "sha256": "3f5bfdb9d289f63f33731ddae4af51c8120010f63575349908404385f92b759b"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2647217,
+   "sha256": "cba13abfc5487e33be144f3226ad6c2f8a461d57111fd698ca273b49f5906d3b"
+  },
+  {
+   "path": "textures/T_TrashCan_Bin_BaseColor.png",
+   "bytes": 17078346,
+   "sha256": "b0cf670cbcc91129fa31160a5b9ca4bbb740141523fe419f7b0768185a03b266"
+  },
+  {
+   "path": "textures/T_TrashCan_Bin_Height.png",
+   "bytes": 18310944,
+   "sha256": "97d888abf44de395dd333ec1bc9f0c6f718d2575cec4f5b5c40b1689131a6f4f"
+  },
+  {
+   "path": "textures/T_TrashCan_Bin_Normal.png",
+   "bytes": 16438563,
+   "sha256": "30ba527b8dafbf473a73e0d361bbbdd2ed5e05bb5d603918c47f078a30b77772"
+  },
+  {
+   "path": "textures/T_TrashCan_Bin_ORM.png",
+   "bytes": 15466979,
+   "sha256": "f23e70009d17c2985d36de809aa1fe0d0d499d19bfcfba088e14bb3b2d5b89b4"
+  },
+  {
+   "path": "textures/T_TrashCan_Trash_BaseColor.png",
+   "bytes": 13232018,
+   "sha256": "99accf8175b969d7facb60827706cd05145fc7973d09eb08b0a727db5313c699"
+  },
+  {
+   "path": "textures/T_TrashCan_Trash_Height.png",
+   "bytes": 14807075,
+   "sha256": "3e75edd6f094a20ff69f3b036b6e7714db09f79b796959084182e302655241ee"
+  },
+  {
+   "path": "textures/T_TrashCan_Trash_Normal.png",
+   "bytes": 13873381,
+   "sha256": "25e7905f9d1082fd479e8841a4c9b070b79e2f7ec4e7eecf8b28314799091538"
+  },
+  {
+   "path": "textures/T_TrashCan_Trash_ORM.png",
+   "bytes": 14730203,
+   "sha256": "7d74f7616760222ae736d91ee9555b285ec6f2c72c1ed5bd5282658d5f64dc90"
+  }
+ ]
+}

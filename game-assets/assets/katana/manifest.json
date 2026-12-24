@@ -1,0 +1,322 @@
+{
+ "name": "katana",
+ "digest": "478b47dc6118e85e466cb5ba55620fa5fe02407724318be624c351bf91992f46",
+ "total_bytes": 179793382,
+ "files": [
+  {
+   "path": "SM_Katana.glb",
+   "bytes": 12434492,
+   "sha256": "8fa8764fbfd8423da6c6d053349b4a8fb8e330319ba01747ab76f5fe527cbc8b"
+  },
+  {
+   "path": "SM_Katana_LOD0.fbx",
+   "bytes": 3204508,
+   "sha256": "e2cd92eac7944c3f81d2975eb620442ef83c72b0b2774153eafa7625efeadee2"
+  },
+  {
+   "path": "SM_Katana_LOD1.fbx",
+   "bytes": 1904140,
+   "sha256": "e50291442e8de181d0c596233ae46d7381a0e10af405da0e052fef3e783b2e72"
+  },
+  {
+   "path": "SM_Katana_LOD2.fbx",
+   "bytes": 1090956,
+   "sha256": "4d357aa4774f95689978adcda9f725d2e872f70f7b74fad47926da0f64f6b146"
+  },
+  {
+   "path": "painter/SM_Katana_low.fbx",
+   "bytes": 3204508,
+   "sha256": "e2cd92eac7944c3f81d2975eb620442ef83c72b0b2774153eafa7625efeadee2"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_craquelure.png",
+   "bytes": 121335,
+   "sha256": "72af611050da9e28b8cfebf433f71b8f21acf169211666445e8482e155908e12"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_dust.png",
+   "bytes": 1018395,
+   "sha256": "4b852fcc96cbf671c74dfffcd9197af2a86bbc5a7c44f3e0ffb95dec2fe7e733"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_edge_polish.png",
+   "bytes": 415767,
+   "sha256": "7372d24bf28611f5766174d880e85b6943dea240d2cb08ba4d574c8ee1eae87f"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_gold_dust.png",
+   "bytes": 645840,
+   "sha256": "58d783dce4f96ea19a3f5040fb67fe9c5525f95b6586df1906ef8422dd0250bf"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_gold_inlay.png",
+   "bytes": 96505,
+   "sha256": "e6619cd363c570fb179a9f8319bce4e0487e3b9439581e9cef2348899024fb6b"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_gold_thread.png",
+   "bytes": 267688,
+   "sha256": "da8de0d771d33eeea32d107ef6463d71d7cbd60fb04461ef4a0d9778a4730e0b"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_grime.png",
+   "bytes": 1035642,
+   "sha256": "444bcbd4aa817b1239db5e55fd53107d31679edcbdf35352ba43419045a67818"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_makie_blossom.png",
+   "bytes": 193675,
+   "sha256": "1d62eb6fd728847c7a2eea855a4f30bddf339fcd3239386de00d35b24233aae0"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_makie_gold.png",
+   "bytes": 170092,
+   "sha256": "70b0e7289945571cb4469c5790f7ec093572366ddc434df268eeab4847e72a59"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_makie_lines.png",
+   "bytes": 229963,
+   "sha256": "a6b06f33a21ec7d97496a8a0e92828489491731ebd7122c58203ac3c0e0fb042"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_nanako.png",
+   "bytes": 372083,
+   "sha256": "b4c4f872414f56e944306cd1764d15dff0b1dd6238604cb8f6101cd522aed27d"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_patina.png",
+   "bytes": 438834,
+   "sha256": "d60a65119bfae9fea8dac3b3b6e1a4d008d4fff9a9948c9f29068d1a65f01a73"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_scratches.png",
+   "bytes": 1966700,
+   "sha256": "da632cfa4f36c709b4f033705fc7cfe9a390ae8ed50a00295d16ed42f53c6505"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_silk_wear.png",
+   "bytes": 173631,
+   "sha256": "dfeed072bdd3e9cd11f781896fdbe6fccdbc8a329d1f2e6151771be077b3a8bf"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_undercoat.png",
+   "bytes": 93236,
+   "sha256": "a0851fdd47b6a4a113e1a5c32bf651aa92b6bcc4ec31ef52a9f855d498106cff"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Saya_wood_chips.png",
+   "bytes": 86765,
+   "sha256": "321ccb660c716f8762390508be20d85fcdef3214d1e63c5e16d31d16ee98a58c"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_burnish.png",
+   "bytes": 146577,
+   "sha256": "339bf7a4b5396d09e63a1cef0a7900aa88749449d8f647f87d868909e95f098c"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_dust.png",
+   "bytes": 1903397,
+   "sha256": "7c319e3ce7bf05ede232ec7ca929def18c79260fdcd221c40be281bb8e2daff6"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_edge_polish.png",
+   "bytes": 427681,
+   "sha256": "7ae0bf3fb6dcc15f0c366c2799b103f045ca4a2b0fb85f13e272f77414c7b499"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_fire_scale.png",
+   "bytes": 216718,
+   "sha256": "2954e539d71dd92f5c5620e3fa4e7f52139b9c5fbe8775eaf3e7eb2565f2279f"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_fuzz.png",
+   "bytes": 758262,
+   "sha256": "0c593d53d49151988b949ef593c56d03de3e50d36d510b8015d006155b4f52d6"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_gold_inlay.png",
+   "bytes": 121870,
+   "sha256": "1edde3f42e0170c42418c9d4e274e4a12f1d13a37ca5dd80c8035cd2853f29f2"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_grime.png",
+   "bytes": 1258846,
+   "sha256": "94d740753f479b4a4ba268cc9617c5a2d70c7580f11a512cfb1eb85a96be633c"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_hairlines.png",
+   "bytes": 332312,
+   "sha256": "08158d789ffc9e7ff705c0feb765ab269856eabc3c6c1f8e6bba6d165770236d"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_hamon.png",
+   "bytes": 202935,
+   "sha256": "f3e75156ec5fa322867adaa3906f2a94bc2ad800fa94d8fd4a2131b1159acb53"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_hand_grime.png",
+   "bytes": 650659,
+   "sha256": "015ac7aeb79f5f0339272cc1a333d26f00e5105268a2d33c6325c64b7ec97dcc"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_hand_polish.png",
+   "bytes": 453908,
+   "sha256": "fbb2176d234ab351c63b6fe74194ec6e1dda50cc9eea32ae2f7e33df99fe4071"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_nanako.png",
+   "bytes": 420757,
+   "sha256": "5306657d19d80b977a8b34adabac110ba390ee69d8b87959e94011fae76a51b6"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_patina.png",
+   "bytes": 439260,
+   "sha256": "0fbed56f929693fb136efce30789e83c0d0ec7a89980b39c9de8c659584ce08a"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_ray_grime.png",
+   "bytes": 485246,
+   "sha256": "14f62d1965a8c5a78bc51826e4c82619914a64704a154c7d482922f902cd38a7"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_rust.png",
+   "bytes": 357857,
+   "sha256": "959fc281079e03eae8030e694bf8832b3672a6246bce0d8f536056de23f8bcd8"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_rust_stain.png",
+   "bytes": 131244,
+   "sha256": "e326a9545dfdcae37ca3f953955706aa43d3a0d3147e42edd3bd6fc2a5e95fb8"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_scratches.png",
+   "bytes": 961021,
+   "sha256": "ec8da339803f9135dcf1864596164f8586bad5a9c85fd3ebc44a97c19df4e39d"
+  },
+  {
+   "path": "painter/layer_masks/Katana_Sword_silk_wear.png",
+   "bytes": 527296,
+   "sha256": "5482b76fd001417cf7f8aadc467825faf59de4cd78aafa2ed0c6788bf3f422ff"
+  },
+  {
+   "path": "painter/mesh_maps/saya_ambient_occlusion.png",
+   "bytes": 1937138,
+   "sha256": "7431603d10cc5d84292b45815a5290552658db57ed40493a6415b0993889dee1"
+  },
+  {
+   "path": "painter/mesh_maps/saya_curvature.png",
+   "bytes": 3946687,
+   "sha256": "7686c7ff757918cd15ebcedc92c3547eb47e58e42c2d7ff73bf887ee62b30291"
+  },
+  {
+   "path": "painter/mesh_maps/saya_id.png",
+   "bytes": 306822,
+   "sha256": "e52f7b976ed97e00be61f8403879f3604c71790ad44c33dd10f2f7710959b66b"
+  },
+  {
+   "path": "painter/mesh_maps/saya_normal_base.png",
+   "bytes": 6867170,
+   "sha256": "76b3559b22e56593d206c6a2658ffbe467d4cd1b9fc452a56b8ce2acb73b4a14"
+  },
+  {
+   "path": "painter/mesh_maps/saya_position.png",
+   "bytes": 764163,
+   "sha256": "5498d4cd808910ecde407a4b7e5158b2262fe36e2945af984cfa288ce57b65f3"
+  },
+  {
+   "path": "painter/mesh_maps/saya_world_space_normals.png",
+   "bytes": 3010064,
+   "sha256": "9c9542b0adefab70ca14088652a5c9381eb535562cd3f3a8c600cde0b8e7207b"
+  },
+  {
+   "path": "painter/mesh_maps/sword_ambient_occlusion.png",
+   "bytes": 2880663,
+   "sha256": "b490b14fa3d471fa42c49c95edb0b6f71564b713061dba1f513d19e96a1a4046"
+  },
+  {
+   "path": "painter/mesh_maps/sword_curvature.png",
+   "bytes": 5535849,
+   "sha256": "a61592836bf0fdfe1d24ea0d50a42fab897148b50298faa9a5c1d9f3f1af056a"
+  },
+  {
+   "path": "painter/mesh_maps/sword_id.png",
+   "bytes": 307065,
+   "sha256": "91dc1a40a1e0093addb43320be42d080ba10594e6cac3a70debd90c776d29eb1"
+  },
+  {
+   "path": "painter/mesh_maps/sword_normal_base.png",
+   "bytes": 9537200,
+   "sha256": "36eaa8edd51b3d21ab5ff59c2a28fc4354fddc5c02129bd629316c396d6564bd"
+  },
+  {
+   "path": "painter/mesh_maps/sword_position.png",
+   "bytes": 1133730,
+   "sha256": "60b49d3d4705c25978f12beb934b1f3a66a66e2580a323e0e6dfb1acdc3b1b42"
+  },
+  {
+   "path": "painter/mesh_maps/sword_world_space_normals.png",
+   "bytes": 4906761,
+   "sha256": "707e08693eed317b3ed0f548aa7c2fb00e2a5b02ffd44d926416fdae7db75b7f"
+  },
+  {
+   "path": "renders/hero_side.png",
+   "bytes": 1905917,
+   "sha256": "d9c7edccd650daf733992ff31fdc62c9028da403dcb13eee527d11479ff94163"
+  },
+  {
+   "path": "renders/hilt_closeup.png",
+   "bytes": 1929753,
+   "sha256": "1c406e008398bf5390aa72afbb8cb4d4d000b8bc394cd6335355b096599cecde"
+  },
+  {
+   "path": "renders/pommel_closeup.png",
+   "bytes": 1802754,
+   "sha256": "130dc035702995e0d4c0ec1ccac433d960eee627430d3df3ccb499fc44bcaa59"
+  },
+  {
+   "path": "renders/scabbard_closeup.png",
+   "bytes": 1830065,
+   "sha256": "278321560e07c2230be3a62e3f2527c5fec304ff85a465bf28ce907e87d08242"
+  },
+  {
+   "path": "textures/T_Katana_Saya_BaseColor.png",
+   "bytes": 9719350,
+   "sha256": "6f8d9fa5b9b25df4bfece43186fd09cfe8dbbdc373407948401081da8b484b7a"
+  },
+  {
+   "path": "textures/T_Katana_Saya_Height.png",
+   "bytes": 10000361,
+   "sha256": "76c7de7fbf05fa0331060fcffa5c386643c9342b0294f832deeed12a59581459"
+  },
+  {
+   "path": "textures/T_Katana_Saya_Normal.png",
+   "bytes": 10731468,
+   "sha256": "8aa87bb1163a74848a05b76ec9e12fa7162ffab884fd9d7b9b20f93d330d10fa"
+  },
+  {
+   "path": "textures/T_Katana_Saya_ORM.png",
+   "bytes": 8269172,
+   "sha256": "0e1163a5d504409484b8ce06c9e960563ed0ddab2e4afbb7f0a472466c298a54"
+  },
+  {
+   "path": "textures/T_Katana_Sword_BaseColor.png",
+   "bytes": 10896895,
+   "sha256": "bf96d483e9025ddb00182d9642845b55e0260ceb8f03e9b98d4e6c721f767e55"
+  },
+  {
+   "path": "textures/T_Katana_Sword_Height.png",
+   "bytes": 14432182,
+   "sha256": "232f0fd33c9b213f92790cdaa427e0e82e44bfb0e3961887d215940b07572997"
+  },
+  {
+   "path": "textures/T_Katana_Sword_Normal.png",
+   "bytes": 18648469,
+   "sha256": "8331f89d43d4ad8b36bffdf09dcebd4ebec09ecfda163b296fcb59ed58438449"
+  },
+  {
+   "path": "textures/T_Katana_Sword_ORM.png",
+   "bytes": 9533083,
+   "sha256": "dd5e34810622427c261e639715592afef97aa7bec0d2d11d920730cbe2b8c03a"
+  }
+ ]
+}

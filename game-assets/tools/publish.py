@@ -22,7 +22,7 @@ Source folder: --src or $ASSET_SRC, holding kit/ and assets/.
 import argparse, hashlib, json, os, re, shutil, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO_DIR = ROOT.parent
@@ -125,9 +125,9 @@ def uses_lfs(name):
     return (ROOT / "assets" / name / ".gitattributes").exists()
 
 
-def commit(path, msg, trailer):
+def commit(paths, msg, trailer):
     # The outputs are already compressed, so spend no time on compressing them again or looking for deltas.
-    run("git", "-c", "core.looseCompression=1", "add", "-A", "--", path)
+    run("git", "-c", "core.looseCompression=1", "add", "-A", "--", *([paths] if isinstance(paths, str) else paths))
     if run("git", "diff", "--cached", "--name-only").strip():
         run("git", "commit", "-q", "-F", "-", input=msg + (f"\n\n{trailer}" if trailer else "") + "\n")
 
@@ -185,6 +185,53 @@ def write_catalog(names):
     CATALOG.write_text(f"{text[:a]}\n{len(names)} assets published.\n\n" + "\n".join(rows) + "\n" + text[b:])
 
 
+def triangles(glb):
+    with open(glb, "rb") as f:
+        f.seek(12)
+        head = json.loads(f.read(int.from_bytes(f.read(4), "little") + 4)[4:])
+    return sum(head["accessors"][p["indices"]]["count"] for m in head["meshes"] for p in m["primitives"]) // 3
+
+
+def write_thumbnail(name, pic):
+    """480 x 360 for the front page. Tall and wide pictures sit on a blurred copy of themselves, so every tile lines up."""
+    d, size = ROOT / "assets" / name, (480, 360)
+    im = Image.open(d / "previews" / pic).convert("RGB")
+    back = ImageOps.fit(im, size, Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+    im = ImageOps.contain(im, size, Image.LANCZOS)
+    back.paste(im, ((size[0] - im.width) // 2, (size[1] - im.height) // 2))
+    back.save(d / "thumb.jpg", quality=86)
+
+
+def write_gallery(names):
+    """Picture list in the main README, grouped as in catalog.json. Triangle counts are of the full detail model."""
+    cat = json.loads((ROOT / "catalog.json").read_text())
+    groups = {g: {n: t for n, t in items.items() if n in names} for g, items in cat["categories"].items()}
+    rest = sorted(set(names) - {n for items in groups.values() for n in items})
+    if rest:
+        groups["More"] = {n: n.replace("_", " ").capitalize() for n in rest}
+    groups = {g: items for g, items in groups.items() if items}
+    slug = lambda g: re.sub(r"[^a-z0-9 -]", "", g.lower()).replace(" ", "-")
+    out = [f"**{len(names)} assets:** " + " · ".join(f"[{g}](#{slug(g)}) ({len(items)})" for g, items in groups.items())]
+    for g, items in groups.items():
+        out += ["", f"### {g}", "", "<table>"]
+        tiles = []
+        for n, title in items.items():
+            d, url = ROOT / "assets" / n, f"game-assets/assets/{n}"
+            pics = sorted(p.stem for p in (d / "previews").glob("*.jpg"))
+            write_thumbnail(n, cat["thumbnail"].get(n, next((p for p in pics if p.startswith("hero")), pics[0])) + ".jpg")
+            glb = next(p.name for p in d.glob("SM_*.glb"))
+            tiles.append(f'<td width="25%" align="center"><a href="{url}/previews"><img src="{url}/thumb.jpg" alt="{title}"></a><br><b>{title}</b><br>'
+                         f'<sub>{triangles(d / glb) / 1000:.0f}k triangles<br><a href="{url}/{glb}">GLB</a> · <a href="{url}">All files</a></sub></td>')
+        for i in range(0, len(tiles), 4):
+            row = tiles[i:i + 4]
+            out += ["<tr>", *row, *['<td width="25%"></td>'] * (4 - len(row) if i or len(tiles) > 4 else 0), "</tr>"]
+        out.append("</table>")
+    main_readme = REPO_DIR / "README.md"
+    text = main_readme.read_text()
+    a, b = text.index(MARK[0]) + len(MARK[0]), text.index(MARK[1])
+    main_readme.write_text(text[:a] + "\n" + "\n".join(out) + "\n" + text[b:])
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("assets", nargs="*")
@@ -234,9 +281,10 @@ def main():
         print(f"{n}: {len(m['files'])} files, {m['total_bytes'] / 1e6:.0f} MB", flush=True)
     sync_kit(a.src, names, a.hold)
     write_catalog(names)
+    write_gallery(names)
     lfs = sum(json.loads((ROOT / "assets" / n / "manifest.json").read_text())["total_bytes"] for n in names if uses_lfs(n))
     print(f"{len(names)} assets, {in_git / 1e9:.2f} GB in git history, {lfs / 1e9:.2f} GB of current files in LFS", flush=True)
-    commit("game-assets", "Update the game asset kit and catalog", a.trailer)
+    commit(("game-assets", "README.md"), "Update the game asset kit and catalog", a.trailer)
     push(branch)
     print("done")
 

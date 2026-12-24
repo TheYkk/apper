@@ -1,0 +1,89 @@
+{
+ "categories": {
+  "Vehicles": {
+   "forklift": "Forklift",
+   "motorcycle": "Motorcycle",
+   "offroad_buggy": "Off-road buggy",
+   "pickup_truck": "Pickup truck",
+   "tractor": "Tractor"
+  },
+  "Firearms": {
+   "assault_rifle": "Assault rifle",
+   "flintlock_pistol": "Flintlock pistol",
+   "pistol": "Pistol",
+   "pump_shotgun": "Pump shotgun",
+   "revolver": "Revolver",
+   "sniper_rifle": "Sniper rifle"
+  },
+  "Melee, bows and magic": {
+   "battle_axe": "Battle axe",
+   "crossbow": "Crossbow",
+   "dagger": "Dagger",
+   "halberd": "Halberd",
+   "katana": "Katana",
+   "longbow": "Longbow",
+   "longsword": "Longsword",
+   "magic_staff": "Magic staff",
+   "war_hammer": "War hammer"
+  },
+  "Sci-fi": {
+   "airlock": "Airlock",
+   "control_console": "Control console",
+   "cryo_pod": "Cryo pod",
+   "holo_display": "Hologram table",
+   "laser_rifle": "Laser rifle",
+   "mounted_turret": "Mounted turret",
+   "plasma_pistol": "Plasma pistol",
+   "railgun": "Railgun",
+   "robot_arm": "Industrial robot arm",
+   "teleporter_pad": "Teleporter pad"
+  },
+  "Street and road": {
+   "bus_stop": "Bus stop",
+   "concrete_barrier": "Concrete barrier",
+   "fire_hydrant": "Fire hydrant",
+   "mailbox": "Mailbox",
+   "manhole_cover": "Manhole cover",
+   "power_pole": "Power pole",
+   "road_sign": "Road sign",
+   "streetlight": "Streetlight",
+   "traffic_cone": "Traffic cone",
+   "traffic_light": "Traffic light",
+   "trash_can": "Trash can"
+  },
+  "Industrial and tools": {
+   "chainsaw": "Chainsaw",
+   "electrical_panel": "Electrical panel",
+   "gas_cylinder": "Gas cylinder",
+   "generator": "Generator",
+   "oil_drum": "Oil drum",
+   "shipping_container": "Shipping container",
+   "valve_wheel": "Valve wheel",
+   "water_pump": "Water pump",
+   "workbench": "Workbench"
+  },
+  "Shop and arcade": {
+   "arcade_cabinet": "Arcade cabinet",
+   "cash_register": "Cash register",
+   "espresso_machine": "Espresso machine",
+   "neon_sign": "Neon sign",
+   "vending_machine": "Vending machine"
+  },
+  "Home and office": {
+   "desktop_computer": "Desktop computer",
+   "laptop": "Laptop",
+   "microwave": "Microwave",
+   "office_chair": "Office chair",
+   "oil_lantern": "Oil lantern",
+   "printer": "Printer",
+   "refrigerator": "Refrigerator",
+   "stove": "Stove",
+   "television": "Television",
+   "walkie_talkie": "Walkie talkie",
+   "water_cooler": "Water cooler"
+  }
+ },
+ "thumbnail": {
+  "walkie_talkie": "hero_full"
+ }
+}

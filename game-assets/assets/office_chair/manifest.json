@@ -1,0 +1,392 @@
+{
+ "name": "office_chair",
+ "digest": "f8f2ba9ce0288df37e48a8f6b48a30f9f8b6194a78233a5c2a6914575b513573",
+ "total_bytes": 211594668,
+ "files": [
+  {
+   "path": "SM_OfficeChair.glb",
+   "bytes": 9631688,
+   "sha256": "b43550aa9f8d48d56730487323b995472b581bc03c91f0a2db9c5a2a91deff15"
+  },
+  {
+   "path": "SM_OfficeChair_LOD0.fbx",
+   "bytes": 2644956,
+   "sha256": "5109945161cac7b2fed0e9e364d9ea6eb1cd0c916d01eaa667213fea035778cb"
+  },
+  {
+   "path": "SM_OfficeChair_LOD1.fbx",
+   "bytes": 1566860,
+   "sha256": "f657b3527264434714396637a9df6e0e7ae2342898111f3d498eeb5d85d32c9c"
+  },
+  {
+   "path": "SM_OfficeChair_LOD2.fbx",
+   "bytes": 936268,
+   "sha256": "914541f774d8238ad61797753db9e32e0b492d2a594db22dc6f54c499738cb0b"
+  },
+  {
+   "path": "painter/SM_OfficeChair_low.fbx",
+   "bytes": 2644956,
+   "sha256": "5109945161cac7b2fed0e9e364d9ea6eb1cd0c916d01eaa667213fea035778cb"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_chip_metal.png",
+   "bytes": 148746,
+   "sha256": "5a4d01a4c4ec4de11bc853e15f5851830bcc099df9647f5e1ab0a0e54f265abf"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_chip_primer.png",
+   "bytes": 152702,
+   "sha256": "fd4683832ee8c713f9532d60deb3aed4d39ea5355a7659319afc7d11c4abfe36"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_chip_rust.png",
+   "bytes": 166341,
+   "sha256": "53ab10a7098c4b3e25a59de0a4ac7c07d8a829c8ad3e8aa24fabc1458603925e"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_chrome_haze.png",
+   "bytes": 378415,
+   "sha256": "6490f5e8af9b6f47681f45df694fc59c09e976de06fe1d3091bd61fc696317eb"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_chrome_pitting.png",
+   "bytes": 199182,
+   "sha256": "f66258fd691d8acb8323c4fcc8b1e5a4b8f85a4107dbe02b21040abcc5e68b66"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_dust.png",
+   "bytes": 3124918,
+   "sha256": "d25ae9d1c44ec3edfeff1172b33d843dd838cd8f647b612eb12b2b15d52df9f7"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_edge_polish.png",
+   "bytes": 2552573,
+   "sha256": "78f7c0fa80de57e5f98c375801a17803bed4c24816ff327e128ece2372e97272"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_grease.png",
+   "bytes": 216141,
+   "sha256": "d855398e996e9347ee703969ead3430ba0eaac972e04d3c1dbd624d47fb4b438"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_grime.png",
+   "bytes": 2320175,
+   "sha256": "9209907310f511851c368488a18edb6c7a6a1cbe50bc1cd48a07fba243230824"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_hair_and_lint.png",
+   "bytes": 193049,
+   "sha256": "002eba2f56c789dbf8e52f8bffbc87f286b231619e6e525d9b3fc0b652716501"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_hand_grease.png",
+   "bytes": 149942,
+   "sha256": "5227ddcc9eceab5abb6c3987127f418b812b0fdc8f6ab45ba5fc0601dbb79d83"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_heel_marks.png",
+   "bytes": 231078,
+   "sha256": "904eb366e2b72a1ba3d06ebd61ca7a5ac96203631723da3c9b06811c6e1a2fe7"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_labels.png",
+   "bytes": 82139,
+   "sha256": "36fd93ed8b2a633458ac9ae8b40153910eaee421ece42b142684f3b5b0b153d2"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_lint.png",
+   "bytes": 243487,
+   "sha256": "a98ce1e8be19117ddb3adc79b6502335883e53aea0a1577283287e30851b22ff"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_moulded_logo.png",
+   "bytes": 86140,
+   "sha256": "17159cc2dc576817a6d5b0100a14464dbc136cdddaca288e675e085e6a4c1658"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_oxide.png",
+   "bytes": 733727,
+   "sha256": "651e3e7dd13230438b5d2f426993e6aad1ee8f68d1be50377d49317af55188e4"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_pictogram.png",
+   "bytes": 79784,
+   "sha256": "05c3ca8ce4557c730c810b0dd3b469b98de502c9e1b1d6f8477e1d091f44d511"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_rust.png",
+   "bytes": 202030,
+   "sha256": "418119b4254de0e0175317e33abf742e6a18b4c8612dab47e0a526c87d13d0c1"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_rust_stain.png",
+   "bytes": 139287,
+   "sha256": "25d0f240111d019e4f55879b3e08e1bd664f07bd06debd7d79e99ff6ea6dee17"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_scratches.png",
+   "bytes": 1165313,
+   "sha256": "f28dfe26b4e02cdf0e2a2caa923cf1dc4a1fe05a63d855c331f33adca3bbb87c"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_scuffs.png",
+   "bytes": 212924,
+   "sha256": "1aa93a7bed0866f5625af804d70c8766e840252e4df593aab1c2427092d8a7e0"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Hard_shoe_scuffs.png",
+   "bytes": 233804,
+   "sha256": "7117616da4dc015524d12c2e8352f748d98c48ec009a06454bc430774e704b99"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_button_grime.png",
+   "bytes": 164759,
+   "sha256": "86ae00dc762fb33f41c16066dba7c994edcfd496efd76ffb645d151051e92b07"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_button_puckers.png",
+   "bytes": 443018,
+   "sha256": "cb417c12f2cbb717b778c68c8d3e51f71feb2eb83dae06acb8eb3686b69dcbb7"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_cloth_tape.png",
+   "bytes": 94280,
+   "sha256": "34a96c6b26c007eed6532b8cc2fa84e0f63dd177827c6cb5fb6797a4fad94837"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_coffee_drops.png",
+   "bytes": 107358,
+   "sha256": "38284df2274c12bb6741dd5d1a8dda0db1ee7e35e6cfa26bbe8a2006fb5ba86d"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_cracks.png",
+   "bytes": 445669,
+   "sha256": "cecf766135e99f64b364822b718fa333af05e217b8b5b47b327134b242bc32ed"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_crevice_dirt.png",
+   "bytes": 2987325,
+   "sha256": "866070a5cda2a0d9464b02353ae4a45699f024b17cb26d0eb6fe229d1bcc2450"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_crumbs.png",
+   "bytes": 92347,
+   "sha256": "9316a820098ee32ec67131dd509622d1472b7860a182887452ec2e9664cb0a26"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_dust.png",
+   "bytes": 2169750,
+   "sha256": "23669ff15a67a24a330f8d4445a9a309b43e9477262a0eddcb42bd25d5c1ca94"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_dye_loss.png",
+   "bytes": 471002,
+   "sha256": "66e0491884c2b22a36972be3a316ed19ff7683994c4078856d27c01183ba6b49"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_foam.png",
+   "bytes": 88608,
+   "sha256": "a50ddd847ae34a47b84c05252dec1b64b3825ac0535175636998650afbb7998c"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_foam_pores.png",
+   "bytes": 84866,
+   "sha256": "9838d0be82e48a9d891b64b07c100a3fcc8286be12d0bd8086646dced681464a"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_grain_valleys.png",
+   "bytes": 6780764,
+   "sha256": "f9f7017d13e57e0798690ddda8dcca02d62267526d3675b5b164a8bbcee4e664"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_grime.png",
+   "bytes": 1588843,
+   "sha256": "3edb30cf88700766a3e0eae4d9470bd350ea48e6fd1926b11d37376db2744a94"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_law_tag.png",
+   "bytes": 83091,
+   "sha256": "c2611ab7f24c3836aac6e78d85d4256ec9472fd28e9458bed4c610b85d22813c"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_raw_leather.png",
+   "bytes": 285390,
+   "sha256": "96611826afd1682245ceb5b5e524d5736c99dca3afa96db6a0db9f6f30a35bb5"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_seams.png",
+   "bytes": 101664,
+   "sha256": "5e712d04059547cc0dd9fa6d5e77c93b89d088e7c8476421dc1c9034633acd5b"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_spill_ring.png",
+   "bytes": 93229,
+   "sha256": "4314cdaf0cd351b5f397fcbfa365c8fc78b620e7279b94dc6e23be5a661b393f"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_spill_stain.png",
+   "bytes": 91461,
+   "sha256": "5b4b214ebcd356b577ff465c8a29b7d0fea1a2b6aa5e8540ad10bb88eb1a5435"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_stitch_holes.png",
+   "bytes": 103008,
+   "sha256": "95da059ec82770233324b2b656df0a95feae72c58a687b72fe6c8d18c1340304"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_stitches.png",
+   "bytes": 109970,
+   "sha256": "7753581293ef015a9cd61d4cacd116f2b39def66aa450249862186423d525850"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_tape_glue.png",
+   "bytes": 104843,
+   "sha256": "273888d3844e5c55d07ee563a48efb7301d9fb45069670aa8612d2bcd75ae6e9"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_tape_grime.png",
+   "bytes": 148850,
+   "sha256": "dc23d0a59cdb3f9943c185002d169c3cd151c083ae5339e90558f030f3dbcb3e"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_torn_rim.png",
+   "bytes": 101893,
+   "sha256": "b8f8381845b77cdce9d63bf3a1930efd396d8fe1896804eb7cf727f0cf702eff"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_tuft_folds.png",
+   "bytes": 212638,
+   "sha256": "695eb76e3da44f90ae267786bee70dc4c1a1a52a6f53e22e15499518ecc0821d"
+  },
+  {
+   "path": "painter/layer_masks/OfficeChair_Soft_wrinkles.png",
+   "bytes": 910430,
+   "sha256": "4f5483b0a9d5a2a09eef77a7b74baf646d378c86c750bea89693a66c7038b5f6"
+  },
+  {
+   "path": "painter/mesh_maps/hard_ambient_occlusion.png",
+   "bytes": 3756951,
+   "sha256": "2ebeca9d26edfb3b7a39580ab1c4b60cd38f9c4b906251eb1b5cddbc8cd8dfb4"
+  },
+  {
+   "path": "painter/mesh_maps/hard_curvature.png",
+   "bytes": 5160269,
+   "sha256": "ffc1bd455dce4a432076e95ace1d8f05023ef1a72d591dba56abb82540e2fb0b"
+  },
+  {
+   "path": "painter/mesh_maps/hard_id.png",
+   "bytes": 332285,
+   "sha256": "47b27c9ec6e6ecd1ac2db3519148158ae59d6cb3cb61796ebcf24c3d31568f76"
+  },
+  {
+   "path": "painter/mesh_maps/hard_normal_base.png",
+   "bytes": 9075866,
+   "sha256": "e91315802398db3c94ec51d92e25a40c9ceaa4cc0749f257be48dfcd2a99250c"
+  },
+  {
+   "path": "painter/mesh_maps/hard_position.png",
+   "bytes": 1564625,
+   "sha256": "8a6769d56be83a0b22e4b58ed9c23a0dc0d9679d429218ac1d6053505255b95c"
+  },
+  {
+   "path": "painter/mesh_maps/hard_world_space_normals.png",
+   "bytes": 2705828,
+   "sha256": "d8c7f97d976fb2a5436b57793ccf984edf2df29ae33a6ad1c9c28f0895d33bb9"
+  },
+  {
+   "path": "painter/mesh_maps/soft_ambient_occlusion.png",
+   "bytes": 3021120,
+   "sha256": "effbaf41adeabccbe3f3453f578459d7fc6a7437fba07e000f2b69c90dab6313"
+  },
+  {
+   "path": "painter/mesh_maps/soft_curvature.png",
+   "bytes": 4214097,
+   "sha256": "d3dd1c8d4c611fe1fcf8eaf4d362a5b9fbca7f565e9d04eab9e931ea33a95c8d"
+  },
+  {
+   "path": "painter/mesh_maps/soft_id.png",
+   "bytes": 268919,
+   "sha256": "b5f59a546ee83254240c99ca94f123daa87cb7a9b71d5939686d7f9417170341"
+  },
+  {
+   "path": "painter/mesh_maps/soft_normal_base.png",
+   "bytes": 7470923,
+   "sha256": "6ef3adc4954a1d161c3fa092e70f2abbbcae8f2a5610979c6ccab09c5130eba6"
+  },
+  {
+   "path": "painter/mesh_maps/soft_position.png",
+   "bytes": 1245293,
+   "sha256": "8a1d768f86715b401c6ebe6d199593acea53b626636abc95c933772ffb6189fa"
+  },
+  {
+   "path": "painter/mesh_maps/soft_world_space_normals.png",
+   "bytes": 2692629,
+   "sha256": "380af52b930fec7976bb7f4eb2a6bd3a068254d37d4568a874f5178c09005b24"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1753765,
+   "sha256": "7e5dc49caadf1b4e36623c6954a7375ad5ba92699462c059d4814bf2a24bb640"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 2376948,
+   "sha256": "b2f0f30ed80fe5703a4c21735b9ffdf7a640b1c594ae39b84ca52a06f8644f2e"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1740508,
+   "sha256": "8d720809c2fde8d2f0952269c6f2b8bc6a50e3d494da22167e0bdcd49c4654c8"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 2343488,
+   "sha256": "b5aa0df1fca9fb99885f938cea3978b248147bf0ade61aa39fff66ba4348f659"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1979012,
+   "sha256": "fbc462e0b4b8644be3c64ac894d09b024c7378e654cfc23777701431994d1de2"
+  },
+  {
+   "path": "textures/T_OfficeChair_Hard_BaseColor.png",
+   "bytes": 10455547,
+   "sha256": "80f41bd60dd18a4261b747828cfa724a5ce18966c1d3d554831057498cbd7fb9"
+  },
+  {
+   "path": "textures/T_OfficeChair_Hard_Height.png",
+   "bytes": 19743669,
+   "sha256": "13e07ce120d090dea9ecd9d959163a80e215e9f5e46421b32dfd8ff3ae4dad45"
+  },
+  {
+   "path": "textures/T_OfficeChair_Hard_Normal.png",
+   "bytes": 16143631,
+   "sha256": "79e83ac0c6e10f674d3c4c20ea6afa9972e37b4cdf6eba8cff07261bc89f8ba0"
+  },
+  {
+   "path": "textures/T_OfficeChair_Hard_ORM.png",
+   "bytes": 13971912,
+   "sha256": "c3b0709905168bdbf23713ac6909470c15c6ec5eba7525adeeb3bcbc0f8c4768"
+  },
+  {
+   "path": "textures/T_OfficeChair_Soft_BaseColor.png",
+   "bytes": 11466741,
+   "sha256": "a4abb8644885335fc85a6f1df90b57394a97df2c11d84d39f27dc2596f26e318"
+  },
+  {
+   "path": "textures/T_OfficeChair_Soft_Height.png",
+   "bytes": 14084681,
+   "sha256": "152f11a179792cb9a53722c85f46b3ba08afd7601452da63e85553ca2a6d935f"
+  },
+  {
+   "path": "textures/T_OfficeChair_Soft_Normal.png",
+   "bytes": 14070971,
+   "sha256": "8fba8f5c14d3bf1922b7aba4ba875349eb12e98aa1f069b2d98483efdfa1de65"
+  },
+  {
+   "path": "textures/T_OfficeChair_Soft_ORM.png",
+   "bytes": 11653309,
+   "sha256": "b95f258ce7e9a027d9119674eb262f035284e725a901056b6209884abc1942b3"
+  }
+ ]
+}

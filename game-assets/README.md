@@ -36,4 +36,4 @@ To add or update assets: `python3 game-assets/tools/publish.py <name> ...`
 
 ## Third party material
 
-Scans and HDRIs in `kit/` come from [Poly Haven](https://polyhaven.com) (CC0). Fonts come from [Google Fonts](https://fonts.google.com) under their own open licences, mostly the SIL Open Font License; each font file carries its copyright and licence text.
+Scans and HDRIs in `kit/` come from [Poly Haven](https://polyhaven.com) (CC0). Fonts come from [Google Fonts](https://fonts.google.com) under their own open licences, mostly the SIL Open Font License. The font files carry their copyright and licence text, except Monoton, whose terms are on its [Google Fonts page](https://fonts.google.com/specimen/Monoton).

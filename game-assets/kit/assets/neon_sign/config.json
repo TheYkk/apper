@@ -1,0 +1,32 @@
+{
+"sets": {
+"tubes": "^(tube_|riser_|boot_|stand_|tie_)",
+"panel": "^(cab_front|cab_side|cab_lip|lip_rivet)",
+"back": ".*"
+},
+"uv_scale": {
+"cab_side": 0.6,
+"cab_front": 1.15,
+"cab_lip": 0.8,
+"back_sheet": 0.8,
+"(trafo_(label|warn)|maker_plate)": 2.0,
+"trafo_box": 1.1,
+"(post|foot|brace|cross)": 0.7,
+"stand_": 0.6,
+"tie_": 0.5,
+"boot_": 0.8,
+"tube_(diner|s)": 1.2
+},
+"pack": "compact",
+"split": true,
+"concave_max": 40000,
+"bevel_radius": 0.0008,
+"edge_radius": 0.0024,
+"ao_dist": 0.1,
+"cav_dist": 0.009,
+"margin": 0.0005,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"max_strip": 0.5
+}

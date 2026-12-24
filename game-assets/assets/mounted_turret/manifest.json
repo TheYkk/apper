@@ -1,0 +1,437 @@
+{
+ "name": "mounted_turret",
+ "digest": "90dbc3770c205007ac7f20102e412ea7f4d54f4eb753caaef2beda8c6cc4500f",
+ "total_bytes": 338352386,
+ "files": [
+  {
+   "path": "SM_MountedTurret.glb",
+   "bytes": 18477260,
+   "sha256": "83fc464e786fa8647fa84af49d0755195bf58fb2847dadd896da0464f6e9679e"
+  },
+  {
+   "path": "SM_MountedTurret_LOD0.fbx",
+   "bytes": 3185532,
+   "sha256": "8baf0b002c4b190157208570e494860b4369d2f3ba5abc03ac4e2eb99079e101"
+  },
+  {
+   "path": "SM_MountedTurret_LOD1.fbx",
+   "bytes": 2080428,
+   "sha256": "e2c4755627d3d3aa8cebaf687777c7304a3ef285d635a436f682bf5ecac9c9d5"
+  },
+  {
+   "path": "SM_MountedTurret_LOD2.fbx",
+   "bytes": 1215548,
+   "sha256": "c3a194c4680eefba786fd46ccf453a1ce4bce5dab1e99255f47854a6d3338beb"
+  },
+  {
+   "path": "painter/SM_MountedTurret_low.fbx",
+   "bytes": 3185532,
+   "sha256": "8baf0b002c4b190157208570e494860b4369d2f3ba5abc03ac4e2eb99079e101"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_chip_metal.png",
+   "bytes": 540041,
+   "sha256": "f5f257f29f5779f3d10d395ba8379a8fd07ee8e840ae51ed26ca13a2dfa4c0e3"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_chip_primer.png",
+   "bytes": 606806,
+   "sha256": "3b6bf4eb8c56beca297cf064a39a40f6f584c1a2256ae49a896893f5b1f8045e"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_chip_rust.png",
+   "bytes": 630835,
+   "sha256": "1777cca5d1911049031c26ba209e0c8b18371bce08382e85c3c23f214e53d82b"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_decals.png",
+   "bytes": 167088,
+   "sha256": "537fbf6513308dae2a07676e600945bea4cae82359332469ca79b3486aa3ba9a"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_dust.png",
+   "bytes": 6688063,
+   "sha256": "4350230efb5d192b99fb25644dce1e272a06576f8c5996e52016c84b3e0a148e"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_edge_polish.png",
+   "bytes": 2470545,
+   "sha256": "54e49279dfb621548bf90cf0a94b4db7c623f6d3d531f3d37ae019d074601636"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_grime.png",
+   "bytes": 3214192,
+   "sha256": "006485f0b8990f8b5f3afd08948a42d0556b38504bbedd9b67da0eb4b5758170"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_oil.png",
+   "bytes": 287275,
+   "sha256": "4997eb00f59e905fada99fdba458db392cb458bf3155ca23be884fd333c431a0"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_panel_lines.png",
+   "bytes": 109360,
+   "sha256": "2d1b23d85e5062d814eb737bca15f936d89f31e5e7c3d39259509e38d74f046e"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_rust.png",
+   "bytes": 1297761,
+   "sha256": "a4890e992a0be2390c7a76c3ffe87a6837583e099dbdc011bb755a964a621c53"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_rust_runs.png",
+   "bytes": 1091652,
+   "sha256": "ce816f927be8a97825fb23b17bf35968348830f4016075463c6a2fddd5a8244d"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_rust_stain.png",
+   "bytes": 936267,
+   "sha256": "70809459fb2b13b6792848beccab805f278975dc127e4fc7a6ad5819f1afc696"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_scratches.png",
+   "bytes": 2186543,
+   "sha256": "cb7edf871e526814e550c27799b1467c5c409d27d92b661557f5d9ae7a08dff4"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Base_water_runs.png",
+   "bytes": 982659,
+   "sha256": "418a69328e0486b1e350036fe109aecad7f259d75942aec1f018fb240d6eb63d"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_chip_metal.png",
+   "bytes": 531298,
+   "sha256": "f807b75ebbd53b95e6e325322504f46f8dfa75c44569cd0e9e9d31914cf582c9"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_chip_primer.png",
+   "bytes": 584543,
+   "sha256": "27cf8ef5860058ef078980650bfca9a1b51e8c73d80c85cc7bc18856ca99e185"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_chip_rust.png",
+   "bytes": 615851,
+   "sha256": "b5d4c62f5112762f1fce3549ed9ff269e77f3ae688c84d30ac6f1eef85af00cd"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_decals.png",
+   "bytes": 150386,
+   "sha256": "7f81512ec63913375c3166bc08118e1e5866f8e60e02c8632628d84166316a20"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_dust.png",
+   "bytes": 3656949,
+   "sha256": "29471f701525af43bd7aa9d3051409b97371a620033c2378e778f83ba24cafb9"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_edge_polish.png",
+   "bytes": 3513007,
+   "sha256": "cf2888ed8fed7e876079ce0d13c38ad807750527b397a2ad12732fe19b63fe0e"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_grime.png",
+   "bytes": 3416246,
+   "sha256": "8e2c01d587115d3878712c4c2225db0c0d8882935e3d62bce26b0e02e916bc63"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_impacts.png",
+   "bytes": 121126,
+   "sha256": "cdd1eace07ba57ca5313e9a24b5edda080c24d95bcfabb4eec7be8188b423d16"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_oil.png",
+   "bytes": 173480,
+   "sha256": "20c62af1ca630127fbe962c466deb4b1c4413d5dd1321458e523c54fea671c7a"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_panel_lines.png",
+   "bytes": 147751,
+   "sha256": "8907322acb69386574b16e172ec4010f1b3159a96e1113c19ceea044a7502731"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_rust.png",
+   "bytes": 1479004,
+   "sha256": "9935c2cb6036ef20dca721b952f971501ab913906aaaa927cdba8a09bf8590ae"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_rust_runs.png",
+   "bytes": 1372577,
+   "sha256": "fe4e07b3913d17c34e609c64090961d1d679a57838aa04051a06ead9a5d812eb"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_rust_stain.png",
+   "bytes": 754910,
+   "sha256": "d19cd12318ea19b9a71420d8c57aac03ec5561260095e082aa40b3701930a2c4"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_scratches.png",
+   "bytes": 2319953,
+   "sha256": "248468914aec89259bcb9a1636864912b99c6e2b31eab4038cb5c40af01ff829"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_soot.png",
+   "bytes": 301822,
+   "sha256": "947c647dcf0ac794148923140ad0726cc43d67e916af013bc1eb56bd3e5913e0"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Gun_water_runs.png",
+   "bytes": 1241544,
+   "sha256": "825355db47eb4151ba44b38c396f20d722de919aef4b4eefc49eba13be128472"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_chip_metal.png",
+   "bytes": 467129,
+   "sha256": "95c9c87e4a6e484bea850eb9bff0924bd206b1918dad8b97b08102e8d74d4a29"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_chip_primer.png",
+   "bytes": 500805,
+   "sha256": "ad0a8a02c60c9ee45f734f975e6d76e83f6471ae2b5528633e76e274db5bf36f"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_chip_rust.png",
+   "bytes": 560146,
+   "sha256": "6432384cad004a2d12e10dd803b109e0655e349a5ba9859f73ebd9f28c4caf2d"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_decals.png",
+   "bytes": 130621,
+   "sha256": "67af93f98913b0d003a99e3a5e3e82f33c88532646a1b96014bd56d7e266a283"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_dust.png",
+   "bytes": 3013038,
+   "sha256": "038777639f5e8b3fc88bd315e7fc994f0861b68d118f894a2fe2169e90d45e2f"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_edge_polish.png",
+   "bytes": 2650027,
+   "sha256": "4a854f09be829fe4c377d4350d233ba63c0da4842fe7717f87fa2cc8428dae69"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_grime.png",
+   "bytes": 4018436,
+   "sha256": "4e7a93b693dd46b7cfab0e08b2fc65a14ed2de6586171b6bfcb5655b1a8d82a4"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_oil.png",
+   "bytes": 356381,
+   "sha256": "aab37366fcfcfb6934310fd7b4cbe82a7be2948e98cdcaa9c1976475211fe741"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_panel_lines.png",
+   "bytes": 110957,
+   "sha256": "379fa2cd5364c57aa9df27259e40fd04d0079cb8152c67ac0739aa7857ceb833"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_rust.png",
+   "bytes": 679281,
+   "sha256": "31135c05eb65fcf6a1bdf5f2460917aa4ceb381b00959f2de3a81e76a1c4690d"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_rust_runs.png",
+   "bytes": 1256452,
+   "sha256": "bee6b6523cb8691a6fff4bdeb2f151f89089ec25b3ec67a4efe9ec60cad920d8"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_rust_stain.png",
+   "bytes": 646016,
+   "sha256": "a4c8f5401542f57f5489c36a193a11c6a7be71af4f883c7e080436aa9eb69173"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_scratches.png",
+   "bytes": 1862875,
+   "sha256": "b638598cfce9f51bd7a594948213a187dd5e0ebec08eef14c5724b50763388c4"
+  },
+  {
+   "path": "painter/layer_masks/MountedTurret_Mount_water_runs.png",
+   "bytes": 1086635,
+   "sha256": "44796a83f59b1e560d2e2ab5f4b653bbc4b55b8c1995fb35ef29ae3041ba1b63"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 4112782,
+   "sha256": "5d6eb6c39ffeb0ebd8ffbfedf3bf80478584ec9514d6abf2167ec552a00622ff"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 3872294,
+   "sha256": "ba6f78e179a72a6990c26c22e9b72f20720b639f5a06eb20dfa19c331d3e19cc"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 339413,
+   "sha256": "bacfbb44e6064911455984c148a32f323a7bcbf5f811aafce3cb2c4bf93d3c25"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 5484818,
+   "sha256": "bef792c342ea5df667b54771a77dd4d71d66af47389cb0834844fe10bd0b1c35"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 1816104,
+   "sha256": "86b4acf94adece91474a521743d56ab2dd3528df57eb16b74d1088279a72446b"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 1719179,
+   "sha256": "69226957207bc311ab1449b5054ec7dd6371a78b63f1666753867222268ea602"
+  },
+  {
+   "path": "painter/mesh_maps/gun_ambient_occlusion.png",
+   "bytes": 4517207,
+   "sha256": "aacc17e0cde8353e623328622b909af3f4372cc4413bd89ca94316279fdb8c84"
+  },
+  {
+   "path": "painter/mesh_maps/gun_curvature.png",
+   "bytes": 5248715,
+   "sha256": "4d5049daefd094c522398b2074027be4ef39fd48e5b9bf9fe632ff369ae2453d"
+  },
+  {
+   "path": "painter/mesh_maps/gun_id.png",
+   "bytes": 386330,
+   "sha256": "9ddb35d32b2e4a3c80240545834c14db7b7374108c351113cb88c667d0ab10f3"
+  },
+  {
+   "path": "painter/mesh_maps/gun_normal_base.png",
+   "bytes": 8361007,
+   "sha256": "64263c3d384093c462e55e25291593c16288ff2c1117b23e482a2246f375e65a"
+  },
+  {
+   "path": "painter/mesh_maps/gun_position.png",
+   "bytes": 1946408,
+   "sha256": "b4192282b29331f0ce78375275ea35b837d83ba3cb98eadd2a87f596551a9239"
+  },
+  {
+   "path": "painter/mesh_maps/gun_world_space_normals.png",
+   "bytes": 3425926,
+   "sha256": "890f7fe8993479290951d8ee9eb8417b4ba3ef7ae7f993ce90d6697ce19e94b2"
+  },
+  {
+   "path": "painter/mesh_maps/mount_ambient_occlusion.png",
+   "bytes": 4591564,
+   "sha256": "5e815f5a3bf4d5e0a941f3db549cb6b401cb81ad6bae413d29758cfb4a49fd70"
+  },
+  {
+   "path": "painter/mesh_maps/mount_curvature.png",
+   "bytes": 4193112,
+   "sha256": "981911ed35b144e88490f286b5686f15c83df022a12fbc9844609a511b5b6550"
+  },
+  {
+   "path": "painter/mesh_maps/mount_id.png",
+   "bytes": 314318,
+   "sha256": "e3d2f3fbbc305ba99d3181bc2a2e9a61e8be2120cdbc89f51fed6ec660bd1990"
+  },
+  {
+   "path": "painter/mesh_maps/mount_normal_base.png",
+   "bytes": 6007080,
+   "sha256": "5bd4c0988516052b91e2f75499d6d6c781b823b1c78fca2342de6837aa867835"
+  },
+  {
+   "path": "painter/mesh_maps/mount_position.png",
+   "bytes": 1728598,
+   "sha256": "696a8acb14c7cb7cb692cd2b61cddf0a9fdc7802166a4f1b202093bed6208436"
+  },
+  {
+   "path": "painter/mesh_maps/mount_world_space_normals.png",
+   "bytes": 1667649,
+   "sha256": "8309d0ce3a9b66840033da6ec6a9a03187766732a82d3d971689e36ad787c65a"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2180724,
+   "sha256": "70db1e321b73f8bddf3e867b817209b9de814699122e0a28be70ee70df43cfc6"
+  },
+  {
+   "path": "renders/base.png",
+   "bytes": 2406435,
+   "sha256": "0bbd1a38959ea3e4a9b9971d2190f2819b40adbe37ac6f437094acc9cbb399ad"
+  },
+  {
+   "path": "renders/front_right.png",
+   "bytes": 2190329,
+   "sha256": "b64dd32ed037295659f2fe2c19453601a6f1ccaba4623278565f93665ef67519"
+  },
+  {
+   "path": "renders/gun_head.png",
+   "bytes": 2358876,
+   "sha256": "39727744ab0de1be5dc4e1e85b2d90a95913d297ebd5d5381f13304787b882b8"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2171335,
+   "sha256": "d4b8dbd1015a7a6186dec3d7f7994fa59ae93f423751313f36056586f8dc1a6d"
+  },
+  {
+   "path": "textures/T_MountedTurret_Base_BaseColor.png",
+   "bytes": 15542177,
+   "sha256": "06e7ee26b01cf3baf25cfce5230ec44de02cfb5486c659464686b50efd82f08d"
+  },
+  {
+   "path": "textures/T_MountedTurret_Base_Emissive.png",
+   "bytes": 228908,
+   "sha256": "65d20264a10871d359abcbaed5d72c55b0484731ea51be9f0de23b4883f018f4"
+  },
+  {
+   "path": "textures/T_MountedTurret_Base_Height.png",
+   "bytes": 18047073,
+   "sha256": "202f20f22c7f3e8e748aa2b7dc02b99f193d9cafc8829ad1163e1021ce8066d9"
+  },
+  {
+   "path": "textures/T_MountedTurret_Base_Normal.png",
+   "bytes": 12750631,
+   "sha256": "3b1cb51dc3ecd40ef427735685092991a1d36b9f1a46035a50a2e6721318736c"
+  },
+  {
+   "path": "textures/T_MountedTurret_Base_ORM.png",
+   "bytes": 15605214,
+   "sha256": "da4df662e2b935aff4d1b21e1de5974cf6301279537afecb18d5fd455f2f7535"
+  },
+  {
+   "path": "textures/T_MountedTurret_Gun_BaseColor.png",
+   "bytes": 13576825,
+   "sha256": "2677b2b2fd98bd225b7ed9696fc3f6c422c4de1d4cb1dbe29bb749a164e54135"
+  },
+  {
+   "path": "textures/T_MountedTurret_Gun_Emissive.png",
+   "bytes": 262482,
+   "sha256": "89a53fd5ea1b60ed70b0d4d5311cf4d816c2603a99208bb444d3ef2169147fea"
+  },
+  {
+   "path": "textures/T_MountedTurret_Gun_Height.png",
+   "bytes": 16498133,
+   "sha256": "0b4cca867911b6f4fb87587c3775ee32c61d79b0a9bb3d91f47c36114170351c"
+  },
+  {
+   "path": "textures/T_MountedTurret_Gun_Normal.png",
+   "bytes": 13867887,
+   "sha256": "72ec8517ea5a46a12e1f03aa6e231004977ce8e96bc1aabd5e1b7eef12ca6370"
+  },
+  {
+   "path": "textures/T_MountedTurret_Gun_ORM.png",
+   "bytes": 15570884,
+   "sha256": "fbabb35cc5ddd54243d11ccf15d122cf501412bdab86bcb708d29df6fea1ef76"
+  },
+  {
+   "path": "textures/T_MountedTurret_Mount_BaseColor.png",
+   "bytes": 12831910,
+   "sha256": "a15ed851f7f508f28997a5707f39b9614df5f0f9f0524e35b3e6535d5865d847"
+  },
+  {
+   "path": "textures/T_MountedTurret_Mount_Height.png",
+   "bytes": 17850903,
+   "sha256": "e7cd10ec28125b861ef473ad693632b5a21f56b4937549dd6afe130ef04ab79c"
+  },
+  {
+   "path": "textures/T_MountedTurret_Mount_Normal.png",
+   "bytes": 12920178,
+   "sha256": "348686628bac8456c7b3e0d509dcd05d6fc4a61ddfed8653fe68b44e4f5cbb53"
+  },
+  {
+   "path": "textures/T_MountedTurret_Mount_ORM.png",
+   "bytes": 14686345,
+   "sha256": "03c3f0d342f52033610730825ba355b270db4824efbf85862c5ea8858c2e151a"
+  }
+ ]
+}

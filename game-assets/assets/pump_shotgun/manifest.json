@@ -1,0 +1,382 @@
+{
+ "name": "pump_shotgun",
+ "digest": "9f6df90e4479266e148ca90647d1f73010a198ccf9e2d0e6cd37e0e093997666",
+ "total_bytes": 233601605,
+ "files": [
+  {
+   "path": "SM_PumpShotgun.glb",
+   "bytes": 12424132,
+   "sha256": "ebe9172bf1da2615ed526ef6c3fc06824be211df7338a0706dcf753baa71efa9"
+  },
+  {
+   "path": "SM_PumpShotgun_LOD0.fbx",
+   "bytes": 4013548,
+   "sha256": "072a0120e5705e8b075dfe3959aacf2524cb529b92f1f00791a2c4f439d55a27"
+  },
+  {
+   "path": "SM_PumpShotgun_LOD1.fbx",
+   "bytes": 2364620,
+   "sha256": "d04f4c6a666f82fcb4b5932111ef953318b71b33dd2648617ec6851be4bad3f0"
+  },
+  {
+   "path": "SM_PumpShotgun_LOD2.fbx",
+   "bytes": 1369084,
+   "sha256": "78fb8deaec119267fde282b936ce229cbce4daad4ba34eb23f3554e7efb1c5a8"
+  },
+  {
+   "path": "painter/SM_PumpShotgun_low.fbx",
+   "bytes": 4013548,
+   "sha256": "072a0120e5705e8b075dfe3959aacf2524cb529b92f1f00791a2c4f439d55a27"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "d4f904036c09ac49f42cfa33c59d996276a797d3ad76e9e8c41e1c7537018b8e"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "68b217a97da9c3e757293e57e3d8387c772f21a781ffe0e1445321f0e3d12f55"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "40c5f10ee0919f92d8d1b2d9ae8a8614b0cd6b6e8891e44bda80532ccdda70ff"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_decals.png",
+   "bytes": 82517,
+   "sha256": "1950481d150a9c995fabc797934b439a1cb30fe92ead2a3ba8df189756ffc198"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_dents.png",
+   "bytes": 93193,
+   "sha256": "fcffa48b1019daf2ca8af65d4b7c48dccad5c04cdf64dabb480126395290b4d0"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_dried_mud.png",
+   "bytes": 2018418,
+   "sha256": "479a0942f1353cdbf8200d7b8cc77ca3ea3122a6f486a5969caf9f94d85acd99"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_dust.png",
+   "bytes": 2909709,
+   "sha256": "ef450b5bb389c1bf846a6530f856475c74eb581d872bcd98c856c9fae453d6cc"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_edge_polish.png",
+   "bytes": 781619,
+   "sha256": "0d339088d9e2c9b059283517057aedcff7a8fe79c1d18330a3d93c3ac4ac2991"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_engraving.png",
+   "bytes": 82659,
+   "sha256": "c63bd28e47a9c8f2cbff108cc03680f9ea5343c0bfc1a29c66295fad50722810"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_grime.png",
+   "bytes": 3425299,
+   "sha256": "7b8152842112514b5ec390ed8924dd2838c71c3cf1e57fd4df6dc7d8b1c7c081"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_groove_dirt.png",
+   "bytes": 280211,
+   "sha256": "f4242db519dace896fd159dc706424bdef2997866ea3da0392e0281d2e6e950f"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_hand_grime.png",
+   "bytes": 1160748,
+   "sha256": "78a300f59638ee0fd42877804d8d03d44d33e5f631360d2d0e10c84cb7793357"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_hand_polish.png",
+   "bytes": 199662,
+   "sha256": "f453f2dfd32c34e1d907ef046e2187c0099d6bfcee58b99ff4b69e4cb36ac3e0"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_heat_tint.png",
+   "bytes": 280994,
+   "sha256": "2718d4a721f9a7ec3384e265c17c2bc12f5fd57b3cad081199d97265d01f271f"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_patina.png",
+   "bytes": 85397,
+   "sha256": "b99d3c9fa8f689fd1f519ab6b59c883300f7d92b8bd1c9e1eee0e1d10aed2425"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_plum_wear.png",
+   "bytes": 662190,
+   "sha256": "b03cbd99bb15125b61dc1568c9018b35034aae5ca83c44b419a4abf464fc8541"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_rust.png",
+   "bytes": 977589,
+   "sha256": "a8c597c581916876b57ee576353e867bc1cfd0af0917c84d1b428719960b849c"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_rust_stain.png",
+   "bytes": 1368007,
+   "sha256": "527f937e7865498ef2ee42676f6f8e7b11872f3347c879ebd463874eef90e341"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_scratches.png",
+   "bytes": 2680029,
+   "sha256": "69303105aa853a4351deaa4ad31f66a56fae40ca310b25e007cc1112de71df62"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_scuffs.png",
+   "bytes": 79050,
+   "sha256": "609884fe02b02c75f49a0517d45b3300ca6b06814a6826262db0e77cc4b6586d"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_soot.png",
+   "bytes": 195169,
+   "sha256": "5c3cd2c5d11b415ede11a390eb011f0c8376e18c38a3ad69549ed9357c9c613e"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Front_travel_marks.png",
+   "bytes": 138899,
+   "sha256": "4518d1ed734dd542d62cd5b6665a5c30bf2b284a999b0b282bbc2524fdfe89ee"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_brand_burn.png",
+   "bytes": 106588,
+   "sha256": "3932d3eb92683a518fb461917b7ccd24cfa80e8ca425c67328ea26bfc6f08274"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_checker_cuts.png",
+   "bytes": 258569,
+   "sha256": "6bac3953c44156550221bc6c43bbaec1d812288bb5f2f03b97029cea6e3c443b"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_checker_polish.png",
+   "bytes": 135992,
+   "sha256": "bb2d3e9b665acf6b2da035055a8dc93991d372078630b517e5127294f876410b"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_chip_metal.png",
+   "bytes": 152177,
+   "sha256": "67cb218514550e9a47478c5dab69309d7e795c8a4d01b5e2862d27a53b6d8ca8"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_chip_primer.png",
+   "bytes": 158599,
+   "sha256": "869590ad218c044b7914c7ba14fa01eb095d8d4c5ea95dd1949094ed5be7a13c"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "667846ce27170290e4e74d312f42f1bac5447b5b4846c0a64066d580590f1ebc"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_decals.png",
+   "bytes": 158650,
+   "sha256": "746d88f4bcdb2f10bf10cfff802524672c81ac3e35e28164458b886b5c724747"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_dents.png",
+   "bytes": 90516,
+   "sha256": "fb57f022f60e07f23868f27741cb4e02a7f2d2db5e72bc5d311ce801c402fd64"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_dried_mud.png",
+   "bytes": 2651429,
+   "sha256": "6d6b3185c466abb1717b448e9e63b062678021f86ca465650d8dd25423d79b1e"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_dust.png",
+   "bytes": 3404296,
+   "sha256": "dabb812a7082d8f8cb0ce1792ee12ef3a80b0d74c0729e4c40ee796ec249defa"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_edge_polish.png",
+   "bytes": 245051,
+   "sha256": "542c6b0aa8e264905e40a215518efd5f3498f1736781389fd056945ef757626c"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_engraving.png",
+   "bytes": 270100,
+   "sha256": "a62f2af6c1ef9e792191d280073496b364f5596f275a5ec4b590dd70f83ab51d"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_grime.png",
+   "bytes": 2766070,
+   "sha256": "30710e716ed640ba490a7bccca61292ae8dbd01e0323cae13e0f102e9a5765cd"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_hand_grime.png",
+   "bytes": 695496,
+   "sha256": "7031c9ef8951ea9672c9202011abf66acb2d2f3611435a28bce7e7c48d56082b"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_hand_polish.png",
+   "bytes": 161686,
+   "sha256": "e60974ca3fb8b86052199508ec9b593e2b137973481bd7b62eb428df4e5917b3"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_holster_wear.png",
+   "bytes": 282538,
+   "sha256": "f4679a82fec7dd7ab150454ba5a41a0b770d5c29b5f4e0e4945a6bac666b249a"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_patina.png",
+   "bytes": 246351,
+   "sha256": "f73e81310949356887590b00196e62fe5f81bee2832e07e5045fb44b9866a001"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_plum_wear.png",
+   "bytes": 254347,
+   "sha256": "ddfa18d7249f6ba8eda52ff66637ce460c233cca8c2247b05a54c37c19eb2228"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_rust.png",
+   "bytes": 574089,
+   "sha256": "3305fe5c92c7384b998d518c972e45da6ecaa749439867ee0b941f2a7f6c0272"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_rust_stain.png",
+   "bytes": 910954,
+   "sha256": "91e178390500c89ce12180cda1f1bc7cb08c751410c308c7b150582d31707b62"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_scratches.png",
+   "bytes": 2004913,
+   "sha256": "60e50746ed2811ac3ee93c5f10b6991914eb28403b0b30b41bbfe6739f682bdd"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_scuffs.png",
+   "bytes": 300838,
+   "sha256": "635db8a83e8d4e6d567491cacd995d78feefeb537a81c2be35e6f8ca3fb26f31"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_soot.png",
+   "bytes": 310561,
+   "sha256": "bac14513c0fa51602da40ca0b771333a150068dccd351a8fd86fb90c7056748f"
+  },
+  {
+   "path": "painter/layer_masks/PumpShotgun_Rear_tally_cuts.png",
+   "bytes": 92810,
+   "sha256": "986d474799af709b09b488ac35a4c12eedd3160d248396d576277f1aca255736"
+  },
+  {
+   "path": "painter/mesh_maps/front_ambient_occlusion.png",
+   "bytes": 3537257,
+   "sha256": "bb0149a9e248b661aa88efaff84e954f784ac08c2e0ff136cf0b1c8b6f5f5c71"
+  },
+  {
+   "path": "painter/mesh_maps/front_curvature.png",
+   "bytes": 5620560,
+   "sha256": "8f7411902e015d02705f893ed20b68d50f2751c62bc786837c474441ea330281"
+  },
+  {
+   "path": "painter/mesh_maps/front_id.png",
+   "bytes": 304770,
+   "sha256": "8c8cc6a190381efee0ad49c1e9499409161b42a37731a1cd1d3c10f48dfc7577"
+  },
+  {
+   "path": "painter/mesh_maps/front_normal_base.png",
+   "bytes": 8080863,
+   "sha256": "1a15bf73f235bc658b2df1b4c687a7ad91ebd82daaa6400eeb50552d806dc05d"
+  },
+  {
+   "path": "painter/mesh_maps/front_position.png",
+   "bytes": 938010,
+   "sha256": "4a5c3b67ccc4ab4246816bc389eab78f5b3cc038857602526fb5ff255b4c6487"
+  },
+  {
+   "path": "painter/mesh_maps/front_world_space_normals.png",
+   "bytes": 2389834,
+   "sha256": "ac0dc17569ee4d3efdcdfe50986150153f097b182eaf6dcbf9f9cc64aa7e72b6"
+  },
+  {
+   "path": "painter/mesh_maps/rear_ambient_occlusion.png",
+   "bytes": 3232821,
+   "sha256": "5beaf00ed0c0e1196d398023e00dfc0657514f14bbeeab1ea3190ee6a36f90c4"
+  },
+  {
+   "path": "painter/mesh_maps/rear_curvature.png",
+   "bytes": 5949656,
+   "sha256": "17bb85da6666d09f20a646db0002e01d662814a6bc98c521e9711d47963b6fb5"
+  },
+  {
+   "path": "painter/mesh_maps/rear_id.png",
+   "bytes": 349823,
+   "sha256": "d61102209bc5abcc5571166c932f4fea1d73450fa27031422a503dcbb3ff62b2"
+  },
+  {
+   "path": "painter/mesh_maps/rear_normal_base.png",
+   "bytes": 9756424,
+   "sha256": "ea1b6537ff88e9a6e19f6537be3017c20dcd5cf562695747bc69b4b91eb5469c"
+  },
+  {
+   "path": "painter/mesh_maps/rear_position.png",
+   "bytes": 1340076,
+   "sha256": "8a762c5aa504bb7a6ebf387618c6169e2ca938331cd1c088697ad1a6e3531545"
+  },
+  {
+   "path": "painter/mesh_maps/rear_world_space_normals.png",
+   "bytes": 3093747,
+   "sha256": "0e9a10abb07d20d014f878e830f00b0ec21952958c6a80bd1a9c1f190248253c"
+  },
+  {
+   "path": "renders/hero_side.png",
+   "bytes": 2010320,
+   "sha256": "df50eaa6552f4647aca6872412b56eeb19d084e633f8310462aca77147ecf8f6"
+  },
+  {
+   "path": "renders/receiver_closeup.png",
+   "bytes": 2206220,
+   "sha256": "a95ff74ca682a5bf170e43daea7f41b8099fd33a91a1618416b62bc00b283d70"
+  },
+  {
+   "path": "renders/side_saddle.png",
+   "bytes": 2067592,
+   "sha256": "497014cb7c70af5fe474f269b4d4a4390a68044db000f1d04c6a6bea4e960297"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Front_BaseColor.png",
+   "bytes": 12560970,
+   "sha256": "dd738897ff8d4dfcb1138b5352957f6d0518cf449c1d6d8e2ed91f25ca060dbd"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Front_Emissive.png",
+   "bytes": 226548,
+   "sha256": "29f58a0f34a11a68058607669e0b8385a55fe2aaa59a9c26c0c9018c4f1674fb"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Front_Height.png",
+   "bytes": 16870765,
+   "sha256": "cfc497e8ab1afc1e2b2f34be6d3dff0b55e6ab2e4ca7241032b3f29d2e81a862"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Front_Normal.png",
+   "bytes": 13900707,
+   "sha256": "d5628a6f3a2015397693702bb2354537821f15a4734a7ff40f29816788b0633c"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Front_ORM.png",
+   "bytes": 13583127,
+   "sha256": "a7472ddb9ba39978d564f0657102363d1843053a9b3b7657401eecf115a4e844"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Rear_BaseColor.png",
+   "bytes": 14307877,
+   "sha256": "a7e3270a736c99533b8637623b365be4734b9b2ea7681e17aa0ae4a5e07f21ab"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Rear_Height.png",
+   "bytes": 19970785,
+   "sha256": "ce69f061b70ff387ecac3f6aa18910c632fa7fd82d9a0fc1db9068792369ad29"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Rear_Normal.png",
+   "bytes": 20065872,
+   "sha256": "12503283276e60699476ac96c631d2f18808a937687b9e20acb9518fbf6ea8a0"
+  },
+  {
+   "path": "textures/T_PumpShotgun_Rear_ORM.png",
+   "bytes": 13001870,
+   "sha256": "007e51cff9f543a117d10cc34faf7d567a5060add71bd22c84e47e1a37c01275"
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "name": "manhole_cover",
+ "digest": "7c44c850465b4aba46f9396e002bc66ff537b3c96d7a5861db8682eccd2c38ec",
+ "total_bytes": 351319751,
+ "files": [
+  {
+   "path": "SM_ManholeCover.glb",
+   "bytes": 20574128,
+   "sha256": "5c89354dfcb4fd94bebcd68a6ee931e9a0561324cbc256262fd158ad2c0aa631"
+  },
+  {
+   "path": "SM_ManholeCover_LOD0.fbx",
+   "bytes": 3463340,
+   "sha256": "16dfab448033ad5d2d03fcc79db2fd07e3358ae5c77a5353e9770906981c84a9"
+  },
+  {
+   "path": "SM_ManholeCover_LOD1.fbx",
+   "bytes": 2311564,
+   "sha256": "33731eb15a9a35df029877d82ee44c458a9ce5633b47f43e10283ef9eb0fe87d"
+  },
+  {
+   "path": "SM_ManholeCover_LOD2.fbx",
+   "bytes": 1201292,
+   "sha256": "de2a091fea26b0235502a43366a728fe7144f72d88a8677d01e101bd5e4c345c"
+  },
+  {
+   "path": "painter/SM_ManholeCover_low.fbx",
+   "bytes": 3463340,
+   "sha256": "16dfab448033ad5d2d03fcc79db2fd07e3358ae5c77a5353e9770906981c84a9"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_brown_patina.png",
+   "bytes": 3699052,
+   "sha256": "864377053d6e20ee07808baf2d61380f54f82e5f86711b654daa8f3461337a66"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_cast_pits.png",
+   "bytes": 1559399,
+   "sha256": "754938dcee6b3773ef38dabee32c4289cbea3204d4a2f1388f9a847e3aed2154"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_chewing_gum.png",
+   "bytes": 95442,
+   "sha256": "64a354b9e6c1735bb29b6137f5abd9406cf01936fc88e47f76c922042a406429"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_decals.png",
+   "bytes": 154472,
+   "sha256": "56a294b82d9cd9270f278374290b2ff75ca8fcfb13e57821d5ddfc764a4ddb11"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_dust.png",
+   "bytes": 2766900,
+   "sha256": "3ca0abc1c84e2f57ea52ece1ff094eacaa453499d8e6ee949486b38703a53d4e"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_edge_polish.png",
+   "bytes": 2689474,
+   "sha256": "2003c635cba036229be2fc442c06b4a4f1420ecd13112e108e265d2ae77f0208"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_grime.png",
+   "bytes": 3519012,
+   "sha256": "c8860c15a5416c86ca925b8874d96b1df51f440204ed51f9ff974a9bc3b54382"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_moss.png",
+   "bytes": 262472,
+   "sha256": "adf74223c97c13e85c645a428b6fb34099634b0cc28fac5f413fe443311071d6"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_oil.png",
+   "bytes": 119477,
+   "sha256": "f877309d7bbbc1e5c1f87b5ec72ae1e2348bded51091eb23a1fe09428947a5ce"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_packed_dirt.png",
+   "bytes": 1002104,
+   "sha256": "92871c0315a581037d90d877ed563f83854749ba654d0ada320702817dff3a19"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_paint_dirt.png",
+   "bytes": 385857,
+   "sha256": "9ab8543d0a84efabc3311d15d33e9bb3f6eea6c5194892391ffbd03741f85f77"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_road_paint.png",
+   "bytes": 437926,
+   "sha256": "b69e14419803ee2d194090e882b8af06c420ab9bb9d279fd224fa22f21cc619b"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_rust.png",
+   "bytes": 4147346,
+   "sha256": "11ad93cb79dedf89ce30ba694504c0edad6ee79d007a314f6d56d5dcc68187f7"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_scratches.png",
+   "bytes": 817426,
+   "sha256": "cab573c5c243ef29f4d577b6b96e58cbead0ca63d9d9f2c704ce64251d239fce"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_tyre_polish.png",
+   "bytes": 1230752,
+   "sha256": "4c47141a209aa88f8716cbf50ff62039e9ddbb4479888ef05b27a87031a28070"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_tyre_rubber.png",
+   "bytes": 758951,
+   "sha256": "6c17b0c254636eec387560447f05b533ce6e58ba5761d6cdd1f03cabc2b67ac9"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Cover_water_streaks.png",
+   "bytes": 325538,
+   "sha256": "e88749c7bc37a912fc06954685dd6103931e7ced73a87e16ef7672f9d265ec05"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_algae.png",
+   "bytes": 992553,
+   "sha256": "4354fdff4151a4fbe24cbf3cd9b9a09cefffb7ac37a3d62468747020af903960"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_brick_pits.png",
+   "bytes": 519844,
+   "sha256": "8cb5691a13993f84c96cd768c3df48cf29025074d9d533380201078c325c3a05"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_brown_patina.png",
+   "bytes": 2170032,
+   "sha256": "f013ec917d6d2ee98b41bc9cf7ecab959cc44eef267a057b588c0ad25b105b7e"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_cap_print.png",
+   "bytes": 80002,
+   "sha256": "75d3d64fec9c282eba0650aa6bb40bfd2e42b6207ea910e4fe7cbaf2bb0e4db9"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_cast_pits.png",
+   "bytes": 1012318,
+   "sha256": "237f77fd005c8305ae17e63d43e2a4a13f703ddde5e08ad2e861f22854bdfec9"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_damp.png",
+   "bytes": 650052,
+   "sha256": "cf11307d78279311fb05b9c808267910ab879cf80356f2bc5bf7b8de6bd83f33"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_decals.png",
+   "bytes": 82852,
+   "sha256": "967a0b7b2ae7914148cbf747a0a89fad772b1435a6aa98bcaf2741fd48bda1b8"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_dust.png",
+   "bytes": 1016842,
+   "sha256": "a317e3126fce54f74801bb4aeca1e0380caa1fb71c8e91d2df2e2ac6b790bd43"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_edge_polish.png",
+   "bytes": 805965,
+   "sha256": "05c833c389abaa317bb14bd578164aa1ae0bdf6b669f98d68ec65176c6b6203b"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_efflorescence.png",
+   "bytes": 1272187,
+   "sha256": "aa8e1c8b9a7d1f8d6a6d46b3afbadc82c4c2155b13b27ab021a826f2c280b9ec"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_grime.png",
+   "bytes": 3440567,
+   "sha256": "0b3b6925de5ce996406859b8f5a00d4e1a95086d54e63d8bd6591d2fe428717a"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_leaf_spots.png",
+   "bytes": 236558,
+   "sha256": "96c4de7bd157be5b63251b7f48843549ead21e8d7c2c54a0e8278ca1e4f1183d"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_leaf_veins.png",
+   "bytes": 221259,
+   "sha256": "f5e4cfa67b51ff0f9f610d108f16fd3f82c159e098139ec96441d231673bd48d"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_packed_dirt.png",
+   "bytes": 447118,
+   "sha256": "c93f66116726d4c2e541058c0bf47622dcde0a0755ada89fe4668432880a1faa"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_paint_dirt.png",
+   "bytes": 89776,
+   "sha256": "55577aa76bf80409c9e91159dbe9505272a0a018959064a081056abbb0309d1c"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_road_paint.png",
+   "bytes": 152182,
+   "sha256": "0fad0f62a44cfbe0f3d1a19b40ada2457201415fc37ea8c48d95ae50a6447e8a"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_rust.png",
+   "bytes": 2996606,
+   "sha256": "4bf31074ab2ef7cad47a3d653f4fbaf28d207f2374d5166d8422719289e58ba4"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_rust_runs.png",
+   "bytes": 620423,
+   "sha256": "7305b06ed25c270e407c9837b42c4b8c1e9ff26891db88b6d836631f9c77d66e"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_scratches.png",
+   "bytes": 449103,
+   "sha256": "141359421fc0ae43c9ada9cc3583b64ac6891d56a72b212f6c040e26bf43ef52"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_seat_sludge.png",
+   "bytes": 648399,
+   "sha256": "1022b42c3bdcb6fdeb63fcbd044c839e9d25c411e290f8a1034677be305c0736"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Frame_tyre_polish.png",
+   "bytes": 511134,
+   "sha256": "4dc8ec870d08fb1402475c008584e1a58d5ba808bb55591ea1e49bc6478f913b"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_blown_sand.png",
+   "bytes": 1102029,
+   "sha256": "3bf6d906dcae622bb08a2ebfbd64ef729fdaebdfb050d2196bbf466b4e53e84d"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_chewing_gum.png",
+   "bytes": 82092,
+   "sha256": "ae5f03af7cfa40735f3542600818d6dfd20a7138fdfc8beca251f46aedd4d7a4"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_clay_soil.png",
+   "bytes": 660520,
+   "sha256": "6abfb6206b21cec91ecbb13f15f1e3fa33b211b867b97c9cbea70b8319e2a849"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_crack_sealer.png",
+   "bytes": 88148,
+   "sha256": "8db57aefee405ec5958d6027cd3dcf7827f440bd1311a2cf3c3dcd61a34bf23e"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_cracks.png",
+   "bytes": 108702,
+   "sha256": "f4ad381e7361734f912c0d855da670ad8bef21c42421633a254fb5e100cebcc8"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_decals.png",
+   "bytes": 88834,
+   "sha256": "ccce25bf34888f6a570f03c50f6866196e25e2acbf000fa3dc3c28a018613001"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_dust.png",
+   "bytes": 2253274,
+   "sha256": "0dec0e31e7eb2874b17fc340004cb94fa7d8a836118d6a38e93e74bb917eee95"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_gravel.png",
+   "bytes": 519707,
+   "sha256": "47fc0bda3ac3e0f86f9c0b8dd3ce95c1eac8c884138dc32c01452f8f78772e1b"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_grime.png",
+   "bytes": 2470330,
+   "sha256": "96cecc12ce2aac1a490235a78dc6b1d7765ec53cb2038be546ef8cb8b45623c0"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_moss.png",
+   "bytes": 576306,
+   "sha256": "a08b5bcd4d662ecc9e0922d46200b5824636049f81aebc71f35f952023604d18"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_oil_stain.png",
+   "bytes": 127531,
+   "sha256": "7b511e7fb6f9d0130065dab9d9f1e147665e5773342cda4515f0921673f7633e"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_paint_dirt.png",
+   "bytes": 100819,
+   "sha256": "48b2e4fc21bf1eca185ffd48481313afd9ff89c8e38b66da7fe9f58f874d0ad6"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_road_paint.png",
+   "bytes": 119890,
+   "sha256": "589160bf97e43c4437fc3352a85a9262666b141882b70fd1e17a968dc2245b7d"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_roots.png",
+   "bytes": 205604,
+   "sha256": "9e486f86380d49a9f022b3f7c94b7ba44f46494bb86d486811309253e225594d"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_rust_bleed.png",
+   "bytes": 197767,
+   "sha256": "deec00fd36a4959685c2ee9796b920a443e2b41e0be9a087ac7b788005b96bd3"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_tar_seal.png",
+   "bytes": 229634,
+   "sha256": "c01af154d6700b2069d33da14533a80f9d87d1eeb14d078d13695da92d3e36af"
+  },
+  {
+   "path": "painter/layer_masks/ManholeCover_Road_tyre_rubber.png",
+   "bytes": 251628,
+   "sha256": "9a8619be5fb5093b3e51219e0de2cb85eeac720e028295b1328a9a78961f3b32"
+  },
+  {
+   "path": "painter/mesh_maps/cover_ambient_occlusion.png",
+   "bytes": 4518484,
+   "sha256": "2828c247c7b76907549497bce7e4079c9b3790b397c47258eee517b2cf35e38e"
+  },
+  {
+   "path": "painter/mesh_maps/cover_curvature.png",
+   "bytes": 6112834,
+   "sha256": "50c9b42ebc5f62be34b627cf15f66b8f6fa11476d436218d3efcb88c4360ddfa"
+  },
+  {
+   "path": "painter/mesh_maps/cover_id.png",
+   "bytes": 244868,
+   "sha256": "110df3b10a5da71c3b01b8bf8194a6a8890edc24fa4f42bb5c88aa839873968c"
+  },
+  {
+   "path": "painter/mesh_maps/cover_normal_base.png",
+   "bytes": 10088120,
+   "sha256": "8981d85026efb5479e35ce6d1d1149d13420128f4be8932ff8a411b6733ae264"
+  },
+  {
+   "path": "painter/mesh_maps/cover_position.png",
+   "bytes": 2956507,
+   "sha256": "3e43846ab9c1e439c1bf1c1ea0ed3d6d96335915ed5419ed58c7687d035b0ba7"
+  },
+  {
+   "path": "painter/mesh_maps/cover_world_space_normals.png",
+   "bytes": 2468765,
+   "sha256": "214a56af5c26833667200801f0b622d09a960d7426ac91da76b053d28b4190d5"
+  },
+  {
+   "path": "painter/mesh_maps/frame_ambient_occlusion.png",
+   "bytes": 3047493,
+   "sha256": "2fb3f37bf71ae54d10913b7b3883ea2945a5b583632083fa53a1b05e3a6b5841"
+  },
+  {
+   "path": "painter/mesh_maps/frame_curvature.png",
+   "bytes": 4923961,
+   "sha256": "aaaacdef86ddded2757f965bfe3a38f9073a6a66854d59b95cf74b0193e811b0"
+  },
+  {
+   "path": "painter/mesh_maps/frame_id.png",
+   "bytes": 309268,
+   "sha256": "190ab5c8793f42555f819149731750f65db103fdc6b4d9bc05090cba5f424420"
+  },
+  {
+   "path": "painter/mesh_maps/frame_normal_base.png",
+   "bytes": 7666551,
+   "sha256": "b65ee5c231377e7d4f66a3cf068dd33f28463dec5fa9257ee5b5422947767907"
+  },
+  {
+   "path": "painter/mesh_maps/frame_position.png",
+   "bytes": 1847694,
+   "sha256": "dc0a0dbf76274bb526ea05238a22492afbb2a122114e105d87aa1660b3e1abf5"
+  },
+  {
+   "path": "painter/mesh_maps/frame_world_space_normals.png",
+   "bytes": 2474204,
+   "sha256": "64800599e28fa5e391a602fd75a701520e5a40087c12e6295466ea589cd7d921"
+  },
+  {
+   "path": "painter/mesh_maps/road_ambient_occlusion.png",
+   "bytes": 2938050,
+   "sha256": "49985e625f35beb764e6342d7ab56a9fd31aad9336ac7ad665c0b3235514b59c"
+  },
+  {
+   "path": "painter/mesh_maps/road_curvature.png",
+   "bytes": 2577869,
+   "sha256": "e6a6b4424f058ffd5fdc17872415f785889002ceb16b3ce328e95c1ae68d19e0"
+  },
+  {
+   "path": "painter/mesh_maps/road_id.png",
+   "bytes": 328390,
+   "sha256": "5d780786fce3e4d6a7c9f1471254007a20d26898ab80ad75940e9e684f1c0be6"
+  },
+  {
+   "path": "painter/mesh_maps/road_normal_base.png",
+   "bytes": 7228156,
+   "sha256": "1ab4d7a6f45cc3d7a1bd8afd2f9ddfad750c83da92b99d6b638490b27338ce0a"
+  },
+  {
+   "path": "painter/mesh_maps/road_position.png",
+   "bytes": 1961415,
+   "sha256": "25316ca5bee60bb544f7bd5365a7c25397a7dc13b9168ac20d9a226ac5360b2c"
+  },
+  {
+   "path": "painter/mesh_maps/road_world_space_normals.png",
+   "bytes": 2260239,
+   "sha256": "2411ed1b497568127b6522598e18eeef060dc4a32a089cdbf5fd1b58ad56f3f2"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1865669,
+   "sha256": "3dab759beefb883a3ff37a241e22d3f9dae0d6e6355ddb016622738b5cf01131"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1802009,
+   "sha256": "f4883c1286fcc7e294ce169ef4d5b10a51dad6b2902ea0949f8faeb6da6d2078"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1633860,
+   "sha256": "a8a16cc598a72f231d3689591676bac7df7dc20ccf7136418bf94d04582b0908"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1526612,
+   "sha256": "208647e05d19e1021dc78354de78f588405ab0ba7fb8405154499fe6b4a473c9"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1791497,
+   "sha256": "2e9b94c5b1918e3d7bab860b16cc3f1916daff3e9e70a31eb77958b265b3121a"
+  },
+  {
+   "path": "textures/T_ManholeCover_Cover_BaseColor.png",
+   "bytes": 16750995,
+   "sha256": "06fdb3111203a47627f32f6874e03414e4bf3baa53205004f09fdaf9a62512f1"
+  },
+  {
+   "path": "textures/T_ManholeCover_Cover_Height.png",
+   "bytes": 17325468,
+   "sha256": "32984efb1bbef799ae2bc4d2f1cdd2c87cd53f99498e7d39f9c606b695040196"
+  },
+  {
+   "path": "textures/T_ManholeCover_Cover_Normal.png",
+   "bytes": 23414013,
+   "sha256": "b23d3fdfe087e8813dc0fd0df604933f16dc424b5d5b55a74b216eabf1277c81"
+  },
+  {
+   "path": "textures/T_ManholeCover_Cover_ORM.png",
+   "bytes": 16533907,
+   "sha256": "44f905c76e5bb2ff6ca9bee4b2a24a20446b6399c76d053d7ff2aa03b4afa543"
+  },
+  {
+   "path": "textures/T_ManholeCover_Frame_BaseColor.png",
+   "bytes": 13958266,
+   "sha256": "ff8a165073307fce060ca586778f644b3d48500b62c35d4e7b7e653e461520ee"
+  },
+  {
+   "path": "textures/T_ManholeCover_Frame_Height.png",
+   "bytes": 17304723,
+   "sha256": "8c0931b1316a5f8d83ecc15868783c2b3a312654ef93554f37ef1bfc284525a1"
+  },
+  {
+   "path": "textures/T_ManholeCover_Frame_Normal.png",
+   "bytes": 20573214,
+   "sha256": "f052dfaa455ff1a0a68bae5b275fa3de1fc10dd1ec838199bcb7a5e385674e0a"
+  },
+  {
+   "path": "textures/T_ManholeCover_Frame_ORM.png",
+   "bytes": 13333241,
+   "sha256": "0af717340028f695539cb41a3fa570dd4aec25a443ce88623be4a4cc4a2860bb"
+  },
+  {
+   "path": "textures/T_ManholeCover_Road_BaseColor.png",
+   "bytes": 13782133,
+   "sha256": "54786813ec39342428dd809d1f298da542d2313d58df8cb5b7b4f229a9c4930d"
+  },
+  {
+   "path": "textures/T_ManholeCover_Road_Height.png",
+   "bytes": 14304362,
+   "sha256": "d295ce4099fce0eef055530f1a56fc6642c6340ce8fabdf30df2c40d3ea92804"
+  },
+  {
+   "path": "textures/T_ManholeCover_Road_Normal.png",
+   "bytes": 20234557,
+   "sha256": "555e0d604826347bdc75d150bc9f80ba3b19410912f2212a3a50ae0c782ff949"
+  },
+  {
+   "path": "textures/T_ManholeCover_Road_ORM.png",
+   "bytes": 8648506,
+   "sha256": "00ccf7f2b3ad2fde7e3636ff365b8594fdc3854cb2dfb08c528881cdee16306b"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"sets":{"door":"^dr_|^(soda|ketchup|mustard|juice|sauce|horse|syrup|jam_c|box|egg_|butter_(door|pull))","body":"^(cab_|side_|plinth|feet|back_|coil|comp|drier|drip|cord|plug|hinge|mull|frz_|logo)","inside":".*"},
+"uv_scale":{"cab_shell":0.9,"(back_panel|back_ribs|comp_shelf|drip_pan)":0.45,"(comp_bay|plinth_dark|evap_dark)":0.1,"coil_":0.45,"back_(plate|wiring)":1.5,"(plinth$|comp_pipes)":0.45,"face_frame":0.7,"(frz_gasket|frz_inner|dr_gasket)":0.4,"(logo|frz_note)":2.2,
+"dr_skin":1.0,"dr_(drawing|photo|list|badge|railbar)":2.0,"dr_(inner|panel)":0.6,"(soda|ketchup|mustard|juice|sauce|horse|syrup|jam|box|egg_[0-9])":1.5,"(liner_|crisper_box)":0.55,"shelf_":0.6,"(thermo|crisper_front|milk|cake|can|pickle|olive|cheese|roast$|bowl|salad|butter)":1.5},
+"pivots":{"door":[0.338,-0.300,0.0]},
+"bevel_radius":0.0010,"edge_radius":0.0030,"ao_dist":0.12,"cav_dist":0.010,"margin":0.0008,"split":true,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

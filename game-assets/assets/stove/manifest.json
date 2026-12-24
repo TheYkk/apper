@@ -1,0 +1,562 @@
+{
+ "name": "stove",
+ "digest": "a704c8710b2f8159e5c843fea57577d2787a953363bc02b1f6ba2cb7d656c071",
+ "total_bytes": 213205497,
+ "files": [
+  {
+   "path": "SM_Stove.glb",
+   "bytes": 14724772,
+   "sha256": "21e91aa73f10de75e5bf16d83b64c1a339294de51fbd53f5a717302ffc45b4bf"
+  },
+  {
+   "path": "SM_Stove_LOD0.fbx",
+   "bytes": 2323308,
+   "sha256": "a6ea252e485a44140a170bc2ae0c05f60bb4bf85cebf66f4d32ca7a7c4543ef8"
+  },
+  {
+   "path": "SM_Stove_LOD1.fbx",
+   "bytes": 1443052,
+   "sha256": "6fff499920d409451b7ea1df643a69fc0a83059003253dc8056fabfa7d4ffa26"
+  },
+  {
+   "path": "SM_Stove_LOD2.fbx",
+   "bytes": 860412,
+   "sha256": "e28fd6274f66c834c42e4dfccaae8aa79aa9acdddb80d3ef2aa0911aa5d91236"
+  },
+  {
+   "path": "painter/SM_Stove_low.fbx",
+   "bytes": 2323308,
+   "sha256": "a6ea252e485a44140a170bc2ae0c05f60bb4bf85cebf66f4d32ca7a7c4543ef8"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_badge_engraving.png",
+   "bytes": 83348,
+   "sha256": "e0f14060da894a5967ba421caf23a7c472ca6a6b486c81cebfde4bbb4a7679c7"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_baked_grease.png",
+   "bytes": 758840,
+   "sha256": "d7f68a0acbc76d261bbdb5fb2b24982ba25089912c0d64d9b3a9ef53df0e94be"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_burnt_grease.png",
+   "bytes": 177407,
+   "sha256": "79060c9cd7dcc3924060f5c11d71adf495b8ae404f0431afc9343b4b10d2e950"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_chip_metal.png",
+   "bytes": 268383,
+   "sha256": "8721150e80d3b6c34c7920997400632b2a4cd1d8188ce7d4e89e21327e355eaf"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_chip_primer.png",
+   "bytes": 280033,
+   "sha256": "86f15aa5e783396324ef9ee01b6dee9eda246c344ee878ead483c73a7556c307"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_chip_rust.png",
+   "bytes": 331041,
+   "sha256": "dfa8e1d74ab1af14fe3102b50d06dbd2f948d0c9ba48e7445da62d79434e9e28"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_chrome_pitting.png",
+   "bytes": 158126,
+   "sha256": "84ce280ae4dfeb84a62455692a2b89e574eef593ceb7fb47ecd4311ccd285d1e"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_crazing.png",
+   "bytes": 392131,
+   "sha256": "5b70f78342271b8f020347c5f68f8f99dbdf141e3da9ff3ceea621addd68d1f7"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_decals.png",
+   "bytes": 139657,
+   "sha256": "cda943663ea5483eebd9044174cc4b299556ebc48c1a77559d9aa2419bd6d4fc"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_dust.png",
+   "bytes": 2698793,
+   "sha256": "cfdac5e5a0ff2ad660a47935bb08f37e7057fa89eb0c074ceece1e849e30558b"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_edge_polish.png",
+   "bytes": 313688,
+   "sha256": "aab1f6a894bfb12e7471a8cf84fae32576f5267685e5b3026a8443d56e0aad01"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_enamel_speckle.png",
+   "bytes": 296890,
+   "sha256": "8e1dd0224052ce00bb60c1b7456f716d6e84c28c75a37d3a93d047c1ea6a94e6"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_grease_film.png",
+   "bytes": 460022,
+   "sha256": "177a9bd0cdda4580229c906465ad546402862bdae2a4fabf67aa848f7b13e4da"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_grease_runs.png",
+   "bytes": 116172,
+   "sha256": "0277772108d3b1f42c709c8c359286362b9bad7658e7ee5a2471fdd6f465d7f1"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_grease_splatter.png",
+   "bytes": 336814,
+   "sha256": "c6bb5a1cd133f9f234643c162acd05579d148b5955bd6eb8eb3ad04ce48a03ff"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_grime.png",
+   "bytes": 1729278,
+   "sha256": "4e9fb8c4a8b5cb91ee27bc0e0decf15ec427f92ea14d0ad7cfc6fd0667d08426"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_hand_grease.png",
+   "bytes": 141192,
+   "sha256": "ba63223ee4797176af2d9cd2d5047fca8f2854c8d9a40775e87780ca77e386ea"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_heat_stain.png",
+   "bytes": 166236,
+   "sha256": "b9664d759ede41c1dbc7a5d981bcf4444c8bbb52973cae64b1a95df433357a0a"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_kick_scuffs.png",
+   "bytes": 140426,
+   "sha256": "6d2101d23197431421210b7aa6e07a7b1484e9ae6038ef9a7cd3a1c7997f5a36"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_lint.png",
+   "bytes": 329650,
+   "sha256": "9aff2ee0aee0aff85d05b4b7abe0bdd20af8a7ff7f9241cae6468a6a7cebbd2f"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_recipe_card.png",
+   "bytes": 82014,
+   "sha256": "ad00849a2f709f317aa982a01e37022d05e2849402857bd372201ccc09c018a3"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_rust.png",
+   "bytes": 320765,
+   "sha256": "16478dcff4461e28d97eec1fee1c2a485615baa687b18b26b17a9c58f0b2d921"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_rust_runs.png",
+   "bytes": 85306,
+   "sha256": "f23b3ff8a912c091710d5c80aad0213f6e2755f624eda2a9ad4bbd75f4a817ea"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_rust_stain.png",
+   "bytes": 297324,
+   "sha256": "26c2c0a34e1bcc0f0514e3e55047775bb9ce49da8d0a170341eb85594412af75"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_scratches.png",
+   "bytes": 1546318,
+   "sha256": "6fd442fab1fb0dc5b9bb55471e0cfb4edc2e5d8df9b93246ae167cc3711d54bf"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_tape.png",
+   "bytes": 80379,
+   "sha256": "06b09a6ae3952a587a931a3346941575ef6a643354859adce7c7ddfac612756b"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Body_tarnish.png",
+   "bytes": 92887,
+   "sha256": "2ce07734071048bde32eca08017eba421971d475791401088690b1bd10f30131"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Glass_baked_grease.png",
+   "bytes": 533503,
+   "sha256": "0f2433b193891d6757147e0ba2394a585ef330eea60c51036de59ecc51490407"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Glass_grease_runs.png",
+   "bytes": 130845,
+   "sha256": "c966be4e31d61425fd68b0bd5eff6cb9424d404f2254a1638a820e57c0c551f2"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Glass_print.png",
+   "bytes": 86512,
+   "sha256": "fa92e4f362961939c2d4746c8d20fe5e90a340f7e9d78d40246c7a07dc6aab40"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Glass_scratches.png",
+   "bytes": 380044,
+   "sha256": "15b5ab698eef0126767e5f022870062f5d0944e3ea3c5aa7f0cd3432cb2c1686"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Glass_splatter.png",
+   "bytes": 265072,
+   "sha256": "e0b02ff52c70ed29afb0e03dcd2554bcc7d0e5821df47b43ae90db41ddd5d6c1"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_baked_grease.png",
+   "bytes": 1047343,
+   "sha256": "a7f4533b89eec6b8b078a08b044696c9438a04c2f29ffc780476cb5bfa377e2e"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_browned_edge.png",
+   "bytes": 156612,
+   "sha256": "fc4722b92410b84f9d18517830c172ce0603214a554dacfa25f74afbdcad5daa"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_browning.png",
+   "bytes": 335060,
+   "sha256": "d2304a365c892db7e327cdd832f6e718a19c81f822407be6660dc885e50eb3a8"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_burnt_food.png",
+   "bytes": 1090582,
+   "sha256": "ae90951912fa1a6812179ca623ac0c40fc433ed1bb58138af9644678ed7d5292"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_burnt_ring.png",
+   "bytes": 947179,
+   "sha256": "a89a4f0f0c6e3ee8c5e555ca3125bc7823b56b1c0a4a74cc2f2230535543d2a4"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_chip_metal.png",
+   "bytes": 132456,
+   "sha256": "d68d8c25f6a1192018388ea7f0973ee4eeb9ef26ef8e2f46d5707c9431dd946d"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_chip_primer.png",
+   "bytes": 135653,
+   "sha256": "725033ac12021b5d0d98f1fdaedd3cb2cc4b545d6f7ce18258a24666053f3aa2"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_chip_rust.png",
+   "bytes": 140232,
+   "sha256": "2120c35e2ed510f531c55a7c1eb92ccb133ddb3f1e5d238e472cf1655136386d"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_chrome_pitting.png",
+   "bytes": 363781,
+   "sha256": "ed9c4f168b9003430b410b1dc904dd7ee8c58db4fd32c37973be5cf032ab6738"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_crazing.png",
+   "bytes": 151076,
+   "sha256": "52d5558dcdbb3359bda1812507d8e6673c64a766e9c9514396b44d09b8a0ea20"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_crumbs.png",
+   "bytes": 84288,
+   "sha256": "f373215dc5acfae50e04e492acc832ec9bf602afba00ca9a70e09d897555763c"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_decals.png",
+   "bytes": 93490,
+   "sha256": "7ed3d3fc5e8540569087928610aa032643694048e309eef2a5b4505b430a7162"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_dial.png",
+   "bytes": 81372,
+   "sha256": "3479dbc0b87457bc601e1423a093e505e1629a3e6826178641660ba00e783211"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_dust.png",
+   "bytes": 2305365,
+   "sha256": "6a62de05598bc74fed48b0c853e015d4059eabc54eaaf82150cfca720701845d"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_edge_polish.png",
+   "bytes": 505099,
+   "sha256": "51918b349ed5145d33c4fd07b7b4530a88f544643e39f9f90238d314572dae68"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_enamel_speckle.png",
+   "bytes": 125910,
+   "sha256": "0002e63f79fa0c1d0716676eef8f9d0dca7d8628d2eaa3f8a42968da32766bba"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_filling.png",
+   "bytes": 94088,
+   "sha256": "012f629705c05bef0752eb616f8171b2b34517557b063736cd27b60468650be8"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_grease_film.png",
+   "bytes": 906210,
+   "sha256": "b04b0740f52a26a45de8e5ccef0270df0450ce0229dc7a6fc54187c30c152e90"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_grease_splatter.png",
+   "bytes": 417953,
+   "sha256": "f123e5d0550d3bad3b0aea563691a195817f6c03d3ffeebe10b034ef1ce76f88"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_grime.png",
+   "bytes": 2564505,
+   "sha256": "c91fa9d434b261c78ceff7643ff6086d4e4b18651ad0a12e19b0fc45b0793d65"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_hairline_cracks.png",
+   "bytes": 92477,
+   "sha256": "a8f6147a89ac9da6e56a6080be7adb4fcb22933a541a31989c0882193b8b2168"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_hand_grease.png",
+   "bytes": 251023,
+   "sha256": "3c8ee792e6eb4b2540bda54951ab44fb304bcba1e57db172fbb1dfa42547c6b5"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_heat_ash.png",
+   "bytes": 383490,
+   "sha256": "a281bc22fc6ec90fd21bd17d42c86a4c97ad3245b324b004f72d8004a82cd7ac"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_heat_tint.png",
+   "bytes": 730044,
+   "sha256": "5d67eaadaf125a43bf139ac350f3649bae8bb68fee38916fd77d92c7e5b0527f"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_hot_oil.png",
+   "bytes": 133676,
+   "sha256": "b1d4551578a80d72f3cf2028ff11375d83bd4042300b7bff4016c45b3afece7e"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_limescale.png",
+   "bytes": 82068,
+   "sha256": "46b1e38e6e2d92ed87224eb6e9d2c023e956248c40753489d51f5ecf5ecef118"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_pepper.png",
+   "bytes": 85379,
+   "sha256": "558d2e9b68997719f4b085af78bd736346fc02c644785c479628492c362e4048"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_rust.png",
+   "bytes": 80988,
+   "sha256": "7f6c88ebc817bd5cf59c0c3c8dd48e8aee0643605579082f78765a87191584bb"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_rust_bloom.png",
+   "bytes": 523289,
+   "sha256": "63b7772a6ebf7c7bd373ecb2211ac3425982ce754a4c0f726574b172eae7feba"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_rust_stain.png",
+   "bytes": 125638,
+   "sha256": "13fb16ac496f962ef3b540e05ab4d0c8910545b50edb50e0dde34cf78e101746"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_salt.png",
+   "bytes": 82555,
+   "sha256": "73f9ce4a1d0343f8655cadf4e8c1418bee035cdc4748c52421c99db78bb775be"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_scratches.png",
+   "bytes": 803488,
+   "sha256": "1c248f91c695a85355a4de131d9a27252959f35a39fbea13f0c2a375004a05d3"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_soot.png",
+   "bytes": 382331,
+   "sha256": "ea48f3890c705fea1e2a9b7ca48f2103fd5dca04cf4ab4adb5ec6aba5174a633"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_sugar.png",
+   "bytes": 93450,
+   "sha256": "0c4092174db38adb764b8461b0669ee5abf1a56fc7d56e5bb98683695981b1a4"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_tarnish.png",
+   "bytes": 79050,
+   "sha256": "b3beec8f9c16d57f7cc3a86379864ef22e8818345dc590c071f034fe4d70ca98"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_towel_stains.png",
+   "bytes": 185672,
+   "sha256": "288b91316443f1009b6265fd63673a246ef80e7ebcc0c040efe26c4477ca6e29"
+  },
+  {
+   "path": "painter/layer_masks/Stove_Parts_yellowing.png",
+   "bytes": 108947,
+   "sha256": "7985be42068de25b64ef5f5b28b5f1d535d3d1d862146e1f9e48d01cdf1b8094"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 2727154,
+   "sha256": "c950572dd0dc6696a9a7eeaa7971feba5caa5f56cce8e16d9db19d1984ceaa09"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 2796616,
+   "sha256": "f77968c7fad2c970e8d632601b92310b8e8c444ea1f5133ab078072688349670"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 270092,
+   "sha256": "924a08df418fd80695a7b284f68500b6b9c5d2c493d1458dca98faddcc3b6ffc"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 5260198,
+   "sha256": "072847b0de84c1d4922d3b0a5d5686e444b1f3737f99daf1fe8861459535ca9e"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 691527,
+   "sha256": "53d887e44b5c4600ca81b229331edd8907d3e76b7606fb324c400ad81f553a96"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 574456,
+   "sha256": "9d43cec7010ebf96aa5800986e3dd038dda3c65414366491c7479f297c85d1c2"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 2074615,
+   "sha256": "f5efbe13a13f9c8de22acf3560a02e8e74da7fb20d702d7c1732c11fd575849f"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 545053,
+   "sha256": "7db3af69744797b633c667986cb39334ef877c6637a3f484bb0eec3662b0423c"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235421,
+   "sha256": "0430ca7c08c32b89ab33eb6e9637389da3ce54f270d653c1b21420f50eff86f5"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 577992,
+   "sha256": "643d7f82087ca6b1292055e61423aa9ac40f2025ee897d7b4d5934fc7ceb568e"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 309323,
+   "sha256": "23ecbf6ec057208ef64d5c8074d3c306c7f108016021e467b21d68906ebf3f81"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 264446,
+   "sha256": "235567fdfe25ca02d9228e7df905b4f9f5908833062362ccee0bf2455a3e5b3a"
+  },
+  {
+   "path": "painter/mesh_maps/parts_ambient_occlusion.png",
+   "bytes": 3929932,
+   "sha256": "7542bc349b36ffb30e5fb55bd63f70d7779c0c01d8f1325f8d5ac503ca79a2b2"
+  },
+  {
+   "path": "painter/mesh_maps/parts_curvature.png",
+   "bytes": 4999823,
+   "sha256": "55b301cd2261f31a158720162308603f617c7730748f267864771c8ab3f39eb0"
+  },
+  {
+   "path": "painter/mesh_maps/parts_id.png",
+   "bytes": 360015,
+   "sha256": "0ac0e0347bbcd627948ef843a1468adc2c14e7a86db491ac5f0d1230702385f9"
+  },
+  {
+   "path": "painter/mesh_maps/parts_normal_base.png",
+   "bytes": 7815761,
+   "sha256": "30f65feb76d72ead7b4e1ef9f4b15ea3c948a0adfef48d62141e393e1932376f"
+  },
+  {
+   "path": "painter/mesh_maps/parts_position.png",
+   "bytes": 2089887,
+   "sha256": "84e01f848c84807e947acc3638b64dddf4b1e09fd4cc60f713ab8a4accc25e11"
+  },
+  {
+   "path": "painter/mesh_maps/parts_world_space_normals.png",
+   "bytes": 2838933,
+   "sha256": "2de48362fcda9b40e3d9a70ccea7d37ce163e734b2733482774c5d4cf7bf5995"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1541544,
+   "sha256": "76fbea3e609192851d52c6bf4da4f8af64bd68b8f184ac690a7f2c1ac9153f26"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1294623,
+   "sha256": "2c996f6f1843f917af758c394620abf636e8786a99aeb9c75f7a77711b16339b"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1277759,
+   "sha256": "e244ea1403d34e476bb6db0b8c4ec23f50ff2ad66481ac81626075394ff0d5e6"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2748599,
+   "sha256": "9bd5be3f13beb839a7c15f82602c95be089c3ab5e6dd7853e5eaf1fd4e215bb7"
+  },
+  {
+   "path": "textures/T_Stove_Body_BaseColor.png",
+   "bytes": 10288305,
+   "sha256": "281bdc44c11e26f025b142b71b2bed5093cf933f1b6f13a3503edcb761d3af54"
+  },
+  {
+   "path": "textures/T_Stove_Body_Emissive.png",
+   "bytes": 1264829,
+   "sha256": "faf388b4565dab5bff3a4c8ddbd505755758e9ba9d99334002af6cca6c8045ee"
+  },
+  {
+   "path": "textures/T_Stove_Body_Height.png",
+   "bytes": 16533089,
+   "sha256": "c5728878dbec05643cf8b09c974ce765aa0c7936e0b610bcf43de82b903167c5"
+  },
+  {
+   "path": "textures/T_Stove_Body_Normal.png",
+   "bytes": 11401326,
+   "sha256": "e80715b13c605940aa9382d450f6265ee2ed4adbfde90803f63eee3b10dca17f"
+  },
+  {
+   "path": "textures/T_Stove_Body_ORM.png",
+   "bytes": 11559684,
+   "sha256": "f08484cce98151b8741b83c6a550135b34d67ad8b869d24ecc4b793e8c3c7b9c"
+  },
+  {
+   "path": "textures/T_Stove_Glass_BaseColor.png",
+   "bytes": 1800113,
+   "sha256": "6dbe06d323b6daa4818270932fcebaa832594b659c00bf9b96737b48c6837a50"
+  },
+  {
+   "path": "textures/T_Stove_Glass_Height.png",
+   "bytes": 749469,
+   "sha256": "239721629d0684c7cf4fab4b441f23b141ed56b6d21a30c84e71277a769c206c"
+  },
+  {
+   "path": "textures/T_Stove_Glass_Normal.png",
+   "bytes": 818353,
+   "sha256": "d991a79f161112facf8f020d9169db98662b63aded9ad406d38742a8441667cf"
+  },
+  {
+   "path": "textures/T_Stove_Glass_ORM.png",
+   "bytes": 4326196,
+   "sha256": "64c0d467c24c2f0b3876a6797e2ef921466311c9db2ef02a08016a56a4f67f9d"
+  },
+  {
+   "path": "textures/T_Stove_Glass_Opacity.png",
+   "bytes": 586777,
+   "sha256": "5de4969b39a7e1953cd653cbf228cd97f03f5205b406d8375cbfd86334b052e7"
+  },
+  {
+   "path": "textures/T_Stove_Parts_BaseColor.png",
+   "bytes": 12095478,
+   "sha256": "e7833d2cdca5b0042742396e8b42541d0056e787b7fd6459875fef5af94cc42d"
+  },
+  {
+   "path": "textures/T_Stove_Parts_Emissive.png",
+   "bytes": 1976865,
+   "sha256": "ea526a0a739de33b96ff7820e8874a63a3f79e7466c402f2ae404876e2ea7759"
+  },
+  {
+   "path": "textures/T_Stove_Parts_Height.png",
+   "bytes": 14486236,
+   "sha256": "79bd258298b604de2dc952aeae7f443c368cc841c41230e9ede7cdf3272655d6"
+  },
+  {
+   "path": "textures/T_Stove_Parts_Normal.png",
+   "bytes": 15418167,
+   "sha256": "1c287b12c3ad0c5fdb61ccf9bbf10cf7904141686cf2f0179fa7ab43592ab79a"
+  },
+  {
+   "path": "textures/T_Stove_Parts_ORM.png",
+   "bytes": 13881074,
+   "sha256": "52cd5d31f45816b1d2f95ee0f92b60af1c6abdf4a59e296424722a7dd002e427"
+  }
+ ]
+}

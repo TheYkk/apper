@@ -1,0 +1,242 @@
+{
+ "name": "pistol",
+ "digest": "97f0b40235ea47517e4c62545016b4852fc5b75b287e6b64bb276739cbb856d4",
+ "total_bytes": 118458728,
+ "files": [
+  {
+   "path": "SM_Pistol.glb",
+   "bytes": 6509128,
+   "sha256": "582e0f3243899a15b5a7acc78dd83e56fe7b01d9a420ab4ec482a0a31409ecdc"
+  },
+  {
+   "path": "SM_Pistol_LOD0.fbx",
+   "bytes": 2156780,
+   "sha256": "64b89c8c0fc84d93164f38258a3e5559371399a7c72562336694e8d796757ce8"
+  },
+  {
+   "path": "SM_Pistol_LOD1.fbx",
+   "bytes": 1292108,
+   "sha256": "31c318d29b38abc83af218139a62e2954f5a819111f1ba3cc01d3708b33230ab"
+  },
+  {
+   "path": "SM_Pistol_LOD2.fbx",
+   "bytes": 745484,
+   "sha256": "86dcbab1970c0a1d4514d5c275d8d7ad814e6dff0857abe62d46efa622a4d5ec"
+  },
+  {
+   "path": "painter/SM_Pistol_low.fbx",
+   "bytes": 2156780,
+   "sha256": "64b89c8c0fc84d93164f38258a3e5559371399a7c72562336694e8d796757ce8"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_checker_cuts.png",
+   "bytes": 118514,
+   "sha256": "d6d4afde73c90e2bb7485d23255759063bcb3799c8d11d6d801fdaad307189f7"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_coat_thinning.png",
+   "bytes": 934316,
+   "sha256": "96266fc1f6a567d2d697c69a190b498ddc3ac095c51f310edc5554ef1752db6e"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_decals.png",
+   "bytes": 80311,
+   "sha256": "30259755af794e005623f12104083acf461b82af5d12fe0d0a1117cebbff8420"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_dust.png",
+   "bytes": 2673413,
+   "sha256": "8b0c3dc0c8981bcff929fe490c3fc4004458b0e8bc75c70b385c18bbe872a434"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_edge_polish.png",
+   "bytes": 596035,
+   "sha256": "62064ad63bfa281343ea44a1ea3ddefc75e6bd9955f2e1b1fa48358c27dfeea0"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_engraving.png",
+   "bytes": 88719,
+   "sha256": "c0a94d53fb0eb0825caaf3cba68268e20373b5e39a8f86390dad718f235a0cb2"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_feed_scratches.png",
+   "bytes": 266317,
+   "sha256": "1bc7a192d91524a18134ac333da5ffef2cd476dddf2b6abd51479acf4b364a06"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_grime.png",
+   "bytes": 2888723,
+   "sha256": "17156900ebd05b1b48f75087d83cf3d56c883c5633aa8ec0413ae1a58815d756"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_hand_grime.png",
+   "bytes": 319930,
+   "sha256": "e5f747cdd5cb3ec33b8b9ff1dc92e628ee37b146fc744805f37f1042b24c126d"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_hand_polish.png",
+   "bytes": 171924,
+   "sha256": "1266b84d82984d79b4c9766533a58bf2caef4c2f2abc2b736441c8b8ea7d3dd6"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_heat_tint.png",
+   "bytes": 150808,
+   "sha256": "e97412b3ea0776d5dedda2546f000f1c7ec7e7185ac41ae488b0bec86826c23e"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_holster_wear.png",
+   "bytes": 119700,
+   "sha256": "f7b864b00bfe2aada5f8f742189f66815d3461ad2762143f9ffd0b4d5880e08e"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_lens_dust.png",
+   "bytes": 85164,
+   "sha256": "6b6037d49ea56dd3c8face1c6ff4b66dd621d5f96c3800b7aab2bfaf818a1a4c"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_lens_smears.png",
+   "bytes": 86990,
+   "sha256": "3c89a2f37c8597376e5baa06e0d877adfdb252104b35cc06168c1798a1dce731"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_lint.png",
+   "bytes": 216407,
+   "sha256": "23d4cc2821eb93f91fc57a06377eba44b2a77367d57c09d592345bbd8dfcefb3"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_markings.png",
+   "bytes": 126868,
+   "sha256": "da6752dc398fb4495e6cda9d98fe70fea365f751a5cf5bc45ae74e633cfab7d2"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_oil_film.png",
+   "bytes": 1628346,
+   "sha256": "a4f7210414a701ea3179a9d1dfdb5abb53cf1be67f4b4ecf123d13e017fa53b5"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_patina.png",
+   "bytes": 356077,
+   "sha256": "b5b29a756edc8742ebd21c6c6ae46b0e9f9d1d05b18ca44d1468cd2c403787ec"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_plum_wear.png",
+   "bytes": 264705,
+   "sha256": "f99f22e586066dd1d1cbd839a2f50ebd78a0aa1ca1874797e274d3d0a0729426"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_polymer_shine.png",
+   "bytes": 177888,
+   "sha256": "d915fb268d877f01d2ba17490f122a7a38904f911cfefc0dc8ee3336504b435f"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_rust.png",
+   "bytes": 212457,
+   "sha256": "14eb518c30b9af4ff12746a307680ef7092eb4b73a2582a37e1526cf6e668244"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_rust_stain.png",
+   "bytes": 367432,
+   "sha256": "35768d0d9ece7efcdf24fad541321999196b34c7ca147e690ff2c612f229837c"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_scratches.png",
+   "bytes": 2357558,
+   "sha256": "b6ca50cd33a2d7a4feb38a9c300b63dfe3ac25fba7c36a8ec23ddb6ab8c554c7"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_soot.png",
+   "bytes": 348424,
+   "sha256": "3a670c6b6fb8bc42fcf17a771514b38df6efd88eca25a367e1a9d3f19fcfce6a"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_stipple_pits.png",
+   "bytes": 409825,
+   "sha256": "d0f8b4e7136dc6ecbad99cc6042a99e77d3fe54ee9be3141d736fc20f4e1a551"
+  },
+  {
+   "path": "painter/layer_masks/Pistol_Main_tarnish.png",
+   "bytes": 154361,
+   "sha256": "7f879b885099afb655d70f2c24ed71fbfd6bdb933ff0fea71c7faee9bdea12c4"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 3484296,
+   "sha256": "d9482abf276bb999e215d0a675246eb2d6cbff02e4fdd5e08c460900009a4a5a"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 5512520,
+   "sha256": "bc13905afc36b9430f3afe298f7233aff7a7aabde3c314a2c9c156522ff153e5"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 369407,
+   "sha256": "a1d720f674e1920ce5ccbc0c65b60c40ac21fb9e95c2ddab179b30b51e02a967"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 8341438,
+   "sha256": "e8e50fd902a476abd73f083b727f65364953b71a67806cdee80e1679fe6efc6a"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 1648053,
+   "sha256": "681d2b9d13bd0ae6c0669f95e9d4ea46247ad852dd81740845ab4545ab3ea9fb"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 2909867,
+   "sha256": "0e15a197e9d22480f759ff5d43493996356fb3e51191c9437a761dfefcdf5b83"
+  },
+  {
+   "path": "renders/grip.png",
+   "bytes": 2228857,
+   "sha256": "cde081924f09fc5e45983846d4eae8128ceffdba2c2bb2b5e24cdb05a0a6028e"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2098878,
+   "sha256": "18fc28c95b045e2808e2b824ad75e6fa8b3d5dad0b106d01497da289fc0a30da"
+  },
+  {
+   "path": "renders/left_side.png",
+   "bytes": 1489116,
+   "sha256": "ee3e6b407f63ccb14c21b250f6d0b6ffc6971ef1570f174011a07c50347aac18"
+  },
+  {
+   "path": "renders/muzzle.png",
+   "bytes": 2037379,
+   "sha256": "12ece47f24a24e21e89137927ccc31672f4a6221705a869c76685b244558f4c9"
+  },
+  {
+   "path": "renders/slide.png",
+   "bytes": 2291831,
+   "sha256": "93c13156314e04f9b9463fe4eab4adf12bdcb6757e017fdf91ee4944ea25c414"
+  },
+  {
+   "path": "textures/T_Pistol_Main_BaseColor.png",
+   "bytes": 12349989,
+   "sha256": "c385fadb0bedc963449d546d1c685797cb0101c7da37bbf5fa4ab36f4e198e1f"
+  },
+  {
+   "path": "textures/T_Pistol_Main_Emissive.png",
+   "bytes": 227830,
+   "sha256": "9d3aefb1cc5f875e69b95bb79984722cb45f73da626b53795eb48ca86b95b97f"
+  },
+  {
+   "path": "textures/T_Pistol_Main_Height.png",
+   "bytes": 16166139,
+   "sha256": "7cc7c4aed47551a10994f99a4261d34b2c032b0e44191867a628869837eb5414"
+  },
+  {
+   "path": "textures/T_Pistol_Main_Normal.png",
+   "bytes": 16281439,
+   "sha256": "edd24933abbb4682117241b63154a52f3b7b3aa0a62de5316a2bb293f188ea68"
+  },
+  {
+   "path": "textures/T_Pistol_Main_ORM.png",
+   "bytes": 12960197,
+   "sha256": "9e68869e3154b9c85d15bc67ddb098ac9ea0589df78c4e52923076d1f2aa0593"
+  }
+ ]
+}

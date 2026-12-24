@@ -1,0 +1,25 @@
+{
+ "sets": {
+  "cut": "^(bar|nose|nrv|drive_\\d|tie|cut|rv)",
+  "saw": ".*"
+ },
+ "uv_scale": {
+  "bar_(blade|nose)": 1.0,
+  "bar_studs": 0.4,
+  "(nose_spr|clutch_drum|clutch_web|drive_sprocket|sprocket_hub|shroud_core|starter_core)": 0.45,
+  "(drive|tie|cut|rv)": 0.9,
+  "(crank_feet|foot|heat_plate|crankcase|shroud_lip|filter_base|tank_ribs|handle_plate)": 0.72,
+  "(filter_gasket|chain_catcher|crank_ribs)": 0.5,
+  "(starter_hub|cover_cap|kill|choke|muffler_screen|filter_badge|torx|nut|cap|scr|bumper)": 1.35,
+  "(filter_cover|clutch_cover|starter_housing)": 1.1
+ },
+ "bevel_radius": 0.0004,
+ "edge_radius": 0.0013,
+ "ao_dist": 0.08,
+ "cav_dist": 0.006,
+ "spp_ao": 10,
+ "spp_nrm": 5,
+ "spp_edge": 4,
+ "margin": 0.0009,
+ "concave_max": 60000
+}

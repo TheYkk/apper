@@ -1,0 +1,4 @@
+{"sets":{"main":".*"},
+"uv_scale":{"(scr_face|oled_face|gauge_face)":2.0,"(shell_[lr]|grip_panels|bottle$)":1.25,"(shell_core|barrel_core|rib_glow|chamber_tube|grip$|dust_cover)":0.75,"(hose_cool|wire|chamber_coils|barrel_coils|sink|muz_lens|muz_glow|chamber_rods|cell_can)":0.6},
+"moving":{"Trigger":{"rx":"^trigger(_safe)?$","pivot":[-0.031,0,0.103]},"EnergyCell":{"rx":"^cell_(can|cage|ring|cap|handle)$","pivot":[-0.124,0,0.138]},"Selector":{"rx":"^selector_lever$","pivot":[-0.064,0,0.114]}},
+"bevel_radius":0.0004,"edge_radius":0.0012,"ao_dist":0.035,"cav_dist":0.0036,"margin":0.0008,"concave_max":30000,"split":true,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

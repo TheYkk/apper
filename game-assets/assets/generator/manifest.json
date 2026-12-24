@@ -1,0 +1,312 @@
+{
+ "name": "generator",
+ "digest": "0ac8d779ab66f7d34bb2c120add2c20ba06378a114ee582d7974c2cab8d35a2d",
+ "total_bytes": 212836167,
+ "files": [
+  {
+   "path": "SM_Generator.glb",
+   "bytes": 11619764,
+   "sha256": "25a5b016c3974751996571a9681b55a6f24c6c401bfa896510b65c6ce586f0e5"
+  },
+  {
+   "path": "SM_Generator_LOD0.fbx",
+   "bytes": 2294940,
+   "sha256": "d120bc3f9976dab58ee218f750c19d064933af0c0667fccc1d51b26af4dd17d6"
+  },
+  {
+   "path": "SM_Generator_LOD1.fbx",
+   "bytes": 1565836,
+   "sha256": "4661a37bde562addd819074efa1b0eb10f340e02e6910b32c3f2b7c5c1c57c3d"
+  },
+  {
+   "path": "SM_Generator_LOD2.fbx",
+   "bytes": 920556,
+   "sha256": "68224e70270e30e2d0f5238e16bfff5d54e9a3ba35e76f9aa8a1db392938de91"
+  },
+  {
+   "path": "painter/SM_Generator_low.fbx",
+   "bytes": 2294940,
+   "sha256": "d120bc3f9976dab58ee218f750c19d064933af0c0667fccc1d51b26af4dd17d6"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_chip_metal.png",
+   "bytes": 325708,
+   "sha256": "df9c2d264036092ef6026ff487441260235fb36dcc97cc4f56eb8a0b83c3b3e0"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_chip_primer.png",
+   "bytes": 346993,
+   "sha256": "109e0fa7f4298bb3ab0fd7ea986385c47a8c3d4545dd1da450edf888262e0037"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_chip_rust.png",
+   "bytes": 406139,
+   "sha256": "64392246284c5a01923e443b880aca72eb938aafff934bb98496f6fe26121abd"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_decals.png",
+   "bytes": 180254,
+   "sha256": "4b8c7830c75c2b5ee12750df2ae73777399888402e6fe81f5c2c3acd820b49db"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_dust.png",
+   "bytes": 3566823,
+   "sha256": "4a6ae6d28479768ff159b39d1f77b22325fe695ccb2b144c5109949c13175a82"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_edge_polish.png",
+   "bytes": 1305380,
+   "sha256": "8f8289e1bcd9436dab1677874a455e30464a1f39867a9f73a42d118a5f1f7ab3"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_fuel_stain.png",
+   "bytes": 117863,
+   "sha256": "3bab769974b6df5c10e5d285da16cb6e7271bb17d075150b244100e806116f82"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_grime.png",
+   "bytes": 3273856,
+   "sha256": "9a8261c4fcfc1107f9ef4e0062737db2ebc0e1fbdec50b49ad332ab4038f2a7d"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_oil.png",
+   "bytes": 164600,
+   "sha256": "624198baaec2dd3a627a42dc09cf6ddee52bc498d18253cb95631512cc83d7fb"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "2d8534ca71c9c8d2de04dfe3a1335cd339d7568036d1cc2743c0cf88a0e28d50"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_rust.png",
+   "bytes": 161456,
+   "sha256": "354c73e26c189bdfaabdfb6c63a9e31555b002ed6089115e5875f17fb5fccfc2"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_rust_runs.png",
+   "bytes": 774167,
+   "sha256": "98b113076b0c4689e74350ba227e46ebf93a065f2d57fd90dc9c34bf54d809ec"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_rust_stain.png",
+   "bytes": 439464,
+   "sha256": "a4d995f0dc276d4bfeab1e95d2d7b889670e7ffa737522ef079171ce5bd4ec92"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_scratches.png",
+   "bytes": 1238527,
+   "sha256": "6882faed31e0ede2f5471d83aa1cb4470ef15effe00a432abf5046dbae9ff898"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_soot.png",
+   "bytes": 79050,
+   "sha256": "6464d09036d155a2ad3c725719f59740b14a1428c72e9c74e25c8505d4f78383"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Body_water_runs.png",
+   "bytes": 560609,
+   "sha256": "4a19ebfce2018d547c0d5b4ad424c7bd4de7a3cb87774aae7e73a58c6eca0506"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_chip_metal.png",
+   "bytes": 105682,
+   "sha256": "1c7187bd99f036aa941c634381468857bf9af1cc6e579d4f640b308ad9d5678a"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_chip_primer.png",
+   "bytes": 108014,
+   "sha256": "005ba8929002c776eafcc3b72bf7b2cfbecd2709cdb0ce701ed2107138379b88"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_chip_rust.png",
+   "bytes": 110111,
+   "sha256": "ac6e2c9761d97b14564d71d4fb72355dfba5707a83fb780367ca44b73ed84c4d"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_decals.png",
+   "bytes": 89793,
+   "sha256": "f461ca3b095ceaf432db803cc9a31f53ce9e351f3ff03d4dc4e4af6cb6af0a29"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_dust.png",
+   "bytes": 4301612,
+   "sha256": "8ecb079ea73b5808fcdbba64de34d4203754e461960cd6efa011437de567a6a7"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_edge_polish.png",
+   "bytes": 2801833,
+   "sha256": "e44225d1ed00b01f17e4fad33619566bb404652b1dabfa5c71b1763fbc92471f"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_fuel_stain.png",
+   "bytes": 79050,
+   "sha256": "52c9bd74946fff63185af77f9b9ba937c0ec38485181faf1618c385fa3bda488"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_grime.png",
+   "bytes": 3375558,
+   "sha256": "3424be08925aaab149b09d3a8ea9584b23c8a7770422bfa9ee1d116fde5f2b73"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_oil.png",
+   "bytes": 643206,
+   "sha256": "9d1e69578e0545383eba4b6992579ddb77cda0686d091f76f33b5826d70681f6"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_oxide.png",
+   "bytes": 1460324,
+   "sha256": "7982899546fe9d85f96846d8d33d3b6b9cb63c7a3fd37441e5cc778fa7631932"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_rust.png",
+   "bytes": 1651119,
+   "sha256": "e74170775015877f029ee051944a99395a6b3fa9255533a5373f38830add7670"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_rust_runs.png",
+   "bytes": 79050,
+   "sha256": "d7cc041d2f8d5d545a55d84dc8b9d305c748535de02525b91edd79dce290bc4f"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_rust_stain.png",
+   "bytes": 96050,
+   "sha256": "e12b54d2c9d8103967f16449b31d35a4253fe16a0b9431d7b64e10d5f1e2289f"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_scratches.png",
+   "bytes": 395953,
+   "sha256": "e1a466e97940379aeab9dc71c0675a3c34882bd794e8a080212fbda7d11f3542"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_soot.png",
+   "bytes": 121421,
+   "sha256": "950c976d540d8bb3b62e26eefb860bcb7ba91f753fe573b6128fd3bdc278c195"
+  },
+  {
+   "path": "painter/layer_masks/Generator_Engine_water_runs.png",
+   "bytes": 79050,
+   "sha256": "971363faa7af68897fdd2fb1f1e9890ca08d6bc7737280fe63b7cab24b203e05"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4408498,
+   "sha256": "f12af9ece3e656eb49b7ef6dd1eb41dd293e8601d009e19a3ae556bff8d2cc86"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 4581016,
+   "sha256": "7d8c3395ec4444671adde36ba25480d02d3a7ea7dc6d1473ea2ab54e0511198c"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 344192,
+   "sha256": "295b8c115a694f1ba65cc2138d8db0f20ea270e1dbdbbb9a71ea396f251fd25e"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 6902227,
+   "sha256": "4c0dd05257c8b246334ac6cb17a16ec387e428ed8d0168ceb4f63a44e64ad1b7"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1871813,
+   "sha256": "1929194ee86e75aa988576645b0b4fee0dc7261fff9ec20d9933af299214e945"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 2602799,
+   "sha256": "126fb471958733dc448722fe3c8b015221f16864dc532c1e29e6391ddf7fea2a"
+  },
+  {
+   "path": "painter/mesh_maps/engine_ambient_occlusion.png",
+   "bytes": 3364169,
+   "sha256": "79838a322fcb66eb0fe3269fa4be85de33bf7a8ec1e3b031ece8bb769e60819f"
+  },
+  {
+   "path": "painter/mesh_maps/engine_curvature.png",
+   "bytes": 5729635,
+   "sha256": "f4523808dd0508267c0141d9b310299f3e8520e37f0eb89e7bf0b79cbf7588e9"
+  },
+  {
+   "path": "painter/mesh_maps/engine_id.png",
+   "bytes": 352376,
+   "sha256": "11fc7c6502260e9068ece8e8cb9f6c9edb714093c1abac31bb793adae3985759"
+  },
+  {
+   "path": "painter/mesh_maps/engine_normal_base.png",
+   "bytes": 8339976,
+   "sha256": "cb13fe26d0c45209b427112240b802ceef9d3eba3cfaed947b9c1c1f42161600"
+  },
+  {
+   "path": "painter/mesh_maps/engine_position.png",
+   "bytes": 2302384,
+   "sha256": "c9d712a669ed717c43c9298c803d7115336961b7ae352040ba45c0faca95fe18"
+  },
+  {
+   "path": "painter/mesh_maps/engine_world_space_normals.png",
+   "bytes": 1996820,
+   "sha256": "c79abe516a34476bf6f8f00773da5ca5949c499f8efcbba618b69b955b0456de"
+  },
+  {
+   "path": "renders/close_engine.png",
+   "bytes": 1933659,
+   "sha256": "4c3e133d0666b8ff316baa766020590a5c207bdd47333f98e244c6c87e4ab376"
+  },
+  {
+   "path": "renders/close_panel.png",
+   "bytes": 1883764,
+   "sha256": "52ddfedec90371111aeca00d70a2411dc16be64939dafe64753a2df9da16896c"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1759808,
+   "sha256": "0350e1f6152bdd9a117236d4a15e36e169f76986401e49b8c1597e72584c5ce9"
+  },
+  {
+   "path": "textures/T_Generator_Body_BaseColor.png",
+   "bytes": 11814657,
+   "sha256": "9f9a67f526a65497e752c679cce3e3fa2db966e41474f35a226e8a5bf788a74b"
+  },
+  {
+   "path": "textures/T_Generator_Body_Emissive.png",
+   "bytes": 226259,
+   "sha256": "1bdcc88bf74f3e656e2a335a652f2f96313fc0277f9025626a301528182e5b4a"
+  },
+  {
+   "path": "textures/T_Generator_Body_Height.png",
+   "bytes": 15414201,
+   "sha256": "6dc2e5fc1c674ad05f157713961ee95b5b2fa48b13188cbf3c92594ff7e3aaf9"
+  },
+  {
+   "path": "textures/T_Generator_Body_Normal.png",
+   "bytes": 12405607,
+   "sha256": "7876a6cdf546e4f8f2d7882fdf673a2f991b8a0366e7e722413bc89832ac97ae"
+  },
+  {
+   "path": "textures/T_Generator_Body_ORM.png",
+   "bytes": 12906377,
+   "sha256": "a6f3b1e758c8db618f296a369be58eb39db78afdf2e79f033426b3059668543c"
+  },
+  {
+   "path": "textures/T_Generator_Engine_BaseColor.png",
+   "bytes": 13667984,
+   "sha256": "1b7341c4c781e971e15043c29dc918fc70e66c68fb7fcbeae36adf250f2bc084"
+  },
+  {
+   "path": "textures/T_Generator_Engine_Height.png",
+   "bytes": 18598460,
+   "sha256": "33f44a249722696a9b152045147660b657d2e69cee4332b87aa2e6914183a9cf"
+  },
+  {
+   "path": "textures/T_Generator_Engine_Normal.png",
+   "bytes": 17474676,
+   "sha256": "7c5f078f0d2b69f46d81fe17bc0a5369ab60f41d10a616806ea39fb767941f0f"
+  },
+  {
+   "path": "textures/T_Generator_Engine_ORM.png",
+   "bytes": 14741009,
+   "sha256": "de3d3f8d7310e2712631cab5adf856d8121b83f5dbf2b6a5b823c8ad525ae483"
+  }
+ ]
+}

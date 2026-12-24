@@ -1,0 +1,65 @@
+{
+ "sets": {
+  "barrel": "^(rail_|frames_|frame_clamps|coils|coil_cores|bolts_fr|spine|belly|strips|strip_leds|bus_|muz_|bolts_muz|bipod|hose_c|foregrip)",
+  "receiver": ".*"
+ },
+ "uv_scale": {
+  "scr_face": 2.0,
+  "(rec_[lr]|stock_top|plate_[lr]|mag_body|mag_lid|cap_cans|grip_panels|strips)": 1.25,
+  "(rec_core|rail_arc|rail_lin|rail_insul|coil_cores|bus_pipes|rail_(top|bot))": 0.6,
+  "(coils|hose|bus_clips|belly_teeth|rear_fins|foregrip_ribs|stock_spring|bipod_spr)": 0.75
+ },
+ "moving": {
+  "Trigger": {
+   "rx": "^trigger$",
+   "pivot": [
+    -0.089,
+    0,
+    0.205
+   ]
+  },
+  "Magazine": {
+   "rx": "^mag_(body|slugs|sabots|ribs|lid|handle)$",
+   "pivot": [
+    0.002,
+    0,
+    0.386
+   ]
+  },
+  "ArmGuard": {
+   "rx": "^arm_guard$",
+   "pivot": [
+    -0.164,
+    -0.054,
+    0.261
+   ]
+  },
+  "BipodLeft": {
+   "rx": "^bipod_(leg|rod|collar|spr|foot)_l$",
+   "pivot": [
+    0.672,
+    -0.026,
+    0.216
+   ]
+  },
+  "BipodRight": {
+   "rx": "^bipod_(leg|rod|collar|spr|foot)_r$",
+   "pivot": [
+    0.672,
+    0.026,
+    0.216
+   ]
+  }
+ },
+ "bevel_radius": 0.0007,
+ "edge_radius": 0.0021,
+ "ao_dist": 0.07,
+ "cav_dist": 0.0065,
+ "margin": 0.0008,
+ "concave_max": 30000,
+ "split": true,
+ "spp_ao": 10,
+ "spp_nrm": 5,
+ "spp_edge": 4,
+ "pack": "compact"
+}

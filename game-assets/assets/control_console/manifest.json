@@ -1,0 +1,297 @@
+{
+ "name": "control_console",
+ "digest": "0f8483ba3d9242cf53a33ee751c2cd54794ed5348f923df58c4689b9fea49556",
+ "total_bytes": 196651544,
+ "files": [
+  {
+   "path": "SM_ControlConsole.glb",
+   "bytes": 12729960,
+   "sha256": "bd87fc5596bbefacb28b6df6a96de70acd4509d2251c4e5f24e286c572277b5b"
+  },
+  {
+   "path": "SM_ControlConsole_LOD0.fbx",
+   "bytes": 3364844,
+   "sha256": "335cb4ec69cfa08b2a33634311f93151f2fae568a040cc8e9ff04d15da39636d"
+  },
+  {
+   "path": "SM_ControlConsole_LOD1.fbx",
+   "bytes": 2131660,
+   "sha256": "a8d99fe9fd249375d9db7a0d9e9b4e9ae2e44fababe83812526a320ff611055a"
+  },
+  {
+   "path": "SM_ControlConsole_LOD2.fbx",
+   "bytes": 1224076,
+   "sha256": "09401f2ecc886acc08d56902afd7e94afbc2624cb751551efd7cf6cc358d3d5a"
+  },
+  {
+   "path": "painter/SM_ControlConsole_low.fbx",
+   "bytes": 3364844,
+   "sha256": "335cb4ec69cfa08b2a33634311f93151f2fae568a040cc8e9ff04d15da39636d"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_chip_metal.png",
+   "bytes": 311966,
+   "sha256": "6bacd94d6bfd2116a09d4fd0c16ca09284dc360a929c07a8beba7392b3b84569"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_chip_primer.png",
+   "bytes": 340362,
+   "sha256": "434c5aca18aab97cdc630add16d918a418f0f73f3b24ca9124caaa6d34274e27"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_chip_rust.png",
+   "bytes": 330053,
+   "sha256": "96ebe044a2e260808e935b6583451b0a000c7d9a2766cab60e8b70203336dc3d"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_decals.png",
+   "bytes": 180859,
+   "sha256": "68cdbbd06174ad4e999dc04804be8ed8b7825ee781d94858edb4548424497ecf"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_dust.png",
+   "bytes": 2505224,
+   "sha256": "28ebb9009ad64c3ab37875cb8e78c76616b6a7f5c32a21efdb124bb507038503"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_edge_polish.png",
+   "bytes": 1853425,
+   "sha256": "f7b16bee68ffbe7d924a9690518f72cb7a6a616d3d3444b06283cf435341385a"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_grime.png",
+   "bytes": 1965954,
+   "sha256": "b97534f171ea8e41f46f1de9d5880757f38e6a3bf5af70abbee6a81f197e07c8"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_hand_grease.png",
+   "bytes": 823699,
+   "sha256": "46bba146869c0133da35f1b4e936a55ccca7b5c7cf3faed96a426e1a79c620a6"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_rust.png",
+   "bytes": 272102,
+   "sha256": "2a0088c8e23d62f9258b0a5bcee9d5d0eea7b1ffaae7d38208fbfe7daef1d487"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_rust_stain.png",
+   "bytes": 336829,
+   "sha256": "4e80b6a4fdeefdd8e4f4cd9f19168a66a263a29c2e083e6dd11b69b36261038a"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Deck_scratches.png",
+   "bytes": 1682519,
+   "sha256": "a67885a2b3ea9e3bbe87b037577c3da1209cfbf8d769400dbe35862fb0b788aa"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_chip_metal.png",
+   "bytes": 467275,
+   "sha256": "ac8e29c71fdd78235d5fe69dc9ed81b04c67c47638e2db5a4712ebc079ee2af5"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_chip_primer.png",
+   "bytes": 505201,
+   "sha256": "18c74f695f753676681747ea021533e7c0ec457136d6ff0fbd2ec14b46fa430a"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_chip_rust.png",
+   "bytes": 549404,
+   "sha256": "28171ebb73ef0b092c37dd06c1fd3c63cac52733c78447bc218e9d5b1986be19"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_decals.png",
+   "bytes": 131621,
+   "sha256": "f4b982662a09a8177a4987760cd16e7c8249f36870a61f06fc6f02e433497bb5"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_dust.png",
+   "bytes": 4194478,
+   "sha256": "0653c7eb3f0ac0ba868e7b0e9cec4412c98578eeb0f671d70acebebca178f9fa"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_edge_polish.png",
+   "bytes": 1961645,
+   "sha256": "6bdf76d2fcece7e4d7aeea0c2b639dde1c0dbb991319e03980a604159c7e2605"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_grime.png",
+   "bytes": 2832496,
+   "sha256": "6e355d851a5b574014ffc28366762a84dae7e3aef4f15a07ef9f6fcd819fb391"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_hand_grease.png",
+   "bytes": 136279,
+   "sha256": "48a80f1dc37ccc5cb39274bc4a47dff1f89fd54fbb9981afaed5874965ca984f"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_oil.png",
+   "bytes": 92701,
+   "sha256": "8803b941d555aac76698b52ebf4c824b8294c68a16771bf0df37c4ff6d545675"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_panel_lines.png",
+   "bytes": 123487,
+   "sha256": "5ea42a83c0228296d71339943e5bb80dd54f283689b8edebacc1e6ba7d258f3d"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_rust.png",
+   "bytes": 317091,
+   "sha256": "e635b024feb791f5820bf5a6dd58558c0fbdd74fe4a3c55d1eee64840141870f"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_rust_runs.png",
+   "bytes": 1353960,
+   "sha256": "792869a5f19a5c285e3129a2f0443210a591c273d2784cb6d87e5fb700df23a7"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_rust_stain.png",
+   "bytes": 550896,
+   "sha256": "946317054e1f871201e6902b4c8828dc01a967a93604ad10a6f29422360a3f3a"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_scratches.png",
+   "bytes": 2731395,
+   "sha256": "6cf0154595b2354160d999f6d624e3da97d2ab24060ab07816601ffb6685c7a4"
+  },
+  {
+   "path": "painter/layer_masks/ControlConsole_Shell_water_runs.png",
+   "bytes": 1611634,
+   "sha256": "9f75fceea0d246ec61a5b588b986ea3e3a3fba4d9b51556a1894963ae5a67b71"
+  },
+  {
+   "path": "painter/mesh_maps/deck_ambient_occlusion.png",
+   "bytes": 3439792,
+   "sha256": "f4d07e2b88bb4ec2f0a604f0336e4fa38fff4310a94ea072f0d3916867e92204"
+  },
+  {
+   "path": "painter/mesh_maps/deck_curvature.png",
+   "bytes": 3739477,
+   "sha256": "885e722797469412e476122173305f2716997ad67a6f73f48e10ff462fcedb68"
+  },
+  {
+   "path": "painter/mesh_maps/deck_id.png",
+   "bytes": 347931,
+   "sha256": "c1c07b72bd4bb71821efc0c7a30ae392fe51d119badc4e6cc898811de361fa08"
+  },
+  {
+   "path": "painter/mesh_maps/deck_normal_base.png",
+   "bytes": 5234997,
+   "sha256": "3fa09d3d45b0d3c65b31b4db710be27472db6e833a697828941cfa1ea099cf87"
+  },
+  {
+   "path": "painter/mesh_maps/deck_position.png",
+   "bytes": 1393929,
+   "sha256": "c88b870603111f1489a0be231edacdfb79c1c4557196bf580fbefcde6e38e40e"
+  },
+  {
+   "path": "painter/mesh_maps/deck_world_space_normals.png",
+   "bytes": 1454487,
+   "sha256": "017a2603cc4fe67af1ce75e47d428d210926c4a90b58a30bcf61a16e90c31009"
+  },
+  {
+   "path": "painter/mesh_maps/shell_ambient_occlusion.png",
+   "bytes": 3558982,
+   "sha256": "fe4ab013be05d1260fe53309f3fbd8cd4e84b4027b2229b1f7c8f0e971e5b226"
+  },
+  {
+   "path": "painter/mesh_maps/shell_curvature.png",
+   "bytes": 3763184,
+   "sha256": "1889a6cd62968ff3c5976f478839941080889e4bba1a233ea3b54d8969f014ee"
+  },
+  {
+   "path": "painter/mesh_maps/shell_id.png",
+   "bytes": 330492,
+   "sha256": "18fa1b95adf3725a729a8554503f3b539ab007737b56e7ffaf3a1b5f9e7b1016"
+  },
+  {
+   "path": "painter/mesh_maps/shell_normal_base.png",
+   "bytes": 7334896,
+   "sha256": "8e3425948d3d8e42a8b67842dc499cc21c4b687e4efcbeb4eb362bb819802470"
+  },
+  {
+   "path": "painter/mesh_maps/shell_position.png",
+   "bytes": 1336708,
+   "sha256": "cc2e8745d16776d58fb7b14a20fec134f3751d1b8dcd3ae406c8d4a467f7361b"
+  },
+  {
+   "path": "painter/mesh_maps/shell_world_space_normals.png",
+   "bytes": 1018024,
+   "sha256": "8a79238c098d1a85a1396fd0f314d732a2886749989a3d047d0b4d6c9f18aae0"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2185793,
+   "sha256": "ada8fe039484cd4a7b2c248c574a873f0954f473ce626c1cb6ae853a6b244e25"
+  },
+  {
+   "path": "renders/deck.png",
+   "bytes": 2713227,
+   "sha256": "4e0e2675a3d9745e67d741d2e464b80625b9dcbbea3d1ae817939427b684ba07"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2556787,
+   "sha256": "f1128a6e6469509da5f0e1539e39924bbbb4a17f4a8a63956f44744ae307ad59"
+  },
+  {
+   "path": "renders/left_controls.png",
+   "bytes": 2458160,
+   "sha256": "c1ad3e68647b8bddba95c4289d24f48d7b871ad04887c4741cb4a1809dd09cd7"
+  },
+  {
+   "path": "renders/right_controls.png",
+   "bytes": 2425843,
+   "sha256": "e8aeb0cdcc0d3e8395be766fbecc2e88f83e9729a8fb8909f2f361111ea9e3d0"
+  },
+  {
+   "path": "textures/T_ControlConsole_Deck_BaseColor.png",
+   "bytes": 8029380,
+   "sha256": "fa2d075cca56c3691e8bc7f53e304e0fbf904116b04e8b6c04942d7eaaac8ec6"
+  },
+  {
+   "path": "textures/T_ControlConsole_Deck_Emissive.png",
+   "bytes": 1422541,
+   "sha256": "bc9f19ec5a229847f38dd0c52dbc27baf481675ba0758ee79b3441234670b9dc"
+  },
+  {
+   "path": "textures/T_ControlConsole_Deck_Height.png",
+   "bytes": 12527934,
+   "sha256": "64960788fc7a4fcbd38fc310bb77a7e312c824acd3b1877083b6456d1373f181"
+  },
+  {
+   "path": "textures/T_ControlConsole_Deck_Normal.png",
+   "bytes": 10091168,
+   "sha256": "3bf81db08728f8dbec000901a6911cb70d6866e3029849c3632f647957303968"
+  },
+  {
+   "path": "textures/T_ControlConsole_Deck_ORM.png",
+   "bytes": 10230440,
+   "sha256": "b3bd921baf2f9dbfff6a2c2192f559f15269d30883127921f3e8209a716a4f6d"
+  },
+  {
+   "path": "textures/T_ControlConsole_Shell_BaseColor.png",
+   "bytes": 12900483,
+   "sha256": "f4c40c93830cc2def53f3aa5a11041a0162c1a78f5240318996c2b5a1306cec1"
+  },
+  {
+   "path": "textures/T_ControlConsole_Shell_Emissive.png",
+   "bytes": 244220,
+   "sha256": "81889084751ef70052ecc4e3c6b16735e41149619e6c35fbd062a370476ed956"
+  },
+  {
+   "path": "textures/T_ControlConsole_Shell_Height.png",
+   "bytes": 18022542,
+   "sha256": "33ae9a5cc3ad105f554f7d2fae9dc16cd7e4554a27155db93d98d3a6f814b03e"
+  },
+  {
+   "path": "textures/T_ControlConsole_Shell_Normal.png",
+   "bytes": 13832359,
+   "sha256": "c0d7b57028cb4db903ecd4e9f8c34fe9da33a0c4616f983ef2529196a0734448"
+  },
+  {
+   "path": "textures/T_ControlConsole_Shell_ORM.png",
+   "bytes": 13079829,
+   "sha256": "430f8fe65ef7caa78665c58a5e755b82cfbc0d07d73cf8060ddaf25c8cfb994c"
+  }
+ ]
+}

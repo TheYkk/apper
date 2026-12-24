@@ -1,0 +1,147 @@
+# Airlock door module, metres, Z up, corridor side = -Y, vacuum side = +Y. Doors are separate parts and slide along X
+def fr(m) = m | rot(90, 0, 0)
+def FB(m) = union([m, m | rot(0, 0, 180)])
+def LR(m) = union([m, m | mirror("x")])
+def rr(w, d, r, z0, z1, x=0, y=0, s=3) = rect2d(w, d, at=(x,y), r=r, segs=s) | extrude2d(z0, z1)
+def tb(p, r, n=14, s=8) = sweep(circle2d(r, segs=s), bezier(p, segs=n))
+def corr(p, r, n=30, s=10) = sweep(circle2d(r, segs=s), bezier(p, segs=n), scales=[(1.0 if i % 2 == 0 else 0.84) for i in range(n+1)])
+def px(prof, x0, x1) = extrude2d(prof, x0, x1) | rot(90, 0, 90)
+_fo = [(-1.45,0),(1.45,0),(1.45,2.35),(1.10,2.85),(-1.10,2.85),(-1.45,2.35)]
+_fi = [(-0.80,0.14),(0.80,0.14),(0.95,0.36),(0.95,1.95),(0.70,2.30),(-0.70,2.30),(-0.95,1.95),(-0.95,0.36)]
+
+_hex = cyl(0.0140, 0.0070, segs=14, z0=0) | bevel(top_rim, 0.0018) | cut(cyl(0.0070, 0.006, segs=6, z0=0.0030)) | mat("steel", metallic=1)
+_big = cyl(0.0290, 0.0050, segs=18, z0=0) | add(cyl(0.0200, 0.0170, segs=6, z0=0.004)) | mat("steel_dark", metallic=1)
+_scr = cyl(0.0060, 0.0024, segs=10, z0=0) | cut(box(0.0090, 0.0016, 0.0020, at=(0,0,0.0024))) | mat("steel", metallic=1)
+
+# ================= FRAME =================
+f_core = fr(_fo | extrude2d(-0.170, 0.170) | bevel(top_rim, 0.012) | bevel(bottom_rim, 0.012) | cut(_fi | offset2d(0.010) | extrude2d(-0.4, 0.4))) | mat("paint_dark")
+f_lip = fr(_fi | offset2d(0.085) | extrude2d(-0.250, 0.250) | bevel(top_rim, 0.030) | bevel(bottom_rim, 0.030) | cut(_fi | extrude2d(-0.4, 0.4))) | mat("lip")
+f_seal = union([fr(_fi | offset2d(0.020) | extrude2d(s*0.118 - 0.022, s*0.118 + 0.022) | cut(_fi | offset2d(-0.022) | extrude2d(-0.4, 0.4))) for s in [-1,1]]) | mat("rubber")
+f_seal_ring = union([fr(_fi | offset2d(0.060) | extrude2d(s*0.247 - 0.010, s*0.247 + 0.010) | cut(_fi | offset2d(0.040) | extrude2d(-0.4, 0.4))) for s in [-1,1]]) | mat("strip_ring")
+_cu = [(1.085,1.560),(1.420,1.560),(1.420,2.330),(1.225,2.610),(0.905,2.440),(1.085,2.040)]
+_cm = [(1.085,0.920),(1.420,0.920),(1.420,1.530),(1.085,1.530)]
+_cl = [(0.960,0.040),(1.420,0.040),(1.420,0.890),(1.085,0.890),(1.085,0.300)]
+_ch = [(-0.880,2.470),(0.880,2.470),(1.200,2.640),(1.080,2.820),(-1.080,2.820),(-1.200,2.640)]
+f_col_up = FB(LR(fr(_cu | extrude2d(0.160, 0.222) | bevel(top_rim, 0.012)))) | mat("paint_light")
+f_col_mid = FB(LR(fr(_cm | extrude2d(0.160, 0.200) | bevel(top_rim, 0.008)))) | mat("paint_grey")
+f_col_low = FB(LR(fr(_cl | extrude2d(0.160, 0.222) | bevel(top_rim, 0.012) | cut([rr(0.200, 0.014, 0.006, 0.205, 0.3, 1.250, 0.130 + i*0.032, 2) for i in range(9)])))) | mat("paint_light")
+f_header = FB(fr(_ch | extrude2d(0.160, 0.215) | bevel(top_rim, 0.012))) | mat("paint_light")
+f_side = LR(box(0.030, 0.240, 1.900, at=(1.455,0,1.180)) | bevel(all, 0.008)) | mat("paint_grey")
+f_side_ribs = LR(union([box(0.040, 0.300, 0.040, at=(1.455,0,0.250 + i*0.310)) | bevel(all, 0.008) for i in range(7)])) | mat("paint_dark")
+f_top_beam = box(2.000, 0.220, 0.060, at=(0,0,2.865)) | bevel(all, 0.010) | mat("paint_dark")
+f_lift_eyes = union([torus(0.038, 0.011, segs=20, rings=8) | rot(90,0,0) | move(x,0,2.925) for x in [-0.80,0.80]]) | mat("steel_dark", metallic=1)
+f_ribs = FB(LR(union([fr(rr(0.050, 0.036, 0.006, 0.150, 0.236, 1.040, 0.560 + i*0.155) | bevel(top_rim, 0.006)) for i in range(9)]))) | mat("steel_dark", metallic=1)
+_bp = [(1.115,1.600),(1.390,1.600),(1.390,2.300),(1.220,2.560),(0.960,2.440),(1.115,2.080),(1.040,0.080),(1.390,0.080),(1.390,0.855),(1.115,0.855)]
+f_bolts = inst(_hex, at=[(sx*x, -0.2215, z) for sx in [-1,1] for (x,z) in _bp] + [(sx*x, 0.2215, z) for sx in [-1,1] for (x,z) in _bp], rot=[(90,0,0) for i in range(20)] + [(-90,0,0) for i in range(20)], name="f_bolts")
+_hp = [(-0.850,2.500),(0.850,2.500),(-1.050,2.780),(1.050,2.780),(-0.36,2.500),(0.36,2.500)]
+f_bolts_h = inst(_hex, at=[(x,-0.2145,z) for (x,z) in _hp] + [(x,0.2145,z) for (x,z) in _hp], rot=[(90,0,0) for i in range(6)] + [(-90,0,0) for i in range(6)], name="f_bolts_h")
+f_sill = box(1.760, 0.560, 0.120, at=(0,0,0.075)) | bevel(all, 0.012) | mat("paint_dark")
+f_tread = union([px([(-0.420,0.006),(-0.250,0.136),(-0.110,0.146),(-0.110,0.100),(-0.250,0.080),(-0.400,0.0)], -0.780, 0.780) | bevel(outer_rim, 0.003), px([(-0.420,0.006),(-0.250,0.136),(-0.110,0.146),(-0.110,0.100),(-0.250,0.080),(-0.400,0.0)], -0.780, 0.780) | bevel(outer_rim, 0.003) | rot(0,0,180)]) | mat("tread", metallic=1)
+f_track = union([box(1.560, 0.014, 0.024, at=(0,y,0.150)) for y in [-0.060,0.060]]) | mat("steel", metallic=1)
+f_anchor = inst(_big, at=[(sx*x, sy*0.330, 0.018) for sx in [-1,1] for x in [1.020,1.340] for sy in [-1,1]], name="f_anchor")
+f_anchor_pl = union([box(0.440, 0.180, 0.020, at=(sx*1.180, sy*0.300, 0.010)) | bevel(vertical, 0.020, segs=2) for sx in [-1,1] for sy in [-1,1]]) | mat("steel_dark", metallic=1)
+
+# ================= DOORS (slide along X) =================
+_sl = [(0,0.10),(0,0.620),(0.130,0.780),(0.130,1.500),(0,1.660),(0,2.40)]
+_halfL = [(0,0.10),(0,0.620),(0.130,0.780),(0.130,1.500),(0,1.660),(0,2.40),(-1.2,2.40),(-1.2,0.10)]
+_halfR = [(0,0.10),(1.2,0.10),(1.2,2.40),(0,2.40),(0,1.660),(0.130,1.500),(0.130,0.780),(0,0.620)]
+_wl = rect2d(0.300, 0.300, at=(-0.420,1.830), r=0.060, segs=4)
+_wr = rect2d(0.300, 0.300, at=(0.420,1.830), r=0.060, segs=4)
+d_leaf_l = fr(_fi | offset2d(0.006) | extrude2d(-0.080, 0.080)) | intersect(fr(_halfL | offset2d(-0.003) | extrude2d(-0.2, 0.2))) | cut(fr(_wl | extrude2d(-0.3, 0.3))) | mat("steel_dark", metallic=1)
+d_leaf_r = fr(_fi | offset2d(0.006) | extrude2d(-0.080, 0.080)) | intersect(fr(_halfR | offset2d(-0.003) | extrude2d(-0.2, 0.2))) | cut(fr(_wr | extrude2d(-0.3, 0.3))) | mat("steel_dark", metallic=1)
+# armour skins, front and back
+_ul = [(-0.700,2.225),(-0.900,1.930),(-0.900,1.330),(-0.180,1.330),(-0.180,1.500),(-0.030,1.680),(-0.030,2.225)]
+_ll = [(-0.780,0.215),(-0.030,0.215),(-0.030,0.610),(-0.180,0.790),(-0.180,1.000),(-0.900,1.000),(-0.900,0.390)]
+_ml = [(-0.900,1.030),(-0.250,1.030),(-0.250,1.300),(-0.900,1.300)]
+_ur = [(0.700,2.225),(0.030,2.225),(0.030,1.690),(0.160,1.530),(0.330,1.530),(0.330,1.330),(0.900,1.330),(0.900,1.930)]
+_lr = [(0.780,0.215),(0.900,0.390),(0.900,1.000),(0.330,1.000),(0.330,0.760),(0.160,0.760),(0.030,0.600),(0.030,0.215)]
+_mr = [(0.900,1.030),(0.900,1.300),(0.400,1.300),(0.400,1.030)]
+def skins(p, d, b) = union([fr(p | extrude2d(0.070, d) | bevel(top_rim, b)), fr(p | extrude2d(-d, -0.070) | bevel(bottom_rim, b))])
+d_up_l = skins(_ul, 0.112, 0.010) | cut(fr(_wl | offset2d(0.030) | extrude2d(-0.4, 0.4))) | mat("paint_light")
+d_up_r = skins(_ur, 0.112, 0.010) | cut(fr(_wr | offset2d(0.030) | extrude2d(-0.4, 0.4))) | mat("paint_light")
+d_lo_l = skins(_ll, 0.112, 0.010) | mat("paint_light")
+d_lo_r = skins(_lr, 0.112, 0.010) | mat("paint_light")
+d_mid_l = skins(_ml, 0.098, 0.006) | mat("hazard")
+d_mid_r = skins(_mr, 0.098, 0.006) | mat("hazard")
+d_win_fr_l = union([fr(p | offset2d(0.036) | extrude2d(-0.128, 0.128) | bevel(top_rim, 0.008) | bevel(bottom_rim, 0.008) | cut(p | offset2d(-0.006) | extrude2d(-0.3, 0.3))) for p in [_wl]]) | mat("steel", metallic=1)
+d_win_fr_r = union([fr(p | offset2d(0.036) | extrude2d(-0.128, 0.128) | bevel(top_rim, 0.008) | bevel(bottom_rim, 0.008) | cut(p | offset2d(-0.006) | extrude2d(-0.3, 0.3))) for p in [_wr]]) | mat("steel", metallic=1)
+d_window_l = union([fr(p | offset2d(0.004) | extrude2d(-0.050, 0.050)) for p in [_wl]]) | mat("window")
+d_window_r = union([fr(p | offset2d(0.004) | extrude2d(-0.050, 0.050)) for p in [_wr]]) | mat("window")
+d_win_bars_l = union([fr(rr(0.012, 0.300, 0.003, s*0.098 - 0.007, s*0.098 + 0.007, x + k*0.075, 1.830)) for x in [-0.420] for k in [-1,0,1] for s in [-1,1]]) | mat("steel_dark", metallic=1)
+d_win_bars_r = union([fr(rr(0.012, 0.300, 0.003, s*0.098 - 0.007, s*0.098 + 0.007, x + k*0.075, 1.830)) for x in [0.420] for k in [-1,0,1] for s in [-1,1]]) | mat("steel_dark", metallic=1)
+d_seam_l = fr(sweep(circle2d(0.0140, segs=8), [(-0.004,0.150,0),(-0.004,0.622,0),(0.126,0.782,0),(0.126,1.498,0),(-0.004,1.658,0),(-0.004,2.290,0)])) | mat("rubber")
+d_ribs_l = union([fr(rr(0.460, 0.026, 0.008, s*0.118 - 0.014, s*0.118 + 0.014, sx*0.530, 0.480 + i*0.075)) | bevel(outer_rim, 0.003) for s in [-1,1] for sx in [-1] for i in range(5)]) | mat("paint_grey")
+d_ribs_r = union([fr(rr(0.460, 0.026, 0.008, s*0.118 - 0.014, s*0.118 + 0.014, sx*0.530, 0.480 + i*0.075)) | bevel(outer_rim, 0.003) for s in [-1,1] for sx in [1] for i in range(5)]) | mat("paint_grey")
+_wa = [k*pi/4 + pi/8 for k in range(8)]
+d_win_bolts = inst(_scr, at=[(x + 0.1660*sx, s*0.1275, 1.830 + dz) for x in [-0.420,0.420] for s in [-1,1] for sx in [-1,1] for dz in [-0.100,0,0.100]], rot=[(-90*s,0,0) for q in [0,1] for s in [-1,1] for i in range(6)], name="d_win_bolts")
+_dbp = [(-0.850,1.360),(-0.850,1.890),(-0.680,2.180),(-0.070,2.180),(-0.070,1.690),(-0.230,1.370),(-0.850,0.960),(-0.850,0.420),(-0.750,0.260),(-0.070,0.260),(-0.070,0.570),(-0.230,0.960),(0.850,1.360),(0.850,1.890),(0.680,2.180),(0.070,2.180),(0.070,1.720),(0.380,1.370),(0.850,0.960),(0.850,0.420),(0.750,0.260),(0.070,0.260),(0.070,0.560),(0.380,0.960)]
+d_bolts_f = inst(_hex, at=[(x,-0.1115,z) for (x,z) in _dbp], rot=[(90,0,0) for i in range(24)], name="d_bolts_f")
+d_bolts_b = inst(_hex, at=[(x,0.1115,z) for (x,z) in _dbp], rot=[(-90,0,0) for i in range(24)], name="d_bolts_b")
+# central lock hub, rides on the left leaf
+def hubp(prof, n) = union([revolve(prof, segs=n) | rot(90,0,0) | move(0.075,0,1.150), revolve(prof, segs=n) | rot(-90,0,0) | move(0.075,0,1.150)])
+d_hub = hubp([(0,0.05),(0.230,0.05),(0.230,0.120),(0.215,0.138),(0.175,0.138),(0.165,0.126),(0,0.126)], 40) | mat("paint_dark")
+d_hub_ring = hubp([(0.150,0.110),(0.166,0.110),(0.166,0.134),(0.150,0.134),(0.150,0.110)], 40) | mat("strip_ring")
+d_hub_core = hubp([(0,0.110),(0.098,0.110),(0.098,0.150),(0.084,0.164),(0.040,0.164),(0.034,0.176),(0,0.176)], 32) | mat("steel_dark", metallic=1)
+d_wheel = union([torus(0.128, 0.0125, segs=36, rings=10) | rot(90,0,0) | move(0.075, s*0.206, 1.150) for s in [-1,1]]) | mat("accent")
+d_wheel_spokes = union([cyl(0.0095, 0.250, segs=10, axis="x") | rot(0, i*60 + 15, 0) | move(0.075, s*0.206, 1.150) for s in [-1,1] for i in range(3)] + [cyl(0.026, 0.080, segs=18, axis="y", at=(0.075, s*0.186, 1.150)) for s in [-1,1]]) | mat("steel", metallic=1)
+d_hub_bolts = inst(_hex, at=[(0.075 + 0.196*cos(i*pi/6), s*0.1370, 1.150 + 0.196*sin(i*pi/6)) for s in [-1,1] for i in range(12)], rot=[(-90*s,0,0) for s in [-1,1] for i in range(12)], name="d_hub_bolts")
+d_lockbars_l = union([box(0.360, 0.034, 0.052, at=(sx*0.660 + (0.02 if sx > 0 else 0), s*0.116, 1.165)) | bevel(all, 0.006) for sx in [-1] for s in [-1,1]]) | mat("steel", metallic=1)
+d_lockbars_r = union([box(0.360, 0.034, 0.052, at=(sx*0.660 + (0.02 if sx > 0 else 0), s*0.116, 1.165)) | bevel(all, 0.006) for sx in [1] for s in [-1,1]]) | mat("steel", metallic=1)
+d_lockbar_guides_l = union([box(0.044, 0.056, 0.090, at=(x, s*0.114, 1.165)) | bevel(all, 0.008) for x in [-0.780,-0.560] for s in [-1,1]]) | mat("steel_dark", metallic=1)
+d_lockbar_guides_r = union([box(0.044, 0.056, 0.090, at=(x, s*0.114, 1.165)) | bevel(all, 0.008) for x in [0.580,0.800] for s in [-1,1]]) | mat("steel_dark", metallic=1)
+d_grips_l = union([tb([(x,s*0.108,0.850),(x,s*0.185,0.850),(x,s*0.185,0.660 + 0.33),(x,s*0.108,0.660 + 0.33)], 0.0130, 14, 10) for x in [] for s in [-1,1]] + [tb([(sx*0.780,s*0.108,1.420),(sx*0.780,s*0.180,1.420),(sx*0.780,s*0.180,1.640),(sx*0.780,s*0.108,1.640)], 0.0125, 14, 10) for sx in [-1] for s in [-1,1]]) | mat("accent")
+d_grips_r = union([tb([(x,s*0.108,0.850),(x,s*0.185,0.850),(x,s*0.185,0.660 + 0.33),(x,s*0.108,0.660 + 0.33)], 0.0130, 14, 10) for x in [] for s in [-1,1]] + [tb([(sx*0.780,s*0.108,1.420),(sx*0.780,s*0.180,1.420),(sx*0.780,s*0.180,1.640),(sx*0.780,s*0.108,1.640)], 0.0125, 14, 10) for sx in [1] for s in [-1,1]]) | mat("accent")
+d_grip_feet_l = union([cyl(0.024, 0.014, segs=16, axis="y", at=(sx*0.780, s*0.116, z)) for sx in [-1] for s in [-1,1] for z in [1.420,1.640]]) | mat("steel_dark", metallic=1)
+d_grip_feet_r = union([cyl(0.024, 0.014, segs=16, axis="y", at=(sx*0.780, s*0.116, z)) for sx in [1] for s in [-1,1] for z in [1.420,1.640]]) | mat("steel_dark", metallic=1)
+
+# ================= DETAILS =================
+# header sign box, beacons, conduits
+x_sign = FB(fr(rr(0.900, 0.200, 0.020, 0.205, 0.290, 0, 2.640) | bevel(top_rim, 0.008) | cut(rr(0.840, 0.140, 0.008, 0.276, 0.4, 0, 2.640)))) | mat("paint_dark")
+x_sign_scr = FB(fr(rr(0.846, 0.146, 0.006, 0.250, 0.279, 0, 2.640))) | mat("screen")
+x_beacon_b = FB(LR(cyl(0.056, 0.030, segs=24, axis="y", at=(0.720,-0.226,2.650)) | bevel(all, 0.005))) | mat("steel_dark", metallic=1)
+x_beacon_a = FB(sphere(0.046, segs=22, rings=12) | scale(1,1.1,1) | move(0.720,-0.240,2.650)) | mat("lamp_amber")
+x_beacon_r = FB(sphere(0.046, segs=22, rings=12) | scale(1,1.1,1) | move(-0.720,-0.240,2.650)) | mat("lamp_red")
+x_beacon_cage = FB(LR(union([torus(0.0520, 0.0035, segs=22, rings=6) | scale(1,1,1) | rot(90,0,0) | move(0.720,-0.262,2.650)] + [sweep(circle2d(0.0032, segs=6), [(0.720 + 0.053*cos(k*pi/3)*c, y, 2.650 + 0.053*sin(k*pi/3)*c) for (c,y) in [(1,-0.236),(1,-0.262),(0.75,-0.288),(0,-0.300)]]) for k in range(6)]))) | mat("steel", metallic=1)
+# control panel on the right column of each side
+x_panel = FB(fr(rr(0.260, 0.480, 0.024, 0.190, 0.262, 1.2520, 1.225) | bevel(top_rim, 0.010, segs=2) | cut(rr(0.206, 0.156, 0.006, 0.250, 0.4, 1.2520, 1.345)))) | mat("paint_dark")
+x_panel_scr = FB(fr(rr(0.212, 0.162, 0.004, 0.230, 0.2525, 1.2520, 1.345))) | mat("screen")
+_kb = rr(0.0300, 0.0220, 0.0040, 0, 0.0075, 0, 0, 2) | bevel(top_rim, 0.002) | mat("key")
+x_keys = inst(_kb, at=[(s*(1.1960 + i*0.0360), -s*0.2615, 1.2300 - j*0.0290) for s in [1,-1] for i in range(3) for j in range(4)], rot=[(90*s,0,0) for s in [1,-1] for i in range(12)], name="x_keys")
+x_open_btn = FB(cyl(0.0240, 0.014, segs=22, axis="y", at=(1.3300,-0.2660,1.2150)) | bevel(all, 0.003)) | mat("btn_green")
+x_close_btn = FB(cyl(0.0240, 0.014, segs=22, axis="y", at=(1.3300,-0.2660,1.1500)) | bevel(all, 0.003)) | mat("guard_red")
+x_btn_rims = FB(union([pipe(0.0300, 0.0245, 0.010, segs=22, axis="y", at=(1.3300,-0.2650,z)) for z in [1.2150,1.1500]])) | mat("steel", metallic=1)
+x_card = FB(box(0.110, 0.030, 0.034, at=(1.2320,-0.2680,1.0550)) | bevel(all, 0.005) | cut(box(0.086, 0.020, 0.006, at=(1.2320,-0.2830,1.0550)))) | mat("black_plastic")
+x_panel_scr2 = inst(_scr, at=[(s*(1.2520 + sx*0.114), -s*0.2610, 1.225 + sz*0.224) for s in [1,-1] for sx in [-1,1] for sz in [-1,1]], rot=[(90*s,0,0) for s in [1,-1] for i in range(4)], name="x_panel_scr2")
+x_panel_cable = FB(union([tb([(1.200 + i*0.050,-0.225,1.462),(1.200 + i*0.050,-0.262,1.520),(1.180 + i*0.050,-0.262,1.600),(1.180 + i*0.050,-0.222,1.680)], 0.0100 - 0.002*(i % 2), 12, 8) for i in range(3)])) | mat("cable_black")
+# manual pressure gear on the left column of each side
+x_box = FB(fr(rr(0.270, 0.330, 0.018, 0.190, 0.250, -1.2520, 1.320) | bevel(top_rim, 0.008) | cut(rr(0.220, 0.280, 0.008, 0.205, 0.4, -1.2520, 1.320)))) | mat("guard_red")
+x_box_back = FB(fr(rr(0.226, 0.286, 0.006, 0.195, 0.212, -1.2520, 1.320))) | mat("paint_dark")
+x_lever = FB(union([box(0.026, 0.020, 0.170) | bevel(all, 0.004) | rot(0,24,0) | move(-1.2300,-0.235,1.330), cyl(0.034, 0.034, segs=20, axis="y", at=(-1.2640,-0.225,1.255))])) | mat("steel", metallic=1)
+x_lever_grip = FB(cyl(0.017, 0.090, segs=14) | bevel(all, 0.004) | rot(0,24,0) | move(-1.2000,-0.240,1.398)) | mat("accent")
+x_gauges = FB(union([cyl(0.050, 0.040, segs=28, axis="y", at=(x,-0.215,1.040)) | bevel(all, 0.004) for x in [-1.312,-1.190]])) | mat("steel", metallic=1)
+x_dials = FB(union([cyl(0.043, 0.004, segs=28, axis="y", at=(x,-0.2355,1.040)) for x in [-1.312,-1.190]])) | mat("gauge_face")
+def pipe3(i) = tb([(-1.360 + i*0.055,-0.244 + 0.0*i,0.120),(-1.360 + i*0.055,-0.244,0.400),(-1.360 + i*0.055,-0.244,0.700),(-1.360 + i*0.055,-0.244,0.960)], 0.0150 - 0.0025*(i % 2), 6, 10)
+x_pipes = FB(union([pipe3(i) for i in [0,2,4]])) | mat("steel", metallic=1)
+x_pipes_c = FB(union([pipe3(i) for i in [1,3]])) | mat("copper", metallic=1)
+x_pipe_clamps = FB(union([box(0.290, 0.030, 0.026, at=(-1.250,-0.244,z)) | bevel(all, 0.004) for z in [0.220,0.480,0.740]])) | mat("steel_dark", metallic=1)
+x_pipe_ends = FB(union([cyl(0.024, 0.030, segs=6, at=(-1.360 + i*0.055,-0.244,z)) for i in range(5) for z in [0.120,0.952]])) | mat("brass", metallic=1)
+x_valves = FB(union([torus(0.034, 0.0060, segs=20, rings=8) | rot(90,0,0) | move(x,-0.300,z) | add(cyl(0.008, 0.060, segs=10, axis="y", at=(x,-0.275,z))) | add(box(0.064,0.007,0.009,at=(x,-0.300,z))) for (x,z) in [(-1.360,0.610),(-1.250,0.340)]])) | mat("guard_red")
+# hydraulic rams either side of the opening, top corners
+x_rams = FB(LR(sweep(circle2d(0.0330, segs=16), [(1.120,-0.262,1.700),(1.020,-0.262,2.180)]) | add(cyl(0.040, 0.050, segs=16, axis="y", at=(1.123,-0.250,1.685))))) | mat("paint_grey")
+x_ram_rods = FB(LR(sweep(circle2d(0.0170, segs=12), [(1.020,-0.262,2.180),(0.945,-0.262,2.420)]) | add(cyl(0.030, 0.050, segs=16, axis="y", at=(0.942,-0.250,2.430))))) | mat("chrome", metallic=1)
+x_ram_hose = FB(LR(tb([(1.150,-0.262,1.740),(1.230,-0.290,1.760),(1.290,-0.270,1.900),(1.290,-0.222,2.040)], 0.0095, 16, 8))) | mat("cable_red")
+x_ram_glands = FB(LR(cyl(0.020, 0.030, segs=8, axis="y", at=(1.290,-0.226,2.040)))) | mat("brass", metallic=1)
+x_ram_caps = FB(LR(union([sweep(circle2d(0.0370, segs=16), [(1.0265,-0.262,2.150),(1.0165,-0.262,2.196)]), sweep(circle2d(0.0370, segs=16), [(1.1150,-0.262,1.728),(1.1080,-0.262,1.760)])]))) | mat("steel_dark", metallic=1)
+# cable tray across the header, vents, plates, cameras
+x_tray = FB(union([tb([(-1.000,-0.225,2.750),(-0.500,-0.245,2.772 + 0.006*i),(0.500,-0.245,2.772 + 0.006*i),(1.000,-0.225,2.750)], 0.0100, 20, 8) | move(0,-0.004*i,0.010*i - 0.008) for i in range(3)])) | mat("cable_black")
+x_tray_y = FB(tb([(-1.000,-0.232,2.740),(-0.500,-0.262,2.755),(0.500,-0.262,2.755),(1.000,-0.232,2.740)], 0.0085, 20, 8)) | mat("cable_yellow")
+x_tray_clips = FB(union([box(0.026, 0.056, 0.070, at=(x,-0.240,2.772)) | bevel(all, 0.005) for x in [-0.78,-0.50,-0.17,0.17,0.50,0.78]])) | mat("steel_dark", metallic=1)
+x_jack = FB(box(0.170, 0.050, 0.180, at=(1.230,-0.240,0.600)) | bevel(all, 0.010)) | mat("paint_grey")
+x_jack_ports = FB(union([cyl(0.026, 0.024, segs=20, axis="y", at=(1.190 + i*0.080,-0.272,0.630)) for i in range(2)])) | mat("steel", metallic=1)
+x_jack_caps = FB(cyl(0.022, 0.020, segs=20, axis="y", at=(1.190,-0.288,0.630))) | mat("rubber")
+x_jack_hose = FB(corr([(1.270,-0.280,0.630),(1.270,-0.420,0.630),(1.330,-0.400,0.250),(1.420,-0.420,0.022)], 0.0190, 40, 10)) | mat("cable_black")
+x_plate = FB(box(0.200, 0.0024, 0.100, at=(1.250,-0.2232,0.785))) | mat("steel", metallic=1)
+x_cam = FB(box(0.070, 0.090, 0.060) | bevel(all, 0.010, segs=2) | rot(18,0,-20) | move(1.180,-0.270,2.330)) | mat("white_plastic")
+x_cam_lens = FB(cyl(0.020, 0.016, segs=20, axis="y", at=(0,-0.046,0)) | rot(18,0,-20) | move(1.180,-0.270,2.330)) | mat("lens_glass")
+x_speaker = FB(fr(rr(0.180, 0.110, 0.014, 0.205, 0.236, -1.250, 1.900) | bevel(top_rim, 0.005) | cut([box(0.140, 0.0070, 0.05, at=(-1.250, 1.866 + i*0.017, 0.240)) for i in range(5)]))) | mat("black_plastic")
+x_side_strips = FB(LR(box(0.016, 0.014, 0.520, at=(1.395,-0.2030,1.225)))) | mat("strip_cyan")

@@ -1,0 +1,7 @@
+# Outputs are already compressed: no text conversion, no delta search
+*.png binary -delta
+*.jpg binary -delta
+*.glb binary -delta
+*.fbx binary -delta
+*.hdr binary -delta
+*.ttf binary -delta

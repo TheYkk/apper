@@ -1,0 +1,527 @@
+{
+ "name": "water_pump",
+ "digest": "ff0cb948a512d5e2143aece89dc64a4d35de0e31e34ac84893c6cd8b327c2679",
+ "total_bytes": 352242868,
+ "files": [
+  {
+   "path": "SM_WaterPump.glb",
+   "bytes": 19066116,
+   "sha256": "14fb786386bdd64d5cb37ec1c7cc37af16d97ad928ca567265d5b7f3103028dd"
+  },
+  {
+   "path": "SM_WaterPump_LOD0.fbx",
+   "bytes": 3725692,
+   "sha256": "04b4dd714864b79f0c5bc290a4f285ea7fd2b5dde8ec35bbd114b13e8896c94e"
+  },
+  {
+   "path": "SM_WaterPump_LOD1.fbx",
+   "bytes": 2329548,
+   "sha256": "0f45fd009e4ef0f8c2dc06d645ab9268ddaa9699f8ac21296b9d94bd9d3bbdcc"
+  },
+  {
+   "path": "SM_WaterPump_LOD2.fbx",
+   "bytes": 1337116,
+   "sha256": "1ac645a74a1afe327226c08a4f2807179a5fdc5577275c46e3ae215656600e43"
+  },
+  {
+   "path": "painter/SM_WaterPump_low.fbx",
+   "bytes": 3725692,
+   "sha256": "04b4dd714864b79f0c5bc290a4f285ea7fd2b5dde8ec35bbd114b13e8896c94e"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_aggregate.png",
+   "bytes": 639834,
+   "sha256": "a88d97cb205e8ac8525652a038a43310b27e5677985895608016186d382019fa"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_bare_metal.png",
+   "bytes": 230821,
+   "sha256": "779bd0547592d6b91dce2e2878c0618ab58c614050668625a9708d093a4663fb"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_chip_rust.png",
+   "bytes": 290734,
+   "sha256": "49c169e4de8c8263c0adc75755cf7da8e2217b5bd44d8c1310671bf1f5604d97"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_coat_1.png",
+   "bytes": 289729,
+   "sha256": "2c3279c8ce244340551b6a9b78c168a8824a4765d917f088a0e5c7d92544252d"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_coat_2.png",
+   "bytes": 247621,
+   "sha256": "cc30439d3ef559d9eb99a5ae1cbd9015f404861729098fe87a3e33290ead4a3f"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_cracks.png",
+   "bytes": 265446,
+   "sha256": "3601897f32e40889c1a4836c64babf60a3bf28955002b3c512c9a52e7797343c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_decals.png",
+   "bytes": 121621,
+   "sha256": "33ec627651d1466b4d8b9c26437d167e5e9be74e571daf73e40de62d6f659bbe"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_deep_scratches.png",
+   "bytes": 426301,
+   "sha256": "856f98dae64822c4f8d0fbeb6e871b8c1e702a22ea1475f16ed0bde745caa27c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_dust.png",
+   "bytes": 4975969,
+   "sha256": "28c729d9b291fee8d3caf9aab96f79a816e258df1803d9df791040f2749ab44c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_edge_polish.png",
+   "bytes": 191852,
+   "sha256": "5cd4e9a302dab20e7edea25420f088e1e38bbbba37debe7829697a65b842d02c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_grime.png",
+   "bytes": 4136846,
+   "sha256": "1591c62b46fc33aa637f5baf8c57225b6629b998d4e7c1965a992e6da30857db"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_hazard_stripe.png",
+   "bytes": 90879,
+   "sha256": "a8813991a662db7af964d135a29f93868f395ef3fde45d220598ad6dc05de326"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_mineral.png",
+   "bytes": 378862,
+   "sha256": "be0293b1efc09c61ebd2c13410ab2c3d6c5413402f2beb20ac4c4a5ca5ef42c8"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_moss.png",
+   "bytes": 1364067,
+   "sha256": "afcc87a10ed88084f8a96007d437d9639b5a4caa74fad15432a3f1800d969131"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_oil.png",
+   "bytes": 92417,
+   "sha256": "2f4d2246eefd7baea9e0bbb5b651233fec946fa6f4869042deac473ed07baacd"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_rust.png",
+   "bytes": 303331,
+   "sha256": "9b3383f76732cf0f10778f1702f4617f844ba8eee521c6dd72ca6d9c7e692f88"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_rust_bleed.png",
+   "bytes": 504910,
+   "sha256": "518583f70a04c9b2166bd0a16c9e600e8aaa042b841fd2d0f4269f0bf9c31492"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_rust_halo.png",
+   "bytes": 547571,
+   "sha256": "90592f67c2f484f241666a300aaa70e3c1928ce72800d19a162876301e22336e"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_scratches.png",
+   "bytes": 1036228,
+   "sha256": "35b5813d0b9edea9b113f8b26c4afe92542374f465ab4f2f76015775e1f4a533"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_standing_water.png",
+   "bytes": 104408,
+   "sha256": "16b94cfa08b701fc52599b3c5237f638fc842e22f65384cd1fdfcea1c5c0079f"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Base_wet_stain.png",
+   "bytes": 165453,
+   "sha256": "cdac6955c89b28c2803480c5fd4dff9399487b847f284826b473d13d5296b471"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_bare_metal.png",
+   "bytes": 711339,
+   "sha256": "876d26eed2472f6d7d49c96cb6d4b46fe8f8bf783d3a109f0f3f34fcbacad0af"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_chip_rust.png",
+   "bytes": 973435,
+   "sha256": "4ba077aa8aafc965158db75dd0ebec412f50de27cdc2115292e9861e62c7e70a"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_coat_1.png",
+   "bytes": 827529,
+   "sha256": "d95f497c3207b52c193532543878c9ad4775d2e0a7ba800a2bdfd735968189fe"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_coat_2.png",
+   "bytes": 741728,
+   "sha256": "c3c65590c2fb8c50fe00d142c56e511ff75402e85fcf47af4715c266a452eb9c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_decals.png",
+   "bytes": 128966,
+   "sha256": "6420e5616b8680974f66c3f1bce641bcea8f0e0acb174c2ba31788435cb7c706"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_deep_scratches.png",
+   "bytes": 844379,
+   "sha256": "c7bdf16a632cbfd1d00d5a8c0629d21f7d769bf4f663b63db86796bb68d567cc"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_dust.png",
+   "bytes": 3799170,
+   "sha256": "6917b5cc0ad0f3a8902a0cad6326ea56ff237fb7900074da77ea576fdb38b3ba"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_edge_polish.png",
+   "bytes": 435199,
+   "sha256": "3294423c6eca2fcd18618f73aefb5f1b298ff26c0832fedcd06576380c49e167"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_grease.png",
+   "bytes": 193699,
+   "sha256": "d5b2992afb22a8049837eec27795d4df2c3e34303bd65f89a4c9d7a14299c470"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_grime.png",
+   "bytes": 4766887,
+   "sha256": "2ac7a07462fe3bcd78af1c1104397ad68043225e65d393a07df816dd6026ace0"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_hand_grease.png",
+   "bytes": 356789,
+   "sha256": "af042b031ad5fbcfc6c59632eed5b9bdedc126931a22904eb79b68079a5858af"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_lint.png",
+   "bytes": 690353,
+   "sha256": "b4f4d50d24a8beba35b123c2f8bf753ee7f912c9350f836109ae296a12ab4c02"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_mineral_streaks.png",
+   "bytes": 1163497,
+   "sha256": "6ca4a42babbbe45e25043f52bc89f593a1baec7de81b36c7cf25a187405b86ce"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_packed_dust.png",
+   "bytes": 1067663,
+   "sha256": "64cbc52107deb997e6e7b439b185b50e495fd0dd9c0e578b7d0c9d0a55f1139d"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_paint_sags.png",
+   "bytes": 429634,
+   "sha256": "1ca40d6d93795e92651935f419655b9496dc96790062848728708d2a0f7e997e"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_rust.png",
+   "bytes": 351687,
+   "sha256": "6ebde4b216ad690f2b101c09989ca4302db39cfe743c3f02ace630115a1629d1"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_rust_bleed.png",
+   "bytes": 239145,
+   "sha256": "b7118431027c517c96f7770247611b539233521d39b30f194994252c8c7c8619"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_rust_halo.png",
+   "bytes": 1228179,
+   "sha256": "0f9e9f9b4fe305f721b29c33ddcb881e929deeee29f8433a85be2814e649a8ac"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_scratches.png",
+   "bytes": 1542780,
+   "sha256": "b6ffaa4d580489e4baf0715ce005bfffed88487ef30e565164ee1d6ef82a2c84"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_verdigris.png",
+   "bytes": 117128,
+   "sha256": "81641dd3c3b8fcb63b42114d82f1db2aeb8ce9c9b1603e89e4b38040bf711068"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Motor_water_streaks.png",
+   "bytes": 1821577,
+   "sha256": "ed2d371aab82a2e674a57c2fce5c5790131ec7517cacb47462637c3e192320d9"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_bare_metal.png",
+   "bytes": 419478,
+   "sha256": "fba286f5570f70aa840355094c4b184f87571ee0d640c4a75af3aafec4c2b98c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_chip_rust.png",
+   "bytes": 522442,
+   "sha256": "b55e4da5e379cffb1c1b73188f857365193d588dbf4f1418993c6545340895da"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_coat_1.png",
+   "bytes": 532759,
+   "sha256": "deca97cecaea15c02a8bf8c0233c71fbf4dd31dc7f23898842c278c3892859a0"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_coat_2.png",
+   "bytes": 335274,
+   "sha256": "1f815e9f978e61c9bf989fa95fea376de34cd8a7803ee055979ad62e7481a007"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_decals.png",
+   "bytes": 93851,
+   "sha256": "ae03215e44340cd5c837deee8f289a248324445d8967966df4f9945fed28afa1"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_dial_yellowing.png",
+   "bytes": 87380,
+   "sha256": "b8ff2c1931e5b777b9dc9f3ceed1407dc3dec2f0bc22ff1e37676adbbe382a66"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_dust.png",
+   "bytes": 3726231,
+   "sha256": "1920a3e818dfb02d7b9aa51e481a9fed394bfa0e3faee95a012e7b97038060c1"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_edge_polish.png",
+   "bytes": 991898,
+   "sha256": "e43cf1291aecc95ab77a80d23b76535694562ba6736677c363193f721efbf444"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_flow_band.png",
+   "bytes": 86246,
+   "sha256": "7e48ace4e88685b635526aecf4e02ce1d6be32ad8ae9bb999a5723b2ba62395b"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_grime.png",
+   "bytes": 3354497,
+   "sha256": "490035b40de03a52fa97f832ff4efda53cf8faacc7f280e61da4db8d5b800ad8"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_hand_polish.png",
+   "bytes": 124857,
+   "sha256": "de710e6bd8fe41a59f2db0ed4c01408ed465abd5ee71fa3429d42f80c7017c6c"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_mineral.png",
+   "bytes": 1172711,
+   "sha256": "b71dacdcd46c86ffaed94f571d7626fd6eeacc29c4a7c7f9a3aa0d97dec76e9f"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_mineral_streaks.png",
+   "bytes": 1303416,
+   "sha256": "c17bc90f6d08673e25555bb8a67cb4fa8956700296af6a14ca23ff70c596d824"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_oil.png",
+   "bytes": 152907,
+   "sha256": "44e3813b0ea5ce0888f4621a0a99b7143f733edff227472154c92e199638152e"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_oil_runs.png",
+   "bytes": 93956,
+   "sha256": "49e55e8e3e62dd5c74db01f019af95bc3fee360e798d377bc77b3c5ce5a8acc5"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_paint_sags.png",
+   "bytes": 783988,
+   "sha256": "0731d960579847cd37a08d304d786c1aa2cdb80bef07ff45a23cea0fc54cc761"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_rust.png",
+   "bytes": 581878,
+   "sha256": "f2f9b725612f803a6402a981a413f7d00837f21cc9d6b9a3acb249af8112edd2"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_rust_bleed.png",
+   "bytes": 335257,
+   "sha256": "e8142fd065dd81e38cd38b785c63715d4d689da1232c2a2d2a03777ec4eeaff9"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_rust_halo.png",
+   "bytes": 936523,
+   "sha256": "57b3258c8a466057227efe1185f48f66aa3035be6f37c92ba783f355f4dcaf25"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_scratches.png",
+   "bytes": 1477682,
+   "sha256": "a02b1f94427d32edac3e46ce8603839cb970a538011c7f863d6bb459aa8ba429"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_verdigris.png",
+   "bytes": 220994,
+   "sha256": "47b922a39af38f61d7724bfa345bed283c101839eef6758fb9f78f1005cd632b"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_water_streaks.png",
+   "bytes": 1764823,
+   "sha256": "0adc085929f9518f1225b972ad31f46fc16af048a5ffa7c5c13e8d7653909c73"
+  },
+  {
+   "path": "painter/layer_masks/WaterPump_Pump_wet_film.png",
+   "bytes": 364922,
+   "sha256": "dceb951b4dd5ff428a150753096c9492f358e262cc8966fcab2adca0087ba37a"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 4049986,
+   "sha256": "c045a99a358d53b42373dd5383a66e845c2a9f9dad85e391947026a79231fb4b"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 4054369,
+   "sha256": "4fb1834033f6eddb0b1be4ad11cf1f2102a0ad95c861bcd795ca2956cd7d2941"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 270329,
+   "sha256": "44193bc84542fab65b13f9de812e22cc50e4a06e135ac062674f102a3e310bc0"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 3531149,
+   "sha256": "21980483e911ab25ae46bd12effcd5c5b49d53ffccdf3471d65bd454de6b75df"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 478009,
+   "sha256": "86ff6fb267b8f614aa2b604a32dc138cb23aa148af963a331a96efc6b702e795"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 689035,
+   "sha256": "96aa7df257f0d8515a9358c4990ea061739199f604caf0d83f9c9099c89b9291"
+  },
+  {
+   "path": "painter/mesh_maps/motor_ambient_occlusion.png",
+   "bytes": 5000805,
+   "sha256": "a905dbb2ffd8f143569d36fe2813c14fd605350e4d8993d9477da77c78286913"
+  },
+  {
+   "path": "painter/mesh_maps/motor_curvature.png",
+   "bytes": 5420046,
+   "sha256": "31a04c8796c69c766c885eca917d7f0928bb4a6b04a0306d53d6f8d76f6a5fe0"
+  },
+  {
+   "path": "painter/mesh_maps/motor_id.png",
+   "bytes": 299684,
+   "sha256": "a6a1f8e1a261ad3535fd35dd79beb80fab2547a0f1ce1066e5fad753a1ba4d3a"
+  },
+  {
+   "path": "painter/mesh_maps/motor_normal_base.png",
+   "bytes": 8468795,
+   "sha256": "79578c2206c0c112141a5758f7569023bd45f7239a4b4f800e4ad7356fb7ffa7"
+  },
+  {
+   "path": "painter/mesh_maps/motor_position.png",
+   "bytes": 1803678,
+   "sha256": "e750357aa1eb4527b90dd21b6f43d25b66c7ea06ace43a3e69f4d8ebd6bd3d7f"
+  },
+  {
+   "path": "painter/mesh_maps/motor_world_space_normals.png",
+   "bytes": 2310895,
+   "sha256": "99e79096594b06e283c1781281f916bdb9db478e82c49fff3aaeff44f24dd912"
+  },
+  {
+   "path": "painter/mesh_maps/pump_ambient_occlusion.png",
+   "bytes": 3778255,
+   "sha256": "0f43df8ce8b4f03fa568f2e8a0382766ae6be7a25cf00555f68150e92dbb4246"
+  },
+  {
+   "path": "painter/mesh_maps/pump_curvature.png",
+   "bytes": 5695598,
+   "sha256": "aa1079441145c2b9cd1617fe3d04168ead8c9f9e613cba055fde6479e146c9da"
+  },
+  {
+   "path": "painter/mesh_maps/pump_id.png",
+   "bytes": 377986,
+   "sha256": "4f6eb4b3c92b3f4bc432a4e1e47341e86dc24b60ba4ea1e9c1402bede53ea6e9"
+  },
+  {
+   "path": "painter/mesh_maps/pump_normal_base.png",
+   "bytes": 10302440,
+   "sha256": "0c2b94e32b8cb97f05609183aeb3537776fac385fa5fc9c29a6dcac8364d12fb"
+  },
+  {
+   "path": "painter/mesh_maps/pump_position.png",
+   "bytes": 2672590,
+   "sha256": "208543c09fb4462883fd5a2bc7176bfc17d67340aa622b12f222d4eb4190fff0"
+  },
+  {
+   "path": "painter/mesh_maps/pump_world_space_normals.png",
+   "bytes": 3141564,
+   "sha256": "b216d55d5b21cdc568c3fad24490ad640916c13c709a28a4f0cb0d1f6dc0e146"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 1853282,
+   "sha256": "5295122bf62be51aef3d196265419323490e6e45472b32f0e092de00463318c5"
+  },
+  {
+   "path": "renders/close_motor.png",
+   "bytes": 2199043,
+   "sha256": "3e1f30379f29d37c264a44ce826858eaa0b418258163a199af261ea3330cb830"
+  },
+  {
+   "path": "renders/close_pump.png",
+   "bytes": 1809995,
+   "sha256": "9cb78dbd307114c0f0d226a4750bbcd0135684b268eeb55fa82697b8d87ed3bb"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 984467,
+   "sha256": "0b7775302741962def4ae6c74a5317395a06c919e18f09b5568a4312fa3ac567"
+  },
+  {
+   "path": "textures/T_WaterPump_Base_BaseColor.png",
+   "bytes": 18868073,
+   "sha256": "c0bf67fdbd5bc86d8492d08769de34d1c210c9c1de99e66beaf3e29eae8b10bd"
+  },
+  {
+   "path": "textures/T_WaterPump_Base_Height.png",
+   "bytes": 18961622,
+   "sha256": "7744bb7352eb216ae7a485d454c59c5f932aaf32b3a55a7e79ccaf28c3f7d708"
+  },
+  {
+   "path": "textures/T_WaterPump_Base_Normal.png",
+   "bytes": 14354442,
+   "sha256": "7c1321273d0b31d50118d7d48fd6dcd40009d349e152499c1ee95419926a1c1c"
+  },
+  {
+   "path": "textures/T_WaterPump_Base_ORM.png",
+   "bytes": 13656932,
+   "sha256": "cc651d41e5d10cec0d891fa813acda770be58f2499788417e696ddac5f74c3d0"
+  },
+  {
+   "path": "textures/T_WaterPump_Motor_BaseColor.png",
+   "bytes": 15457494,
+   "sha256": "800f8a25623c930a0795200282e1d4f8f652d1c5fdc12cf1d95a301c7fdc2221"
+  },
+  {
+   "path": "textures/T_WaterPump_Motor_Height.png",
+   "bytes": 18253891,
+   "sha256": "cddc11e771f5ec38fd2f067b2ccf8a5e59071e0c4b795f285e466b22466901ff"
+  },
+  {
+   "path": "textures/T_WaterPump_Motor_Normal.png",
+   "bytes": 17355609,
+   "sha256": "3655515310c4986015e2a9d1ce5bbb79aea822806418120356ce8925ff3177ca"
+  },
+  {
+   "path": "textures/T_WaterPump_Motor_ORM.png",
+   "bytes": 16537469,
+   "sha256": "38f584364622df1e7ec2c08cddcbc04bcb1007ee2e9c8608422e50f5b1edc85a"
+  },
+  {
+   "path": "textures/T_WaterPump_Pump_BaseColor.png",
+   "bytes": 13773944,
+   "sha256": "f2bdc955d3afc43369f88295bddd7db5b7936359bf0a714506baa64e7315894a"
+  },
+  {
+   "path": "textures/T_WaterPump_Pump_Height.png",
+   "bytes": 16324133,
+   "sha256": "6100058933d327e4257c0c1f54b6c3c2b888cc06ca77d1b7e605bbe99bd2540a"
+  },
+  {
+   "path": "textures/T_WaterPump_Pump_Normal.png",
+   "bytes": 17657245,
+   "sha256": "98cc420cb969905cdb49571802173b5bbb758cc374a7564625c66f1a48a885d2"
+  },
+  {
+   "path": "textures/T_WaterPump_Pump_ORM.png",
+   "bytes": 13366217,
+   "sha256": "04ca8681ef55f1019d4efc485bec0e59583c11b1d70c1eacf42a620989b7edc5"
+  }
+ ]
+}

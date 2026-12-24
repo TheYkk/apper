@@ -1,0 +1,492 @@
+{
+ "name": "electrical_panel",
+ "digest": "1418225bd7a21af39b7b3c21c74b0edc09e6160d17ca20087297131b4e12ff37",
+ "total_bytes": 330450264,
+ "files": [
+  {
+   "path": "SM_ElectricalPanel.glb",
+   "bytes": 17706128,
+   "sha256": "0009a55b2002e21e5a715b2ae4ed44d33fb5bb18f19dfb87b616fd10ef00e484"
+  },
+  {
+   "path": "SM_ElectricalPanel_LOD0.fbx",
+   "bytes": 3405788,
+   "sha256": "40de7bdd5507a803247c440f05b0e7c66ff674c07bc5d4f830f1cd19bb6fc3cc"
+  },
+  {
+   "path": "SM_ElectricalPanel_LOD1.fbx",
+   "bytes": 2322780,
+   "sha256": "2c3f5c48bcb10f9f1e23bd1a7f1c7a30b589e5828ae97af47282ed4692debf71"
+  },
+  {
+   "path": "SM_ElectricalPanel_LOD2.fbx",
+   "bytes": 1300076,
+   "sha256": "088c4edded520901883b0f2d869b50a2796d30396079bf0a396bb619eb800ff1"
+  },
+  {
+   "path": "painter/SM_ElectricalPanel_low.fbx",
+   "bytes": 3405788,
+   "sha256": "40de7bdd5507a803247c440f05b0e7c66ff674c07bc5d4f830f1cd19bb6fc3cc"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_chip_metal.png",
+   "bytes": 252483,
+   "sha256": "de47c09d0cbf12eedb751b2e2ace74da05c24a10ccc5b3aeae18289147c3f9e3"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_chip_primer.png",
+   "bytes": 283047,
+   "sha256": "34e4a7af716eac61a9a3e552ee346b702b3b47c63a55bca5204d3e767a1f125e"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_chip_rust.png",
+   "bytes": 301530,
+   "sha256": "0ddf936ca59de836a74efb6ceaf192227596305016e70520d8e8e8c1d9a5342b"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_decals.png",
+   "bytes": 105535,
+   "sha256": "14ce5db79949af97cc30bb8a90e991b57ca9ebee281aaf9e34b30a87f863bacc"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_dust.png",
+   "bytes": 3374465,
+   "sha256": "11869affc40ecd39e2e68b3eb222e5966337642ad712b6fd2ac1893327cc215a"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_edge_polish.png",
+   "bytes": 1807122,
+   "sha256": "3bc22e5279e9707921084453070da7402aaf2465ae8b1bf1384f81033b0fa12f"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_finger_dirt.png",
+   "bytes": 246055,
+   "sha256": "6a0434ad2a9d7c8fd187b6190e175e49d0d248cd9b0e2980e86e3a4b023f5ec1"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_grime.png",
+   "bytes": 3827549,
+   "sha256": "2351be758a214edafa69580c18655b9d47564f87c5e4545114738648835df18f"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_oxide_brown.png",
+   "bytes": 168999,
+   "sha256": "45706f67974674d246e7eed4771dd118ccbe02df43e953f70887e03556e83cb8"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_rust.png",
+   "bytes": 783712,
+   "sha256": "f3534dc6133f94e0d27009b228ca6f91e25e7d0b1a3264a52527acd1d4adec9e"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_rust_stain.png",
+   "bytes": 452823,
+   "sha256": "3f01bbe9e1ad1df071f02d1abf410292a22b4de0a764c1b33e7d5d3f4cbfb5eb"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_scratches.png",
+   "bytes": 1325879,
+   "sha256": "76ed9d57a8039401c900f224a7fc6e93679f3e090651fddc50a498289251794f"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_soot.png",
+   "bytes": 453226,
+   "sha256": "1a3f81eb2aac886f907ba262e6ec0b796b4ba378c25b4a398fac63a7dd031b50"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_streaks.png",
+   "bytes": 248418,
+   "sha256": "80e6ed437730f6afbff3647b5c8f08b796c6fd445796844136e40d8abf37c9e5"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_verdigris.png",
+   "bytes": 136986,
+   "sha256": "f0ee0bafc240cdfa6e56a91b07e77350e7d22214ece0b55df32d65ffe33485e4"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_white_rust.png",
+   "bytes": 527456,
+   "sha256": "b4abd2fdb58f2db8c745f5a2c64431f31d164c3db54b728b56f3e5f47b66dc57"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Cabinet_yellowing.png",
+   "bytes": 616684,
+   "sha256": "9f3e5f6441dcec1921d4689a6d403cf914bac2d307996be6243b99e5d9429b94"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_chip_metal.png",
+   "bytes": 245254,
+   "sha256": "3b77bdbd58258a7288c90cf98fc832452700bd77e92ab2f3974435bbe8509aba"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_chip_primer.png",
+   "bytes": 267176,
+   "sha256": "c85e141ee9913b925b8faf452e3ca55a5f0ec3e834870b60b4308b3780bdbbe4"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_chip_rust.png",
+   "bytes": 296232,
+   "sha256": "2d5a6433e40b391bde56190ad66292889dad513295a0960ecba10ce09035cf33"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_decals.png",
+   "bytes": 188560,
+   "sha256": "7c7ccc3e4ed1265df3404f80d4ed81b1c1ee398749b1891680bcdce9ebb15f4e"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_dust.png",
+   "bytes": 3061654,
+   "sha256": "17a75735c3fe482c2e9e63e83c76e4a2a608219d5568156dc160046bf314cbcb"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_edge_polish.png",
+   "bytes": 1442676,
+   "sha256": "ae81297134d1837a5847fa65b0a2ebc466b8baea8a5e89a0e60d4c52533e90c6"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_grime.png",
+   "bytes": 2243722,
+   "sha256": "204ccb68262a84e9e081f7391e998a37d2d9d86b09f084056a06e06c0fb69e38"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_hand_grease.png",
+   "bytes": 141320,
+   "sha256": "05fb5c2e9a579caa042cb08f548142fdea3c38a03b0bd0eeed7f865b8cc7be28"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_oxide_brown.png",
+   "bytes": 96023,
+   "sha256": "e21cce6b06b0c52bcc43cbce04ffd40cb3891a8086442b3a1ec5b8dba068ff37"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_rust.png",
+   "bytes": 434222,
+   "sha256": "8270f8136e4a5f95bdc0574eec149de34815eb63029993402ab2915c1945dbf9"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_rust_stain.png",
+   "bytes": 374448,
+   "sha256": "0cdba351b1dadd5b1fcfbb069544be4ec276f36361bb201b7ccd87ef670467bd"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_scratches.png",
+   "bytes": 1010932,
+   "sha256": "58c803331b650e4924298424c6ad1b8ac5735f8c9142a837d99b67b54722d05b"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_soot.png",
+   "bytes": 79050,
+   "sha256": "100bdb3dbd74ea17f54c75362decd29518403d100633762864a76ccc6d9167ac"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_streaks.png",
+   "bytes": 394015,
+   "sha256": "c717c88a7163bc84dece39e3b5c78f8eececec2b851709cf6159d0b3993fc86e"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_verdigris.png",
+   "bytes": 90825,
+   "sha256": "3edbaff1ff20be7eb2926ed08bb266045cab105104adc046eae63490b9cacaa7"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_white_rust.png",
+   "bytes": 162486,
+   "sha256": "e8f06f4e3a6be57499908df98160a244b896bc560dec9d554d7cd86048b2498c"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Door_yellowing.png",
+   "bytes": 182558,
+   "sha256": "20cb431d2526d9ae1baa1b6288c4bed602a595673c956f8eaae95007541d6a53"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_ash.png",
+   "bytes": 90149,
+   "sha256": "9a6b2068cb85c897e6a74546ef9d7139d13756d5819b9f94fba464495d262ca7"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_burn.png",
+   "bytes": 89799,
+   "sha256": "083f6db41972da0a80ad5adcdf8d47f6368727f57924d950eb9c9ad3f40ad1a0"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "b8d82a092f9a79bba0faeb644197445fe8aa172cf76298d4f74dac4cee4769ae"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "dde9d504c8a4f976b6658daa5bb04feedbd434252dc6764cd0916cce39976993"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "33e534cf98d648e62fa7967951aa00983c0bf6833276b2f1ef01c377e82f46a0"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_decals.png",
+   "bytes": 208346,
+   "sha256": "271f1ec4e9e676a277a2669338a2d18caece56def3a3ef2984a216fc0032c991"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_dust.png",
+   "bytes": 5008231,
+   "sha256": "69290e22c32170de51b02a6b99c2a5e7e9cb5444ab7d93252dd53672071a0530"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_edge_polish.png",
+   "bytes": 3566592,
+   "sha256": "0ec0263af0df5bfec047e499a92ca7307d08f52a8fccec42f3df78fe7368b98f"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_grime.png",
+   "bytes": 3720451,
+   "sha256": "bb42a8134b77f7fc075e540dce7a16154c2699ce8c18cee1cadd95fcd1056a18"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_melt.png",
+   "bytes": 86660,
+   "sha256": "3f4d043e911ca312cf70ea0e8654792df0580a70abc2bc1cbccd5d1e0e6ff2ae"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_oxide_brown.png",
+   "bytes": 367939,
+   "sha256": "af0fff632f5d4a9925cb30a1f5b87aa69b4ad7f4db932a833c0713e37f8288cb"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_rust.png",
+   "bytes": 487764,
+   "sha256": "1699f0cd9086ab3bbf0cd80888b3809d86552ddae05b76f59e77622f0a58c93d"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "38c32b5db36cfd0b3e9ea49811e1910e0318a6c35cfacb8cf0c0a362a6c0fd1d"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_scratches.png",
+   "bytes": 1881614,
+   "sha256": "764b629226185882d0430a89629b1e28dc40f9a32b726ac1f906e3f1d28d9a21"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_soot.png",
+   "bytes": 616189,
+   "sha256": "90e97baaa2c8e40c66d41a8d206c6fddf39b751774d55b3608038002a24c12d4"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_verdigris.png",
+   "bytes": 269183,
+   "sha256": "677d182ca0a552a7748ed533ca97d1768e98ad6dcc2c5c4bd52fedd4fc9cee30"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_white_rust.png",
+   "bytes": 79050,
+   "sha256": "ee5a556fcd6a2f759893e3bc77a376427e3f1ed2a9a813843e4177bf5662cfa8"
+  },
+  {
+   "path": "painter/layer_masks/ElectricalPanel_Inside_yellowing.png",
+   "bytes": 1307720,
+   "sha256": "c4917ebe391f8e57f76db45ebe6dd6017c15e8e23c95cc97aec6346b7b6f055f"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_ambient_occlusion.png",
+   "bytes": 4646149,
+   "sha256": "b075140833125d53e050e368643886a31d5c5bf84e3e924842e16a85a32e1597"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_curvature.png",
+   "bytes": 4158996,
+   "sha256": "43a021891636d2d026c375fce317d90b6eb599b98d962b297b841fe5e4d491a9"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_id.png",
+   "bytes": 293635,
+   "sha256": "5793ed3fe4530d65469dc4d842eb4c47c1bffeb22b82675b01f66e251465e62b"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_normal_base.png",
+   "bytes": 5476518,
+   "sha256": "6a50576379b1af9a7c9ff73331459f747952192f35d3d02e0eb9d595473aa4db"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_position.png",
+   "bytes": 712133,
+   "sha256": "6f02f96eba8e59ca93a0d08de49ec6e33770c6fafb52149f0f454fefeedd9d94"
+  },
+  {
+   "path": "painter/mesh_maps/cabinet_world_space_normals.png",
+   "bytes": 761155,
+   "sha256": "4ec17c5189baec8f9e625318ffc950060262d6478cef0aa3cdf06fc5920e1948"
+  },
+  {
+   "path": "painter/mesh_maps/door_ambient_occlusion.png",
+   "bytes": 3597064,
+   "sha256": "b7eff38cd02a7e77b0eed1e2d82840785ef9a2b54927dc3382da2c7df3f784bb"
+  },
+  {
+   "path": "painter/mesh_maps/door_curvature.png",
+   "bytes": 4752455,
+   "sha256": "32834fc47142409404e6da8c3882cfceaebec74d36f0ceb4419d47e0cc6306e2"
+  },
+  {
+   "path": "painter/mesh_maps/door_id.png",
+   "bytes": 342085,
+   "sha256": "d65abe2581de158db0960ae85e0707c7d0bd121edc80ef979aa35692174148e9"
+  },
+  {
+   "path": "painter/mesh_maps/door_normal_base.png",
+   "bytes": 6613367,
+   "sha256": "217055f3336c603af43fc6e0bf59415748a990946013af1f26712831acdf4c19"
+  },
+  {
+   "path": "painter/mesh_maps/door_position.png",
+   "bytes": 1177320,
+   "sha256": "222ff37336eadad493be6376fd73ab3521702f0d678a67cf94da9a6723dfcb86"
+  },
+  {
+   "path": "painter/mesh_maps/door_world_space_normals.png",
+   "bytes": 1349966,
+   "sha256": "0865cf4c8ce8655024cf698a58e0ce2b9d1f26aedaaeaddcf6d9ef675ee8fd1e"
+  },
+  {
+   "path": "painter/mesh_maps/inside_ambient_occlusion.png",
+   "bytes": 3838595,
+   "sha256": "a5b60b3bc5775ed02e9092da85997b5d1fe2964de6f38b73d54f51f42c142937"
+  },
+  {
+   "path": "painter/mesh_maps/inside_curvature.png",
+   "bytes": 6176599,
+   "sha256": "c22789a32d2dcad4d87f15719b073f2b3d2eb61d9e65a9ecf0685f5d92191ad1"
+  },
+  {
+   "path": "painter/mesh_maps/inside_id.png",
+   "bytes": 423986,
+   "sha256": "37df66499851fa70d6ef5ec5a5e99659625c46e252a5ae064a907f79ab4098aa"
+  },
+  {
+   "path": "painter/mesh_maps/inside_normal_base.png",
+   "bytes": 7959146,
+   "sha256": "a13493183d346c05aec500ebe32221d2058bc69ef7e6bd700dfbd1587bad0d09"
+  },
+  {
+   "path": "painter/mesh_maps/inside_position.png",
+   "bytes": 1272638,
+   "sha256": "a7d0384d064fe086594a9533d5117c30bf2e535b2a7d195d2fc4b3a1a8731f4b"
+  },
+  {
+   "path": "painter/mesh_maps/inside_world_space_normals.png",
+   "bytes": 1259627,
+   "sha256": "897a0c2d9aa46687d96f5522e71d48101c77a29e5c693013eb9e9becff3f1f12"
+  },
+  {
+   "path": "renders/breakers_burnt.png",
+   "bytes": 2371085,
+   "sha256": "d4eeebe34edee73ef0628d7c704b024546f295506e268ca1d701a68ba67a0c8b"
+  },
+  {
+   "path": "renders/circuit_chart.png",
+   "bytes": 2573547,
+   "sha256": "17e254a759d1a2c6223ae53fe73962d339116c7fd4c0143ff4dd6964299e9bd9"
+  },
+  {
+   "path": "renders/door_closed.png",
+   "bytes": 2273382,
+   "sha256": "5dd3b43fbb69987916585c7709658e677ff6217995000815bb8ba524c6ea1348"
+  },
+  {
+   "path": "renders/door_controls.png",
+   "bytes": 2465936,
+   "sha256": "7208ee18c8351f3e0ad596d181a01cc36f89393d8a6cefa1c13f9ec42f6448ff"
+  },
+  {
+   "path": "renders/door_outside.png",
+   "bytes": 2296999,
+   "sha256": "17a7f8489ab0b6ed4d86f60da86d5f30e5ea5b1debf9c09ffab710dbc8b1ea3a"
+  },
+  {
+   "path": "renders/hero_open.png",
+   "bytes": 2664828,
+   "sha256": "125572b8ce713737a2371ec18c475c395029d411e7da663c1daea4b3881a96ca"
+  },
+  {
+   "path": "renders/terminals.png",
+   "bytes": 2872602,
+   "sha256": "15efde2bf36f858e05e5c925fb2ff1ce854a89e613e20b7b80ec93c3638136de"
+  },
+  {
+   "path": "renders/top.png",
+   "bytes": 2363330,
+   "sha256": "48897a4433e3116b4c437a69884507655a7dc6a98779abddfe183b7c60573e13"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Cabinet_BaseColor.png",
+   "bytes": 12305143,
+   "sha256": "5bbc75c923a954bbbb22190b70cc1b045fb042f63621dc0c2635ed07551669ac"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Cabinet_Height.png",
+   "bytes": 20938992,
+   "sha256": "de70928832bf70e05d19855e410599913304ed84c092fb7f359dd1b964363c1c"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Cabinet_Normal.png",
+   "bytes": 14498791,
+   "sha256": "9e1cc47400a9330ef8f93e8ba54cad79a1a1b38b9951e364f59f1858fa6645ac"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Cabinet_ORM.png",
+   "bytes": 15122237,
+   "sha256": "f2780ced562d957da78c4036615e7576935f0462f2d936f37b5f8ce6b0388fd1"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Door_BaseColor.png",
+   "bytes": 10205925,
+   "sha256": "13304d5dc20693015b043366d6df348c4d5f5f10b16bd2bc7b7370fcae316cdf"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Door_Emissive.png",
+   "bytes": 246145,
+   "sha256": "894415f67f80178e76ca990125a649b6e82af48a444f80d3fd547a5ebdf8ddaf"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Door_Height.png",
+   "bytes": 20360338,
+   "sha256": "df223db61a6289bb33d66ee3f331edfc1f9d01b0367a62f9b45757ef23288d5f"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Door_Normal.png",
+   "bytes": 13958553,
+   "sha256": "26c9b64707411da2842d1256bb6d6815349fad9f267f1a1c4684df153e022268"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Door_ORM.png",
+   "bytes": 11435452,
+   "sha256": "7b5d3a345046a1c81e3b31bb0ac9933faeb6acb96fc0af1ae1c5ea1d85027646"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Inside_BaseColor.png",
+   "bytes": 13690084,
+   "sha256": "a235fe1a3a40202262956ec19a3d6463ec2e03c5cd4bdfdf125aa9a4311d8024"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Inside_Emissive.png",
+   "bytes": 226017,
+   "sha256": "72b74138dc9b3972ee00c54caf86f8a4f959ed37783a3756f6ed82c168554fc2"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Inside_Height.png",
+   "bytes": 19742018,
+   "sha256": "80bb6e2f54ffdce0a0cebd3c57fa961f91e46260125e34defb75a9a5cfbe3750"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Inside_Normal.png",
+   "bytes": 17225954,
+   "sha256": "5cf86fb966390a8863789659870dbc1c05c1a32f088eb66f406903e4fdcfa519"
+  },
+  {
+   "path": "textures/T_ElectricalPanel_Inside_ORM.png",
+   "bytes": 13941903,
+   "sha256": "1a5b9d9b4efbf5c5a58da5f4ba693a0ac7fa452a4c59cdb3d8085be00f08c3f9"
+  }
+ ]
+}

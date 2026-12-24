@@ -1,0 +1,33 @@
+{
+"sets": {
+"cabinet": "^(cab_|leg_|back_|ant_board|ant_post|cord|plug|twin)",
+"front": ".*"
+},
+"uv_scale": {
+"cab_wrap": 1.0,
+"back_board": 0.6,
+"back_hump": 0.7,
+"back_dark": 0.1,
+"back_(label|warn)": 1.5,
+"(cord|plug|twin)": 0.8,
+"crt": 1.2,
+"front_board": 1.1,
+"mask_": 0.8,
+"spk_dark": 0.7,
+"(ctl_plate|vhf|uhf|sknob|badge|pilot|power)": 1.8,
+"frame_photo": 1.8,
+"(guide|doily)": 1.2,
+"foil": 1.0
+},
+"bevel_radius": 0.0009,
+"edge_radius": 0.0026,
+"ao_dist": 0.1,
+"cav_dist": 0.009,
+"margin": 0.0008,
+"split": true,
+"concave_max": 14000,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"pack": "compact"
+}

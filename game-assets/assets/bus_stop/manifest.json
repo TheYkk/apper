@@ -1,0 +1,722 @@
+{
+ "name": "bus_stop",
+ "digest": "189b5dfeaad37a1bfc658ff70ff34bc81cab5f2a3e6fe209606eab108c83d908",
+ "total_bytes": 333295524,
+ "files": [
+  {
+   "path": "SM_BusStop.glb",
+   "bytes": 25952004,
+   "sha256": "3a015b0b50e16af411b140c6a5780ff38dc9b2d666e9dec4881114becd4102d0"
+  },
+  {
+   "path": "SM_BusStop_LOD0.fbx",
+   "bytes": 2668572,
+   "sha256": "cd6dd3f5323a3b340c90d7581dae46a9a83b9d566a3f2278c27a727dcf76c1a7"
+  },
+  {
+   "path": "SM_BusStop_LOD1.fbx",
+   "bytes": 1615292,
+   "sha256": "bd62ad8c2a4deef51f13ef98f2cf11e5bbe14e804511e6ed455b961bfbc64d40"
+  },
+  {
+   "path": "SM_BusStop_LOD2.fbx",
+   "bytes": 929740,
+   "sha256": "e4e9ecd0f646129ed8c2d30f21761d1d0d8ae3d60ea57afc1c734c9f68a25e9c"
+  },
+  {
+   "path": "painter/SM_BusStop_low.fbx",
+   "bytes": 2668572,
+   "sha256": "cd6dd3f5323a3b340c90d7581dae46a9a83b9d566a3f2278c27a727dcf76c1a7"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_bare_metal.png",
+   "bytes": 115818,
+   "sha256": "5cb3f8b8a13893529264b6567e07384fdd8f9f58cc977f2de561062db8d5c0fd"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_chip_rust.png",
+   "bytes": 124692,
+   "sha256": "65f3978fb7ea4571abcf480330b1d61443550cc529e96cbc10526b1a51abc159"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_coat_1.png",
+   "bytes": 129984,
+   "sha256": "7e64426cf23c53ec54f7da3f2af53e379f4486a742d2edc26bb7a2ac94554e0f"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_coat_2.png",
+   "bytes": 91875,
+   "sha256": "b962e486da687488901bfa78f830abf3f1c011cb4ea90b1795d888fe99273a27"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_damp.png",
+   "bytes": 216120,
+   "sha256": "767e47693aced0622bfd00fbb233853e045616b2a3b48f9fec1d2fe8b8ba820f"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_decals.png",
+   "bytes": 148739,
+   "sha256": "f30f886e0d11bd51fee68b6df59e3835d35924cb788ef7169e87fbbd9b35adc4"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_dust.png",
+   "bytes": 1193731,
+   "sha256": "20dd17e3ba3c2a65c4d47a08f4ed902be0de6588ad3d50db7b22c1a839f74575"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_edge_polish.png",
+   "bytes": 887847,
+   "sha256": "e10490c5c5748c577265716160c8f3b0108c2d08a801aa6f162ff675ea54e9c9"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_grime.png",
+   "bytes": 1884879,
+   "sha256": "4ed375f89f14e3a184c2fb5617e52b8dfa3f4fbc4b51c749ed5e57792e9ecc18"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_mineral_streaks.png",
+   "bytes": 230912,
+   "sha256": "8ad42296de4aeda119a1799e131b0776740323df5b5943342ce8296083fbc575"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_oxide.png",
+   "bytes": 800815,
+   "sha256": "9f4c11d4c59c22ec83d57d4ad2c43fae6ce4c483d8b2f0dcbfadc5d79738ab23"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_pellet_holes.png",
+   "bytes": 79974,
+   "sha256": "f0f2b92b5078ea485fdf503d02d793a20dbb33a2ba9893319930ee64b9f657f3"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_poster_fade.png",
+   "bytes": 286704,
+   "sha256": "c71aee3dbf652c198047a5a3aefe33b510a3d801a041943936b520aca3dff0c8"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_rust.png",
+   "bytes": 178082,
+   "sha256": "2dabffd8e0a701e9cceeb4b5d0d1030ddf44ecf7e5345c5e4d9ae9878e022eee"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_rust_bleed.png",
+   "bytes": 79067,
+   "sha256": "51fcf9302ed23bc98f2c74eb67da033fb0fc5879ea2d46db5ffdcf9fc6a58374"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_rust_halo.png",
+   "bytes": 203199,
+   "sha256": "26270248fb58c2f4dcf7fb286ee9f043f72cc53802641eccde18909f662455c1"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_scratches.png",
+   "bytes": 1362717,
+   "sha256": "31283d1868f12101ff1a732f15d6cf7edd93af6329325036f53c60d2494435b9"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_sun_fade.png",
+   "bytes": 528008,
+   "sha256": "3b52cd68587dec19f42a950d35b7d523007aacf6a3710063eedcb0db26be0d4c"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_top_soot.png",
+   "bytes": 299697,
+   "sha256": "b85c05af3705a852d3d43315d2bd1e4fc8b817214ad033c9400d9c95a787ca31"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ad_water_streaks.png",
+   "bytes": 1327245,
+   "sha256": "1667547afbb95630f2af5bd3a96b0d6c044ce0e357908b80cff570db85c72c77"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_algae.png",
+   "bytes": 1410046,
+   "sha256": "2efe899982e76b5e18ca8626af4607ba77055d180def80096960ae45059bd77c"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_bare_metal.png",
+   "bytes": 285180,
+   "sha256": "24cb5b62f27c62c6dd33ed62203538f4fa543967529e6fca78112545ec2595db"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_chip_rust.png",
+   "bytes": 354076,
+   "sha256": "f9ddd7a1163c43002d1bf788d43b660b3b9c7630db2fa18bc9f76fa4160dd562"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_coat_1.png",
+   "bytes": 375050,
+   "sha256": "057187c05525ff720af19d5a94e5c9f1a93a27b2a4bc7b1a66d13f2a7ef91038"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_coat_2.png",
+   "bytes": 311520,
+   "sha256": "2213dad7546ef998dc57e34d29455c8b9b5a1006baa88d3558b681624e9674ef"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_dead_flies.png",
+   "bytes": 79592,
+   "sha256": "fa20a34d6d02942f443fea3b1f87eaf53595eb448a5d674fe3d5880f95f8bece"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_decals.png",
+   "bytes": 95324,
+   "sha256": "850d7e050ab1905df0c14fc31af1217ae2f16a379264b5555d4d9fe5d3e9f34d"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_deep_scratches.png",
+   "bytes": 305082,
+   "sha256": "61479a96e949348dde84825131f97de1d41a0b0a2d9235768f0a6f70a2594c40"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_droppings.png",
+   "bytes": 83212,
+   "sha256": "010d4129e3c3ddd17a45e81db2b66a95fd8ceed50f14259345337098ef2f0e07"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_dust.png",
+   "bytes": 2152506,
+   "sha256": "717c58e843ba35cf4dd9273cd6581593767031a3f8323a110f5c93eaf227b0bd"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_edge_polish.png",
+   "bytes": 1131663,
+   "sha256": "0250097da76137a3b407418732a6c558b8f18a1714b95758bceb89492428caca"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_grime.png",
+   "bytes": 1682198,
+   "sha256": "629fc38a60e27c9093c87e9af0c1460de4b0239e51d73b0f9559bbdc671ccbdb"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_gutter_sludge.png",
+   "bytes": 183538,
+   "sha256": "60be25548df5389a50fdd7778ad9a996b2c70c11e4a260f51f9f028e6f84a9d3"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_mineral_streaks.png",
+   "bytes": 718008,
+   "sha256": "4570b87893daec53ed7bb6e517e5214bfb5dc8598a9bc8369045f1590ad517f5"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_oxide.png",
+   "bytes": 962598,
+   "sha256": "1acdcdbee527ba395357661221c08e610aa377c4e9687d16ec918d9b3e7b8529"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_road_salt.png",
+   "bytes": 388506,
+   "sha256": "e3488c6d05483e764384d2f6b547a6eebfe0886ce3693ad01ae545146eecd205"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_roof_silt.png",
+   "bytes": 765891,
+   "sha256": "590e49d295709ccab083ae78483869e985087b555f5991b7c34dfe464f15758d"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_rust.png",
+   "bytes": 619302,
+   "sha256": "6d89ee50c62fdd402b80b6058830a10a39837e870f506052edfd60873f4d7e70"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_rust_bleed.png",
+   "bytes": 129267,
+   "sha256": "ac22aa9aa9d386abed6aead27cbb13ccbc397e8834945242f1e295951cf26ef6"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_rust_halo.png",
+   "bytes": 618611,
+   "sha256": "f67690e3e0154490c270bd89b07fd0cacab35ffa383372690010d3db67b44282"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_scratches.png",
+   "bytes": 1185550,
+   "sha256": "ba7fc6832542d5d2042cbfbd6db832c4e236f07a339ba6cbfc461fd15d90f630"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_solar_dust.png",
+   "bytes": 184477,
+   "sha256": "bc40770c813adf905021f45db27c1e2a70e608f6994efcf7763f32d45787b1da"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_solar_grid.png",
+   "bytes": 84354,
+   "sha256": "f0d2bcde48f039d5baac508f473ed7d3314441eced1340fb48aca5a7ea0bc8dc"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_splash_dirt.png",
+   "bytes": 1297936,
+   "sha256": "0d5887e594cab0dc0983c96826466b81e09651bfbd9e1f9e20f8f2a83c3de38d"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_sun_fade.png",
+   "bytes": 1064768,
+   "sha256": "fad348ebab8ab4636374ed5482532bdec1521cc22b0ab057ec6310dcb3ff46d8"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Frame_water_streaks.png",
+   "bytes": 2215244,
+   "sha256": "9ffbd27132ad374ddd6ccf24757e850c3031d04dfe9cd71e2457e08d63788c80"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_algae.png",
+   "bytes": 882656,
+   "sha256": "0e23f04f2eb8cf9c9a74bb0478eac15357d6f907a990b956959172a3b3c5f1df"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_cracks.png",
+   "bytes": 128382,
+   "sha256": "c842a766759a878e6c44219d4422c08b5a91e25cbb5ebd02022957a2004129dd"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_decals.png",
+   "bytes": 154704,
+   "sha256": "8e7f53597f93c88a68f33d01e9c437cc35b1187925a1f66c5573067fdeaf4fe5"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_droppings.png",
+   "bytes": 82862,
+   "sha256": "126a7e73e6147fb18f025d56d9649fb2d13d8e55a8033a1db0f042464167d161"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_glass_dirt.png",
+   "bytes": 3322599,
+   "sha256": "34e6a51ec56fec66d3e140cd8ca3a7d5df0afdde45b41045460fe3fa366db284"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_leaf_mush.png",
+   "bytes": 101766,
+   "sha256": "f8e5dbd7d3020a648148b11b589e03b43349b2ea866bbb73c22a104dc4202bc9"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_roof_silt.png",
+   "bytes": 554229,
+   "sha256": "2cd4294c3f681c9627faa78b5dd7db17b86f5618523b4b2cfde5a4759147a432"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_scratches.png",
+   "bytes": 3001802,
+   "sha256": "a811f37b37d620d120b9576d0d2d2ee845e04efe4a325cbcfcdc08dff09b26b6"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_smears.png",
+   "bytes": 150768,
+   "sha256": "6b003630c6cdd9c0f8b1883a558bdaf7fc37d90466714ccb19a9a769e4356500"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Glass_yellowing.png",
+   "bytes": 525780,
+   "sha256": "a6d2bc822145e484af098969151bce762013b50831ec611d210e2e742197d8a5"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_aggregate.png",
+   "bytes": 1777452,
+   "sha256": "2e77eb49ed60969645a6e693ab3fa7ddfd96f468314dcbc4eb49e7396fd6b452"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_bare_metal.png",
+   "bytes": 150708,
+   "sha256": "051190e3e796314ac2c8f9ceb1bea0058d7adbeb1cf6cd3795944aa97f86dcd8"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_blister_dirt.png",
+   "bytes": 387363,
+   "sha256": "e9f3729574b90059edc1051bda043e51385cd64004200655a0b74170d48a457c"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_blister_wear.png",
+   "bytes": 240887,
+   "sha256": "2936293747457e170fdca8f3e0144db411622c198c5488c7e5bf6d2d591a3509"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_chewing_gum.png",
+   "bytes": 89828,
+   "sha256": "53f199e44fa66b2f7db56228025cb6fcbab4fbcdd7c7c37da5b8aa9770b2ad6a"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_chip_rust.png",
+   "bytes": 174019,
+   "sha256": "998967a50c9dcb2788a4bdb450b665504020caf6f45aa58911b4a0c6ed448e8c"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_coat_1.png",
+   "bytes": 162530,
+   "sha256": "a95bfdc5ee5806b8a387bb582e67c256cee280c3887b563e6b50f0a285c78ef0"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_coat_2.png",
+   "bytes": 154420,
+   "sha256": "425950e918cf8e0050e10e895b206f689ed569a5f81b818b2127059f95cfe678"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_cracks.png",
+   "bytes": 261704,
+   "sha256": "d67686fda85e2f7be9b9fe170345ff1e13f1b42bca99689d5f283f4d4e7eca9b"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_decals.png",
+   "bytes": 100618,
+   "sha256": "b49b0acc5230eb1bb789ff17de2c17df488a590f8e0e6070de599a2ce3550d26"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_droppings.png",
+   "bytes": 80200,
+   "sha256": "6f2dda7fcc3d906bf68562743f234bc681ee1515cc0e6dc776c8f369acdfed66"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_dust.png",
+   "bytes": 3578743,
+   "sha256": "4a4ed6a79185b38b08f75e96cfd5cc9530a6718892db14b844c5078fc2d1aaf7"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_edge_chips.png",
+   "bytes": 708414,
+   "sha256": "70eb24216210f23998f6a7bf723102c106d1af437b53bd8f3cb1c9568ded7489"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_edge_polish.png",
+   "bytes": 174939,
+   "sha256": "ac72d60d49bfe883b1b6504ed56bf5c36fcfc4ce712779abd8ebbd9ced2f3868"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_foot_grime.png",
+   "bytes": 1119568,
+   "sha256": "8fde0996d3ead85e122fad087f038396dd951379b36cbba6e157c1f923d8a18f"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_granite_flecks.png",
+   "bytes": 345280,
+   "sha256": "c0f92c6a877c3d132d162f36a308c706af5de6fb1ca0e6eb05ef2ee26eedfc9e"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_grime.png",
+   "bytes": 1733138,
+   "sha256": "d96ec7a0c6fbc0ed282cd556df19296793576e1d0af2dbdc5e5fbf7d09198831"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_leaf_spots.png",
+   "bytes": 150354,
+   "sha256": "f84177e8c2378b04670102ce3dc093088f303f50b567118d5ce7ed6546648c5a"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_leaf_veins.png",
+   "bytes": 159054,
+   "sha256": "0ee286b7990a084188e73b15345532635cf376a87f056dbdbbb52920cda0070f"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_lichen.png",
+   "bytes": 306825,
+   "sha256": "9d6f179d93245b8f6b3c849b16d61f559f0c973467d7ce55cf1ecefa69b9772c"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_moss.png",
+   "bytes": 1822511,
+   "sha256": "0a4b96fe654ea0851e0c15956dcaabbbfa66f061ccf47dbdce3ffb3a8488ea9f"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_replaced_paver.png",
+   "bytes": 94610,
+   "sha256": "fe90e644cec77f931f6044d44ab4880773b0dfa666e3ee5999024054d8e02b72"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_rust.png",
+   "bytes": 245429,
+   "sha256": "c4d8bc2183591b17a3c7b53f7aca4906105070eeeed7bfb6dc6002e73c65b4b2"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_rust_bleed.png",
+   "bytes": 231083,
+   "sha256": "b091ca54b6c37e3aba5ae5f12225c5519bf562443baf06636428d1512802a0cc"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_rust_halo.png",
+   "bytes": 180137,
+   "sha256": "32e04ed4ecd3696d26519d89f171a97b8bcd71628bcd53db61a9200e61f67a7a"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_seat_polish.png",
+   "bytes": 188422,
+   "sha256": "3a767a421c2f9dd697f78a6a47227e6a0c43526bf2c26f212c0eb5e3d221da38"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_silvered_wood.png",
+   "bytes": 826285,
+   "sha256": "c2f48cbf97bccf6208074d9ca2e8c9cc57a9600e38495cb5bbf264cfdcefc128"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_stains.png",
+   "bytes": 110455,
+   "sha256": "990461b1ca77a7d588950128f0672eae1c014036ce957f3f615eda9c96aa8170"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_sun_fade.png",
+   "bytes": 217737,
+   "sha256": "9df5d19f4d620a7b7626ab1603d1d98d8e5bde1d2564400704e401ab9f50065b"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_tile_wear.png",
+   "bytes": 406258,
+   "sha256": "b1044a6db1a34f52285fcd10e0888a8634e0f76951437e5b6b154e4bb5590cba"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_tyre_scuffs.png",
+   "bytes": 202065,
+   "sha256": "0df630b1f19ca774b3da171ef88524aa1b541cee84a5144fb13f7311aa79617d"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_water_streaks.png",
+   "bytes": 252616,
+   "sha256": "472953a5e78db3c8e4c466fde8a1a62d4e152aa7130e3e5e280796b24daf4277"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_wood_grain.png",
+   "bytes": 950242,
+   "sha256": "d7d9c7ed0418ed4778072c08d21b3fd7df4cca4451c15b91931f08971ac0394a"
+  },
+  {
+   "path": "painter/layer_masks/BusStop_Ground_wood_splits.png",
+   "bytes": 263124,
+   "sha256": "fffce7c0824a0a3b8ed99cd02b9411c8290e5785b28cf9cee04f619890e6ca7f"
+  },
+  {
+   "path": "painter/mesh_maps/ad_ambient_occlusion.png",
+   "bytes": 2806132,
+   "sha256": "eccf8acdda5c495e69cbdd52be5ade17a84f050287f6375f55b6764640c9b837"
+  },
+  {
+   "path": "painter/mesh_maps/ad_curvature.png",
+   "bytes": 2315656,
+   "sha256": "73803d97fc7ec34d9632bace321d8456d4becd2eb7fbd4ac37c28334369d90a1"
+  },
+  {
+   "path": "painter/mesh_maps/ad_id.png",
+   "bytes": 285458,
+   "sha256": "f028690d95ad64e2b020f2e06832e3531f89e7c876e9e023bd7f265cd3aa99cb"
+  },
+  {
+   "path": "painter/mesh_maps/ad_normal_base.png",
+   "bytes": 3271577,
+   "sha256": "b67bee6ca09e79eed4ebf28fadc6d0bec7ca6feb2adb83a972ffe377d212ea2b"
+  },
+  {
+   "path": "painter/mesh_maps/ad_position.png",
+   "bytes": 486356,
+   "sha256": "6562fec0634970409dd4a6533fca4f51ab9c2025be737b708bad43d22de65c55"
+  },
+  {
+   "path": "painter/mesh_maps/ad_world_space_normals.png",
+   "bytes": 645954,
+   "sha256": "ad19fd58a10faf1d548aa4836c67d4e4c193a3da67562b7701952f7055f8f5ab"
+  },
+  {
+   "path": "painter/mesh_maps/frame_ambient_occlusion.png",
+   "bytes": 3387986,
+   "sha256": "8e3894532d2dd6c3edbaea77a64b6306c4ebe09e881c2988590df9a8182659d4"
+  },
+  {
+   "path": "painter/mesh_maps/frame_curvature.png",
+   "bytes": 4074409,
+   "sha256": "c881cd6bbeb9f6014cf9088ac5acbc25023dc4b2f5a422602502a24299f9fa3c"
+  },
+  {
+   "path": "painter/mesh_maps/frame_id.png",
+   "bytes": 289211,
+   "sha256": "b27942178a8469d614814f96452316166370a2738bc90a7842660839ecf3ccd7"
+  },
+  {
+   "path": "painter/mesh_maps/frame_normal_base.png",
+   "bytes": 5776907,
+   "sha256": "784f526f67d2cf5c322c853db62fdae2c60256f7a8b9db704fc4172ebe70a35b"
+  },
+  {
+   "path": "painter/mesh_maps/frame_position.png",
+   "bytes": 623715,
+   "sha256": "b24a465fab636b39525356e19d7bb658f2a481e48b3989b9c1a50a25ff4b9b10"
+  },
+  {
+   "path": "painter/mesh_maps/frame_world_space_normals.png",
+   "bytes": 972657,
+   "sha256": "bb7d9f4e2ebf2d18171e06acea77cd32037bb9984d9494da68b9b97a6e35fbdf"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 3382852,
+   "sha256": "cfa0090d0ddf91e58ccffcbbab187c5bab2d453abff540dcc0e4af85fbed5419"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 1267334,
+   "sha256": "e67375ca27787abc27cb0df65eb0e47e27929f26f52d58525129e93b013e03f5"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 251466,
+   "sha256": "484596c01899cdcf0cf4f0794cc44b96ea36d7745c9fea0ab472f6d0073fdbfc"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 2254101,
+   "sha256": "55591c89a29403ac161ff5dbc1af459b6cee7d24df614f9f77a8f5e0c4c07846"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 313331,
+   "sha256": "02b216c9e4a1a28308ebec01e48773555a273d3e0e0c0f53d1294fba716fc2d2"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 341899,
+   "sha256": "e80c65cab36222d0e7f5a4936dfe04ec0cb03dab7ac658207fcddc0fe8b78a59"
+  },
+  {
+   "path": "painter/mesh_maps/ground_ambient_occlusion.png",
+   "bytes": 3815456,
+   "sha256": "15df4e28164db36fa5eed7c3b9a05ea5f7431f3b17d60c9c4f7ce15174e69a7c"
+  },
+  {
+   "path": "painter/mesh_maps/ground_curvature.png",
+   "bytes": 4370510,
+   "sha256": "c93fe9171e95063b8410fdcf7d7d99d8f55d7b205fb7f474ff97a814643dfb70"
+  },
+  {
+   "path": "painter/mesh_maps/ground_id.png",
+   "bytes": 308827,
+   "sha256": "bfec73266290f4e296775b4a99ddb122c318fd6b41717a103fb3a816270b4504"
+  },
+  {
+   "path": "painter/mesh_maps/ground_normal_base.png",
+   "bytes": 5502593,
+   "sha256": "7eceb606f3f461aa329490d741b06be0ef70cf0314b516f1422077f1055e4b09"
+  },
+  {
+   "path": "painter/mesh_maps/ground_position.png",
+   "bytes": 722112,
+   "sha256": "4250f9265b8383cc686558c2a3a83a26b1547dd4d5198b676e7d0a00f548a80a"
+  },
+  {
+   "path": "painter/mesh_maps/ground_world_space_normals.png",
+   "bytes": 1769066,
+   "sha256": "3595c25e7df58abf95fccb1960867102b42e9b6b25512453156f298ec8ddeec2"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1434218,
+   "sha256": "ef3d792a0340ac7f3beab07b5473839b510a3c544ce8a75bcecb17bfe0ef4b88"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1284926,
+   "sha256": "486b3bebdbdaf7737d54c2f48a91a24c2e5291013a7322c7c471bda84a9e556d"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1249999,
+   "sha256": "f3fcfe9b8911ce0014f3606e93ea1bb22d236b4a8d277c434ab283cdad2a869d"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1352613,
+   "sha256": "441a0127fb6e68b655a63a8fdcb09fbf0b2d58f5a413d01f2c13797a3849e420"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1561059,
+   "sha256": "ef8d371b1d833dc678cb18539381ec8962fd31424b28ae7bbab777681feb8eda"
+  },
+  {
+   "path": "textures/T_BusStop_Ad_BaseColor.png",
+   "bytes": 9009788,
+   "sha256": "c5b19bfd4f84ff9eb1e0129c458ae8513e7a6992687f0a6063d907cda1724a29"
+  },
+  {
+   "path": "textures/T_BusStop_Ad_Emissive.png",
+   "bytes": 995474,
+   "sha256": "8cf9e683c7b76021189b34e91c0455f4477942cb5bc5e924025d287641d9f3f8"
+  },
+  {
+   "path": "textures/T_BusStop_Ad_Height.png",
+   "bytes": 10243249,
+   "sha256": "add2c73f674bfd65674c010054631659ff2fad8ad81209e1c640f2b8203e9148"
+  },
+  {
+   "path": "textures/T_BusStop_Ad_Normal.png",
+   "bytes": 6069160,
+   "sha256": "cd755cb3a851f404ce96f044512c167eb0863f30cc12bf74d7758470148ed6fc"
+  },
+  {
+   "path": "textures/T_BusStop_Ad_ORM.png",
+   "bytes": 9495514,
+   "sha256": "a3aff1c3ba1a8a142b067ddef8f64cdb3d3e275119a44ff39ab0d7c1a989c406"
+  },
+  {
+   "path": "textures/T_BusStop_Frame_BaseColor.png",
+   "bytes": 11051494,
+   "sha256": "b251989b045b797da8670c90add09a306e1cbfbc92a119f55cd5dded94a8a9ad"
+  },
+  {
+   "path": "textures/T_BusStop_Frame_Emissive.png",
+   "bytes": 231140,
+   "sha256": "a318b28d17f17d8f5c10fd50fe84231a7671bddd1afb304adca6382f938b3355"
+  },
+  {
+   "path": "textures/T_BusStop_Frame_Height.png",
+   "bytes": 13465371,
+   "sha256": "e4cd946457a9c13fb81a8cdd0b00fac58767ad7537fe38a68de6cedd7d2e541a"
+  },
+  {
+   "path": "textures/T_BusStop_Frame_Normal.png",
+   "bytes": 11111040,
+   "sha256": "8ac0ffe28af6c0b0cefcd1f6593abfa754a562076eeae89dc3d26f9fc8ab48e1"
+  },
+  {
+   "path": "textures/T_BusStop_Frame_ORM.png",
+   "bytes": 12263707,
+   "sha256": "da2c7a16d0a17f4f152c841912f3270e537002090946958988410855dd25bd1c"
+  },
+  {
+   "path": "textures/T_BusStop_Glass_BaseColor.png",
+   "bytes": 13629907,
+   "sha256": "8c21a62fcf260675dee0fe47b1bde12b1c06bba51ff2aa32c71d664f94e61071"
+  },
+  {
+   "path": "textures/T_BusStop_Glass_Height.png",
+   "bytes": 4675169,
+   "sha256": "56004616b217a542e02e03504d46b55236a54a88ce1bfc2ea2a663ffa8b84d08"
+  },
+  {
+   "path": "textures/T_BusStop_Glass_Normal.png",
+   "bytes": 3301183,
+   "sha256": "8bcd92e42e24b9f7fa7fb3586060f298100d985094e06d92d75760fc319d11d6"
+  },
+  {
+   "path": "textures/T_BusStop_Glass_ORM.png",
+   "bytes": 12644256,
+   "sha256": "705921575caa3d2e6504e7a8f0b97213e24b604388b5f0700c9e240239cebb14"
+  },
+  {
+   "path": "textures/T_BusStop_Glass_Opacity.png",
+   "bytes": 3646764,
+   "sha256": "b5c39cce7d3405835c2c9bd71a6a2d55ab15723d5202bd7a01a2d1dfc96e68cc"
+  },
+  {
+   "path": "textures/T_BusStop_Ground_BaseColor.png",
+   "bytes": 16329848,
+   "sha256": "1bdb108c3e7fa6665c0643cdf01cb872aa834db4c0dcf1f30b7f22d2861e2b50"
+  },
+  {
+   "path": "textures/T_BusStop_Ground_Height.png",
+   "bytes": 18426839,
+   "sha256": "9b7f679b88ae09ca891a420356a3095debbaae2924c6fbfda7a804db90c8c8bf"
+  },
+  {
+   "path": "textures/T_BusStop_Ground_Normal.png",
+   "bytes": 18652774,
+   "sha256": "c9abeee7718101dc585626cc95ac5366ce01c95cc1a3477c7b4b9e186168dc23"
+  },
+  {
+   "path": "textures/T_BusStop_Ground_ORM.png",
+   "bytes": 12494117,
+   "sha256": "32e6cee55b5fc368a8135b6bd21127514c239df72c7de71920d09754b883e731"
+  }
+ ]
+}

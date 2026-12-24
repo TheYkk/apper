@@ -1,0 +1,552 @@
+{
+ "name": "microwave",
+ "digest": "ff9482ee766cff9f6806eaf55eea11a75334b940d9a19a2ad05d636deae6bd28",
+ "total_bytes": 181864819,
+ "files": [
+  {
+   "path": "SM_Microwave.glb",
+   "bytes": 12482572,
+   "sha256": "3fd6c9837e5f3f9ef242157a572aa6b23d0582fc046d52fda1c07858391b9723"
+  },
+  {
+   "path": "SM_Microwave_LOD0.fbx",
+   "bytes": 1429260,
+   "sha256": "c364ff21537dd059c87949325b8d2314fc31d35a35ee64250f96d298ea00d001"
+  },
+  {
+   "path": "SM_Microwave_LOD1.fbx",
+   "bytes": 966444,
+   "sha256": "7216cb91473a18b2229e3c3a8fa00e5e66164721cbef36a2e36e2869d1a372d8"
+  },
+  {
+   "path": "SM_Microwave_LOD2.fbx",
+   "bytes": 567388,
+   "sha256": "2548f5bfd2df22cd291d4e613b703a4a1d9f313ae6a78cbd1188895ec80710f6"
+  },
+  {
+   "path": "painter/SM_Microwave_low.fbx",
+   "bytes": 1429260,
+   "sha256": "c364ff21537dd059c87949325b8d2314fc31d35a35ee64250f96d298ea00d001"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_badge_engraving.png",
+   "bytes": 85304,
+   "sha256": "5a75e67b1481a861fd6877cac7174d16a79f899140d35c928694b020b277c7a5"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_baked_grease.png",
+   "bytes": 926804,
+   "sha256": "b4bfd12042378b5bb83a91844c41dc53280e4065184d123b073d770a009fab15"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_browning.png",
+   "bytes": 429391,
+   "sha256": "303c0896fd735001da45ba83f36924816232acc757bc7fccda21ba82a79a2ddf"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_char.png",
+   "bytes": 470173,
+   "sha256": "1f67bced8d8aafa6e7b4512c80cdef8ed748a374fca63becc1661204daf4a45e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_cheese.png",
+   "bytes": 230220,
+   "sha256": "d2f67fe5460ab8960210d806a88f8c518446a9efc7d35deeb1c03347eedceba7"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_cheese_blister.png",
+   "bytes": 160957,
+   "sha256": "ae535dbfa08db7e116e664b88c9ccbb1c86bd101de9528c2eefe860db0a24869"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_china_pattern.png",
+   "bytes": 110806,
+   "sha256": "5b051c2f784e63c7b150fb9f62e86a279e55280fc2f4a24b27d3051304056670"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_chip_metal.png",
+   "bytes": 85474,
+   "sha256": "4e5e984c2d6aad42aa43b87fe3a39a23739cc7ddde54c7ba0048b702f59201e2"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_chip_primer.png",
+   "bytes": 86692,
+   "sha256": "f60f91025b7be9680179cce911a278633746ee327c130ecdece098f4366ee7c2"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_chip_rust.png",
+   "bytes": 84926,
+   "sha256": "a202f404c58500f035e137f6e30f867981f6fc0c3fca2905dc02b52aa3d49f53"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_chrome_pitting.png",
+   "bytes": 191165,
+   "sha256": "1d7450459cd72d734b5e3cbe47c9ecfabb7e0be5484d494e52639f45ae81e50b"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_coffee_drips.png",
+   "bytes": 92802,
+   "sha256": "93f30025087d7a4cfc7fe9402ae2e62ea436f6e7d4f96a363f530c74322ea543"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_cover_wear.png",
+   "bytes": 79050,
+   "sha256": "fdc596529a83b3391a4ffc9fb786ddc42ae6fb4b138108b274cf6b115e586a35"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_crazing.png",
+   "bytes": 132419,
+   "sha256": "94f0b6aac320fc4ed7d24ef834240d9c0107efb4ae8385de16999154b5d8390b"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_crema.png",
+   "bytes": 105829,
+   "sha256": "8d809247f459b08d24235f128a8a468603193b6ff67f193e0b4059ebcd914e38"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_decals.png",
+   "bytes": 85111,
+   "sha256": "d1ded6c20a0e8e03d0e6eb7fe20659828eaba006080d8c8199b272de78c25cbe"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_display.png",
+   "bytes": 80095,
+   "sha256": "63efcccdfda525f883354cfc1d75a7208d46c22ce721a6d680ecf7222b7a7ef8"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_dust.png",
+   "bytes": 1192659,
+   "sha256": "1db4cb93e7bc353a23329c815118ace7e01f3acec71ad5ef53bcdeb1fb543a4e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_edge_polish.png",
+   "bytes": 967149,
+   "sha256": "f5124b6cd8ddd29b57c9ce593fb91ebffcb75fb72ff45435a540d799ef2edf06"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_fat_flecks.png",
+   "bytes": 113322,
+   "sha256": "2e3f91b268ed85dc40ed0f9fff8e7ec2ab02aa7c5e7511d011320314708e239e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_flour.png",
+   "bytes": 165365,
+   "sha256": "fd62012a61d6d7d600899df78b382f1d38ad6f717b319e1532c91d2d46ff32e6"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_food_drips.png",
+   "bytes": 83858,
+   "sha256": "7b60cba0e2cf30cfb0593ebeaa2fe241ea57eaa681e33e2f4210bfa116222dbf"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_food_splatter.png",
+   "bytes": 359436,
+   "sha256": "d762fa77afe973b8c37b578851891f8f000679aa65870f611257a26233b3cefe"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_grease_splatter.png",
+   "bytes": 158888,
+   "sha256": "900c20e5f801fa6b6fd9da95fe3758b5a16bcd96eff31327b1e0f1860f85ce46"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_grime.png",
+   "bytes": 1711616,
+   "sha256": "71d6d293bfef1d3356ab788a7263e4faf9179a51e2c487cf2403b8dc1cc3816b"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_hand_grease.png",
+   "bytes": 761621,
+   "sha256": "4359e5b749de8433ce8f505a1d3e9b7774477390feb9d572b34eae285cb10983"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_key_print.png",
+   "bytes": 100863,
+   "sha256": "cc28985acfe8e44a8517ce64d39701ccffc19d631a09630d18588503b67d684a"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_mica_burn.png",
+   "bytes": 118702,
+   "sha256": "cb60c4e4cda5ff6a0ef122b56b486f3647c47c76be63eee89155ba9901155b38"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_oil_sheen.png",
+   "bytes": 105584,
+   "sha256": "9c91f42565d48291b0ad4c09940d3fc2d2dcaffd2283254309a2845e2d002e93"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_oregano.png",
+   "bytes": 111459,
+   "sha256": "6601787998cbbdaf6b0bf9eea8e1980c3158c17d81218d50aa271e66f419391c"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_panel_print.png",
+   "bytes": 90025,
+   "sha256": "940b6fb4b5040238cd2e101d3c05901327bf720b055074d5d8bdca96f37093cc"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_rust.png",
+   "bytes": 80994,
+   "sha256": "eb1fad2329d401447f51e7a1bda8988e886262238735f7074519282f3dbfcf6a"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_rust_stain.png",
+   "bytes": 86018,
+   "sha256": "1899736751d57c080712cc61540086a43a0c17b38b825a7649674307e30d2f49"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_sauce.png",
+   "bytes": 91157,
+   "sha256": "fa9f86c7fb007b1c64353a893e9e93d679c1134d31e166eac9f03fe6fee049bf"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_sauce_drops.png",
+   "bytes": 143891,
+   "sha256": "0fe0f858e201e1199ade1941c56d67c8cd239462ee8439e45d39be26abc5c3c0"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_scratches.png",
+   "bytes": 1108969,
+   "sha256": "cc5ad0aaea40377b3c4e4ca8438acc21d51001e15f01b11ef39cfa898f23ba04"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Front_yellowing.png",
+   "bytes": 268284,
+   "sha256": "f340a1751143834a3d4aafbc998d434bfffe3b648933cfb2d348adff0bda7b3f"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_baked_grease.png",
+   "bytes": 347220,
+   "sha256": "1b13fc953a7356106f44a716b98a3504d5013438cb8a773761044c4f537b1501"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_grease_runs.png",
+   "bytes": 101966,
+   "sha256": "6b09f7dc3cf1c91d2060d78f4bffdf24884c8b016ba2f7bd3724b4deeaa5a599"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_haze.png",
+   "bytes": 391963,
+   "sha256": "f22e230866f30272459f285b9d0d09e7bdda4597afa51f3f9bb7996d2d56792a"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_print_border.png",
+   "bytes": 90961,
+   "sha256": "4f301232182ea79d5414067bcf3f7a2b4e58d8387c1eae7c80498705484cb0d3"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_scratches.png",
+   "bytes": 296143,
+   "sha256": "64d2bb8c5d186f12bc4386a8f0fcc71582ff2b42dfcf69580094ce360a1b0a1b"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_screen_mesh.png",
+   "bytes": 639696,
+   "sha256": "95c83a6e5a251a65eb9e83da3c476ec155645579f41339e7ce25914d920d5d95"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Glass_splatter.png",
+   "bytes": 153699,
+   "sha256": "a827fb181e5d448fc0572c7a2ae4ccd61a565239cc1a185a01d5d8ec0421a5da"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_book_art.png",
+   "bytes": 92500,
+   "sha256": "541998550f375386ef3a34163378a786fbe9665b454dc6e332e46031453011d1"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_chip_metal.png",
+   "bytes": 127894,
+   "sha256": "c690b97f683984fe95b64b2acac468bafe28ff8cb2c60c52c643a913275e5735"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_chip_primer.png",
+   "bytes": 132695,
+   "sha256": "ddf4eb2971499b93652d94f43e97758dc4cc3c5a78ae6fa9199858d4acc7165e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_chip_rust.png",
+   "bytes": 132221,
+   "sha256": "77b7c00cf189d4eec83f95198a1f6445414ff3d2d869eb8736ed636d8960ba80"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_chrome_pitting.png",
+   "bytes": 119436,
+   "sha256": "bb54af437bad64a6fbd691f23736718f1964dcb7ba42f34994dc2e87c477c7dc"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_cloudy_varnish.png",
+   "bytes": 503994,
+   "sha256": "24f1dc41b0f6e96668305d4f1d877826c18aef898ad565ae1ff977878ec0ea78"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_cover_wear.png",
+   "bytes": 140876,
+   "sha256": "c49fcf19153d9c1fd4f5112bc8ff851b8debea0b767c91e2b9664cbdf60874f9"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_crazing.png",
+   "bytes": 79050,
+   "sha256": "820fafa4032b126c621f3a45037109a77360fbeba13eb7eb8b773c68ebfd90e0"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_cup_ring.png",
+   "bytes": 102920,
+   "sha256": "b8276037f5e51a7148e97735e1aaf646db6f5a634fa350c47bbd7802b1803c54"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_decals.png",
+   "bytes": 89128,
+   "sha256": "1d3da4217d522281dcd5eb3f859ee492ebe8580ee9eff584f01d6965fdbf615a"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_dust.png",
+   "bytes": 2451148,
+   "sha256": "e9ef65f8d6f099441e19c56edd083cf59fd346aab258a3683495d7525f6f896e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_edge_polish.png",
+   "bytes": 921273,
+   "sha256": "981b18fc271d1be9fcf5e54591fcf989d2376b3cb01058a155f9f786d6325525"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_grease_film.png",
+   "bytes": 675632,
+   "sha256": "84162034b57c5fee95dceb4e29fe5715dec6defa07dd76e32bba8102bb8122d8"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_grease_splatter.png",
+   "bytes": 195141,
+   "sha256": "fd2829bae33eae0e200216405472d69d0a93ec0cc3cfbea6b26fe2bb4dfc2288"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_grime.png",
+   "bytes": 1627242,
+   "sha256": "e0c43e72ed811ea86d192d53e158831aa6c03d1a0e22c9760208fcc5bfd4c212"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_labels.png",
+   "bytes": 100752,
+   "sha256": "9612b7d6064a7bd234ee7bf38ed1c1e1475b6d78f5b32e0eea07d587a6cac44a"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_lint.png",
+   "bytes": 728886,
+   "sha256": "f9fa590cd871c6146b40a5e5ce4998fa8768f70e9cecfa2d73b6309108f61753"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_rust.png",
+   "bytes": 690373,
+   "sha256": "6b16fc0ac486d84a7b3d4d5a25f5a47572f9cd6e4df0b9627c4ae17599a75e7e"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_rust_runs.png",
+   "bytes": 92009,
+   "sha256": "cf5fe41de4ad45be389d2413889d4d568f0265e77825a5243ae37e0cabb116f9"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_rust_stain.png",
+   "bytes": 114192,
+   "sha256": "a5753ea27094ca8d789b9065db397e157b8b4c4949c2fbee2c43694bf8afb846"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_salt_grains.png",
+   "bytes": 82704,
+   "sha256": "4e9a0d510a962ebb812aa31a1a7bf2562f1be52254abcb5eb0570539a7baa2a0"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_scratches.png",
+   "bytes": 1634789,
+   "sha256": "0689085d4b29a5d0abc33fd815bdfd8242d24d046950aedd93b9347177a015d7"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_vent_grime.png",
+   "bytes": 332575,
+   "sha256": "9dc2c6148c940565ba6bb769a958681a0264be4aaccdd1238e5f19e75678233f"
+  },
+  {
+   "path": "painter/layer_masks/Microwave_Shell_yellowing.png",
+   "bytes": 79050,
+   "sha256": "45d867658dc003f713d80d720fb5141b10fe476c6ef4960f8d4269fd52490fc5"
+  },
+  {
+   "path": "painter/mesh_maps/front_ambient_occlusion.png",
+   "bytes": 2605675,
+   "sha256": "538ac6142bb1b07fc5a1eba40616e88254ceae80274443838fb808a8c6436d4a"
+  },
+  {
+   "path": "painter/mesh_maps/front_curvature.png",
+   "bytes": 3583693,
+   "sha256": "517108c37edc3e8feb80b971a7c1d11ffb95ce28e993d468ba84c233f00244c9"
+  },
+  {
+   "path": "painter/mesh_maps/front_id.png",
+   "bytes": 329163,
+   "sha256": "b3cad480da78a77e968f08d0cc7902bfd0bd1bb9aabd1e2dab3a62d6405e4fc2"
+  },
+  {
+   "path": "painter/mesh_maps/front_normal_base.png",
+   "bytes": 7141513,
+   "sha256": "5170da3bb7d9d9d1e6123b0680fc4f768c4b0084bf74b7a478c514bd49a425c4"
+  },
+  {
+   "path": "painter/mesh_maps/front_position.png",
+   "bytes": 1596758,
+   "sha256": "43466f86488b90e1f32be1765a2ac0651827694b2cb4de77442c1d2108e00330"
+  },
+  {
+   "path": "painter/mesh_maps/front_world_space_normals.png",
+   "bytes": 1743997,
+   "sha256": "184a40b09216c66672e0ec3ef3b649107be0261c8c3ef5eb92e6561a9b750e7b"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 888547,
+   "sha256": "e35b9b605af59da1fbb719bd64acb0f4660d7c0845086bd15e7bf56b2ca84ad6"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 359197,
+   "sha256": "79d2abc3579e4ab001a5b78bd468ceb4ae734627b0cf6d17adf196e596170dbe"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235421,
+   "sha256": "f3a12679ee1ac39dabafeae9caca2f0f54ac45403ba04075c99c88eed721aa1b"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 520057,
+   "sha256": "9f3835a33a66bb35194384f1ebcbfcaf26fe17382f9e3926863e4fe9b1d6fe4e"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 316589,
+   "sha256": "c939d54222d364e7e69622a9cacf4e1d22e7b7659211aefbd5b3dc4f696cf4da"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 260354,
+   "sha256": "f2e215df4fa5ca8a730d02be69a73b08a01ebc0e0755de06dc01602e33b16cb2"
+  },
+  {
+   "path": "painter/mesh_maps/shell_ambient_occlusion.png",
+   "bytes": 2156386,
+   "sha256": "fcae18fe2cfe51afc8cee54839bdee9ed6410beac5619cf864bf9d9c53203c7e"
+  },
+  {
+   "path": "painter/mesh_maps/shell_curvature.png",
+   "bytes": 2997789,
+   "sha256": "ff39f3e2a90fcc2eb4b4108c812a2f532fbda48f96260ca2ad138f1240a905ba"
+  },
+  {
+   "path": "painter/mesh_maps/shell_id.png",
+   "bytes": 284726,
+   "sha256": "84bcdba3ba85e0a2e0a3aceb69616eb9d591670c77d633cc9e53e471b5aed56f"
+  },
+  {
+   "path": "painter/mesh_maps/shell_normal_base.png",
+   "bytes": 5817068,
+   "sha256": "f66f31618402e48c2fbc0e5c2a54ebb9f23ba42f30626bc544f6be144b426776"
+  },
+  {
+   "path": "painter/mesh_maps/shell_position.png",
+   "bytes": 834981,
+   "sha256": "eeb29ed347840c196536e6480b3df39cc0b9ed4ccae9bf84871824b20c5a5e49"
+  },
+  {
+   "path": "painter/mesh_maps/shell_world_space_normals.png",
+   "bytes": 749997,
+   "sha256": "9ca0b25905d7166f6a99eea1fb1dc043f57eabfb458486e29600862f8ba36bf7"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1667260,
+   "sha256": "3be8bfa4b141f6dd4f685a4e8ee02e846db188a5d4ad7ba791b78002cda108c2"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1594380,
+   "sha256": "2ffe628183b4e2cae8ab14f1e9dcedefb627d0a9c7c1a2cecbde84da0e318b1c"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1355188,
+   "sha256": "e47c44a49ff11adebf803b52edf242337d3e1ebfc87baaf7e142b42ad4723f72"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1824446,
+   "sha256": "61c6cdb91c3738c9e1928ef1d675bb7fedebb3734b1d3011048d908fea445a82"
+  },
+  {
+   "path": "textures/T_Microwave_Front_BaseColor.png",
+   "bytes": 8588367,
+   "sha256": "92957290ae65c9f5a41860c1edc5456bd6fef58e248fa08264309cd661aa6d1f"
+  },
+  {
+   "path": "textures/T_Microwave_Front_Emissive.png",
+   "bytes": 4094931,
+   "sha256": "6f350914138467064e6b6602589bc469ed45347fc989fa72d5f5e736669108c9"
+  },
+  {
+   "path": "textures/T_Microwave_Front_Height.png",
+   "bytes": 11261043,
+   "sha256": "bde3865122ce87045736dad7187573bd42cade1e95715aa7216ead8a68785d6e"
+  },
+  {
+   "path": "textures/T_Microwave_Front_Normal.png",
+   "bytes": 11722090,
+   "sha256": "2c67c88ee49ad977c107610c938fd0cdd59e2651a181c44c819d0ab1674a7106"
+  },
+  {
+   "path": "textures/T_Microwave_Front_ORM.png",
+   "bytes": 9456154,
+   "sha256": "0d9eb845ad843cc8ee600afe8e9dddcdb3950157c345cdc53e03d13c9fb7deee"
+  },
+  {
+   "path": "textures/T_Microwave_Glass_BaseColor.png",
+   "bytes": 2084575,
+   "sha256": "c6b973e377775aa8dac8fa45976e0850095a309222c8c331b7e1b1397b1a461b"
+  },
+  {
+   "path": "textures/T_Microwave_Glass_Height.png",
+   "bytes": 550272,
+   "sha256": "4f7145dcb9783538f92dedf9c96d6e1f00a3294e6eac4958f29766cb74d53c19"
+  },
+  {
+   "path": "textures/T_Microwave_Glass_Normal.png",
+   "bytes": 682460,
+   "sha256": "f4cdbf2ed7eccb3f12080996f61f88aed681a838e6927712955bc7ba292283d8"
+  },
+  {
+   "path": "textures/T_Microwave_Glass_ORM.png",
+   "bytes": 2136541,
+   "sha256": "8c9c47afa428377c197bc55a67791f6c6065bbb6ad1a39366e76b7f0c1a3b80d"
+  },
+  {
+   "path": "textures/T_Microwave_Glass_Opacity.png",
+   "bytes": 584322,
+   "sha256": "5d38ec2965266f05d775f4903f50804aa04a2ef0c93929356143477cd18fb83d"
+  },
+  {
+   "path": "textures/T_Microwave_Shell_BaseColor.png",
+   "bytes": 14458630,
+   "sha256": "1092a0c315fe4234cb9d428d190193c2dd80bca96566efbbfa94b2cf98c90efb"
+  },
+  {
+   "path": "textures/T_Microwave_Shell_Height.png",
+   "bytes": 15636663,
+   "sha256": "05121f3edde793a7fe73ae9b38eac6de927a333f5ce79d7757cc97ce57362958"
+  },
+  {
+   "path": "textures/T_Microwave_Shell_Normal.png",
+   "bytes": 10419509,
+   "sha256": "e6a726cbef434365c72749c5e922d3be48d30eed1d1d99c70f31f51c195d2e6e"
+  },
+  {
+   "path": "textures/T_Microwave_Shell_ORM.png",
+   "bytes": 9925947,
+   "sha256": "e982029a487ffb82b9bccacb7eae6c3deb144783ba4de3d6d77c0158ed5888e7"
+  }
+ ]
+}

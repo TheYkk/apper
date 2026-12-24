@@ -1,0 +1,136 @@
+# Ornate brass shop register, about 1910. metres, Z up, front = -Y
+def W(p, r=0.0025, n=8, s=8) = sweep(circle2d(r, segs=s), bezier(p, segs=n))
+def fb(x0, x1, z0, z1, y0, y1) = box(x1-x0, y1-y0, z1-z0, at=((x0+x1)/2, (y0+y1)/2, (z0+z1)/2))
+def plate(w, h, d, r, s=3) = extrude2d(rect2d(w, h, r=r, segs=s), 0, d) | rot(90,0,0)
+def px(prof, x0, x1) = extrude2d(prof, x0, x1) | rot(90,0,90)
+def rv(p, s=24) = revolve(p, segs=s)
+def frame(w, h, b, d, r) = extrude2d(rect2d(w+2*b, h+2*b, r=r+b, segs=3), 0, d, holes=[rect2d(w, h, r=r, segs=3)]) | rot(90,0,0)
+_scr = rv([(0,0),(0.0042,0),(0.0038,0.0014),(0.0022,0.0024),(0,0.0027)], 14) | mat("screw_brass", metallic=1)
+_small = rv([(0,0),(0.0028,0),(0.0024,0.0011),(0,0.0017)], 10) | mat("screw_brass", metallic=1)
+
+# ---------- wood base with drawer pulled out ----------
+_dp = -0.165
+base_top = box(0.470,0.440,0.016,at=(0,0,0.1180)) | bevel(vertical,0.006,segs=2) | bevel(top_rim,0.004,segs=2) | mat("oak")
+base_sides = union([fb(sx*0.2160-0.0090,sx*0.2160+0.0090,0.0260,0.1100,-0.2060,0.2060) for sx in [-1,1]]) | mat("oak")
+base_back = fb(-0.2070,0.2070,0.0260,0.1100,0.1900,0.2060) | mat("oak")
+base_front_rail = union([fb(-0.2070,0.2070,0.1020,0.1100,-0.2060,-0.1900), fb(-0.2070,0.2070,0.0260,0.0330,-0.2060,0.2060)]) | mat("oak")
+base_mould = px([(-0.2060,0.0140),(-0.2200,0.0140),(-0.2225,0.0180),(-0.2205,0.0225),(-0.2140,0.0250),(-0.2110,0.0290),(-0.2110,0.0330),(-0.2060,0.0330)], -0.2320, 0.2320) | add(union([fb(sx*0.2285-0.0040,sx*0.2285+0.0040,0.0140,0.0320,-0.2200,0.2120) for sx in [-1,1]])) | mat("oak")
+_foot = rv([(0,0),(0.0100,0),(0.0150,0.0040),(0.0150,0.0090),(0.0110,0.0130),(0.0150,0.0150),(0,0.0150)], 18) | mat("brass", metallic=1)
+feet = inst(_foot, at=[(sx*0.195,sy*0.180,0) for sx in [-1,1] for sy in [-1,1]], name="feet")
+drawer_front = fb(-0.2050,0.2050,0.0340,0.1010,-0.2070+_dp,-0.1890+_dp) | mat("oak")
+drawer_panel = extrude2d(rect2d(0.372,0.040,r=0.004,segs=2),0,0.0040) | rot(90,0,0) | bevel(vertical,0.001) | move(0,-0.2065+_dp,0.0675) | mat("oak")
+drawer_sides = union([fb(sx*0.1980-0.0040,sx*0.1980+0.0040,0.0360,0.0920,-0.1890+_dp,0.1500+_dp) for sx in [-1,1]] + [fb(-0.1940,0.1940,0.0360,0.0920,0.1420+_dp,0.1500+_dp)]) | mat("oak_raw")
+drawer_floor = fb(-0.1950,0.1950,0.0360,0.0400,-0.1900+_dp,0.1450+_dp) | mat("oak_raw")
+drawer_divs = union([fb(-0.1940,0.1940,0.0400,0.0820,-0.1030+_dp,-0.0980+_dp)] + [fb(-0.1940+i*0.0776-0.0022,-0.1940+i*0.0776+0.0022,0.0400,0.0820,-0.1885+_dp,-0.1000+_dp) for i in range(1,5)] + [fb(-0.1940+i*0.0970-0.0022,-0.1940+i*0.0970+0.0022,0.0400,0.0820,-0.1000+_dp,0.1420+_dp) for i in range(1,4)]) | mat("oak_raw")
+_bowl = rv([(0,0.0),(0.0180,0.0),(0.0300,0.0090),(0.0355,0.0230),(0.0370,0.0330),(0.0382,0.0332),(0.0382,0.0345),(0.0355,0.0345),(0.0340,0.0235),(0.0285,0.0110),(0.0170,0.0030),(0,0.0030)], 26) | mat("oak")
+_bx = [-0.1552+i*0.0776 for i in range(5)]
+bowls = inst(_bowl, at=[(x,-0.1445+_dp,0.0430) for x in _bx], name="bowls")
+def coin(r) = rv([(0,0),(r-0.0004,0),(r,0.0004),(r,0.0014),(r-0.0004,0.0018),(0,0.0018)], 16)
+def cj(i, a) = a*sin(i*12.9898+1.3)
+_cg = coin(0.0110) | mat("coin_gold", metallic=1)
+_cs = coin(0.0125) | mat("coin_silver", metallic=1)
+_cc = coin(0.0095) | mat("coin_copper", metallic=1)
+def pile(k, n) = [(_bx[k]+cj(i+k*7,0.0110+0.0006*i), -0.1445+_dp+cj(i*3+k*5+2,0.0110+0.0006*i), 0.0475+i*0.00165) for i in range(n)]
+def prot(k, n) = [(cj(i*5+k,16),cj(i*7+k,16),i*50) for i in range(n)]
+coins_a = inst(_cc, at=pile(0,20), rot=prot(0,20), name="coins_a")
+coins_b = inst(_cs, at=pile(1,17), rot=prot(1,17), name="coins_b")
+coins_c = inst(_cg, at=pile(2,15), rot=prot(2,15), name="coins_c")
+coins_d = inst(_cs, at=pile(3,13), rot=prot(3,13), name="coins_d")
+coins_e = inst(_cc, at=pile(4,19), rot=prot(4,19), name="coins_e")
+coins_loose = inst(_cg, at=[(0.098,-0.196,0.1465),(0.114,-0.188,0.1465),(0.106,-0.191,0.1484)], rot=[(0,0,0),(0,0,40),(4,3,10)], name="coins_loose")
+def note(x, z, a) = sheet([[(x-0.036+i*0.0120, -0.092+_dp+j*0.0170, z+0.0014*sin(i*1.4+a)+0.0010*sin(j*1.3+a)) for j in range(12)] for i in range(7)], t=0.0006)
+notes_a = union([note(-0.1455,0.0440+k*0.0030,k*1.7) for k in range(3)]) | mat("note_green")
+notes_b = union([note(-0.0485,0.0440+k*0.0030,k*2.1+1) for k in range(3)]) | mat("note_red")
+notes_c = union([note(0.0485,0.0440+k*0.0030,k*1.3+2) for k in range(2)]) | mat("note_blue")
+note_clips = union([W([(x,-0.0860+_dp+0.09,0.0800),(x,-0.0700+_dp+0.06,0.0720),(x,-0.0600+_dp,0.0520)],0.0016,6,6) for x in [-0.1455,-0.0485,0.0485,0.1455]] + [cyl(0.0040,0.014,segs=12,axis="x",at=(x,-0.0590+_dp,0.0525)) for x in [-0.1455,-0.0485,0.0485,0.1455]]) | mat("steel", metallic=1)
+drawer_pull = sheet([[(u*0.030, -0.2112+_dp - 0.0160*sin(a)*sqrt(1.0001-u*u*0.80), 0.0750 - 0.0210*(1-cos(a))*0.62) for u in [-1,-0.94,-0.8,-0.5,0,0.5,0.8,0.94,1]] for a in [0,0.35,0.7,1.05,1.4,1.75,2.1]], t=0.0014) | mat("brass", metallic=1)
+pull_back = plate(0.080,0.034,0.0016,0.006) | move(0,-0.2103+_dp,0.0680) | mat("brass", metallic=1)
+pull_screws = inst(_small, at=[(sx*0.0350,-0.2118+_dp,0.0680+sz*0.0110) for sx in [-1,1] for sz in [-1,1]], rot=[(90,0,0) for i in range(4)], name="pull_screws")
+drawer_lock = cyl(0.0095,0.0030,segs=22,axis="y",at=(0.150,-0.2115+_dp,0.0680)) | cut(box(0.0022,0.02,0.0080,at=(0.150,-0.2130+_dp,0.0660))) | mat("brass", metallic=1)
+drawer_label = plate(0.056,0.018,0.0012,0.002) | move(-0.130,-0.2102+_dp,0.0680) | mat("brass", metallic=1)
+
+# ---------- marble slab ----------
+marble = box(0.452,0.140,0.0170,at=(0,-0.1560,0.1355)) | bevel(vertical,0.006,segs=2) | bevel(top_rim,0.003,segs=2) | mat("marble")
+marble_trim = fb(-0.2230,0.2230,0.1262,0.1300,-0.2290,-0.0840) | mat("brass", metallic=1)
+receipt_spike = union([rv([(0,0.1440),(0.0180,0.1440),(0.0190,0.1460),(0.0060,0.1490),(0,0.1490)],22) | move(-0.196,-0.196,0), cyl(0.0010,0.052,segs=6,at=(-0.196,-0.196,0.1740))]) | mat("steel", metallic=1)
+spike_papers = union([box(0.044,0.030,0.0005) | rot(cj(i,5),cj(i+3,6),i*47) | move(-0.196+cj(i,0.003),-0.196+cj(i+1,0.003),0.1510+i*0.0026) for i in range(5)]) | mat("paper")
+
+# ---------- brass cabinet ----------
+_bp = [(-0.0880,0.1270),(-0.1880,0.1440),(-0.1920,0.1520),(-0.1900,0.1640),(-0.1800,0.1720),(-0.1760,0.1900),(-0.1640,0.2130),(-0.1450,0.2370),(-0.1210,0.2590),(-0.0980,0.2750),(-0.0840,0.2870),(-0.0780,0.3010),(-0.0780,0.3720),(-0.0820,0.3800),(-0.0820,0.3900),(0.1720,0.3900),(0.1780,0.3700),(0.1780,0.1560),(0.1860,0.1440),(0.1860,0.1270)]
+_bc = [_bp[len(_bp)-1-i] for i in range(len(_bp))]
+body = px(_bc, -0.1940, 0.1940) | mat("brass_cast", metallic=1)
+_ep = offset2d(_bc, 0.0060, join="round", segs=2)
+end_l = px(_ep, -0.2060, -0.1935) | mat("brass_cast", metallic=1)
+end_r = px(_ep, 0.1935, 0.2060) | mat("brass_cast", metallic=1)
+_ei = [(0.1780,0.1350),(0.1720,0.1560),(0.1720,0.3690),(0.1680,0.3830),(-0.0750,0.3830),(-0.0720,0.3700),(-0.0720,0.2985),(-0.0790,0.2830),(-0.0945,0.2700),(-0.1172,0.2535),(-0.1405,0.2325),(-0.1590,0.2095),(-0.1702,0.1880),(-0.1740,0.1680),(-0.1835,0.1590),(-0.1850,0.1530),(-0.1820,0.1490),(-0.0880,0.1350)]
+end_bead_l = sweep(circle2d(0.0024,segs=6), [(-0.2062,p[0],p[1]) for p in _ei], closed=true) | mat("brass", metallic=1)
+end_bead_r = sweep(circle2d(0.0024,segs=6), [(0.2062,p[0],p[1]) for p in _ei], closed=true) | mat("brass", metallic=1)
+end_screws = inst(_scr, at=[(sx*0.2060,y,z) for sx in [-1,1] for (y,z) in [(0.164,0.146),(-0.170,0.152),(0.160,0.376),(-0.066,0.376),(-0.090,0.262)]], rot=[(0,sx*90,0) for sx in [-1,1] for i in range(5)], name="end_screws")
+plinth_bead = union([cyl(0.0036,0.390,segs=8,axis="x",at=(0,-0.1900,0.1500)), cyl(0.0030,0.390,segs=8,axis="x",at=(0,-0.0800,0.3745)), cyl(0.0026,0.390,segs=8,axis="x",at=(0,-0.0790,0.3060))]) | mat("brass", metallic=1)
+front_panel = plate(0.360,0.0500,0.0028,0.006) | move(0,-0.0776,0.3400) | mat("brass_cast", metallic=1)
+name_plate = plate(0.176,0.034,0.0024,0.0165,4) | move(0,-0.0802,0.3400) | mat("nickel", metallic=1)
+name_pins = inst(_small, at=[(sx*0.080,-0.0825,0.3400) for sx in [-1,1]], rot=[(90,0,0) for i in range(2)], name="name_pins")
+# counters left and right of the name plate
+count_frame = union([frame(0.040,0.016,0.004,0.0040,0.002) | move(sx*0.132,-0.0800,0.3400) for sx in [-1,1]]) | mat("nickel", metallic=1)
+count_wheels = union([cyl(0.0125,0.0084,segs=20,axis="x",at=(sx*0.132-0.0150+i*0.0100,-0.0690,0.3400)) for sx in [-1,1] for i in range(4)]) | mat("wheel_white")
+# ---------- keys: 3 rows on curved stems ----------
+_ka = 38
+_ky = [-0.2060,-0.1700,-0.1340]
+_kz = [0.2120,0.2440,0.2760]
+_sy = [-0.1650,-0.1370,-0.1050]
+_sz = [0.1940,0.2280,0.2550]
+_nk = [11,10,11]
+_kp = [(-0.1550+i*0.0310+(0.0155 if r == 1 else 0), r) for r in range(3) for i in range(_nk[r])]
+def dep(i) = (0.0070 if (i == 4 or i == 17) else 0.0)
+_rim = rv([(0,-0.0010),(0.0085,-0.0010),(0.0128,0.0008),(0.0132,0.0030),(0.0120,0.0042),(0.0110,0.0034),(0,0.0034)], 22) | mat("nickel", metallic=1)
+_face = rv([(0,0.0030),(0.0110,0.0030),(0.0108,0.0040),(0.0060,0.0048),(0,0.0050)], 22) | mat("key_face")
+_faceb = rv([(0,0.0030),(0.0110,0.0030),(0.0108,0.0040),(0.0060,0.0048),(0,0.0050)], 22) | mat("key_black")
+key_rims = inst(_rim, at=[(_kp[i][0],_ky[_kp[i][1]],_kz[_kp[i][1]]-dep(i)) for i in range(32)], rot=[(_ka,0,0) for i in range(32)], name="key_rims")
+key_faces = inst(_face, at=[(_kp[i][0],_ky[_kp[i][1]],_kz[_kp[i][1]]-dep(i)) for i in range(21)], rot=[(_ka,0,0) for i in range(21)], name="key_faces")
+key_black = inst(_faceb, at=[(_kp[i][0],_ky[_kp[i][1]],_kz[_kp[i][1]]-dep(i)) for i in range(21,32)], rot=[(_ka,0,0) for i in range(11)], name="key_black")
+key_stems = union([sweep(rect2d(0.0030,0.0062), bezier([(_kp[i][0],_sy[_kp[i][1]]+0.012,_sz[_kp[i][1]]-dep(i)*0.4),(_kp[i][0],_sy[_kp[i][1]]-0.016,_sz[_kp[i][1]]-dep(i)*0.6),(_kp[i][0],_ky[_kp[i][1]]+0.0090,_kz[_kp[i][1]]-0.0170-dep(i)),(_kp[i][0],_ky[_kp[i][1]]+0.0006,_kz[_kp[i][1]]-0.0006-dep(i))], segs=5)) for i in range(32)]) | mat("steel", metallic=1)
+key_slots = union([box(0.0052,0.0020,0.0260) | rot([-34,-44,-56][k[1]],0,0) | move(k[0],_sy[k[1]]+0.0005,_sz[k[1]]+0.0005) for k in _kp]) | mat("black")
+# ---------- indicator housing with flags ----------
+hood_floor = fb(-0.1880,0.1880,0.3890,0.3960,-0.0720,0.1250) | mat("brass_cast", metallic=1)
+hood_ends = union([fb(sx*0.1820-0.0070,sx*0.1820+0.0070,0.3950,0.4780,-0.0700,0.1230) for sx in [-1,1]]) | mat("brass_cast", metallic=1)
+hood_frame_f = frame(0.332,0.062,0.0150,0.0080,0.006) | move(0,-0.0680,0.4350) | mat("brass_cast", metallic=1)
+hood_frame_b = frame(0.332,0.062,0.0150,0.0080,0.006) | move(0,0.1310,0.4350) | mat("brass_cast", metallic=1)
+hood_roof = px([(-0.0820,0.4760),(-0.0840,0.4800),(-0.0820,0.4850),(-0.0700,0.4880),(-0.0500,0.4980),(0.0000,0.5040),(0.0530,0.5040),(0.1030,0.4980),(0.1230,0.4880),(0.1350,0.4850),(0.1370,0.4800),(0.1350,0.4760)], -0.1960, 0.1960) | mat("brass_cast", metallic=1)
+hood_beads = union([sphere(0.0042,segs=8,rings=6,at=(-0.1840+i*0.0160,y,0.4805)) for i in range(24) for y in [-0.0840,0.1370]]) | mat("brass", metallic=1)
+hood_corner = inst(rv([(0,0),(0.0090,0),(0.0095,0.0030),(0.0050,0.0060),(0.0045,0.0090),(0.0085,0.0140),(0.0085,0.0180),(0.0050,0.0230),(0,0.0245)],18) | mat("brass", metallic=1), at=[(sx*0.176,y,0.4850) for sx in [-1,1] for y in [-0.0560,0.1090]], name="hood_corner")
+glass_front = fb(-0.1680,0.1680,0.4030,0.4670,-0.0705,-0.0690) | mat("glass")
+glass_back = fb(-0.1680,0.1680,0.4030,0.4670,0.1240,0.1255) | mat("glass")
+_flag = union([box(0.0480,0.0016,0.0400,at=(0,0,0.0200)) | bevel(vertical,0.0003)]) | mat("flag_white")
+_fx = [-0.1240,-0.0700,-0.0160,0.0380]
+flags = inst(_flag, at=[(_fx[0],-0.020,0.4200),(_fx[1],-0.014,0.4200),(_fx[2],-0.020,0.4200),(_fx[3],-0.014,0.4200)], name="flags")
+flag_sale = box(0.0740,0.0016,0.0320,at=(0.1130,-0.0170,0.4400)) | mat("flag_red")
+flag_down = union([box(0.0480,0.0016,0.0110,at=(_fx[i%4]+0.004*(i%3),0.004+i*0.0070,0.4010)) for i in range(12)]) | mat("flag_white")
+flag_rods = union([fb(x-0.0030,x+0.0030,0.3950,0.4260,y-0.0005,y+0.0010) for (x,y) in [(_fx[0],-0.018),(_fx[1],-0.012),(_fx[2],-0.018),(_fx[3],-0.012),(0.113,-0.015)]]) | mat("steel", metallic=1)
+# ---------- crown sign ----------
+def cz(x) = 0.0360 + 0.0360*exp(-(x/0.052)*(x/0.052)) + 0.0070*cos(x*62) - 0.0300*max(0,abs(x)-0.095)/0.055
+crown = extrude2d([(-0.150+i*0.0075, max(0.004,cz(-0.150+i*0.0075))) for i in range(41)] + [(0.150,0.0),(-0.150,0.0)], -0.0060, 0.0060) | rot(90,0,0) | move(0,0.0265,0.5020) | mat("brass_cast", metallic=1)
+crown_bead = sweep(circle2d(0.0024,segs=6), [(-0.150+i*0.0075, 0.0265, 0.5020+max(0.004,cz(-0.150+i*0.0075))) for i in range(41)]) | mat("brass", metallic=1)
+crown_oval = extrude2d(ellipse2d(0.082,0.0195,segs=36),-0.0085,0.0085) | rot(90,0,0) | move(0,0.0265,0.5320) | mat("enamel_sign")
+crown_oval_rim = union([sweep(circle2d(0.0022,segs=6), [(0.082*cos(k*pi/18), 0.0180, 0.5320+0.0195*sin(k*pi/18)) for k in range(36)], closed=true), sweep(circle2d(0.0022,segs=6), [(0.082*cos(k*pi/18), 0.0350, 0.5320+0.0195*sin(k*pi/18)) for k in range(36)], closed=true)]) | mat("brass", metallic=1)
+crown_finial = rv([(0,0),(0.0095,0),(0.0095,0.0030),(0.0045,0.0070),(0.0090,0.0140),(0.0100,0.0190),(0.0070,0.0250),(0.0030,0.0290),(0.0036,0.0320),(0,0.0350)], 20) | move(0,0.0265,0.5790) | mat("brass", metallic=1)
+# ---------- crank on the right ----------
+crank_boss = rv([(0,0),(0.0260,0),(0.0260,0.0030),(0.0200,0.0060),(0.0130,0.0080),(0.0120,0.0220),(0,0.0220)], 28) | rot(0,90,0) | move(0.2055,0.0300,0.2500) | mat("nickel", metallic=1)
+crank_arm = loft([(0,ellipse2d(0.0120,0.0045,segs=14)),(0.030,ellipse2d(0.0075,0.0040,segs=14)),(0.090,ellipse2d(0.0065,0.0038,segs=14)),(0.112,ellipse2d(0.0100,0.0045,segs=14))]) | rot(0,0,90) | rot(38,0,0) | move(0.2300,0.0300,0.2500) | mat("nickel", metallic=1)
+crank_hub = cyl(0.0130,0.0120,segs=24,axis="x",at=(0.2300,0.0300,0.2500)) | add(cyl(0.0060,0.0170,segs=6,axis="x",at=(0.2320,0.0300,0.2500))) | mat("nickel", metallic=1)
+_cy = 0.0300-0.108*sin(38*pi/180)
+_cz2 = 0.2500+0.108*cos(38*pi/180)
+crank_pin = cyl(0.0080,0.0100,segs=18,axis="x",at=(0.2310,_cy,_cz2)) | mat("nickel", metallic=1)
+crank_grip = rv([(0,0),(0.0080,0),(0.0100,0.0040),(0.0090,0.0100),(0.0125,0.0260),(0.0135,0.0400),(0.0115,0.0540),(0.0060,0.0600),(0,0.0605)], 22) | rot(0,90,0) | move(0.2360,_cy,_cz2) | mat("grip_wood")
+# key in lock on the left end with a paper tag
+lock_plate = extrude2d(ellipse2d(0.0130,0.0200,segs=24),0,0.0024) | rot(90,0,-90) | move(-0.2060,0.0700,0.3300) | mat("nickel", metallic=1)
+key_shaft = cyl(0.0022,0.0260,segs=10,axis="x",at=(-0.2200,0.0700,0.3320)) | add(torus(0.0082,0.0020,segs=20,rings=8) | rot(90,0,0) | move(-0.2410,0.0700,0.3320)) | mat("steel", metallic=1)
+key_string = W([(-0.2470,0.0700,0.3280),(-0.2500,0.0690,0.3180),(-0.2440,0.0700,0.3080),(-0.2380,0.0700,0.2990)],0.0008,6,5) | mat("string")
+key_tag = box(0.0010,0.0240,0.0400) | bevel(vertical,0.0001) | rot(4,-8,0) | move(-0.2360,0.0700,0.2810) | mat("paper")
+# receipt printer on the left of the top
+printer = box(0.074,0.066,0.030) | bevel(vertical,0.004,segs=2) | bevel(top_rim,0.003,segs=1) | cut(box(0.052,0.0040,0.04,at=(0,-0.012,0.006))) | move(-0.150,0.1500,0.4040) | mat("brass", metallic=1)
+receipt = sheet([[(-0.150-0.0215+i*0.0108, 0.138-0.020*sin(j*0.42)*(j/8)-0.0004*i, 0.4120+j*0.0092-0.0009*j*j*0.45) for i in range(5)] for j in range(12)], t=0.0005) | mat("paper")
+# back
+back_door = plate(0.300,0.190,0.0030,0.008) | rot(0,0,180) | move(0,0.1775,0.2650) | mat("brass_cast", metallic=1)
+back_screws = inst(_scr, at=[(sx*0.138,0.1802,0.2650+sz*0.083) for sx in [-1,1] for sz in [-1,1]], rot=[(-90,0,0) for i in range(4)], name="back_screws")
+back_hinge = union([cyl(0.0040,0.050,segs=10,at=(-0.1530,0.1800,z)) for z in [0.205,0.325]]) | mat("brass", metallic=1)
+back_plate = plate(0.090,0.040,0.0014,0.003) | rot(0,0,180) | move(0,0.1803,0.2650) | mat("nickel", metallic=1)

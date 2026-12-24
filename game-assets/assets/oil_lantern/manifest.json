@@ -1,0 +1,407 @@
+{
+ "name": "oil_lantern",
+ "digest": "67a1f6bcbacefa567309a30c29c36d97ceaa8d6818f4ecc895fb57101f81b0d9",
+ "total_bytes": 245786123,
+ "files": [
+  {
+   "path": "SM_OilLantern.glb",
+   "bytes": 13617944,
+   "sha256": "08d1b37f1fb8ced940b74dd32f936123b55a2894dc115ce91d5d6bc5747ab0b4"
+  },
+  {
+   "path": "SM_OilLantern_LOD0.fbx",
+   "bytes": 2671932,
+   "sha256": "cfa4324a0f94f58a0c6f98b31c4d42eee7f8a2f38b15cccf31f55fb180ed4270"
+  },
+  {
+   "path": "SM_OilLantern_LOD1.fbx",
+   "bytes": 1657644,
+   "sha256": "1c2d8837d7fbe0f0d198b9b63a4523a086d17cb66d217be42ea799e2ce8cbcb5"
+  },
+  {
+   "path": "SM_OilLantern_LOD2.fbx",
+   "bytes": 921948,
+   "sha256": "f3dff46e5a6ad47f1ae4e751121c051ca855e9b0ba20555a19b5465a8c635748"
+  },
+  {
+   "path": "painter/SM_OilLantern_low.fbx",
+   "bytes": 2671932,
+   "sha256": "cfa4324a0f94f58a0c6f98b31c4d42eee7f8a2f38b15cccf31f55fb180ed4270"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_candle_grit.png",
+   "bytes": 87846,
+   "sha256": "25e6191f2b3c5a9b50670d23056ef56b85056fb2f93c41b25d5a516ab5074e2e"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_char.png",
+   "bytes": 82738,
+   "sha256": "b29a73082d06c1592d3d5197320b8deb45090dd56d193473fb9edb33f59e333a"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_chip_metal.png",
+   "bytes": 513255,
+   "sha256": "7b33bac426b6d6f11f4747b895fc8dd9a91eb4b40cba9358974ca73aae8aa67f"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_chip_primer.png",
+   "bytes": 534530,
+   "sha256": "2843dae5c60736b85b0e326b51cf467ef4f790d1815972f64bf43e5420c0d5f4"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_chip_rust.png",
+   "bytes": 648432,
+   "sha256": "2df3ffbedd6c5af0eaf2d6b9f11f552b84025c8499f149563fb6e39fbbb6a2d5"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_dead_midges.png",
+   "bytes": 121051,
+   "sha256": "900ca36d086d6d6441f627ac88a1a21615024a8ac84f93c0f01ec4d4f5686856"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_dust.png",
+   "bytes": 3929103,
+   "sha256": "cb36da163cdd1e93d5656968fc0d46ee1c70ecda7c7923a601a6c19edf0604e7"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_edge_polish.png",
+   "bytes": 1891962,
+   "sha256": "47092e57fa9f2df52a032fe32e88cd09b1e698c4e114c3c327cd3c93cde8a3b6"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_gold_letters.png",
+   "bytes": 88607,
+   "sha256": "836b83799994cc51eb5524b9ba665c2832f657698c07d3955542f70b3e641555"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_gold_lining.png",
+   "bytes": 123651,
+   "sha256": "c39024fada4ef80153e72daf756f4b56d0bb7534b6ffb87b6028cad3322bfd8c"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_grime.png",
+   "bytes": 2837340,
+   "sha256": "13262a2a3f199d240cfe904566b67988c511e6aa79f745543ac8faa9c0e07616"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_hand_polish.png",
+   "bytes": 127813,
+   "sha256": "22fe3a5d2d1f3882e79accf5e10016313875e725802fc26d92fc5a3dade01368"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_heat_burn.png",
+   "bytes": 322664,
+   "sha256": "98364daadbb177a6c4e0b600e4a35622555f0cb9b2cac35c7da80bb67693b3cf"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_heat_tint.png",
+   "bytes": 232676,
+   "sha256": "e9342bd5146ec52a689a1f347ed8523541bef6b54473161946975f43e4e90005"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_oil.png",
+   "bytes": 320403,
+   "sha256": "eba5e6d08d064f70927312153ae128f7a8b9fa9793bd16e74f5de45df3efe71e"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_oil_soaked.png",
+   "bytes": 81214,
+   "sha256": "aaecf9c58262b0453e6de3a9f89728a4b2af7464610d830fe9d289cc274f40b3"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_oil_stain.png",
+   "bytes": 157528,
+   "sha256": "29016f0ead9b3dc82f69d46e8d732896ffdeeff9531621174ac0215e8b923cda"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_paint_fade.png",
+   "bytes": 810593,
+   "sha256": "bbdd21026e45d22d885f3f5bb647678ffef0223177fdf597175edbe93b267e6c"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_rust.png",
+   "bytes": 1057069,
+   "sha256": "c0729bb9b3a7ed00c3746e8809cbe8f79271178b056b44cc06328f1eb2c855d8"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_rust_runs.png",
+   "bytes": 216545,
+   "sha256": "7371afc2ca0108fcb3ef67b4b75328c93c3c4b11153314101781d0e270d8c925"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_rust_stain.png",
+   "bytes": 578086,
+   "sha256": "3292118c69c8fde8a6d7fa3e970e70e8cabb5056e6b89f5ba4dfd18c936a616e"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_scratches.png",
+   "bytes": 1139150,
+   "sha256": "3516ff8266660022706843f63e741972b33349317e536c04c8fcd1e7796ab543"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_soot.png",
+   "bytes": 1086642,
+   "sha256": "c25127204ad60941b5f6401572ab810c7e677bef51c3a7793b314f6d08adbeae"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_tag_print.png",
+   "bytes": 109054,
+   "sha256": "091dc82edf18ada9223b9d3c8dfd5474a966b533d6758c18fd2a87e66da21203"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_tarnish.png",
+   "bytes": 799607,
+   "sha256": "94816d25f65cc9b3fea186287362cd2d59ef818a318754f7a784afe45042bdb4"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_transfer.png",
+   "bytes": 83601,
+   "sha256": "a25815f3079847a76ae44eef9d84a06a08e57eb3bbdbcc29ad47577f62f5b7aa"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_verdigris.png",
+   "bytes": 447605,
+   "sha256": "ef2e3e792856d05be040ac92bb9053f45cd607106aba81b26d6bd25337cb6de7"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Body_wood_pores.png",
+   "bytes": 149872,
+   "sha256": "d9dbdbcfc47a76e38d739807122da2c0e70c5ca52a7607e7ca1a747d1f7f0793"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Flame_flame_zones.png",
+   "bytes": 520464,
+   "sha256": "2636dd3a41391a704a9289fd177f09a40cb14165e43cf17f43976ece4afd9b28"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_dust.png",
+   "bytes": 1481621,
+   "sha256": "7f03abf239be3d546dd9cae842428a3de6bf636a28170176b09a69a56e64f071"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_hairline_crack.png",
+   "bytes": 92789,
+   "sha256": "b50c887361a025075f9e6b6179f31d57580459864f1340b5000b6c94f3c47fcd"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_rain_streaks.png",
+   "bytes": 404040,
+   "sha256": "8ed29ffb7de90a78e5607ae51711656247c06c942de1072394c39eb4cd0f4e07"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_rim_grime.png",
+   "bytes": 648625,
+   "sha256": "8f5164d6884495374e37f2bcc2c319d2984a9da5e00361c602e0b694bd60cd6f"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_scratches.png",
+   "bytes": 436387,
+   "sha256": "b046aa1495de83e4aa89cf265110d33277fa4f645377c12c621533764bf6574e"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_smoke_film.png",
+   "bytes": 919868,
+   "sha256": "dfa9a1c1796a5a709f05956678556934959f9cf9c6cbf65b6ba21fc2ba7c4f99"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_soot.png",
+   "bytes": 699132,
+   "sha256": "a5d644eb01839b94e93e95383b5c99c94dcedfa1069da9bef455b06b2f478e51"
+  },
+  {
+   "path": "painter/layer_masks/OilLantern_Glass_wipe_marks.png",
+   "bytes": 195701,
+   "sha256": "34df55ba6bdb08afc6ae65813c6a5abe50745abed85a773399da260b716752ce"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4664177,
+   "sha256": "76b3334a471fc00d6b5903eac8d2b33c087079436e8f1ca2faf45069e385252c"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 6017066,
+   "sha256": "f79a3935d22d232b39d3d8103a95ffd0f50e7a830b41948ae61dc2a0bd8b8fe2"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 365095,
+   "sha256": "a7ff2332a57065bfabc500beb8ce1cb38a471267d02029619433320e3770dfac"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 11348559,
+   "sha256": "002c1c1e8aaa115cd132a54a185235e20a9824c2c00212dbc065e6cf9ffc64d6"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 2827461,
+   "sha256": "9da201526686bfc61919c75b8b11170abd9bd3910146e34f08146fb8a92ee30f"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 3956497,
+   "sha256": "9f64a3b917d3d628f4be769949816ca86722cad5a4c4a66783d63f717102e2c5"
+  },
+  {
+   "path": "painter/mesh_maps/flame_ambient_occlusion.png",
+   "bytes": 4835930,
+   "sha256": "74b42ace4dcd6b401f95cff36436e1a96afcfcd4afc2e837d7a05ff72f4e660d"
+  },
+  {
+   "path": "painter/mesh_maps/flame_curvature.png",
+   "bytes": 6524497,
+   "sha256": "800c0ca356c92192711723320ceaa91100a8df41c10cab7cb2b029c264042270"
+  },
+  {
+   "path": "painter/mesh_maps/flame_id.png",
+   "bytes": 246700,
+   "sha256": "17f28c99ebd9afc3c80b17a9414b7664054fda038464a815e7f430583453d527"
+  },
+  {
+   "path": "painter/mesh_maps/flame_normal_base.png",
+   "bytes": 8343685,
+   "sha256": "1dc75ca83ad00c6df75a7f41270caf2291e518cbef3443aae4c5c1c7c94b84be"
+  },
+  {
+   "path": "painter/mesh_maps/flame_position.png",
+   "bytes": 1946401,
+   "sha256": "016b6507812b8c945b1f615cca122df23109f282ca490f867e3ee2647309758a"
+  },
+  {
+   "path": "painter/mesh_maps/flame_world_space_normals.png",
+   "bytes": 2487489,
+   "sha256": "9cf35ce5c47bba8722ea6154e0a5e2a0c8edd5b6bdade74836678f93628b5a45"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 5847288,
+   "sha256": "bd29a2b898b43bca3bc1b09bb9182039ee1d4441d5df264826965901d8f5fa69"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 3214921,
+   "sha256": "980ab93b1de555ea2b158f45f94592ded1ce0508db3dd6b79d67a96bdd65b49c"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235420,
+   "sha256": "c89211fefaf923e4802d9bccefe44a434601e1dd4ad4bade3acbd1d8527c9479"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 8693409,
+   "sha256": "dd0477772001a96f730df76e78e32426c49da8aa5131b8a3cd50268c4782df1a"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 2568435,
+   "sha256": "4279f926d7c1c417f77e29ca38ee8f9095d7a74b8e7bbc4bd77889ae67bb74b9"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 3062462,
+   "sha256": "819d7ec96368225639fab43aa09871b732e829db48d6cc346e0fba540955c2c3"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1599176,
+   "sha256": "ac64fa78462ed8f46e18d0125336df10d8b4b0faabc50a2221e0539a32debe82"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1818202,
+   "sha256": "939330b82d3b5d32f7ba2ea4121a42b32ca5688ffe34432649c39eb4325ad940"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1503476,
+   "sha256": "82d73e112804dc6503d285f273ad3449ca2be8f6c61a85cafa08b50443b90888"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1524441,
+   "sha256": "c59622705b556983cfef94d1c82aa4400bd75e7669beadc3f13f53d2c31a4173"
+  },
+  {
+   "path": "textures/T_OilLantern_Body_BaseColor.png",
+   "bytes": 14983349,
+   "sha256": "4f4b6fe3d3093db74e390ea3bb08cbac915f4aff978026a800d58556ba58939c"
+  },
+  {
+   "path": "textures/T_OilLantern_Body_Emissive.png",
+   "bytes": 1035854,
+   "sha256": "cf7945708c850e7819b3963ce8559451d1b89bef44fd036e34d3261e9c992dcb"
+  },
+  {
+   "path": "textures/T_OilLantern_Body_Height.png",
+   "bytes": 18308583,
+   "sha256": "d67605e7beb51498bbcbc93ef3afd6cead83ca2ae85a7d9ec8b9124599ba3073"
+  },
+  {
+   "path": "textures/T_OilLantern_Body_Normal.png",
+   "bytes": 17604042,
+   "sha256": "9d6b5234b726650730ed3051b4178c07a748bbef1c7efdbb9d1c9a6d5b3e5218"
+  },
+  {
+   "path": "textures/T_OilLantern_Body_ORM.png",
+   "bytes": 15894051,
+   "sha256": "9a5198fd42b65c03e446238c53918c36c40dd7729240471c720ca08f241215d0"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_BaseColor.png",
+   "bytes": 764179,
+   "sha256": "39f2b37bf08c87b58a5e8d8be792f28cd67d7392136325197b57e6e077c84789"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_Emissive.png",
+   "bytes": 1328209,
+   "sha256": "a1ef7d97a033b1afb04e949e0a1e740636083e54727b42f25e4a36ac99ebca83"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_Height.png",
+   "bytes": 152245,
+   "sha256": "98edddddcbee6e9f63296a2a0e309d3801de3e0bf6656598830e4b6f49c2d299"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_Normal.png",
+   "bytes": 8344803,
+   "sha256": "300155c9d6bbf5050422a94f6f2e7fbea3eb9cfadac08a9a4828762e91a9a52c"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_ORM.png",
+   "bytes": 8009238,
+   "sha256": "9b55b230d34c7250997f41256a1795c2c3e8e98928c3dc16e100cce77013dbec"
+  },
+  {
+   "path": "textures/T_OilLantern_Flame_Opacity.png",
+   "bytes": 554149,
+   "sha256": "a934b3e84e5bd74cd2a123eec775e9dee44a310ce95e50b4da7c5e403c55443c"
+  },
+  {
+   "path": "textures/T_OilLantern_Glass_BaseColor.png",
+   "bytes": 5050492,
+   "sha256": "9917e66bfc356aef97629555ca9dce4c5bd443c3b2a2d83f62930e675e960d8f"
+  },
+  {
+   "path": "textures/T_OilLantern_Glass_Height.png",
+   "bytes": 306629,
+   "sha256": "89a87716d499586a22eb1847a02fb08dd407ee57ab3ec3f8aac933fe81487ff5"
+  },
+  {
+   "path": "textures/T_OilLantern_Glass_Normal.png",
+   "bytes": 8836548,
+   "sha256": "cd04053ad88d02103d81d843f163b7c8495f8c5215c027f57e14104e51cd7808"
+  },
+  {
+   "path": "textures/T_OilLantern_Glass_ORM.png",
+   "bytes": 13330686,
+   "sha256": "3f15d3407568cb16bfcb5dfb54f54e76c62075dddfb6a5496f367cfbe513420e"
+  },
+  {
+   "path": "textures/T_OilLantern_Glass_Opacity.png",
+   "bytes": 2133615,
+   "sha256": "1b04b2d5413bf876d4dcf109dc0290d1d6fdb75a2cb3ea91a0ca7bd24eacc07b"
+  }
+ ]
+}

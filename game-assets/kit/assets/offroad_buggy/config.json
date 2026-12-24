@@ -1,0 +1,6 @@
+{"sets":{"wheels":"^(tyre|rim|bead|bb_|hub|nuts|knobs|discs|calipers|uprights|arm|ball|bolts_arm|tie_rods|rack$|trail|bolts_trail|shock|sway)",
+"engine":"^(gearbox|side_plates|bolts_gb|bolts_bell|cv_|axles|engine|case|eng_|valve|fan|alt|pulley|distrib|plug|carbs|air_|fuel|exhaust|muffler|rack_tray|jerry|toolbox|tool_latch|loom|brake_lines)",
+"cabin":"^(seat|harness|dash|gauge|switch|start|nav|screws_dash|steer|wheel_|shift|handbrake|pedal|ext_|grab|floor_pan|firewall|rivets|cage_pads|pad_ties)",
+"body":".*"},
+"uv_scale":{"(knobs|tyre)":0.8,"(gauge_face|nav_glass|switch_plate)":2.4,"(seat_shell|floor_pan|firewall)":0.6,"(frame_)":0.75,"(hood_panel|side_panel|side_nose|number_plate|roof_panel)":1.15,"skid":0.6,"(winch|light_)":1.2,"whip":0.5},
+"bevel_radius":0.0018,"edge_radius":0.005,"ao_dist":0.25,"cav_dist":0.018,"margin":0.0006,"concave_max":1,"spp_ao":10,"spp_nrm":5,"spp_edge":4,"stack_any":"(knobs|bb_|nuts|winch_bolts)","stack_n":6}

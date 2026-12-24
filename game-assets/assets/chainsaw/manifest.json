@@ -1,0 +1,282 @@
+{
+ "name": "chainsaw",
+ "digest": "50a4033cb690059f6a0a8a1e69d105bd7755c3e8edd40a3de0230f415872ec2f",
+ "total_bytes": 228480458,
+ "files": [
+  {
+   "path": "SM_Chainsaw.glb",
+   "bytes": 14258332,
+   "sha256": "e4f2662f22cc7b25160d39e1137dbd3950d6e2f61efb2a3f16dfb97f704454fe"
+  },
+  {
+   "path": "SM_Chainsaw_LOD0.fbx",
+   "bytes": 3039932,
+   "sha256": "a68049639db1e17b0635b5f8d8dc20f4b8ecaf8421ea8d30ad8206c87d410cd6"
+  },
+  {
+   "path": "SM_Chainsaw_LOD1.fbx",
+   "bytes": 2000380,
+   "sha256": "87c4d305e33fdf6b45e1e9cab3aea74a4ae228417e9e8a8a88da8782c5140bc0"
+  },
+  {
+   "path": "SM_Chainsaw_LOD2.fbx",
+   "bytes": 1088268,
+   "sha256": "890cfb1d29abe773930efe3309f0ec4bcae661b908e5d40445ddc15b41c3bc47"
+  },
+  {
+   "path": "painter/SM_Chainsaw_low.fbx",
+   "bytes": 3039932,
+   "sha256": "a68049639db1e17b0635b5f8d8dc20f4b8ecaf8421ea8d30ad8206c87d410cd6"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_bar_paint.png",
+   "bytes": 310052,
+   "sha256": "98b3b742decb25f4ed296f1a7c4043815634139efb1c13f61424eff35dc0b461"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_decals.png",
+   "bytes": 175554,
+   "sha256": "47ae674776eb19baab012c8e67ccdae97b6c3191da3c6c79fea8b4d61af29bf1"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_dust.png",
+   "bytes": 1685773,
+   "sha256": "22913f3010a9f7e9b668fc6be1b065cff109a082afb94ad486ce62f5aa471ba4"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_edge_polish.png",
+   "bytes": 2257646,
+   "sha256": "6d1105d5de1399fcfaa6cc7276ca60d3946fad5c0e6422852141a856639517a4"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_grime.png",
+   "bytes": 1823046,
+   "sha256": "36ac34b0ef71e74fb520f9ef40f1799e74168f29c6c419334734eef9fea9646e"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_oil.png",
+   "bytes": 2009030,
+   "sha256": "9d29b192dbd0fad295e73a0bbce03a083b60653539b172148992512b1fb417b3"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_rust.png",
+   "bytes": 413598,
+   "sha256": "4402f33b7c85be187d19051959e5b6f01c9f3e44a3a31d7c0530b696c9d01f63"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_sawdust.png",
+   "bytes": 1699239,
+   "sha256": "6c0cfd3193c65624a245a42173ffe8a7baf9a562903084186f9871c6d9bce5b0"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Cut_scratches.png",
+   "bytes": 427415,
+   "sha256": "aa5276c1ba18f18cc8209384738ae00a79726d03b8d65415408d3450e08066f1"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_chip_metal.png",
+   "bytes": 184498,
+   "sha256": "5cbf0cce856eba419de0bbe70b796239cc96b02bc34c4363f51effa61a61a3fb"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_chip_primer.png",
+   "bytes": 196007,
+   "sha256": "6a66502639e950085313735e29bee123ebda195612a990be590a5f6724741d5c"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "ebc3f6cfe125dfb86b87e666b7aec973d0b4e427cf014b36a911e1f35583517c"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_decals.png",
+   "bytes": 112453,
+   "sha256": "6d9ea81d633a5a398ffb3c481a4be6eb016d41ce8746a80a77696d470866a5df"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_dust.png",
+   "bytes": 3545745,
+   "sha256": "8b2add191d2933b3a8cc3f0e21677474ab9b403cf571139d0aa964b9826e5a03"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_edge_polish.png",
+   "bytes": 1665798,
+   "sha256": "159aba639cedd37a50e3127ef8521c8570831f045e918ef74922e5e0860ef6ed"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_grime.png",
+   "bytes": 3110894,
+   "sha256": "b53e675f99b2e58089b2ea6af9b6db36dcd4cc276135b33f709092a0cfd1a7ba"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_hand_polish.png",
+   "bytes": 393487,
+   "sha256": "754dc1564a45a87351039f7d7a6f51d77e974b5ecd3112e62a5e84113aa1d3f4"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_oil.png",
+   "bytes": 535650,
+   "sha256": "3f034690f20829df8ce9b69a9df6d5f9e4f66f48f6dffcea7f949350dc03d18a"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_oil_runs.png",
+   "bytes": 1114963,
+   "sha256": "72221340c04a6173f79f3c6ee5e1209d18112c0f1f53c368ac09a18c5122a352"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_oxide.png",
+   "bytes": 320822,
+   "sha256": "abdf8d8be6a57f86352a65798e34897a806b9381acb96cdbd98a36c7dc536318"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_plastic_nicks.png",
+   "bytes": 295533,
+   "sha256": "6af1fe92134f7b5345a77eb90e2069b240f9e43a8bf915471e307987727fddfd"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_rust.png",
+   "bytes": 547049,
+   "sha256": "5cda55372c8c78c7fd5443301a30de4aff2386e6d1b3553054656cd93579bce2"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "da05efc57543f62a02f2239c315e28fce1960c070d27b52fd24d755eba0dec10"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_sawdust.png",
+   "bytes": 4093638,
+   "sha256": "e0b7fd8d98a62e6e0bdf8f6c51284050357266eacd36d92193ad42d3f426ae8b"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_scratches.png",
+   "bytes": 2142263,
+   "sha256": "248468613b2bcc27b296d7ba6b8720f62f70b2cfe59e2d1b08047604b1e2347f"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_scuffs.png",
+   "bytes": 948879,
+   "sha256": "c69454a03129e036a2f75848dc1b7bfd94feec5c9027e84cabe405a7ce220b1a"
+  },
+  {
+   "path": "painter/layer_masks/Chainsaw_Saw_soot.png",
+   "bytes": 612454,
+   "sha256": "a1fc8ff27791b6cbcb11ffc6565e5b61e9d2de285f43a9d4d2c799c526987db6"
+  },
+  {
+   "path": "painter/mesh_maps/cut_ambient_occlusion.png",
+   "bytes": 2703064,
+   "sha256": "39a3a12ca1b671592c8b5ce40d3f41316bbad01b1163dcc13a397a5716bb6786"
+  },
+  {
+   "path": "painter/mesh_maps/cut_curvature.png",
+   "bytes": 3872382,
+   "sha256": "7c50056bdf59eb80051a64836e13efd3872483d63cc5299cfc4b0eae3a96f95d"
+  },
+  {
+   "path": "painter/mesh_maps/cut_id.png",
+   "bytes": 290057,
+   "sha256": "d68dd2195423deefb55eaa8c7b89e01da2eab8e176fd6df7fceff64cce1959e1"
+  },
+  {
+   "path": "painter/mesh_maps/cut_normal_base.png",
+   "bytes": 8921070,
+   "sha256": "3b0fa44eba8de01a31d9fe7bbe193731ec28db138a2785a711bf89e092bc5e52"
+  },
+  {
+   "path": "painter/mesh_maps/cut_position.png",
+   "bytes": 1003478,
+   "sha256": "ac093831fd0fb43ca6ab45b2de6830c5f13bb6dbebea3533aa0e3ccd1d3c8dbb"
+  },
+  {
+   "path": "painter/mesh_maps/cut_world_space_normals.png",
+   "bytes": 742858,
+   "sha256": "46facb88a3ede51363b1e7e517c06226c3804e1e1244a8bf08aefdffe4b96a2e"
+  },
+  {
+   "path": "painter/mesh_maps/saw_ambient_occlusion.png",
+   "bytes": 3888063,
+   "sha256": "4e02f88be5dfd0ae704849876a592529e241ba5310531e717bb0794f21da0006"
+  },
+  {
+   "path": "painter/mesh_maps/saw_curvature.png",
+   "bytes": 5371937,
+   "sha256": "5d86af44dd647f87f035e494ca40a1fdbdf93458bd1ddcef29956c3fb0923922"
+  },
+  {
+   "path": "painter/mesh_maps/saw_id.png",
+   "bytes": 424793,
+   "sha256": "257b50ff1d6e89f648b949d4e5132e06c36217b7b0e5d0b919d383e4cf689b01"
+  },
+  {
+   "path": "painter/mesh_maps/saw_normal_base.png",
+   "bytes": 8490094,
+   "sha256": "309d6f413ef0b541b9451fa04a276203367657f25da0f74eb2e286145e6aeab9"
+  },
+  {
+   "path": "painter/mesh_maps/saw_position.png",
+   "bytes": 2276184,
+   "sha256": "b7579719be974c2de06711bd4c47c01ffbe990746fdae78f9420623e972fe6d7"
+  },
+  {
+   "path": "painter/mesh_maps/saw_world_space_normals.png",
+   "bytes": 3339644,
+   "sha256": "0a09244a469a511ba4e278a74bf765d21c3a6a8a48b749cd9ad748e97dc2713d"
+  },
+  {
+   "path": "renders/hero_0.png",
+   "bytes": 2416884,
+   "sha256": "298b596b125c5c0da4c4b5cf5172e13012802514cde81d1dc2a5b5125c5de9cc"
+  },
+  {
+   "path": "renders/hero_1.png",
+   "bytes": 2322551,
+   "sha256": "691a845b28597942077c2716cc2734eade14cf3c61a2cc9cdd022fa5e1148367"
+  },
+  {
+   "path": "renders/hero_3.png",
+   "bytes": 3115298,
+   "sha256": "6e2be85a4fe3582fdca91052774a98ed0495cc469d757b77a222377fe6c0e082"
+  },
+  {
+   "path": "textures/T_Chainsaw_Cut_BaseColor.png",
+   "bytes": 12881177,
+   "sha256": "690b3f406460c10600cd8e057e7eeedc99e440386de2b1d01ea613ce8831641a"
+  },
+  {
+   "path": "textures/T_Chainsaw_Cut_Height.png",
+   "bytes": 17874899,
+   "sha256": "afb87175c228e220d69f3049e31daa8d53d95e1ecff2f017d07ac2b5166d4bf2"
+  },
+  {
+   "path": "textures/T_Chainsaw_Cut_Normal.png",
+   "bytes": 21220488,
+   "sha256": "c926e7b3dbd81ee554276cfa1b0df2fde3db4bdbe5eb660832ec4d5c39592e11"
+  },
+  {
+   "path": "textures/T_Chainsaw_Cut_ORM.png",
+   "bytes": 9903738,
+   "sha256": "b7de2bb5b2a1fe0b3084e3f9b9b05a48fed1b13ed1e084bab75fbc3ee1f0d574"
+  },
+  {
+   "path": "textures/T_Chainsaw_Saw_BaseColor.png",
+   "bytes": 14303432,
+   "sha256": "2013233e92822a985c44968740ed60aad2de126b2c85c8e70f81d5a1bea4646f"
+  },
+  {
+   "path": "textures/T_Chainsaw_Saw_Height.png",
+   "bytes": 16295358,
+   "sha256": "c3d1b31744407877f7f30b8d370206f55303b3612bd3d6e7b00d14c8f62f2640"
+  },
+  {
+   "path": "textures/T_Chainsaw_Saw_Normal.png",
+   "bytes": 19318756,
+   "sha256": "0cee6f8c455f7004d2c76763ad1acb9d1d026afb783302bed10195d5a928b9ba"
+  },
+  {
+   "path": "textures/T_Chainsaw_Saw_ORM.png",
+   "bytes": 13297823,
+   "sha256": "904859921d8ef19446b7e6df1025890833ad0939ec89beb80b89644d1ab217a2"
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "name": "offroad_buggy",
+ "digest": "dfc7deb66e474c63481cc7e1329550b651e96149c55a0d89fddffaa85e48237f",
+ "total_bytes": 560563814,
+ "files": [
+  {
+   "path": "SM_OffroadBuggy.glb",
+   "bytes": 32302744,
+   "sha256": "f2024e5943ff8bf0974d2960d8572a19e9142f194a1b67fb6fe5ab21008406c4"
+  },
+  {
+   "path": "SM_OffroadBuggy_LOD0.fbx",
+   "bytes": 9775724,
+   "sha256": "029be49ae986e3da77ee1389693c279823878310a0c38f6bed69335ddc58ec3b"
+  },
+  {
+   "path": "SM_OffroadBuggy_LOD1.fbx",
+   "bytes": 6202668,
+   "sha256": "510484c8f03647cdb81ed2bff94b9ef4824b10462514b2bcc9191a1a143aa73e"
+  },
+  {
+   "path": "SM_OffroadBuggy_LOD2.fbx",
+   "bytes": 3561564,
+   "sha256": "ebb67f5705c5c7e6d2f63687091e7c7a20efc68fb5a7b6c1aee76ac5ffc6903f"
+  },
+  {
+   "path": "painter/SM_OffroadBuggy_low.fbx",
+   "bytes": 9775724,
+   "sha256": "029be49ae986e3da77ee1389693c279823878310a0c38f6bed69335ddc58ec3b"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_chip_metal.png",
+   "bytes": 410084,
+   "sha256": "aff45d0f361959dfdd71a668036488cda665996677f029bf7ed79e5d9d01b044"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_chip_primer.png",
+   "bytes": 433168,
+   "sha256": "141a34d2d2eab13907b3c77472ca46f2cf81cb8bc5a36a7d83550b39e9c55956"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_chip_rust.png",
+   "bytes": 508210,
+   "sha256": "2b37b2b3d05f28f660bac110fa6f4bdb618249544f7306c82bf17f31e2cfe179"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_decals.png",
+   "bytes": 128567,
+   "sha256": "1e96974954d3ca9bf675588e32c433d0a248d52fd93cf8b042339ede99b9dafd"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_dust.png",
+   "bytes": 4111552,
+   "sha256": "7f1b25805036e8557aad76c52242da786cce394dd9820c6264ddc219f2fe98b5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_edge_polish.png",
+   "bytes": 442760,
+   "sha256": "103757f4feb941e974f35b218e651b143a21be4b4cfefeece8ef7c74b4c5eaf3"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_grime.png",
+   "bytes": 2993368,
+   "sha256": "d0acc0af92626d7cc43a96c275b3fabd7443e6ada105fe267df185d6c565c573"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_livery_orange.png",
+   "bytes": 164082,
+   "sha256": "dacf1b1b75b88e55d7526a5531586cdb65d118efedcb901b3d8be9d489065f2f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_livery_teal.png",
+   "bytes": 134355,
+   "sha256": "85f944cad1f36b8e3e372d89162fffd853219b526f6441445d35e5351c901fa7"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_mud.png",
+   "bytes": 3641593,
+   "sha256": "b9c406208e32f4ee3a164a89c0d528f4bf5f86434d6833361d5683f375896e2f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_mud_splatter.png",
+   "bytes": 528278,
+   "sha256": "04e390e90321ea368b7da7cbde8720e05bca0f25fb4424274e69eeeedf21f2b5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "5a848d0b682512f63f6f9e4b09a4f0c5d0fd931c2637179b118b410cf4b0fb73"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_pitting.png",
+   "bytes": 79050,
+   "sha256": "893fe2a5cca0d8a6daab7c3f09ce3b5fa52192076202104a1c8f7dcd741f10f9"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_roundel.png",
+   "bytes": 91491,
+   "sha256": "43aaf93969924ebcad3d2ae93bd2e3df0db875a2af454171f78f8ad492f04b19"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_rubber_cracks.png",
+   "bytes": 144023,
+   "sha256": "c2d2c3d6a7448e815e04bbe307e6afb6618f5186743b33dd79598c3b254509c5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_rust.png",
+   "bytes": 140149,
+   "sha256": "59d2a600e146322299ccd238351613bf40bf9a4af7eafbca944909758b649c0f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_rust_stain.png",
+   "bytes": 527133,
+   "sha256": "9b919230a60ca354a1a82dff158723e311c7aa9775e627782d7428f541d6b4fd"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_scratches.png",
+   "bytes": 2384440,
+   "sha256": "6b2d6cf3d146e7b765f1dff56b66906232bd8ed06559e2eb3172de074f2ba057"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "76139c13d82beac47676debeb669e7df2b1c8863a4a1149807f1bd50117fd8fc"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Body_uv_fade.png",
+   "bytes": 107613,
+   "sha256": "0e314cdedbd4ef969f626547feaf74c68b3f615bda7c2b73811b055957c3de66"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_chip_metal.png",
+   "bytes": 102865,
+   "sha256": "bbe7ed77c05e6617df0f3e725d87205485f7e42bbf4ae8aacfc9ec3c11f2d6dc"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_chip_primer.png",
+   "bytes": 107776,
+   "sha256": "084c4340e87859bf0c2c2b4dcaf24f1b8b8a1535d4a4e8bff65ef556a3fb1618"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_chip_rust.png",
+   "bytes": 105320,
+   "sha256": "37690a7fd0debfaee31d374b1cec4a203c82b3d5196eaa82c66564920aca61d7"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_decals.png",
+   "bytes": 115365,
+   "sha256": "3211fb268beb867ec81dd1ffe760110cf0daab66d3d5892db6011a34692cafee"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_dust.png",
+   "bytes": 4989790,
+   "sha256": "9ef33d635521195e89055527a6a32a481884fa56439060cbde763e6f2c1839e3"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_edge_polish.png",
+   "bytes": 1309360,
+   "sha256": "f4626054206caa188cc378331439242919181f35a5069dde533db437818527fd"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_grime.png",
+   "bytes": 4525967,
+   "sha256": "f14eeb97744d25bc94cf570e72b18f4c810c33086bd222fa0bbb3167c16b4d43"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_mud.png",
+   "bytes": 1283156,
+   "sha256": "e9f5069c7d351b8f03881e00b90b65bf0e6e6f2ff54aee2555dccc4933cb8a72"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_oxide.png",
+   "bytes": 79050,
+   "sha256": "ccbeec8f02fc7507a547a9b8a46f526308b2d2425f45c32f91db6fb2b30c7e2b"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_pitting.png",
+   "bytes": 87696,
+   "sha256": "195669d7c60f72bc815bbd343b85c5cad1a1890ac7f8d57bcb2e25bca12f6f1c"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_rubber_cracks.png",
+   "bytes": 140259,
+   "sha256": "4314d4fbd0842e9be8f9bcf607170238274380725b97b2076206edd0e3221070"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_rust.png",
+   "bytes": 149850,
+   "sha256": "7219f7c78d5db125ff7cb93804a831e20f4911e4235eb21d7221a90329e70bc5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_rust_stain.png",
+   "bytes": 124940,
+   "sha256": "bab9ad2c8433035afa4c1a4ba01b3dd763340c80febf1e52a9509fc5bf37d20c"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_scratches.png",
+   "bytes": 1492037,
+   "sha256": "0c46463ea8a7c4b6316c089dda906b6b8d5f8b3c2597e7a086a55c37c8d7785f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_seat_seams.png",
+   "bytes": 164564,
+   "sha256": "968f36d8d421b7ea989624bd20822d42dffdb879c83fab3e6b58d0de24c6e606"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "0901469d3bf77b76ee83f9b490eef68949332f2755ebf39234d270898927af65"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Cabin_uv_fade.png",
+   "bytes": 186407,
+   "sha256": "62258e42b6d43c8e65855c84857ad1cda57145e99af20ea7b6b2d08902d18110"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_chip_metal.png",
+   "bytes": 144286,
+   "sha256": "f1cfa3dcc4ccc78045f9e364b9875e1e80ef7b820854835f1925b41d4d1e4b6b"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_chip_primer.png",
+   "bytes": 157095,
+   "sha256": "6faa87870250de07839f796be43ecfdefada85a1bf9f6b967e92bafb5e69b35f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_chip_rust.png",
+   "bytes": 153654,
+   "sha256": "dc75c27034976bf88a833f60ff1d28b7ffd5a4bcb6b6f71337e83cd1eb2a01e4"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_decals.png",
+   "bytes": 93456,
+   "sha256": "cfbcb1312607beae41552ff0babafc0ac2a28391f459573fa64d1e3bf2d8ee2e"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_dust.png",
+   "bytes": 5671269,
+   "sha256": "f38ede6305e7baaa39710335cc22b9717eab3dabf4f3722bfbe3ce0b69358ffd"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_edge_polish.png",
+   "bytes": 2669957,
+   "sha256": "e5896d36ac826db396a4237c49fdf1d00cd921c99e22418027bc64e15c5a2520"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_grime.png",
+   "bytes": 4395221,
+   "sha256": "d802e1641fc0d8ad7a05bb21682bd650247f7b6ddc7f9d21209e9e650a9d5983"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_mud.png",
+   "bytes": 3200066,
+   "sha256": "8dabb669207c343406a2e58be5be09e7b2f7621044e8ba0dd72f6fa7be7fa823"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_oil.png",
+   "bytes": 447770,
+   "sha256": "be39dd7efa6a7e028b9fe0e2c894bc192d6437f2dc6950f8e80a0eb713ca6752"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_oxide.png",
+   "bytes": 1173260,
+   "sha256": "5710fdd11e8dd178015ccadf452c08d79985818387b1b3db666e98d4b8095859"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_pitting.png",
+   "bytes": 116301,
+   "sha256": "80b6c947a1e30b7ba9c8ed937896d67aaa648b115db603d77c08b9f10d7b13f9"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_rubber_cracks.png",
+   "bytes": 145833,
+   "sha256": "f7256d33b12d21be525702c37163f65e196a835dac29550274c0011638afae1f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_rust.png",
+   "bytes": 1418965,
+   "sha256": "1d22d683145b715280264036ee89d7addae8c78af4dcd69f5ae454ae3856a84d"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_rust_stain.png",
+   "bytes": 189128,
+   "sha256": "35e23e0a201f099c91f049dd9a5637c72c503b10c66cd062c6b6dea8ea9c2064"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_scratches.png",
+   "bytes": 1570596,
+   "sha256": "0cb70ab2c70121dc480cf2f247c7a58cf5bec88f923b47d4002115edfa112c72"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "6fef055fd30abe215d6144f605624522dc3608dfd7a18afa3de29e6d108ac1de"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Engine_uv_fade.png",
+   "bytes": 145379,
+   "sha256": "e8ac85e5ef291c893311fc7bef36c2466d037800dd6a246e3c5184c88eebbe2c"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_chip_metal.png",
+   "bytes": 495597,
+   "sha256": "ad76136a75fc8ef3a2519580dab4f6f0b8e8577cb0572f2338113792ad4383e8"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_chip_primer.png",
+   "bytes": 517928,
+   "sha256": "d3efe031edf39ea1e3dc32df8528a1f5b270d225f23c5ca811f5a726550a74bb"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_chip_rust.png",
+   "bytes": 621944,
+   "sha256": "4543da35b56df90686bb86bb64fb6fff646723d1848ebc68f0f5bb9361e4a44f"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_decals.png",
+   "bytes": 87305,
+   "sha256": "dd4199a531f46e6e4e3c83fe0600c60cb7fd4e6f11f8107c97c47a0e8452bad1"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_disc_swept.png",
+   "bytes": 542878,
+   "sha256": "c135bad620c1f2469b8f59cd5a46af9711bb558c1f1961d897a64b79c53853fd"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_dust.png",
+   "bytes": 7245512,
+   "sha256": "9dc6da9470bfc1a91a5e3fe665ef6237d244775fe1d11c12e3f9a39ce8a7f7cf"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_edge_polish.png",
+   "bytes": 3138440,
+   "sha256": "83b944a96a0fea6929ac524cdd8a252d7bd888801aed5bc9c6d5fc1e424627d1"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_grime.png",
+   "bytes": 5288235,
+   "sha256": "f9741f2fb224c1eb76819e49b6e244bb5f3be32cec046e4cf26ce5da174ae7fe"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_mud.png",
+   "bytes": 5139324,
+   "sha256": "b578f3ed0ccc96e13ef90bd62732bdfe72cf1196961355d5d4be21bee07a70a9"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_oxide.png",
+   "bytes": 259280,
+   "sha256": "f7bb037ccafdf36b62b3fbf3a87dc2bd7ce7ed52683b08075f848854e7c054d5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_pitting.png",
+   "bytes": 79050,
+   "sha256": "27739d557734b78b2f58bfc87ef54b983deb2aa3771add4ca6bbcf1ce3991db6"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_rubber_cracks.png",
+   "bytes": 1102723,
+   "sha256": "59da4fc28f5d45f17f5acc5ed150efc9523de3f279718368ca7a0b5122163fd5"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_rust.png",
+   "bytes": 349819,
+   "sha256": "16c5bb98bd10081d3c220fcc85602b7c50bccf9dace396597d94836b9dcf764c"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_rust_stain.png",
+   "bytes": 522706,
+   "sha256": "d15aad13e9cc7254947ef045b27e7a39948279fef30d25199c6fc5a008de73df"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_scratches.png",
+   "bytes": 795683,
+   "sha256": "f88502396c38ab17c2811cd5129256be5bef2219d182b947a111430d62d1845d"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_tread_dust.png",
+   "bytes": 1463434,
+   "sha256": "6367199b6c0dd68d1060277676595cf3baee7709dfde78d6aea3b1e99dd98b1b"
+  },
+  {
+   "path": "painter/layer_masks/OffroadBuggy_Wheels_uv_fade.png",
+   "bytes": 79050,
+   "sha256": "175ae4591dc9007af5f58f62ebbe680f707e86ec5d811dafa38440654b4c00d0"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4853456,
+   "sha256": "bbaef91f8724e7a5d202a7d40bc53ec6b648daa4dfa6718df607fbb58213237f"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 4472515,
+   "sha256": "27f196c618ad167b4c09fa0a64262682b05f2ea3f907a60a952f1d0db9d69756"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 336812,
+   "sha256": "5c72c61c778841121da2512e2c818950d8588f3248ae094958b97a464d32c8a2"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 9955471,
+   "sha256": "2c672128480e08d11ae5ef9fcd93aba50d6a2efdc86f337c32740333e7e1a96d"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1546888,
+   "sha256": "349e0a5d51aa7aae411342c26142c6addce411d734b05bdeaefb05388d84b92f"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 3162004,
+   "sha256": "7b0766938a2826f5f3a4ddf949471d9a317d05a155de5d87e7068bdf3b431c62"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_ambient_occlusion.png",
+   "bytes": 5578843,
+   "sha256": "9522a5c6859dadea2d752168c3ddb4440a8bebffa5966212cd7cb0c96834402a"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_curvature.png",
+   "bytes": 5676144,
+   "sha256": "67c5eee90e56f24aae6cf3c676d90aaecf7fa1897db7c65df0857e44b57afdab"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_id.png",
+   "bytes": 347068,
+   "sha256": "6b133b419dfb0644d8d4a3cc33942ad24e5be53d6f90cd73eabba80ba2b2a691"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_normal_base.png",
+   "bytes": 7616185,
+   "sha256": "218e1806f0913906ed0a590822f7a6ec6fdaab513b35fbe2ae824efdcc980c6d"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_position.png",
+   "bytes": 1710576,
+   "sha256": "b6486812647cfbfb277900ddccab4ab864d0d220e5ea0c23ec22e3a0e44ec145"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_world_space_normals.png",
+   "bytes": 2621710,
+   "sha256": "d4784025d4f90fc36d5507f8b8bd77f528b4ee2b4cfeaa67aff2156a5e9ba4a5"
+  },
+  {
+   "path": "painter/mesh_maps/engine_ambient_occlusion.png",
+   "bytes": 5036740,
+   "sha256": "f7626bf6c2ceae06c080f2b13df550f30ceaa046bf8d022d561564425f3dde65"
+  },
+  {
+   "path": "painter/mesh_maps/engine_curvature.png",
+   "bytes": 7109329,
+   "sha256": "6c67392b680017d162132f9de200c366266a60b43d8bbc7839f469f283de1c67"
+  },
+  {
+   "path": "painter/mesh_maps/engine_id.png",
+   "bytes": 404264,
+   "sha256": "864332d0e4eb26a3fa83f325e2fb5f645f96d83f55dea55297f067b49ba3550e"
+  },
+  {
+   "path": "painter/mesh_maps/engine_normal_base.png",
+   "bytes": 9081831,
+   "sha256": "538c674f230e0ff8dd0a7761b98706fb27e33c76a4006fe357dd593d6f7e389b"
+  },
+  {
+   "path": "painter/mesh_maps/engine_position.png",
+   "bytes": 1252718,
+   "sha256": "364c4ef8b121e1b8f5cabb0a6b87ae07800ac808f6f0bfa899001ff5076f7a41"
+  },
+  {
+   "path": "painter/mesh_maps/engine_world_space_normals.png",
+   "bytes": 2854873,
+   "sha256": "c01556328fece282897d26077eb56e2d340b826ee8b37c47421538e3dd40f66c"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_ambient_occlusion.png",
+   "bytes": 5388946,
+   "sha256": "4472dc9b5a2d0c071f492310cb7cc904a614f4b8c519c50744d3eb62242baf3f"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_curvature.png",
+   "bytes": 7354174,
+   "sha256": "e6960f213162529b172a8baa3d7544691dc6399d1102c5011c03bd6e835d029a"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_id.png",
+   "bytes": 447564,
+   "sha256": "dd884dfeec3698ba62f92fcb445923a56fd461de9f37b6e64989b3db7d4c60e4"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_normal_base.png",
+   "bytes": 13086527,
+   "sha256": "d0b2df991e1d027b1ec9a562d06acf95ebbecf88e5b5b7847bed6fefe189f6c8"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_position.png",
+   "bytes": 2364509,
+   "sha256": "83c1708b5390716a5f88586bbe899af66b363f74eab0544e7f878d968290e515"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_world_space_normals.png",
+   "bytes": 6027730,
+   "sha256": "99d680d3a883fcd1e98cf08124616a70394bfac8e7f9583fa47babd117cb57bf"
+  },
+  {
+   "path": "renders/dash.png",
+   "bytes": 2093433,
+   "sha256": "d63bda7b54be4da778d98e36e7555b9286699db3f9f8c95f97a07a27d24b9235"
+  },
+  {
+   "path": "renders/engine.png",
+   "bytes": 2335569,
+   "sha256": "b617ecfaa8dd8172f0acf54fc08623dedd859047da7a40dd29e3f48f655a88f3"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2450093,
+   "sha256": "a06aeebef5e291f2a46b9db70bfdc4e79e89c98d6796224f730bdf6a9a689d31"
+  },
+  {
+   "path": "renders/nose.png",
+   "bytes": 2206588,
+   "sha256": "461035f3acf9575217cffeb65fb99b27074c4605873577cf52172c098b573892"
+  },
+  {
+   "path": "renders/rear.png",
+   "bytes": 2586408,
+   "sha256": "72d37e91b0559c6e0d0a5b200d9f3cf46e5288166ce45abf9bbd1770fb1f309c"
+  },
+  {
+   "path": "renders/side.png",
+   "bytes": 2122426,
+   "sha256": "59c9470ea82a220b4ab39fb6a1bfb4efdf7f260c54401d5ebb3b1d7f9adc92ea"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Body_BaseColor.png",
+   "bytes": 14450802,
+   "sha256": "1a8b808f512884b7a53f015e81f0b161bab3f2d0daac500ea9b9031533eb0928"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Body_Emissive.png",
+   "bytes": 245023,
+   "sha256": "82f9087320cc5c60a63df38f338828512d5d73ac2c93f6657145baeddb48e205"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Body_Height.png",
+   "bytes": 17980745,
+   "sha256": "85d61c06491252c750a5072a524b2a1960dcb11ed5df7c153bda94a3f9332c17"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Body_Normal.png",
+   "bytes": 15419311,
+   "sha256": "d8167b04963edf17ad3eee75d72c7d984887748638b91008148a27c963d80e97"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Body_ORM.png",
+   "bytes": 15852471,
+   "sha256": "7a79701a8e7c7365fd7900bcdfe52f99e4011f6485c59567b5b00bf899dd4a67"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Cabin_BaseColor.png",
+   "bytes": 14476168,
+   "sha256": "aabdd65b3a86fda2eefd3dd1832ef88cee76e421add953f56724def4feab0853"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Cabin_Emissive.png",
+   "bytes": 305387,
+   "sha256": "31a84c706e8a3afb2ff645ca9db61763325a91697d8ae6da567a8aaef7316b19"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Cabin_Height.png",
+   "bytes": 19229021,
+   "sha256": "86f4dffff6b9cbdfec9a55d850b41feb1fa35c6a268c46b7c1bc23317772fa4a"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Cabin_Normal.png",
+   "bytes": 20409235,
+   "sha256": "2b9222fff87a1067d14ecce2cb2160f82b6ea82e4f5a4b1bed12a588c6acd6af"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Cabin_ORM.png",
+   "bytes": 17374031,
+   "sha256": "d1e2ef3750ee7e8244dca3ed691634539fcdfef49a8edaa26e9975259969720b"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Engine_BaseColor.png",
+   "bytes": 17077486,
+   "sha256": "4b1ead1e3073d2cf3d574f2ab26dc285839988126f0bffbbc1b2c9d7e4daaee4"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Engine_Height.png",
+   "bytes": 21363852,
+   "sha256": "bff177ca9ad5e3e057499df58e82a9a58c0e15ee25f2cfa6c50f599b134b019e"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Engine_Normal.png",
+   "bytes": 20060870,
+   "sha256": "3a4dfba377bbd19dae7eb7df0339b624d27a53fd38845672f8ae9659c5a1a0f5"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Engine_ORM.png",
+   "bytes": 19857644,
+   "sha256": "4be4ec1f96ac2bf30403e2036b004618a3c646417b0d0fd04f49f8ddfba6dcde"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Wheels_BaseColor.png",
+   "bytes": 18775540,
+   "sha256": "7701d0ac469659d486f3104dc9e2cc3e0ff040a3aa368b0b4f34c9bbe6baf71c"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Wheels_Height.png",
+   "bytes": 20968602,
+   "sha256": "e6e0300e291a03a5588c16388fe57d97e907e58cbd3d9c69f04409e0008bc6a7"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Wheels_Normal.png",
+   "bytes": 22248222,
+   "sha256": "30c499e8571a0f9aa27f8dfe3b1a23d2bcdb60ca3302ab783ba481384905b97d"
+  },
+  {
+   "path": "textures/T_OffroadBuggy_Wheels_ORM.png",
+   "bytes": 19097924,
+   "sha256": "62ed9fafd1b30e50fe44ba853794c8a8083c75ee086703c76e45eb446fa93448"
+  }
+ ]
+}

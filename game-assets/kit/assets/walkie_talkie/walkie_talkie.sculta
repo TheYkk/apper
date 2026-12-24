@@ -1,0 +1,148 @@
+# Rugged handheld field radio. Drawn in millimetres, Z up, front = -Y
+units("mm")
+def fr(m) = m | rot(90,0,0)
+def bk(m) = m | rot(90,0,0) | rot(0,0,180)
+def rt(m) = m | rot(90,0,0) | rot(0,0,90)
+def lf(m) = m | rot(90,0,0) | rot(0,0,-90)
+def rr(w, h, r, z0, z1, x=0, y=0, s=4) = rect2d(w, h, at=(x,y), r=r, segs=s) | extrude2d(z0, z1)
+def ringz(n, r, x, y, z, ph=0) = [(x + r*cos(2*pi*i/n + ph), y + r*sin(2*pi*i/n + ph), z) for i in range(n)]
+_out = [(-27,1.6),(27,1.6),(31,5.6),(31,142.4),(27,146.4),(-27,146.4),(-31,142.4),(-31,5.6)]
+
+# ---------- fasteners, points along +Z ----------
+_torx = cyl(2.3, 1.1, segs=20, z0=0) | bevel(top_rim, 0.35, segs=2) | cut([box(2.5, 0.62, 1.2, at=(0,0,1.0)) | rot(0,0,i*60) for i in range(3)]) | mat("steel", metallic=1)
+_pan = cyl(2.5, 1.4, segs=20, z0=0) | bevel(top_rim, 0.6, segs=2) | cut(box(3.2, 0.7, 1.2, at=(0,0,1.3))) | cut(box(0.7, 3.2, 1.2, at=(0,0,1.3))) | mat("steel", metallic=1)
+
+# ---------- housing ----------
+housing_front = fr(_out | fillet2d(1.8, segs=4) | extrude2d(-5.6, 17) | bevel(top_rim, 1.6, segs=3) | add(_out | offset2d(-2.4) | extrude2d(-5.95, -5.0)) | cut(rr(53, 116, 5, 15.2, 20, 0, 84.5)) | cut(cyl(3.1, 4, segs=20, z0=15.9), at=[(-27.1,24.6,0),(27.1,24.6,0),(-27.6,124.5,0),(27.6,124.5,0)]) | cut(cyl(4.3, 5, segs=24, z0=16), at=(21,14.5,0))) | cut(lf(rr(15.4, 40.4, 5, 28.8, 34, 4, 105))) | cut(lf(rr(13.4, 19.4, 3.4, 29.4, 34, 4, 72.5))) | cut(rt(rr(15.4, 33.4, 3.2, 29.2, 34, -4, 107))) | cut(rt(cyl(6.7, 6, segs=28, z0=29) | move(-4, 78, 0))) | mat("housing_olive")
+seal = fr(_out | offset2d(-0.9) | fillet2d(1.2, segs=4) | extrude2d(-7.8, -4.3)) | mat("seal_rubber")
+housing_rear = bk(_out | fillet2d(1.8, segs=4) | extrude2d(6.5, 14) | bevel(top_rim, 1.4, segs=2) | add(_out | offset2d(-2.4) | extrude2d(6.1, 7.1)) | add(rr(48, 90, 2, 13.3, 14.2, 0, 49.4))) | mat("housing_black")
+rear_ribs = union([bk(rr(9, 1.5, 0.7, 13.5, 15.2, 23, 111 + i*3.4, 3)) for i in range(7)]) | mat("housing_black")
+rear_rail = bk(rr(54, 3.2, 1.2, 13.5, 15.6, 0, 103.4, 3)) | mat("housing_black")
+# rubber bumpers wrap the corners
+_bump = fr(_out | offset2d(1.6) | fillet2d(3, segs=5) | extrude2d(-4.7, 17.9) | bevel(top_rim, 2.0, segs=3) | bevel(bottom_rim, 0.8) | cut(_out | offset2d(-3.4) | fillet2d(3, segs=4) | extrude2d(10, 20)))
+bumper_bottom = _bump | intersect(box(80, 60, 18, at=(0,0,9))) | mat("rubber")
+bumper_top_l = _bump | intersect(box(12, 60, 24, at=(-34.6,0,140))) | mat("rubber")
+bumper_top_r = _bump | intersect(box(12, 60, 24, at=(34.6,0,140))) | mat("rubber")
+_foot = rr(14, 1.3, 0.6, 17.4, 18.7, 0, 0, 3)
+bumper_ribs = union([fr(_foot | move(x, 3.0 , 0)) for x in [-18,0,18]]) | mat("rubber")
+# side grip pads with ribs
+def pad(m) = rr(15, 34, 3, 30.5, 31.9, 0, 0) | bevel(top_rim, 0.5) | add([rr(12.4, 1.5, 0.7, 31.5, 32.9, 0, -14 + i*2.8, 3) | bevel(top_rim, 0.35) for i in range(11)])
+grip_l = lf(pad(0) | move(4, 42, 0)) | mat("rubber")
+grip_r = rt(pad(0) | move(-4, 42, 0)) | mat("rubber")
+
+# ---------- faceplate ----------
+_holes = [(-21 + i*3.5 + (1.75 if j % 2 == 1 else 0), 95 + (j-3.5)*3.05, 0) for j in range(8) for i in range(13) if not (j % 2 == 1 and i == 12)]
+faceplate = fr(rr(52.2, 115.2, 4.6, 14.4, 16.5, 0, 84.5) | bevel(top_rim, 0.45, segs=2) | cut(rr(38.4, 19.4, 2, 13, 18, -3, 124.6)) | cut(rr(48.6, 28.6, 5.0, 13, 18, 0, 95)) | cut([rr(10.9, 7.3, 1.9, 13, 18, -18 + c*12, 72 - r*8.6, 3) for c in range(4) for r in range(5)]) | cut(cyl(1.9, 6, segs=16, z0=13), at=[(21.4,132,0),(21.4,124.6,0)])) | mat("face_black")
+key_bed = fr(rr(50, 46, 2, 13.6, 14.6, 0, 54.8)) | mat("face_black")
+# speaker grille : dished plate with a hex hole field over a cone
+speaker_grille = fr(rr(48, 28, 4.8, 14.5, 16.2, 0, 95) | bevel(top_rim, 0.7, segs=2) | cut(cyl(1.12, 6, segs=8, z0=13), at=_holes)) | mat("grille_metal", metallic=1)
+speaker_cloth = fr(rr(47, 27, 4, 13.2, 13.7, 0, 95)) | mat("cloth")
+grille_bar_t = fr(rr(30, 1.6, 0.8, 15.8, 17.1, 0, 109.2, 3) | bevel(top_rim, 0.35)) | mat("face_black")
+grille_bar_b = fr(rr(30, 1.6, 0.8, 15.8, 17.1, 0, 80.8, 3) | bevel(top_rim, 0.35)) | mat("face_black")
+# LCD
+lcd_bezel = fr(rr(41.4, 22.4, 2.8, 14.6, 17.7, -3, 124.6) | bevel(top_rim, 0.8, segs=2) | cut(rr(35.6, 16.6, 1.4, 13, 19, -3, 124.6))) | mat("face_black")
+lcd_step = fr(rr(36.6, 17.6, 1.2, 14.0, 16.1, -3, 124.6) | cut(rr(33.6, 14.6, 0.8, 13, 19, -3, 124.6))) | mat("lcd_frame")
+lcd_glass = fr(rr(35, 16, 0.4, 14.0, 15.3, -3, 124.6)) | mat("lcd")
+# front LEDs
+led_tx = sphere(1.55, segs=16, rings=8, at=(21.4,-15.9,132)) | mat("led_red")
+led_rx = sphere(1.55, segs=16, rings=8, at=(21.4,-15.9,124.6)) | mat("led_green")
+led_rims = union([fr(pipe(2.5, 1.65, 1.0, segs=20) | move(21.4, z, 16.7)) for z in [132,124.6]]) | mat("steel", metallic=1)
+# microphone
+mic_insert = fr(cyl(4.1, 1.4, segs=24, z0=15.4) | bevel(top_rim, 0.4) | cut(cyl(0.6, 4, segs=8, z0=14.5), at=[(0,0,0)] + ringz(6, 2.2, 0, 0, 0)) | move(21, 14.5, 0)) | mat("face_black")
+# keys
+_key = fr(rr(10.2, 6.6, 1.6, -1.2, 2.3, 0, 0, 3) | bevel(top_rim, 0.7, segs=2))
+key_menu = _key | move(-18,-15.6,72.0) | mat("key_func")
+key_up = _key | move(-6,-15.6,72.0) | mat("key_func")
+key_down = _key | move(6,-15.6,72.0) | mat("key_func")
+key_exit = _key | move(18,-15.6,72.0) | mat("key_func")
+key_1 = _key | move(-18,-15.6,63.4) | mat("key_rubber")
+key_2 = _key | move(-6,-15.6,63.4) | mat("key_rubber")
+key_3 = _key | move(6,-15.6,63.4) | mat("key_rubber")
+key_a = _key | move(18,-15.6,63.4) | mat("key_func")
+key_4 = _key | move(-18,-15.6,54.8) | mat("key_rubber")
+key_5 = _key | move(-6,-15.6,54.8) | mat("key_rubber")
+key_6 = _key | move(6,-15.6,54.8) | mat("key_rubber")
+key_b = _key | move(18,-15.6,54.8) | mat("key_func")
+key_7 = _key | move(-18,-15.6,46.2) | mat("key_rubber")
+key_8 = _key | move(-6,-15.6,46.2) | mat("key_rubber")
+key_9 = _key | move(6,-15.6,46.2) | mat("key_rubber")
+key_c = _key | move(18,-15.6,46.2) | mat("key_func")
+key_star = _key | move(-18,-15.6,37.6) | mat("key_rubber")
+key_0 = _key | move(-6,-15.6,37.6) | mat("key_rubber")
+key_hash = _key | move(6,-15.6,37.6) | mat("key_rubber")
+key_d = _key | move(18,-15.6,37.6) | mat("key_func")
+
+# ---------- left side : push to talk, side keys ----------
+ptt_frame = lf(rr(15.1, 40.1, 4.8, 28.6, 31.8, 4, 105) | bevel(top_rim, 0.5) | cut(rr(12.4, 37.4, 4.0, 27, 34, 4, 105))) | mat("face_black")
+ptt_button = lf(rr(11.7, 36.7, 3.8, 28.4, 34.0, 4, 105) | bevel(top_rim, 1.5, segs=3) | cut(rr(8.4, 25, 3.2, 33.5, 36, 4, 102))) | mat("ptt_rubber")
+_dot = sphere(0.78, segs=10, rings=6)
+ptt_dots = union([_dot | move(-33.6, -4 + (i-1)*2.6 , 92.4 + j*2.7) for i in range(3) for j in range(8)]) | mat("ptt_rubber")
+side_key_frame = lf(rr(13.1, 19.1, 3.2, 29, 31.5, 4, 72.5) | bevel(top_rim, 0.4) | cut(rr(10.8, 7.6, 2, 27, 34, 4, 77)) | cut(rr(10.8, 7.6, 2, 27, 34, 4, 68))) | mat("face_black")
+side_key_1 = lf(rr(10.2, 7.0, 1.8, 28.5, 32.6, 4, 77) | bevel(top_rim, 0.8, segs=2)) | mat("key_rubber")
+side_key_2 = lf(rr(10.2, 7.0, 1.8, 28.5, 32.6, 4, 68) | bevel(top_rim, 0.8, segs=2)) | mat("key_func")
+
+# ---------- right side : accessory port, emergency key ----------
+port_cover = rt(rr(14.6, 26.6, 2.8, 28.6, 32.8, -4, 109.8) | bevel(top_rim, 1.0, segs=2) | cut([rr(8, 0.8, 0.3, 32.4, 34, -4, 116.4 + i*1.7, 2) for i in range(3)])) | mat("rubber")
+port_tab = rt(rr(7, 4.6, 1.4, 31.4, 34.4, -4, 121.2, 3) | bevel(top_rim, 0.7, segs=2)) | mat("rubber")
+port_strap = rt(rr(9, 7.6, 1.6, 28.6, 31.7, -4, 94.6, 3) | bevel(top_rim, 0.4)) | mat("rubber")
+screw_port = _torx | rot(0,90,0) | scale(1,0.85,0.85) | move(31.5,-4,94.2)
+port_jacks = union([rt(pipe(3.0, 1.7, 1.4, segs=18) | move(-4, z, 29.4)) for z in [104,114]]) | mat("steel", metallic=1)
+emergency_guard = rt(pipe(6.5, 4.7, 3.6, segs=28) | move(-4, 78, 30.7)) | mat("face_black")
+emergency_button = rt(cyl(4.4, 3.4, segs=24, z0=28.6) | bevel(top_rim, 0.8, segs=2) | cut(sphere(9, segs=24, rings=16, at=(0,0,40.4))) | move(-4, 78, 0)) | mat("orange_plastic")
+
+# ---------- top : antenna, knobs, LED ----------
+antenna_collar = revolve([(0,146),(8.4,146),(8.4,147.6),(7.8,148.2),(0,148.2)], segs=28) | move(-19,-4.5,0) | mat("face_black")
+antenna_nut = circle2d(6.7, segs=36) | extrude2d(148, 152.4) | bevel(top_rim, 0.4) | cut(box(0.5,1.2,5), at=ringz(18, 6.7, 0, 0, 150.2)) | move(-19,-4.5,0) | mat("brass", metallic=1)
+antenna_boot = revolve([(0,152.2),(6.3,152.2),(6.8,152.8),(6.8,156)] + [((6.6 if k % 4 < 2 else 5.4) - i*0.085, 156.6 + i*2.5 + k*0.62) for i in range(13) for k in range(4)] + [(5.2,190),(5.0,190.6),(0,190.6)], segs=24) | move(-19,-4.5,0) | mat("antenna_rubber")
+antenna_whip = revolve([(0,190),(4.7,190),(4.7,191.4),(4.35,192.0),(4.0,240),(4.0,248)] + [(4.35,248.5),(4.35,256.5),(3.9,258.6),(2.6,259.7),(0,260)], segs=24) | move(-19,-4.5,0) | mat("antenna_rubber")
+antenna_band = pipe(4.7, 3.8, 3.2, segs=24, at=(-19,-4.5,197)) | mat("orange_plastic")
+def knurl(n, r1, r2) = [((r1 if i % 4 < 2 else r2)*cos(2*pi*i/(4*n)), (r1 if i % 4 < 2 else r2)*sin(2*pi*i/(4*n))) for i in range(4*n)]
+knob_channel_skirt = cyl(7.4, 2.2, segs=36, z0=147.0) | bevel(top_rim, 0.7, segs=2) | move(1,-4.5,0) | mat("face_black")
+knob_channel = knurl(20, 6.5, 5.95) | extrude2d(149, 159.5) | bevel(top_rim, 0.5) | cut(cyl(4.8, 2, segs=28, z0=158.9)) | move(1,-4.5,0) | mat("knob_rubber")
+knob_channel_cap = cyl(4.65, 1.4, segs=28, z0=158.2) | bevel(top_rim, 0.3) | cut(box(0.9, 3.4, 1, at=(0,2.6,159.6))) | rot(0,0,34) | move(1,-4.5,0) | mat("aluminium", metallic=1)
+knob_channel_ptr = box(1.1, 1.6, 8.4, at=(0,6.0,154.2)) | bevel(all, 0.3) | rot(0,0,34) | move(1,-4.5,0) | mat("orange_plastic")
+knob_volume_skirt = cyl(6.0, 1.8, segs=32, z0=147.0) | bevel(top_rim, 0.6, segs=2) | move(18.8,-4.5,0) | mat("face_black")
+knob_volume = knurl(17, 5.4, 4.9) | extrude2d(148.6, 156.5) | bevel(top_rim, 0.5) | cut(cyl(3.9, 2, segs=24, z0=155.9)) | move(18.8,-4.5,0) | mat("knob_rubber")
+knob_volume_cap = cyl(3.75, 1.4, segs=24, z0=155.2) | bevel(top_rim, 0.3) | cut(box(0.8, 2.8, 1, at=(0,2.1,156.6))) | rot(0,0,-52) | move(18.8,-4.5,0) | mat("aluminium", metallic=1)
+knob_volume_ptr = box(1.0, 1.4, 6.4, at=(0,5.0,152.3)) | bevel(all, 0.3) | rot(0,0,-52) | move(18.8,-4.5,0) | mat("orange_plastic")
+top_deck = rr(53.8, 19.6, 3, 145.6, 147, 0, -4.6) | mat("face_black")
+top_led_rim = pipe(1.9, 1.2, 1.0, segs=16, at=(-9.8,-11.9,147.3)) | mat("steel", metallic=1)
+top_led = sphere(1.2, segs=14, rings=8, at=(-9.8,-11.9,147.3)) | mat("led_amber")
+
+# ---------- battery pack ----------
+battery_neck = bk(rr(50, 92, 3, 12.6, 16, 0, 49.4)) | mat("seal_rubber")
+battery_inner = bk(rr(57, 98, 3.4, 14.4, 21.4, 0, 50.4) | add(rr(48, 90, 2, 14.25, 15.2, 0, 49.4)) | add(rr(52, 93, 2, 20.8, 21.6, 0, 50.4))) | mat("battery_black")
+battery_seam = bk(rr(55.6, 96.6, 3, 19.8, 23.6, 0, 50.4)) | mat("seal_rubber")
+battery_outer = bk(rr(57, 98, 3.4, 22.1, 29, 0, 50.4) | bevel(top_rim, 1.8, segs=3) | add(rr(52, 93, 2, 21.8, 22.8, 0, 50.4)) | cut(rr(49.4, 33.4, 1.6, 28.6, 31, 0, 22)) | cut(rr(9.4, 15.4, 1.6, 28.0, 31, -21, 84))) | mat("battery_black")
+battery_ribs = union([bk(rr(8, 1.7, 0.8, 28.6, 30.0, s*20.5, 47 + i*3.6, 3)) for s in [-1,1] for i in range(7)]) | mat("battery_black")
+battery_side_ribs = union([box(1.2, 11, 1.8, at=(s*28.6, 21.6, 14 + i*4.4)) | bevel(all, 0.4) for s in [-1,1] for i in range(12)]) | mat("battery_black")
+battery_contacts = union([bk(rr(6.6, 3.2, 0.7, 27.6, 28.6, -21, 79.4 + i*4.6, 3) | bevel(top_rim, 0.2)) for i in range(3)]) | mat("gold", metallic=1)
+_lbase = rr(13, 17, 2, 27.5, 30.0, 0, 0) | bevel(top_rim, 0.5) | cut(rr(9.6, 13.4, 1.4, 29, 32, 0, 0))
+_lslide = rr(9.0, 9.6, 1.2, 28, 31.2, 0, -1.6) | bevel(top_rim, 0.5) | add([rr(7, 0.9, 0.4, 31, 31.8, 0, -4.6 + i*2.0, 2) for i in range(4)])
+latch_base_l = lf(_lbase | move(-21.4, 84, 0)) | mat("battery_black")
+latch_base_r = rt(_lbase | move(21.4, 84, 0)) | mat("battery_black")
+latch_slide_l = lf(_lslide | move(-21.4, 84, 0)) | mat("orange_plastic")
+latch_slide_r = rt(_lslide | move(21.4, 84, 0)) | mat("orange_plastic")
+
+# ---------- belt clip ----------
+clip_plate = bk(rr(33, 25, 3, 13.8, 16.6, 0, 123.5) | bevel(top_rim, 0.5)) | mat("clip_paint", metallic=1)
+def lug(x) = [(14,-7.5),(24,-7.5),(30.4,-3.4),(30.4,3.4),(27,5.6),(14,7.5)] | fillet2d(2, segs=3) | extrude2d(-1.1, 1.1) | rot(90,0,0) | rot(0,0,90) | move(x, 0, 122)
+clip_lugs = union([lug(-11.6), lug(11.6)]) | mat("clip_paint", metallic=1)
+clip_pin = cyl(1.7, 29, segs=14, axis="x", at=(0,26.6,122)) | add(cyl(2.6, 1.2, segs=16, axis="x"), at=[(-13.2,26.6,122),(13.2,26.6,122)]) | mat("steel", metallic=1)
+_arm = [(31.6,143),(33.0,143),(33.4,134),(33.4,50),(32.4,45.6),(33.6,41),(37.0,37.6),(36.0,36.6),(32.2,40.2),(30.7,45.6),(31.8,50.6),(31.8,133.6)]
+clip_arm = _arm | extrude2d(-10, 10) | rot(90,0,0) | rot(0,0,90) | cut(bk(rr(8, 30, 4, 28, 40, 0, 74))) | cut(bk(rr(30, 12, 4, 28, 45, 0, 138) | cut(rr(17, 24, 5, 27, 46, 0, 131.4)))) | mat("clip_paint", metallic=1)
+clip_rib = union([bk(rr(1.6, 74, 0.8, 33.2, 34.1, x, 89, 3) | bevel(top_rim, 0.3)) for x in [-7,7]]) | mat("clip_paint", metallic=1)
+clip_grip = union([bk(rr(12, 1.2, 0.6, 32.8, 34.4, 0, 133.4 + i*2.4, 3)) for i in range(3)]) | mat("clip_paint", metallic=1)
+clip_ears = union([[(33,-5.5),(33,5.5),(26,3.2),(24.2,1.6),(24.2,-1.6),(26,-3.2)] | extrude2d(-0.7, 0.7) | rot(90,0,0) | rot(0,0,90) | move(x, 0, 122) for x in [-9.2,9.2]]) | mat("clip_paint", metallic=1)
+clip_spring = sweep(circle2d(0.62, segs=6), [(-7.6,17.4,115)] + [(-7.4 + i*0.1233, 26.6 + 3.0*cos(-pi/2 - i*pi/5), 122 + 3.0*sin(-pi/2 - i*pi/5)) for i in range(121)] + [(7.6,31.4,113)]) | mat("steel", metallic=1)
+
+# ---------- strap ----------
+strap_lug = box(8, 5.4, 7.4) | bevel(all, 1.1, segs=2) | cut(cyl(1.7, 12, segs=14, axis="y", at=(1.3,0,0))) | move(33.4, 10.2, 134) | mat("housing_black")
+strap_ring = torus(4.2, 0.7, segs=24, rings=8) | rot(0,90,0) | rot(0,0,90) | rot(0,0,14) | move(35.9, 10.2, 130.9) | mat("steel", metallic=1)
+_loop = bezier([(36.9,9.6,127.4),(38.4,11.5,126),(38.6,17,116),(38.2,20,96),(37.4,18,70),(36.6,10,58),(36.6,1,68),(37.4,1,96),(38.2,4,116),(38.2,9.4,126),(36.9,10.4,127.4)], segs=44)
+strap_cord = sweep(circle2d(1.25, segs=10), _loop) | mat("cord")
+strap_lock = rr(5.4, 10.6, 2.4, 116.5, 123.5, 37.8, 10.1) | bevel(all, 0.6, segs=2) | mat("face_black")
+
+# ---------- all visible screws (one instance list per head type) ----------
+screws_torx = inst(_torx, at=[(-27.1,-15.8,24.6),(27.1,-15.8,24.6),(-27.6,-15.8,124.5),(27.6,-15.8,124.5),(-26.6,13.7,141),(26.6,13.7,141)], rot=[(90,0,0) for i in range(4)] + [(-90,0,0),(-90,0,0)])
+screws_pan = inst(_pan, at=[(x,16.5,z) for x in [-13.9,13.9] for z in [113.8,133.2]] + [(24.6,28.4,41.8),(-24.6,28.4,41.8),(24.6,28.4,94.6),(-24.6,28.4,94.6)], rot=[(-90,0,0) for i in range(8)])

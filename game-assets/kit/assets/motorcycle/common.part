@@ -1,0 +1,34 @@
+# ===== shared vehicle helpers (metres, Z up, front = -Y) =====
+def eyz(p, x0, x1) = extrude2d(p, x0, x1) | rot(90,0,90)
+def eyzb(p, x0, x1, b=0.004, s=2) = extrude2d(p, x0, x1) | bevel(top_rim, b, segs=s) | bevel(bottom_rim, b, segs=s) | rot(90,0,90)
+def exz(p, y0, y1) = extrude2d(p, -y1, -y0) | rot(90,0,0)
+def exzb(p, y0, y1, b=0.004, s=2) = extrude2d(p, -y1, -y0) | bevel(top_rim, b, segs=s) | bevel(bottom_rim, b, segs=s) | rot(90,0,0)
+def exyb(p, z0, z1, b=0.004, s=2) = extrude2d(p, z0, z1) | bevel(top_rim, b, segs=s) | bevel(bottom_rim, b, segs=s)
+def rod(pts, r, s=12) = sweep(circle2d(r, segs=s), pts)
+def bar(pts, w, h, r=0.006, s=3) = sweep(rect2d(w, h, r=r, segs=s), pts)
+def rbox(w, d, h, r, x=0, y=0, z=0, s=2) = box(w, d, h) | bevel(all, r, segs=s) | move(x, y, z)
+def ringx(n, r, x, y, z, ph=0) = [(x, y + r*cos(2*pi*i/n + ph), z + r*sin(2*pi*i/n + ph)) for i in range(n)]
+def ringy(n, r, x, y, z, ph=0) = [(x + r*cos(2*pi*i/n + ph), y, z + r*sin(2*pi*i/n + ph)) for i in range(n)]
+def ringz(n, r, x, y, z, ph=0) = [(x + r*cos(2*pi*i/n + ph), y + r*sin(2*pi*i/n + ph), z) for i in range(n)]
+def rep(n, r) = [r for i in range(n)]
+def arc2(cx, cy, r, a0, a1, n=10) = [(cx + r*cos((a0 + (a1-a0)*i/n)*pi/180), cy + r*sin((a0 + (a1-a0)*i/n)*pi/180)) for i in range(n+1)]
+def revx(p, s=48) = revolve(p, segs=s) | rot(0,90,0)
+_F = (90,0,0)
+_B = (-90,0,0)
+_RT = (0,90,0)
+_LT = (0,-90,0)
+_UP = (0,0,0)
+_DN = (180,0,0)
+# fasteners, underside sunk so it is culled
+_b8 = cyl(0.0110, 0.0028, segs=14, z0=-0.0008) | add(cyl(0.0080, 0.0070, segs=6, z0=0.0015)) | add(cyl(0.0050, 0.0024, segs=10, z0=0.0080)) | mat("zinc", metallic=1)
+_b12 = cyl(0.0165, 0.0038, segs=16, z0=-0.0008) | add(cyl(0.0120, 0.0100, segs=6, z0=0.0020)) | add(cyl(0.0074, 0.0030, segs=12, z0=0.0115)) | mat("zinc", metallic=1)
+_b16 = cyl(0.0210, 0.0045, segs=18, z0=-0.0010) | add(cyl(0.0160, 0.0130, segs=6, z0=0.0025)) | add(cyl(0.0095, 0.0040, segs=12, z0=0.0150)) | mat("steel_dark", metallic=1)
+_cap6 = cyl(0.0062, 0.0062, segs=14, z0=-0.0006) | cut(cyl(0.0032, 0.004, segs=6, z0=0.0026)) | mat("steel_dark", metallic=1)
+_pan5 = cyl(0.0056, 0.0026, segs=12, z0=-0.0006) | cut(box(0.0070, 0.0013, 0.0018, at=(0,0,0.0018))) | cut(box(0.0013, 0.0070, 0.0018, at=(0,0,0.0018))) | mat("zinc", metallic=1)
+_riv = sphere(0.0042, segs=10, rings=6) | scale(1,1,0.6) | mat("aluminium", metallic=1)
+_nut18 = cyl(0.0190, 0.0030, segs=16, z0=-0.0010) | add(cone(0.0170, 0.0145, 0.016, segs=6) | align_z0(0.0015)) | add(cyl(0.0085, 0.010, segs=12, z0=0.0160)) | mat("steel_dark", metallic=1)
+_b6 = cyl(0.0080, 0.0020, segs=12, z0=-0.0006) | add(cyl(0.0058, 0.0048, segs=6, z0=0.0010)) | add(cyl(0.0036, 0.0016, segs=8, z0=0.0056)) | mat("zinc", metallic=1)
+_acorn = cyl(0.0085, 0.0018, segs=12, z0=-0.0006) | add(cyl(0.0068, 0.0060, segs=6, z0=0.0010)) | add(sphere(0.0060, segs=10, rings=6, at=(0,0,0.0068))) | mat("chrome", metallic=1)
+def _cr(a,b,c,d,t) = 0.5*((2*b)+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t*t*t)
+def _crp(a,b,c,d,t) = (_cr(a[0],b[0],c[0],d[0],t),_cr(a[1],b[1],c[1],d[1],t),_cr(a[2],b[2],c[2],d[2],t))
+def smp(p, k=3) = [_crp(p[max(i-1,0)],p[i],p[i+1],p[min(i+2,len(p)-1)],j/k) for i in range(len(p)-1) for j in range(k)] + [p[len(p)-1]]

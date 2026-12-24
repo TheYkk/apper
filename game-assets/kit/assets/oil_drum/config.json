@@ -1,0 +1,1 @@
+{"sets": {"drum": "^(shell|weld|chime|bottom|lid|ring|seal|bung|vent)", "pump": ".*"}, "uv_scale": {"(bottom)": 0.45, "(ring_|seal|bung|vent)": 1.4, "pump_(cover|body)": 1.2}, "cut_az": {"shell": [60, -120], "ring$": [128], "chime": [30, 120, -60, -150]}, "concave_max": 1000000, "margin": 0.0012, "spp_ao": 10, "spp_nrm": 5, "spp_edge": 4}

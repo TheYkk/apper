@@ -1,0 +1,522 @@
+{
+ "name": "water_cooler",
+ "digest": "2fab1bcb7c5b046803a334ed26a25aab9d2ea42a676c0e1b89889b613775d22e",
+ "total_bytes": 239501952,
+ "files": [
+  {
+   "path": "SM_WaterCooler.glb",
+   "bytes": 14930320,
+   "sha256": "fb52e48649724588c1b30d75da49d25a33590e1c718e018ef2964c840656b9f3"
+  },
+  {
+   "path": "SM_WaterCooler_LOD0.fbx",
+   "bytes": 2261692,
+   "sha256": "3115a52b98ad0b23c3bdd2a4b69f983d4c2bf22adab369770e879dd41a8a8f7b"
+  },
+  {
+   "path": "SM_WaterCooler_LOD1.fbx",
+   "bytes": 1426764,
+   "sha256": "0e3907c08e7a546cf7bec9bb63816f4111f261ac1de4b673c1bca3cdcfccb765"
+  },
+  {
+   "path": "SM_WaterCooler_LOD2.fbx",
+   "bytes": 826444,
+   "sha256": "2df079008f0a84e91617abcc54c9e3c4fcb882f02329bd711079e5f567f5382e"
+  },
+  {
+   "path": "painter/SM_WaterCooler_low.fbx",
+   "bytes": 2261692,
+   "sha256": "3115a52b98ad0b23c3bdd2a4b69f983d4c2bf22adab369770e879dd41a8a8f7b"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_chip_metal.png",
+   "bytes": 212780,
+   "sha256": "93a76f7eaaafef7227739ae41f0713fff00e20a86c91fdb5425020ebaeaa5f1f"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_chip_primer.png",
+   "bytes": 230875,
+   "sha256": "5b89d69d7d5dd458ff4fb4ed23242278c4a0ea10feae90c5e6b87e5b9450c4bc"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_chip_rust.png",
+   "bytes": 243597,
+   "sha256": "23514738c2924395cf931e0944908c2267af2382f4bd05dcf9e451a44715b51b"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_dirt_runs.png",
+   "bytes": 105238,
+   "sha256": "b5ff84776fc1d3badec98277784ddd565c2cf8ce835c5e3607f5d03bdf43f656"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_dust.png",
+   "bytes": 1994300,
+   "sha256": "0203f1ae2824ee01b4c5c870f160d8651180cfe7cd5d4a2a2bfb72405f4e873b"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_edge_polish.png",
+   "bytes": 970440,
+   "sha256": "333852558e90556a2a25be3f22756ef79ed481d0fc77e5eabbba414a7246be29"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_grime.png",
+   "bytes": 1619456,
+   "sha256": "e1ca1aacf5c489ab86862f9da22147a30b89342b8768f0e09c4705775e6c0ccf"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_grime_runs.png",
+   "bytes": 83436,
+   "sha256": "34411002998361d7ab87ac0259b27dcc6622bace82691b165b713f96a2aa3170"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_hand_grease.png",
+   "bytes": 229965,
+   "sha256": "9d41cd973734c5f64460f57f1ce643f153e8da720d61c23d199ef89b93f8d010"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_labels.png",
+   "bytes": 84641,
+   "sha256": "c825efe0b8efec1b6add9b1069668306200c13ee6dddfee7894f726c0cba4b80"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_limescale_runs.png",
+   "bytes": 127354,
+   "sha256": "552b61900d8f5b0851902a9a08c50146e7559929aa1f24503e598fe7dc6fc786"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_lint.png",
+   "bytes": 579408,
+   "sha256": "7e96817732efc52894e625502337b89839aa9fe1591268e73fa63d3efeb1ca19"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_logo.png",
+   "bytes": 85141,
+   "sha256": "25c2e07899a78f79b48952efdfe57838db36f629eaf3ee1c52a48120336f2440"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_mop_line.png",
+   "bytes": 484522,
+   "sha256": "92d831763f5bd97649efa69765dcf1898682aebae2e71bc9361b5423e3cb535d"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_notice.png",
+   "bytes": 80159,
+   "sha256": "63779342a816064f6f042245efd643b0f297678912b5a33e9fabe49671dd4d11"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_rust.png",
+   "bytes": 392848,
+   "sha256": "bf9e078682089f6de0050b3adc490b12498b7ebf46b048dd889890ba6eac985b"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_rust_runs.png",
+   "bytes": 89640,
+   "sha256": "90b712b71afb6af83c909853d3f579c22b27635e98ced2f4e0a2bb2c78596346"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_rust_stain.png",
+   "bytes": 240241,
+   "sha256": "c567b50aa5fa00efbea89059a3b6ef2619bf97ea920c550ae4346402756b70ea"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_scratches.png",
+   "bytes": 1040314,
+   "sha256": "7eddc4f620eb5c6d79f19a3c8be9472007ccc870225f672f9a1bb8838f6bcd87"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_scuffs.png",
+   "bytes": 290789,
+   "sha256": "a216a7c73c193d600ed97572ad729659e9170abd4bbd427d1bacbc2ddc158bcb"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_shoe_scuffs.png",
+   "bytes": 358220,
+   "sha256": "53e10e12defe4188d07533ddf6ce1062656a3f7c2f8d6cc2cfc1255750bebd4d"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_sticker.png",
+   "bytes": 82321,
+   "sha256": "4a6d5867212307ba9726e48a7530be6bb803ec62032248ececa579901c33bcd0"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_tape_age.png",
+   "bytes": 91900,
+   "sha256": "caebae4270836e2f06a949234ad43a30d41d6df58d9dc79dd009c34f1e5406ec"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_tarnish.png",
+   "bytes": 252436,
+   "sha256": "f1610059c125af6197ed84bda582f968cc0407322c3dc0163400eaf79ab6cd5e"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_vent_grime.png",
+   "bytes": 146905,
+   "sha256": "d53bfac7fee723bf65c46830aa3e372460ae71229ef03fb81d6751ba8355e474"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_water_spots.png",
+   "bytes": 92202,
+   "sha256": "78405b85db1af12edbd3fd7eedea463ce29c9f7a640681842216081765b0f67c"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Body_yellowing.png",
+   "bytes": 1292180,
+   "sha256": "82faaa983b513234d500c0a3c8c580fabd31c19a6bba5cddef85139bb339bc59"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_condensation.png",
+   "bytes": 698219,
+   "sha256": "f7a3fc7a7f04fc01504c8d191a0e8dd97c7d9d3adcbcd4331a53000284d9a2d7"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_cracks.png",
+   "bytes": 91752,
+   "sha256": "82745f1410881e4297cd6bca73fb75a86aafe130f4ecc2769096b40d4b159e81"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_dust.png",
+   "bytes": 569565,
+   "sha256": "d5c9f4b1a19201881a3354bd7a1307b70b39e4babd28859fdf3c9b056251c76f"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_haze.png",
+   "bytes": 346482,
+   "sha256": "054e5e56bb6dd12181b153833c3d419f874fd88f1b3ed8c790c9f1a0114586ff"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_label.png",
+   "bytes": 131371,
+   "sha256": "d501a62f3afd7b6069fd17fe309fe6a2dc59e4a1078d6cd53f689237fa581a77"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_label_cups.png",
+   "bytes": 79790,
+   "sha256": "6227ed0d9e7cd9f645cbbee5da73112407c7346b695b0a96c0da787f8a4364de"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_label_small.png",
+   "bytes": 159055,
+   "sha256": "6785cd5e17f6fae16a863ac19740895d1d64e0be0a0f84273424c5db7e24c389"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_scratches.png",
+   "bytes": 1018471,
+   "sha256": "3abaaf06850beec330026b00bca5740e0777b8912710eac5bbe17a17579a3c51"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_scuffs.png",
+   "bytes": 808180,
+   "sha256": "dfeb9b05b784f9ee8c77e4957648d3161c4adf3ea5922b16c7db636d33d7a45b"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Glass_waterline.png",
+   "bytes": 109589,
+   "sha256": "93d55d894bdf450a773202c10284151b0f5d6787dd8180a887b9adc2fd77bb61"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_badge_engraving.png",
+   "bytes": 86083,
+   "sha256": "b59690ec30ac3f2226efc5be674a32c0f6a15fc83fb4df05e816084141713a8f"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "ab93658e89a7ed019f1ba1823d8371cabb2242a9fdb6c9c7a280614c530ead8a"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "be6c1978a21403dceddc94cf32baabdba0d0b51ddb1d7de6d8d1717a6fe02e78"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "4776a9e95e3f118179d58ee214aaaad8ea6bd887154f1527543b4cf2754b5c66"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_creases.png",
+   "bytes": 150545,
+   "sha256": "384f2c6c097c084970611e1ca940fa3f80d6c1b48eb813e7c88e500195755df5"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_cup_print.png",
+   "bytes": 122368,
+   "sha256": "f2164266da7d783f600d3d9fc7861d6dea32db70975ccaadc587f5ddb8142301"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_cup_stain.png",
+   "bytes": 524389,
+   "sha256": "88842b96afd170f87bdf673c6563b8aa48f118559cccf7427040318602af3938"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_dust.png",
+   "bytes": 1240182,
+   "sha256": "5cab7978389e477f1ea01fe06cb14b52ed6777d1b4a000fe3a1b2c98dcc45466"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_edge_polish.png",
+   "bytes": 2623123,
+   "sha256": "7c55f31fba3de67a4808eab1cc7ff12d269fdbaf8794183bcb075e77dd791cc4"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_floor_dirt.png",
+   "bytes": 308935,
+   "sha256": "f064055422d029d6a64063275520d1a4a0e6dbf8d36f0bff255f3fe27cc29f1f"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_grime.png",
+   "bytes": 3480346,
+   "sha256": "2270ce7f0c0f5b2b54f643822e11fb06ee351aba7aa68f8d06b8e176149fca73"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_grime_film.png",
+   "bytes": 424275,
+   "sha256": "bfc8e6510ee13708e0092f713f9ee4a61e0ac39d07a07faa024ad8cddbea5a29"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_hand_grease.png",
+   "bytes": 283181,
+   "sha256": "65ba7aa9d4cbb74cea83815bee9837443c9dd8068125efea9a532309d58e5c26"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_limescale.png",
+   "bytes": 1088930,
+   "sha256": "e9f1282da811ebfb0454603e770751d8efd76e101f984f22fa2367fc1d10a8f3"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_limescale_runs.png",
+   "bytes": 87491,
+   "sha256": "49b999f244f60fc2d818467283d13d73547e7fe258cf38c653445fff9346bd74"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_panel_print.png",
+   "bytes": 100148,
+   "sha256": "4f31a512a0e98594f2ca443f4a348fbdd91b21850ab3f343e6cee1c1d44ef6c3"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_rust.png",
+   "bytes": 210288,
+   "sha256": "a1033f3702205ed624d00c5cbb103894577c9a69182bcd9e4b961e4d46136373"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "55cae897a783c50c6c191fca4bf9af9c5cd5b0dbc94c6f2ded9224b1a03e6b8d"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_scratches.png",
+   "bytes": 1252163,
+   "sha256": "e3ce0933a98f33976e90d0c881b80d4e2e1f24b3bc1d4df00d8fa0cfd86a842d"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_scum.png",
+   "bytes": 171274,
+   "sha256": "c7d37c4eeb75a7f0f4d0cca9990584be48eb721d98cbb03c336e8006201664a5"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_soup_bits.png",
+   "bytes": 85487,
+   "sha256": "4ddb01651b75569db97337332deb5217e26977bda204b96bd59114ccfd7d651f"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_tarnish.png",
+   "bytes": 79050,
+   "sha256": "01d26652a41577a829aa9adf3fc341a3984d13961c30a3fd123f8fe5ed70b152"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_water_spots.png",
+   "bytes": 114820,
+   "sha256": "3885a67982b976ebc1ad7c808e738115863c0414d910952835e1d3b24f91f8f2"
+  },
+  {
+   "path": "painter/layer_masks/WaterCooler_Parts_yellowing.png",
+   "bytes": 836188,
+   "sha256": "21b59de6460520bd769e49b4f52b7602a01a00e5afbce46a7b641caff3b2f41c"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 2452921,
+   "sha256": "0ba59ff896ea2317f3e0eb3e5810f910a2950a7f499bba87660b5516548f8eb4"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 3030758,
+   "sha256": "532f8fd0b6c7da1d85d90afe44801fb9b304893b60741fc12a3b736e01a0d9e2"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 312188,
+   "sha256": "2c6e5c1b75af7477b72279c6e1963cca6d4c3d08c5e304069dc0d1ec3ec4e978"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 4643269,
+   "sha256": "78d90c4ebd0fdaefefd8b7581523f3510041bc14f342bc67cef350644cdd9e04"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1387367,
+   "sha256": "a0c46b2e127bd81ea48da8d652b0ea17672e98710e021e388139f8a07c0f277c"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 1311910,
+   "sha256": "c4525cf99b8044704a9c3b3ad869df4fba682eaa18e8a27c617261425ca372d6"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 3278602,
+   "sha256": "c093aadb7f3916387a9ac061fb3d5abce6cdfb6d69d7f2f2c301edcdbf76ada3"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 4397114,
+   "sha256": "1d929cbfe32db8953b862573710766d146bbdcddd04dc7b711f8607e3791d72b"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 265756,
+   "sha256": "c18b0e2d46151efa448edf45aae85c62c1e839afabb19723f924a50439759cae"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 8836596,
+   "sha256": "a566acc87d57668be39385f49264b124bf4c531a8da071b8d2f73a7aaa36c35d"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 1296569,
+   "sha256": "45d4f032ab93ee41b5b65c02ece952b6123150d17da1dd89dce04a9cb5c80364"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 4376825,
+   "sha256": "2d57f09f4a35129141f8104ab26f550355ca5476c133d2c0824a71c2de8664a7"
+  },
+  {
+   "path": "painter/mesh_maps/parts_ambient_occlusion.png",
+   "bytes": 4045846,
+   "sha256": "a06eefa9725153ca1fc6c6a0dc432e220a14f70eaa2865da074118cb034f0b85"
+  },
+  {
+   "path": "painter/mesh_maps/parts_curvature.png",
+   "bytes": 5207087,
+   "sha256": "9e74c9877d6e78c44fbddb87fc661196f6d0ece28ccdbc89419a000534f49d88"
+  },
+  {
+   "path": "painter/mesh_maps/parts_id.png",
+   "bytes": 342178,
+   "sha256": "265d029de2efc01cbbfaea3048dacdef73a8c75f940dcc6b4e420ce2ebd753c7"
+  },
+  {
+   "path": "painter/mesh_maps/parts_normal_base.png",
+   "bytes": 8497297,
+   "sha256": "fa7cad84e30ce5133bc01fd6b6bff3e552c78a37c534ca8be539caad89f7cee7"
+  },
+  {
+   "path": "painter/mesh_maps/parts_position.png",
+   "bytes": 1665916,
+   "sha256": "ede2489299d6576d4f908169263b00087ae826f939546ff1932803a882b69e31"
+  },
+  {
+   "path": "painter/mesh_maps/parts_world_space_normals.png",
+   "bytes": 3340628,
+   "sha256": "5320677db303e3835ac26b1c5d5a05806ae2386daa06db1d8af43db5c7207cb7"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1179463,
+   "sha256": "2c667ea6641e228da6423fbce93ed0ed46fd86f21f7718af883ea2232119cff1"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1197816,
+   "sha256": "0111808b78f8b459cef93159f24557838834489be36e030e4a985c64bd0c5de7"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1051030,
+   "sha256": "1c81d96b0799a0d46e117bd309f847a6497b0d62c9b5e175bf5bc16bcc50c52d"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1122905,
+   "sha256": "2530b836e291008cc1737679ec76a9d026d522e453971dcb6ba800b1c1ec7373"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2704870,
+   "sha256": "cd6b2c670d90a86cc2d3938fb2579454e5d7f4e7f3e28ba04e2a8d0b80ef8d55"
+  },
+  {
+   "path": "textures/T_WaterCooler_Body_BaseColor.png",
+   "bytes": 6959489,
+   "sha256": "d6afa1a578f9c88e582031015f0cc6e02b85d2891b21331c5bd35f4beb788ee7"
+  },
+  {
+   "path": "textures/T_WaterCooler_Body_Height.png",
+   "bytes": 12569587,
+   "sha256": "1d6d13002d03d68e994e20a521e766dd6d2d1fa9839e449fef10bf3ae61a6b49"
+  },
+  {
+   "path": "textures/T_WaterCooler_Body_Normal.png",
+   "bytes": 10290920,
+   "sha256": "adf4d1cf17533c6f010c6da7277acfd5664213e51939c8d5112c5f8896916a1d"
+  },
+  {
+   "path": "textures/T_WaterCooler_Body_ORM.png",
+   "bytes": 8259502,
+   "sha256": "b430015e9d980c7889abaae2467e10e5d3d1d092ab6245918bf02c5a92cac676"
+  },
+  {
+   "path": "textures/T_WaterCooler_Glass_BaseColor.png",
+   "bytes": 5606045,
+   "sha256": "23125620ea62ca878315cadcc35df08af08122df0b3c6681337d4a3619192ab3"
+  },
+  {
+   "path": "textures/T_WaterCooler_Glass_Height.png",
+   "bytes": 4738371,
+   "sha256": "39099f4bd2ec97652a517c5ec8fae4c4750057be93cca670521795dff725ef85"
+  },
+  {
+   "path": "textures/T_WaterCooler_Glass_Normal.png",
+   "bytes": 10231535,
+   "sha256": "9953f644983a7d2b6be66dec57f17eef511b36dbf7f4c099c1d1f7d2d61ce3e9"
+  },
+  {
+   "path": "textures/T_WaterCooler_Glass_ORM.png",
+   "bytes": 8737620,
+   "sha256": "620e34ba88d7163a4170983ed16a14f7accce36be6ca24ee98a3914c82ee62d9"
+  },
+  {
+   "path": "textures/T_WaterCooler_Glass_Opacity.png",
+   "bytes": 835099,
+   "sha256": "1700eb9f09fa8c0ffcbdd79f5374fa88db7a65d92e62dff63076f3bf15c785bf"
+  },
+  {
+   "path": "textures/T_WaterCooler_Parts_BaseColor.png",
+   "bytes": 9859920,
+   "sha256": "7034b0dd2011701cdb1c32572ad9d1652a632ac32e95e537ae9bb16eb1e5912f"
+  },
+  {
+   "path": "textures/T_WaterCooler_Parts_Emissive.png",
+   "bytes": 226451,
+   "sha256": "cb21b8e0bd81309d1e667b3a9ff34733c63a48f1bc679c8259fedcd6126da13c"
+  },
+  {
+   "path": "textures/T_WaterCooler_Parts_Height.png",
+   "bytes": 17061131,
+   "sha256": "2974f8d866965aa1e597088be7e28f11436aa98b048c8d64328a5a61e738a31d"
+  },
+  {
+   "path": "textures/T_WaterCooler_Parts_Normal.png",
+   "bytes": 14585004,
+   "sha256": "2789864f9d3941ea7f540cc453b1ed4ad67542cbde774592ef4cf9b7e46c4020"
+  },
+  {
+   "path": "textures/T_WaterCooler_Parts_ORM.png",
+   "bytes": 12790207,
+   "sha256": "51d0f060f9a01caaf6e663345e8a68e94835e8ec1494875a941a8104ed5ffd3c"
+  }
+ ]
+}

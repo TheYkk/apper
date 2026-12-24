@@ -1,0 +1,177 @@
+{
+ "name": "revolver",
+ "digest": "582cea06df240b57ccd5b6931a8d4d07030a90d7f0e3a35aa6a6a2c0520c427e",
+ "total_bytes": 115880520,
+ "files": [
+  {
+   "path": "SM_Revolver.glb",
+   "bytes": 6781776,
+   "sha256": "96a8b3054805ecf3da60754b9c04b9b3187e9968ea20de092e08b360fe8a1a86"
+  },
+  {
+   "path": "SM_Revolver_LOD0.fbx",
+   "bytes": 1992252,
+   "sha256": "84be53fc123d91628d78815b071a61d88a26688c29a30047ecb4666624845d7d"
+  },
+  {
+   "path": "SM_Revolver_LOD1.fbx",
+   "bytes": 1117260,
+   "sha256": "2bec44469fb7a3fab8299fdbfda193f591686705535804dde9a3385174908814"
+  },
+  {
+   "path": "SM_Revolver_LOD2.fbx",
+   "bytes": 661356,
+   "sha256": "ff2640cb8a440d3694bc41190ecf724ddf0cdad777015f36b2a2b085e624d699"
+  },
+  {
+   "path": "painter/SM_Revolver_low.fbx",
+   "bytes": 1992252,
+   "sha256": "84be53fc123d91628d78815b071a61d88a26688c29a30047ecb4666624845d7d"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_checker_cuts.png",
+   "bytes": 432023,
+   "sha256": "cc8f5e2c4721737a01d669af870a55426daf6944f855e61ad42107699767638a"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_checker_polish.png",
+   "bytes": 193922,
+   "sha256": "69eab16c31d56b7c86612b62faa6a6b63c1b9e4f9d3134df602cc35a83af4fde"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_dents.png",
+   "bytes": 85427,
+   "sha256": "d890a558a401a56c0066c3cb9474c99b4899b0d62e161498afcf181441601fd1"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_drag_line.png",
+   "bytes": 99036,
+   "sha256": "5552bf455ec153cd048e559a3c103693f3ae576a987cbef869908b1ce3b8d6d0"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_dust.png",
+   "bytes": 3114225,
+   "sha256": "8d83818d31377b8193f4b7a6f838925983c5698b6139a0ddfd825a6c684c4291"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_edge_polish.png",
+   "bytes": 649781,
+   "sha256": "7b747039cba966ffdb08d32d571e74d4902c3b6badf7a535f6f683a486bd91bd"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_engraving.png",
+   "bytes": 851412,
+   "sha256": "e82f06064ea2538bf697974b8373dad97a65de7e7d24709e8d2b978d656f7dc2"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_gold_inlay.png",
+   "bytes": 113470,
+   "sha256": "18ff67a91bcbee10c1a174bcd48a03cf724738d970bfa3960c2fdb9e3998fb07"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_grime.png",
+   "bytes": 2267779,
+   "sha256": "ebba9fbd2d767e1cf7c53ef9197e70d825c04567c69527a68d8fffad0915f8ef"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_holster_wear.png",
+   "bytes": 427240,
+   "sha256": "dccdba56b96eb46d61e03b27c49379205dd30fbf12f56affa5066e80365e74e4"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_oil.png",
+   "bytes": 369439,
+   "sha256": "d6d292254bea653974cd233215a335b4cedfb045e8123b62f659cee131bf8776"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_patina.png",
+   "bytes": 369554,
+   "sha256": "a7543780bd46afe0306a6ebefcac5c73eb88db3047d60e58b49fbe8ce176a7cd"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_plum_wear.png",
+   "bytes": 484872,
+   "sha256": "c8ceb510d62feba48ab87ec8dcfdea268ac95db92e20534d0fe34230587248fd"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_rust.png",
+   "bytes": 846567,
+   "sha256": "8b584c912b0471090ac40ecbf1b51a0626e45cd024eff73127d380e9e6656216"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_rust_stain.png",
+   "bytes": 1563516,
+   "sha256": "447c3bc358d78098012d1742d4f193b8d33d7dfb4b014341519131763009f6ad"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_scratches.png",
+   "bytes": 2236675,
+   "sha256": "111e6fd29b888e46715b016391aafb7650c6a5391a9a7beced2be0917d842656"
+  },
+  {
+   "path": "painter/layer_masks/Revolver_Main_soot.png",
+   "bytes": 372527,
+   "sha256": "a3b9d7da056d164d8aa7ff1500accf45ff88adfe491a6c0acb6d548a65487eee"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 3347373,
+   "sha256": "cc1a945fd880ff59f5ed9136aafea1f757a65b4d79e64a47f06d8b55e19dda8e"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 5530945,
+   "sha256": "750389bc194d5f51a450aa931c40859b54ced7200b1326e53084b5cf1473573e"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 352627,
+   "sha256": "f5a618dd384e3199a5664d91e950df553cf1ec5c23ec863f136a5556f5b7ce25"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 8956662,
+   "sha256": "3969df062dad8764266e3613b5db8ee43e00030a0587c44844bb52a70cca8d2c"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 1744363,
+   "sha256": "fa9f9db68858b6ce58ef23d3de4dce09d4901a3646a31164eff54e12d9be6693"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 2877146,
+   "sha256": "506c8f297e9ce3bfaa3390bdabdbd3280668abd40bca3a9cdec852f218a4275a"
+  },
+  {
+   "path": "renders/frame_closeup.png",
+   "bytes": 3177664,
+   "sha256": "eea3227bf835e08944b3b9aaee84607f5755b8a44cb3651afe0002db71c167dc"
+  },
+  {
+   "path": "renders/hero_side.png",
+   "bytes": 2768594,
+   "sha256": "24601e342a90bf68c8caad882ebb6c414e6da5f133a452b94c557c50fff512a5"
+  },
+  {
+   "path": "textures/T_Revolver_Main_BaseColor.png",
+   "bytes": 13856223,
+   "sha256": "97cfa1ddb8d973258ac4ba8e6e6f7717ee1834be4bd8dee6d4360504c2d72cf0"
+  },
+  {
+   "path": "textures/T_Revolver_Main_Height.png",
+   "bytes": 16092975,
+   "sha256": "01f625fa65ba3753769cf94c9a9d35f1b495498ab2c382af2f2bdbc4c9e3ba59"
+  },
+  {
+   "path": "textures/T_Revolver_Main_Normal.png",
+   "bytes": 15429339,
+   "sha256": "417fad4311663aaea7f7d7635f06308fa1f1b65e485b759a7c100329058e8338"
+  },
+  {
+   "path": "textures/T_Revolver_Main_ORM.png",
+   "bytes": 14724248,
+   "sha256": "35b7fc5f3293756f30cbc9ff73adfccb4ea81f5449f6b17056edb59e38d5f328"
+  }
+ ]
+}

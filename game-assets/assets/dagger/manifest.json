@@ -1,0 +1,337 @@
+{
+ "name": "dagger",
+ "digest": "6056a94f3ae39ee00cc07328f4da92bca7d2be95e420768455afe5f7dcc4878e",
+ "total_bytes": 245464733,
+ "files": [
+  {
+   "path": "SM_Dagger.glb",
+   "bytes": 16384836,
+   "sha256": "801623c3af099e79aa799fb589487fde9901556fac6fdeb8e41aa95323f1dd71"
+  },
+  {
+   "path": "SM_Dagger_LOD0.fbx",
+   "bytes": 3757004,
+   "sha256": "a2890652112bbf8468516bc35660f53aaa11676e08c491671a7415c98431d55b"
+  },
+  {
+   "path": "SM_Dagger_LOD1.fbx",
+   "bytes": 2258380,
+   "sha256": "07565d644c7b0bb57c91d2958d0fff41648013d82400ce4c436299b1e835cded"
+  },
+  {
+   "path": "SM_Dagger_LOD2.fbx",
+   "bytes": 1322412,
+   "sha256": "44351b3470a15fe32db12fc7788465e19ef6dfc2c77f517829401174597ae68c"
+  },
+  {
+   "path": "painter/SM_Dagger_low.fbx",
+   "bytes": 3757004,
+   "sha256": "a2890652112bbf8468516bc35660f53aaa11676e08c491671a7415c98431d55b"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_carving.png",
+   "bytes": 129603,
+   "sha256": "1e516d9f77a738eb05dc17e280a2e9fd9cb3d25dcbbc4536d1f95f7aec5bccb1"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_dust.png",
+   "bytes": 1840241,
+   "sha256": "11cbe8cb6c1c7814f05e14d6d9f60f7aebd5db26dd6277f0e9496375238a947b"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_edge_polish.png",
+   "bytes": 1225379,
+   "sha256": "ca38e7b02b1a316eeac673fd9ca1e81bb412e37b0a568c68cd41f6f76e6d9446"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_engraving.png",
+   "bytes": 653950,
+   "sha256": "885bfd7f1e24fbe77cf80569daa1e8c5f63077f49996007425ddb7104dfe1656"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_gilding_wear.png",
+   "bytes": 424389,
+   "sha256": "47208cd560b68b63e725eb8b71d0e79b5713e009fea335e89f3eab4ce530b9d9"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_gold_inlay.png",
+   "bytes": 649272,
+   "sha256": "59d25054c0914d2632a98ee1cadd5e5012f41b3fbbdc2bb1ebda38b7672b2f46"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_grime.png",
+   "bytes": 2194640,
+   "sha256": "7afa5fc0e5239fa0c463a0d9eab6b81caefc0a9dfc2fe3fab375407e07512961"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_hand_grime.png",
+   "bytes": 1061973,
+   "sha256": "d64b29e6743fc7f4fd2ffbcea6745626f512d53225b26efeaf10d97a2f285a75"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_jade_rind.png",
+   "bytes": 293322,
+   "sha256": "aa5d29a3ef85575ed793e07367836ddcce49d61e7f96c6c9ce1005305747f3ca"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_jade_specks.png",
+   "bytes": 257123,
+   "sha256": "6989307f601b08ffb255149872a21880470b4a9dc1d888b44b460951aa8119bd"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_jade_veins.png",
+   "bytes": 380555,
+   "sha256": "0225afa5d59774c5cc24216503aebb6a63c30f3281c87868be1359e829c16766"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_nicks.png",
+   "bytes": 111297,
+   "sha256": "a45a587b9cd6086e6ab2c6007fa589ab775a4ac918b89a6ca701d52e3e37282b"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_patina.png",
+   "bytes": 1441844,
+   "sha256": "7276cc189f1391bfade0324826abfb81282e4ac1ebcd8eb9aa3d602544d98744"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_pattern_weld.png",
+   "bytes": 289389,
+   "sha256": "4c23f917795a2a4af65c75e301cd439900fc5d5e28a5942a006c146967445a82"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_punched_ground.png",
+   "bytes": 129748,
+   "sha256": "26bc93895996216053042b78d23bdb6d1e760f916c93596edfe14e4fc148676a"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_scratches.png",
+   "bytes": 2381992,
+   "sha256": "db199021276fe5962b7046aa5d380369bbea87a233d11eef6b9228ba70924fb2"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_tarnish.png",
+   "bytes": 743728,
+   "sha256": "85bd4e2a1bfe1e254e375d4cc527026244e8145fe5dee357cab745536affd421"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_whetstone.png",
+   "bytes": 186309,
+   "sha256": "c863a8f25a980a1e1c24e60df63e29d4628406935d7f89bb254805af0f4e47f0"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Dagger_wire_grooves.png",
+   "bytes": 558315,
+   "sha256": "118056526f93d483b2448ff2d7579a0554f445025ddc81004fba3db787a7219c"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_cord_grooves.png",
+   "bytes": 863377,
+   "sha256": "c8b87dd141097f91a7c235560ae7fbc6fae9f6b5332287b367b8c3852c9d7730"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_dust.png",
+   "bytes": 2141465,
+   "sha256": "a06cc87abaf5ec79efce51d21ca6e55dcbe77b10c29b9933e74b2b092ebc606d"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_edge_polish.png",
+   "bytes": 997798,
+   "sha256": "0ad7cc64b2edce9c9690e72ab056b7ab1c573f0717543c7f202848be294ee1f7"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_engraving.png",
+   "bytes": 1487468,
+   "sha256": "e1bb6fec2c73c84e008b2a61859e48ce42f32422641d6e03c52a7fda0ed21760"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_gilding_wear.png",
+   "bytes": 409243,
+   "sha256": "848f988837ec0a92986f2685a9f3546ad7ef0a5375130a89fb3f37b171ddb235"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_gold_thread.png",
+   "bytes": 258761,
+   "sha256": "a739bb2ea3524c57d961eb8384cdb47f21333f1f59e27ef23c0a86bfa87a6db6"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_grime.png",
+   "bytes": 1929512,
+   "sha256": "3b13e3e28e08553da64b5f5f1b3b9066fcb28674389d5b89c09d6688452e5148"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_hand_grime.png",
+   "bytes": 1512916,
+   "sha256": "1552b8f4ea27662df07cd9ecc68a2d1854a2210efe902c8e8a954a7ea2c6bb27"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_nicks.png",
+   "bytes": 122144,
+   "sha256": "6bcb36f3f3028eacdf4a935aa2f352b1cbff6f86c0726139c62d178fed140293"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_patina.png",
+   "bytes": 1013230,
+   "sha256": "e7dfc44d448599b0fd7466a0e3e45d7860cb32de00a99952a910f319d2a89431"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_pearl_nodules.png",
+   "bytes": 89070,
+   "sha256": "49837e0d6f12c119e5cdf2c651a94f1924836ed3ee9a8fdcad0fa6fa36419d5e"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_punched_ground.png",
+   "bytes": 599232,
+   "sha256": "90ce211bfb8cd01e24f63f15595d8058e9a01a13996d19874be2b9695eca2701"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_scratches.png",
+   "bytes": 1788571,
+   "sha256": "a221b17896fe65db9e413d013a2daf1732361f3199aa4ee61a0101bf413c783b"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_shagreen_pits.png",
+   "bytes": 1018812,
+   "sha256": "ca9dee5c23246f2f41513f18ee1352a3a6407be472b5d9b65250cf5b34b22afa"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_shagreen_polish.png",
+   "bytes": 920805,
+   "sha256": "a0ac48f1434e0db11d765a4df737591d92bca38802a7619a4c3f3e721780be82"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_silk_sheen.png",
+   "bytes": 294976,
+   "sha256": "d1eac686b3f5b9619ddf4ae2a192bd09701c9e7df82f79f9126642096672eb7b"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_tarnish.png",
+   "bytes": 213875,
+   "sha256": "c29809a52acd075918c065b6f9c284dd515f27705925d1f88517dd08c85a7d6a"
+  },
+  {
+   "path": "painter/layer_masks/Dagger_Sheath_wrap_seams.png",
+   "bytes": 173735,
+   "sha256": "0f24928c1b2e58a2b1a02985ebaf0da9e35fb9153f8ad75bb2604f6c647cabd2"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_ambient_occlusion.png",
+   "bytes": 3870206,
+   "sha256": "59e91bb323b40067537bb7f53245a530864fca6fda891531d59914264bc96284"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_curvature.png",
+   "bytes": 5774665,
+   "sha256": "7b25ec011ac262aa3521349869a22dc5ea34101955d6dc90d82ee2fdef1de0cc"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_id.png",
+   "bytes": 353417,
+   "sha256": "9b708ae4892dfcb0741b9d79f1401719ccc971d210c0d56b09be08560eb72b68"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_normal_base.png",
+   "bytes": 11441338,
+   "sha256": "3b5d34ad4f996407aedc64666e0f6d822b4f0319a03c6807902ee3412821cbff"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_position.png",
+   "bytes": 1612811,
+   "sha256": "0b1d63134ccc9acad8f25590d499de28f5ac5ce6fac5116818ab607d013a19a7"
+  },
+  {
+   "path": "painter/mesh_maps/dagger_world_space_normals.png",
+   "bytes": 4691075,
+   "sha256": "b5477952965427c17b4945708d70c52088dba002ea1d553b21cce090303f95fd"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_ambient_occlusion.png",
+   "bytes": 3054768,
+   "sha256": "2794fa80008e5b5bf69ef87a25cb60b853410a3eac286130e0cdd67ad8ab15a5"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_curvature.png",
+   "bytes": 5597086,
+   "sha256": "7b4b6f8370a915c9073b6795571952f1dbee6f5297c5c0b93d7261eaf687080e"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_id.png",
+   "bytes": 357890,
+   "sha256": "d766583539a9a194a75286b5759e7c06e03a29f0f5cebd337583248918117dce"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_normal_base.png",
+   "bytes": 12599163,
+   "sha256": "635bf9f4f9a8586ae89ae5ecb410650d2ffbba26bbfc7080c5b1ff9e56f7edc9"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_position.png",
+   "bytes": 2045192,
+   "sha256": "b283b56310c06da2d0f51438f2cac58001e79650dfab8c505f8c27c42d385ebf"
+  },
+  {
+   "path": "painter/mesh_maps/sheath_world_space_normals.png",
+   "bytes": 5373184,
+   "sha256": "5a0bfb1e40b0e7104243dbc37e0445d051a3ec1f145a1dc002e72a4d25ce1db9"
+  },
+  {
+   "path": "renders/chape_and_blade.png",
+   "bytes": 2205455,
+   "sha256": "835638e3d803249aa10dab4b144a18621dfa4eeaa94a97d349bcc7e2de87753d"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2155000,
+   "sha256": "13abd386f495f7369a58ef949dc44d514cb3b929b3a81da49d2bb168d1fdbed4"
+  },
+  {
+   "path": "renders/hilt_and_jade.png",
+   "bytes": 2392881,
+   "sha256": "d1cf54417e2a8a659ce56dc16ed26ced4ecbabb7e5f2dedb8e70d287d728c298"
+  },
+  {
+   "path": "renders/sheath_and_gems.png",
+   "bytes": 2612068,
+   "sha256": "2168bca65441ea34c7250eb241c79e936b0eb3435e88a3826b1fb3a19cbabcc4"
+  },
+  {
+   "path": "textures/T_Dagger_Dagger_BaseColor.png",
+   "bytes": 13172801,
+   "sha256": "daa3af2f759b0f5888ae23f787e34ce3fd6c42a9ce2a9b814a75db06272ab0f4"
+  },
+  {
+   "path": "textures/T_Dagger_Dagger_Height.png",
+   "bytes": 11862248,
+   "sha256": "d40bb3a13224b2d704e7488713a6a6429ca7baef3d5aaac2e66b77fd29db7543"
+  },
+  {
+   "path": "textures/T_Dagger_Dagger_Normal.png",
+   "bytes": 17195414,
+   "sha256": "6ff1729494c4814902fc22bd8017adb76497e02112bacb83e2acaacf6c12383c"
+  },
+  {
+   "path": "textures/T_Dagger_Dagger_ORM.png",
+   "bytes": 13153418,
+   "sha256": "d30859aa812138a1df6f1a868d038a1c0be4653715578d023d77b6f4eb3e984b"
+  },
+  {
+   "path": "textures/T_Dagger_Sheath_BaseColor.png",
+   "bytes": 14099214,
+   "sha256": "1cec6550d92b6d44c01b3cafd755a2db3a6e5728002104d38503aa628b7404ce"
+  },
+  {
+   "path": "textures/T_Dagger_Sheath_Height.png",
+   "bytes": 16344733,
+   "sha256": "61ca99ccdab94fffb2a767e1fe0ab6d3f57a503f20694545e5431768959936ca"
+  },
+  {
+   "path": "textures/T_Dagger_Sheath_Normal.png",
+   "bytes": 22122028,
+   "sha256": "007195c1983c7acff9b351a74ffbe6106039350e7c32fdb15a59332b5c7bec1f"
+  },
+  {
+   "path": "textures/T_Dagger_Sheath_ORM.png",
+   "bytes": 13110983,
+   "sha256": "b892f087ff5903b516d9beb9c29dead14ed2a898e0061eedd326571c00c91c67"
+  }
+ ]
+}

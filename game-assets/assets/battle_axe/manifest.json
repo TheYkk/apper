@@ -1,0 +1,367 @@
+{
+ "name": "battle_axe",
+ "digest": "3725059951903083ecf17a1f117031a143854ccc9a018d2b00895b78f2de6b96",
+ "total_bytes": 229863667,
+ "files": [
+  {
+   "path": "SM_BattleAxe.glb",
+   "bytes": 12825552,
+   "sha256": "42e29edf0a929ec34f13eceaf1d8f81dbc6b8728471866964bedceadda95d8a4"
+  },
+  {
+   "path": "SM_BattleAxe_LOD0.fbx",
+   "bytes": 3167164,
+   "sha256": "9601b8cf0da23e37ce7a56693d5f34f74bed595d2461df97da72cdd4573eb1ce"
+  },
+  {
+   "path": "SM_BattleAxe_LOD1.fbx",
+   "bytes": 1911740,
+   "sha256": "52dc988909202c4419bc61b5c67dd61f25b65b4dd82dc4ff3fd8103b58d86c78"
+  },
+  {
+   "path": "SM_BattleAxe_LOD2.fbx",
+   "bytes": 1122380,
+   "sha256": "ff313596e66b67e896cdfca32ed098e24b05ed5c9cb92ff1027948eaa320081b"
+  },
+  {
+   "path": "painter/SM_BattleAxe_low.fbx",
+   "bytes": 3167164,
+   "sha256": "9601b8cf0da23e37ce7a56693d5f34f74bed595d2461df97da72cdd4573eb1ce"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_brand_burn.png",
+   "bytes": 250315,
+   "sha256": "0250a489c40d34bf7c64fe4d28d1d45e9cc71e5f954fc0d0ff06c2ed493fe10e"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_carving.png",
+   "bytes": 141236,
+   "sha256": "cb2bc2f4654e00a2856c62584a36c432bff05a56c3a3db7023fa53bb21abf0e2"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_cord_grooves.png",
+   "bytes": 587509,
+   "sha256": "f9aa56ed4bc889a3ecfc4b86db306a376dab76dddc8026d422c99a0a2007f8b1"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_dents.png",
+   "bytes": 95753,
+   "sha256": "9ba6d1124edbd07877a124021592c9a951fea6095e42386b971a3f8dcb1600de"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_dried_mud.png",
+   "bytes": 2196029,
+   "sha256": "f7add18436ef186cc5f11b5e441e654a86653f29335ea2490564d790ebb16999"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_dust.png",
+   "bytes": 3163653,
+   "sha256": "a66f686f9cf2b9b129016d02929cded4c3400f135da1bced3d3474714f4807a8"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_edge_polish.png",
+   "bytes": 653530,
+   "sha256": "01b93ba2df160e378dad89e7f137228e3c2c5fb711ad1c27c1c059d985b901e9"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_engraving.png",
+   "bytes": 182519,
+   "sha256": "622f9c06216f999644651b372d0e71d4e73f322fb178cf728572b77e8ca97621"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_fire_scale.png",
+   "bytes": 326261,
+   "sha256": "4acfff8ab73919e50bad82cfd76414fcbfbdad0bd6406c6b76e44ddd087cc0be"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_gilding_wear.png",
+   "bytes": 277008,
+   "sha256": "5bb454663be1f222d1a6dd8f848d09727484a4ed5d79fb49ad317557823b72e8"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_grime.png",
+   "bytes": 2395166,
+   "sha256": "07fc5c27ea16670ddbf72879bde4158cef17429eecc1510fe42f7abe7d9bdedb"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_hand_grime.png",
+   "bytes": 1623778,
+   "sha256": "4e4a944fc2611772130d14d82e6a4db8f5634e4022b2dc7d96b7c85d848dbc2c"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_leather_creases.png",
+   "bytes": 239376,
+   "sha256": "2761c43601e3678d8046b31ec821aa8914a00c8d404860efd8bc326a6dd589cf"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_patina.png",
+   "bytes": 644577,
+   "sha256": "063961507e075d55bc22d4c752b5c1a47e8957a0e764dd74515ea6660188fc08"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_rust.png",
+   "bytes": 359970,
+   "sha256": "d1614502e0eb8073baf455756233c44e3ff2ad0df44b3c23ddbaf346d7718a4a"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_rust_stain.png",
+   "bytes": 473901,
+   "sha256": "4061e8be1c98b34b295fc7d6b7c96cb26e165384cb348b44b1f900f5d68388e9"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_scratches.png",
+   "bytes": 2088195,
+   "sha256": "5a3bf43a20b4ac2ea7e3f8a6244c99c8b7efff143c5f03ef9d9e116e2c4cc44a"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_scuffs.png",
+   "bytes": 495442,
+   "sha256": "59e5d6cb8e5174674d77f8abb31d9471c0aaaabb82ca7638b94b1127aa1ca2ca"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_silver_inlay.png",
+   "bytes": 184685,
+   "sha256": "3814559e4e7d81bffaea19881980a0c86db559fd0833a23bcc3f04a2e6ed1282"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_stitches.png",
+   "bytes": 93015,
+   "sha256": "b2294f6c2ab8a46e16bfe5bbdda94772656847e8b33834be51ce052a93ed7c82"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_tooling.png",
+   "bytes": 123042,
+   "sha256": "ed351d63b818ce5daef605d33ef5ca39c96aa1828f075993054ac153d924a2b2"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_verdigris.png",
+   "bytes": 665534,
+   "sha256": "655e543f1541b365a4ae1f28ea74dabb5d3533ba7bcb6b6f46cde8e40a97de86"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Haft_wrap_seams.png",
+   "bytes": 88220,
+   "sha256": "8bd4f6836ca7c77bcb82094a26f7e529feaf2d4da333705032e446a8a36d8c49"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_blackened.png",
+   "bytes": 101994,
+   "sha256": "d92c084690872803e0c3cd41868d532637a3dd87c13f67ba6c38f6e98d297c62"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_dried_blood.png",
+   "bytes": 141225,
+   "sha256": "2e5720a5975ca4a3b4baef1ac88c4840a14f3908ba40d565c1e8dfd39238e9a8"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_dried_mud.png",
+   "bytes": 1396087,
+   "sha256": "c724ad2c900a3034a9433a300daa0f14a48b042f2fa3e2255b8d82548f824e6c"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_dust.png",
+   "bytes": 1871689,
+   "sha256": "eddf9683d01f39bea2913302518512dcb1ca01de83598f0afa8d2c614eae1ca5"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_edge_polish.png",
+   "bytes": 953332,
+   "sha256": "0e6afe7206e02584289ced936a178f5b97ca63b3a54dd2139b996b1fd8f794c4"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_engraving.png",
+   "bytes": 624501,
+   "sha256": "e7642a6f57152b992f49b70855ff0783cee23a0c4626f9d6d877ce5584baf5d9"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_fire_scale.png",
+   "bytes": 1288333,
+   "sha256": "e61fda36933a865e8b7d3180a5f73e72cd83f2d5761bf19d50261675abb4f396"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_gilding_wear.png",
+   "bytes": 154927,
+   "sha256": "b77fb7954fe7158d98cc9fb3fba28b62cf0962a5f2c6c091d0d51154ab5da592"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_grime.png",
+   "bytes": 1906950,
+   "sha256": "1d15ed4d950952f514bde5591514d272fdf47ca33835c02795340d828ba9ed30"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_hamon.png",
+   "bytes": 186133,
+   "sha256": "3085c7e7657f9eeaf3e66175c24f92852b54ab4f9e8c99459d16969164ff74cd"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_heat_tint.png",
+   "bytes": 115893,
+   "sha256": "76acf149f298e273545298f7135a0222add8e0b3b66883e813fad5d18b249024"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_nicks.png",
+   "bytes": 88242,
+   "sha256": "91c9c878228e80aba77a91c65939b9c3850d48de8f73a0218733baf8a6fd345c"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_patina.png",
+   "bytes": 286370,
+   "sha256": "24de387308955f8951d2a712b4ea0c51e4ee5bf418aed321dfd5fd2cbb2b9857"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_rust.png",
+   "bytes": 1209570,
+   "sha256": "1680f21619d3c78261a2af6ece9404caa6987e42d348b2e439683dae7e5e7a71"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_rust_stain.png",
+   "bytes": 1789865,
+   "sha256": "cd8ee26e2d3a27dd4becf0f75836854519e17e838fd85555631f558af46d2594"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_scratches.png",
+   "bytes": 2910845,
+   "sha256": "c7c77c71f42bac44e9b483eb9d217b152eb93a281a1f59528cd8751a03df2043"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_scuffs.png",
+   "bytes": 79050,
+   "sha256": "337bdce3a8eab1b1f0ceaf38aca561c284d0ac1d0b0359e4436d400bd80ef819"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_silver_inlay.png",
+   "bytes": 475283,
+   "sha256": "24f741997505e78b11bbc8cbbcdfe2bec89217c1642976feec4b7df92707b75d"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_verdigris.png",
+   "bytes": 404914,
+   "sha256": "c5cf9ed7fed0351f26c1dd18624fe95c4fa40a7d3e23967652b8d40b0c5c943d"
+  },
+  {
+   "path": "painter/layer_masks/BattleAxe_Head_whetstone.png",
+   "bytes": 176863,
+   "sha256": "ff78b2b53f528ccc89a5092750fffbfa0e0ca70365004a4a7ebbc468f3044eb5"
+  },
+  {
+   "path": "painter/mesh_maps/haft_ambient_occlusion.png",
+   "bytes": 3347987,
+   "sha256": "4f1b86bcacb35ad0da40c2241bbbbbc9d9dd3b847713819da7bf0478f2ea4930"
+  },
+  {
+   "path": "painter/mesh_maps/haft_curvature.png",
+   "bytes": 6325722,
+   "sha256": "86eabb4e2f780d3c79e183401c40c3fccf6f1fbdf47743ff0a4618b7b628cd7f"
+  },
+  {
+   "path": "painter/mesh_maps/haft_id.png",
+   "bytes": 443243,
+   "sha256": "c307ea55c1b6223c11468d8c49511733b1b4b840750df0fe5b506cea1ad005cf"
+  },
+  {
+   "path": "painter/mesh_maps/haft_normal_base.png",
+   "bytes": 11886054,
+   "sha256": "79ed9f3919ec785a6be61f1be5860f1c55f1914f9d61a5d95a7dcdc18e588e3a"
+  },
+  {
+   "path": "painter/mesh_maps/haft_position.png",
+   "bytes": 1620831,
+   "sha256": "53715b1a7e75e5905f8fe6479686513791046520a91860e72ea6771f35dd5a4f"
+  },
+  {
+   "path": "painter/mesh_maps/haft_world_space_normals.png",
+   "bytes": 5917225,
+   "sha256": "328e40e9ea191588de8c0d6eed9d8d75e3b5afa180dca46112b957dd79c820dd"
+  },
+  {
+   "path": "painter/mesh_maps/head_ambient_occlusion.png",
+   "bytes": 2747186,
+   "sha256": "2754763d70888761ea7bbd07a84872e18ffd05aade7be66b0b7f9e108624cfc0"
+  },
+  {
+   "path": "painter/mesh_maps/head_curvature.png",
+   "bytes": 4688145,
+   "sha256": "b8aea2e1e9e823e54135848a9a45dff0743b84a5ee8f99c5606db44f41f26597"
+  },
+  {
+   "path": "painter/mesh_maps/head_id.png",
+   "bytes": 275138,
+   "sha256": "3b21679ce996a14dda19cdfea84df8767f5c6d46e3348fa86eebba7580f137f4"
+  },
+  {
+   "path": "painter/mesh_maps/head_normal_base.png",
+   "bytes": 7674519,
+   "sha256": "46ed22721f757b69f8c5b8777ae179b00e03ce4047c0954a0bbc57d1ab406dae"
+  },
+  {
+   "path": "painter/mesh_maps/head_position.png",
+   "bytes": 1606412,
+   "sha256": "e4b4dfb7f4215caffae9a9d672ad70e7f62974747dd890b5f5706c30ad0df1e8"
+  },
+  {
+   "path": "painter/mesh_maps/head_world_space_normals.png",
+   "bytes": 2246806,
+   "sha256": "e9deb6f7e4691319dc74892700b1c0aa5f9c8a11ed54aca28c427eb50008217c"
+  },
+  {
+   "path": "renders/haft.png",
+   "bytes": 1868178,
+   "sha256": "c0755c7cb8996cd0006487d1d61a16928ad1d922bf4277712de4b0b7398ed9dc"
+  },
+  {
+   "path": "renders/head.png",
+   "bytes": 2261256,
+   "sha256": "bfdfa9ad290cd6258a376ecee76ed8785f5f782f246d3cc420756a5b0e75b757"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1897666,
+   "sha256": "52fdfb430551f9a9e9a895f68b497804f638a755d832a540bf215c8a4a7d6d6b"
+  },
+  {
+   "path": "renders/pommel.png",
+   "bytes": 1886466,
+   "sha256": "49c128005710250d39271981fd4a71f3f4b8849c52fd58871b28c055ec76ef8b"
+  },
+  {
+   "path": "textures/T_BattleAxe_Haft_BaseColor.png",
+   "bytes": 12707373,
+   "sha256": "e3d2529936c165cdd02f891c78be7da5d966d4bc16bd1f0fd20d8b773c3519ea"
+  },
+  {
+   "path": "textures/T_BattleAxe_Haft_Height.png",
+   "bytes": 15821873,
+   "sha256": "51600907733a2ba34c14d2b0859bc14bedd9960da65ff81b6fc349bfe6a86c06"
+  },
+  {
+   "path": "textures/T_BattleAxe_Haft_Normal.png",
+   "bytes": 19828994,
+   "sha256": "bb3e5dfcda673176356dd14741a311c54662465d54921ce777a83c3f75bda80d"
+  },
+  {
+   "path": "textures/T_BattleAxe_Haft_ORM.png",
+   "bytes": 11675321,
+   "sha256": "2c35932e811f6c7e05e8292e876ab22534b6e444125918c9cc025efacd0d938c"
+  },
+  {
+   "path": "textures/T_BattleAxe_Head_BaseColor.png",
+   "bytes": 13051206,
+   "sha256": "c17a9aadc5d66e41fd64fbf671bedb79ada7bb5ffb4c3ad2df145ecc5f34cfb1"
+  },
+  {
+   "path": "textures/T_BattleAxe_Head_Height.png",
+   "bytes": 16314713,
+   "sha256": "a7098bec88ef9950f86d9a67cd54cc2275a1a4aa7cce0eec5be6f0c83eab999d"
+  },
+  {
+   "path": "textures/T_BattleAxe_Head_Normal.png",
+   "bytes": 14506544,
+   "sha256": "003120f8257a78c9693314e70bcc0ce06210694be194b26d46ea2ee05f9079ef"
+  },
+  {
+   "path": "textures/T_BattleAxe_Head_ORM.png",
+   "bytes": 13560029,
+   "sha256": "1d1a50d4b4c9edb260fac804ae19b847aa704b0d5d57f49a06fdff50b632d1be"
+  }
+ ]
+}

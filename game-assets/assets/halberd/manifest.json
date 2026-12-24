@@ -1,0 +1,377 @@
+{
+ "name": "halberd",
+ "digest": "b246d3226dc8f1104d489dfe828c324b5062d0e04a797fb55801260a2812613a",
+ "total_bytes": 235617711,
+ "files": [
+  {
+   "path": "SM_Halberd.glb",
+   "bytes": 15177136,
+   "sha256": "4893eba195223721931baebb04388aa763cffc8f39d1f401ded142bc6d6605f7"
+  },
+  {
+   "path": "SM_Halberd_LOD0.fbx",
+   "bytes": 3613132,
+   "sha256": "dd0ecead9738afc1c718b5b67f6464980b58cbc32f9d6d47170817cb097f8440"
+  },
+  {
+   "path": "SM_Halberd_LOD1.fbx",
+   "bytes": 2181148,
+   "sha256": "73d828e24443ee2282a55f8ce59baa5e4ee2d4aba83c5741fbcdb7f308d17354"
+  },
+  {
+   "path": "SM_Halberd_LOD2.fbx",
+   "bytes": 1291340,
+   "sha256": "884e78fab17890e6da7624f67a5af48299d66ed1981e5bcb2ca9e6bbff5dbe06"
+  },
+  {
+   "path": "painter/SM_Halberd_low.fbx",
+   "bytes": 3613132,
+   "sha256": "dd0ecead9738afc1c718b5b67f6464980b58cbc32f9d6d47170817cb097f8440"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_cord_grooves.png",
+   "bytes": 652691,
+   "sha256": "8665553ca9fa6223b2f55ba265f26ae6916b4416d7363a9b71f3a2468803f583"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_dust.png",
+   "bytes": 2597398,
+   "sha256": "3dd0cf1b4262e82b10e4fa165e4f723a929ea4e2aeeffb68333c6e945e666c03"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_dust_ends.png",
+   "bytes": 446581,
+   "sha256": "32c4dbe9ee61921178767d1db6e6f0738d404d8d122714ea16daf0046c9c4611"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_edge_polish.png",
+   "bytes": 1107354,
+   "sha256": "9915c39f3c7cc2d2d690a5cb53e31025d016ced9b4bd34d19d563a820abfde37"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_engraving.png",
+   "bytes": 575552,
+   "sha256": "f021c30d4eef6e9b366b813ef4204afa2bfc7a22a6514949b1bb68cc8636ef30"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_etched_ground.png",
+   "bytes": 167010,
+   "sha256": "302b410fcf80eca6542f6a2f42c75c9307493bf394a0da56ecb1f993fbd7ed78"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_gilding.png",
+   "bytes": 1243998,
+   "sha256": "00be07a67865807c9083a60086899816f37bc979bcd735ea5a39aab9d6816578"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_gilding_wear.png",
+   "bytes": 166639,
+   "sha256": "2bf54ab67c668af8715d025f906112f10ffae3866746852208a632add798a6b2"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_gold_inlay.png",
+   "bytes": 96387,
+   "sha256": "ebf7ba87b63fe593d94028a25159e315764ba8db1555a5d7adf391f333a74784"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_gold_thread.png",
+   "bytes": 98369,
+   "sha256": "67a70d22c7ca7b562bd1aca0bebfd16f16ac8d2572f4621a3421fbcf27bf1fb6"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_grime.png",
+   "bytes": 2446324,
+   "sha256": "c8fde60ae0d49283bec2280a760e09f73cc1b1cdd122af5dc82f823d0e1a18e2"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_hamon.png",
+   "bytes": 131013,
+   "sha256": "33068281847cba420863e216550b97800ca78266e12c944dfb14cc12460e721f"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_heat_tint.png",
+   "bytes": 89643,
+   "sha256": "bf93c2929a208fded039385ca7a5b24d6f5944d341094ec989edcfb623fd6698"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_nicks.png",
+   "bytes": 145602,
+   "sha256": "fa4e3de4ab45f389e079589296290375f746646dde0ef554226787d5f9dda8c4"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_patina.png",
+   "bytes": 2025104,
+   "sha256": "eefaedc2cc40b0ac0ad5d6e52d0cc82b7659ee219f1a56f19ec323df0b575ca4"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_rust.png",
+   "bytes": 511316,
+   "sha256": "b32aa302f2e65a89d9cdc7fc423b7aff54b47418672211821981f02d3e20dea2"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_rust_stain.png",
+   "bytes": 1137498,
+   "sha256": "98907d9568e299197af097ecb9b9ed257e13ce31efabfd4175130697a46c74d3"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_scratches.png",
+   "bytes": 1862803,
+   "sha256": "d22517afe067f65c3433c19475e76436670f240bea9be8daea7c3122212e94c9"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_verdigris.png",
+   "bytes": 348333,
+   "sha256": "79578e45dfa1d0da2efa89cee81ccdc374bc0e2a4dda9cf9b38ffc1d3bd616d2"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_whetstone.png",
+   "bytes": 139837,
+   "sha256": "6c8eaaf17493d6a7cf10682e575a65141be792b09fd8cd8afb8021892146719b"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Head_wool_fibres.png",
+   "bytes": 1495581,
+   "sha256": "210d30d3bf868452a39fd09a09f6650f793d909bc174b8c12e1b47be00730f8c"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_braid_edge.png",
+   "bytes": 79050,
+   "sha256": "2566d07e4063b907a3784f7afc0739f52f0a0e342df0e3a9092167fab6129e05"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_brand_burn.png",
+   "bytes": 96821,
+   "sha256": "8f081f84ca8e4853a74451dbe5af9940dbcb38985c58018ef8df2bfda700c5b5"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_carving.png",
+   "bytes": 84150,
+   "sha256": "80da21edeea7ab91499c7fa067d3b790288601d01b6d33b224fd8cd8e9734161"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_dents.png",
+   "bytes": 119657,
+   "sha256": "95667997017d8104b1706384fbc40e2238c5bd85d9cb6a3e42a8c2733c74d33a"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_dried_mud.png",
+   "bytes": 159796,
+   "sha256": "9480585467f724f076a5ab5874a0704c12f8ef748994831f6f9b46b769f721f8"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_dust.png",
+   "bytes": 2373775,
+   "sha256": "e5b6c89520ce8a6d8b8edda0ff6e37245b32f534d943bea212c6174ff1449992"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_edge_polish.png",
+   "bytes": 816346,
+   "sha256": "e0543138d9322c0792b1e88e625583ae5bd3be70fa258ba5edc35875839cbed1"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_engraving.png",
+   "bytes": 640793,
+   "sha256": "15a598a788b5c8f5f5e5e947d0298a4d18874eeb6733a0cc81360c2ec27b2f76"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_etched_ground.png",
+   "bytes": 81030,
+   "sha256": "8c53c5872edaeecf78541bddc0f911c6decc42fd9f017b46afb510021314f16c"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_gilding.png",
+   "bytes": 146925,
+   "sha256": "69319c2bff310a34528578f88027a8c4649c64a4f520f3c4dbefe41a2224f668"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_gilding_wear.png",
+   "bytes": 182946,
+   "sha256": "daa1073fddc742d864da92763197ae1825b090e82738ac6a52fba7e35971a36c"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_gold_line.png",
+   "bytes": 176292,
+   "sha256": "f32cd0a32d2f2f065bbc6a8c1c9bdf26776e8aa0aa9126d7e6b4f308245ef70e"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_gold_thread.png",
+   "bytes": 119947,
+   "sha256": "587e0af18aa3365ee60441eff2a8a180d23f9ef08eae245413cc37011f3a5eb6"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_grime.png",
+   "bytes": 1428232,
+   "sha256": "e589280fcf16264230de7d4fa410318ebc155ea0d5379655a655e1f0d9c074f5"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_hand_grime.png",
+   "bytes": 1695162,
+   "sha256": "fc23e0bc33aca89effc58addb6b9b8fcafab6a7bcd8013623be53e4175965a54"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_livery_paint.png",
+   "bytes": 240945,
+   "sha256": "d4e8badd805ea5bc890ec7a3c06573cecc463f0d808bf4f776897c2c237dd485"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_nicks.png",
+   "bytes": 102063,
+   "sha256": "a74733512b1e2b5dbb8b9e58dbb62790d0d311dac0783b85628188837e9b4a82"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_paint_cracks.png",
+   "bytes": 355111,
+   "sha256": "f72455af0a8e109bba129692402b33192e45c88ec47fcf5d828d0e8d2e609703"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_patina.png",
+   "bytes": 724620,
+   "sha256": "32e4cbb06ae90a2fa4ef94e2d7bad61016e61fc73c2aa56d4437982f32a32e62"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_rust.png",
+   "bytes": 231868,
+   "sha256": "f2843b7b196f27ab797d3baf4a62462e3ee2e84f05046bd42a4b5cdb2322f3ac"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_rust_stain.png",
+   "bytes": 384110,
+   "sha256": "b120e819a64b5df7c9cb2eabe71fafa6d0e6314dbd9297e9ea96f16df9f80472"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_scratches.png",
+   "bytes": 1813729,
+   "sha256": "9b9b14e8c4560ff9eef327fcee37abebe17f8e1316fc9b9b514db0ea0d06218b"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_threadbare.png",
+   "bytes": 247991,
+   "sha256": "33bac63b197e71124ef9c1141440902c9659e4bf246b5bc1f3a53923d5488213"
+  },
+  {
+   "path": "painter/layer_masks/Halberd_Pole_verdigris.png",
+   "bytes": 386028,
+   "sha256": "ae751650e087eacf64143748767e09972eea0bb16c7942901a741204334a81b1"
+  },
+  {
+   "path": "painter/mesh_maps/head_ambient_occlusion.png",
+   "bytes": 3246354,
+   "sha256": "2f4768aab78b094664f067facdcfa9ed075596f61e7ae8e45ac46bc3dc5cdc41"
+  },
+  {
+   "path": "painter/mesh_maps/head_curvature.png",
+   "bytes": 5493806,
+   "sha256": "bc480a0a41867cbd90ad077e29c1aa45163354368263b47b29f4bd748feac338"
+  },
+  {
+   "path": "painter/mesh_maps/head_id.png",
+   "bytes": 400930,
+   "sha256": "293652458c9578fec7af6577e6380b1499d86509fc51f83f77cf3e9054b18a39"
+  },
+  {
+   "path": "painter/mesh_maps/head_normal_base.png",
+   "bytes": 10718205,
+   "sha256": "5027135b34d4dacffdd76b391c4602b933525a3bdff5e20eb75c28b5ab4ea979"
+  },
+  {
+   "path": "painter/mesh_maps/head_position.png",
+   "bytes": 1737929,
+   "sha256": "4d11594507a17de0eee44d372f51f09301dda79d6a15ca7b3329a0d59f35e77e"
+  },
+  {
+   "path": "painter/mesh_maps/head_world_space_normals.png",
+   "bytes": 3280146,
+   "sha256": "378682a181dac647426d3723cbfedd476343ee3b6d9546196d1183511171a96d"
+  },
+  {
+   "path": "painter/mesh_maps/pole_ambient_occlusion.png",
+   "bytes": 2528848,
+   "sha256": "42f0b6039769dd9a177e47b27cb6b087eb6a7a5b89b32718ad3c03d9418d946f"
+  },
+  {
+   "path": "painter/mesh_maps/pole_curvature.png",
+   "bytes": 5378449,
+   "sha256": "fdc3b25c95515c1c0cd10b529808aa76ff9d4ddfc54206dec6aa2451e09a40a9"
+  },
+  {
+   "path": "painter/mesh_maps/pole_id.png",
+   "bytes": 302318,
+   "sha256": "862c3c5357b946c98a8b07f0b1d3ab35cf8eeef2525ddba4150390f8fd19adf1"
+  },
+  {
+   "path": "painter/mesh_maps/pole_normal_base.png",
+   "bytes": 7292191,
+   "sha256": "b00a54daa665a1f26930c73f8e06e91d526dc1c08aed0cad09c6b154f84f4623"
+  },
+  {
+   "path": "painter/mesh_maps/pole_position.png",
+   "bytes": 749410,
+   "sha256": "fc224da133228d42714031194a11a3c68c479ce1772845f538599b284735d1b0"
+  },
+  {
+   "path": "painter/mesh_maps/pole_world_space_normals.png",
+   "bytes": 3063303,
+   "sha256": "5b7036737be3cb339ac33a3b083f7eb2a1b4d5011c7708682e1f40bc2389408f"
+  },
+  {
+   "path": "renders/axe_head.png",
+   "bytes": 3051053,
+   "sha256": "98b50d2851498540d4e6d27a8c705fdf0f2a4191b038dcd41b57803b84d85b6e"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1733693,
+   "sha256": "84f6336856acc7d2f3dd11102f7f0ba83fe2ad672d4821b48cc9cfc731154aee"
+  },
+  {
+   "path": "renders/velvet_grip.png",
+   "bytes": 2081482,
+   "sha256": "f59ed3cc53fa9c297072123bcb53b1bc41aeac6abd0e350b0ec031322f6f213c"
+  },
+  {
+   "path": "renders/wool_tassel.png",
+   "bytes": 2262647,
+   "sha256": "99333225629065669b119d890fa9343d224d213ef004a1a7e5fa46feb877eb7a"
+  },
+  {
+   "path": "textures/T_Halberd_Head_BaseColor.png",
+   "bytes": 16523551,
+   "sha256": "faec63ca3edd4ed7487636ad4d6f5f51db2394daa7ee9ec8407f328a0362ffa1"
+  },
+  {
+   "path": "textures/T_Halberd_Head_Height.png",
+   "bytes": 16413338,
+   "sha256": "2ba0a77a32eb1d68630513abf41cbeea643f0243121a89fbd49ba61e81bb9eea"
+  },
+  {
+   "path": "textures/T_Halberd_Head_Normal.png",
+   "bytes": 20345671,
+   "sha256": "84fadc0bb3884fce4fd294771096028f6f2ef498f53eb817a8d176e812683315"
+  },
+  {
+   "path": "textures/T_Halberd_Head_ORM.png",
+   "bytes": 14360292,
+   "sha256": "a73429db9a92dcc4e94991f4d08f9ef4a9e7deff9b8f95d4c7998f51641ba2c6"
+  },
+  {
+   "path": "textures/T_Halberd_Pole_BaseColor.png",
+   "bytes": 13395811,
+   "sha256": "93a2fb20d799ab91a95584ed1d2656fae8a1aa7dca960c0a64ed558ce62783c5"
+  },
+  {
+   "path": "textures/T_Halberd_Pole_Height.png",
+   "bytes": 18140404,
+   "sha256": "29cf6de9ad93ee73716ffeb5df696f72232abd0444897b884a07111c96e8e29c"
+  },
+  {
+   "path": "textures/T_Halberd_Pole_Normal.png",
+   "bytes": 17075283,
+   "sha256": "3cf7723884753bc0e85c107907fbee3dd74a58bf2baa61206c80e56ad07393e9"
+  },
+  {
+   "path": "textures/T_Halberd_Pole_ORM.png",
+   "bytes": 9994289,
+   "sha256": "e8c32bd252fa20e2f36e6d1c98d7e8116bf052164bd469e25fffd3d1e900387a"
+  }
+ ]
+}

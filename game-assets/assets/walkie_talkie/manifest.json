@@ -1,0 +1,232 @@
+{
+ "name": "walkie_talkie",
+ "digest": "65248e9f3c81900439bbcf8b315f9750d278a72edabc4fa4ddd222b983427865",
+ "total_bytes": 110773314,
+ "files": [
+  {
+   "path": "SM_WalkieTalkie.glb",
+   "bytes": 6703580,
+   "sha256": "321d806316b9e238745daac9019f64154d5d6bb517622467bc35f8837b2223b0"
+  },
+  {
+   "path": "SM_WalkieTalkie_LOD0.fbx",
+   "bytes": 2301708,
+   "sha256": "98ea7ebdd660424ec440c1e4cfac3292f60715e2cf2fec0e35214f48f75c19cc"
+  },
+  {
+   "path": "SM_WalkieTalkie_LOD1.fbx",
+   "bytes": 1513532,
+   "sha256": "c3437c8dfce8c86a495feea4671a72eaa53ff46f44061769b0698c3dac6d60bc"
+  },
+  {
+   "path": "SM_WalkieTalkie_LOD2.fbx",
+   "bytes": 862268,
+   "sha256": "ca4dfb2cb547dc9ecfb24e5aeea383c694826c6220ea38b7f02659eafe69647e"
+  },
+  {
+   "path": "painter/SM_WalkieTalkie_low.fbx",
+   "bytes": 2301708,
+   "sha256": "98ea7ebdd660424ec440c1e4cfac3292f60715e2cf2fec0e35214f48f75c19cc"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_chip_metal.png",
+   "bytes": 138457,
+   "sha256": "9e73270eeaadbac40a92a0d7716c23ab0d14dfd9aa7809b93d58fb51f761fc90"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_chip_primer.png",
+   "bytes": 142438,
+   "sha256": "2a82516709c60d7a126bb7972d9ec7038d848a207a73a76bab965ff2957197e1"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_chip_rust.png",
+   "bytes": 147806,
+   "sha256": "177bbf7d96c90267cc1e49eb68e86ad2021756a5ba9b5715f7a25213b7cf54ab"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_clip_bare.png",
+   "bytes": 113889,
+   "sha256": "b3a2fae9f660482f28a2d097705cf95145b909740df29354a86b4dd1d42ee4eb"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_clip_primer.png",
+   "bytes": 124692,
+   "sha256": "3c8cb7c160325ea6f0bac8457fdc687974d0e7bc346c477e53f302cfd1f3c34b"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_decals.png",
+   "bytes": 161505,
+   "sha256": "42d8a609764a53b426d3b5360f090f42645052fec5c4a03cb3df424eb047e3a2"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_dust.png",
+   "bytes": 2886502,
+   "sha256": "985d4b7f7faf0b13ecb9d4c795c9a5f82511ea3f069a0828f2a07ca8d176ed06"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_edge_polish.png",
+   "bytes": 2056208,
+   "sha256": "a6e8eb29d73c208ecb8d8ba23fe12bba83b9f59b86884b93ce4247e153912bc9"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_finger_polish.png",
+   "bytes": 769888,
+   "sha256": "6a4963b2294b52e5aec377b38f127d73d95e23bfc88ff0c262b540dc41f39ae2"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_grille_dust.png",
+   "bytes": 217387,
+   "sha256": "26d2f72246f5743af298411d7b7d39c4e7386f64bfc4b63f8df22b7d19f57730"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_grille_wear.png",
+   "bytes": 88575,
+   "sha256": "c2cae265c1b9419b08b61c17ce2c17bdd4d35c9f81a92d96b6240e406a48a47d"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_grime.png",
+   "bytes": 2108222,
+   "sha256": "0fa0f87226b443b36ef5a908c006a9f6395e641be6bf2bbfaeca4f45f300f903"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_knocks.png",
+   "bytes": 375306,
+   "sha256": "596dadf16f94f217e531b2dd06af5f59608f7f3d8f88ebbe5a6ced6eca1ffb3b"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_lcd_scratches.png",
+   "bytes": 85613,
+   "sha256": "fe86cb1365c0e143237820074fdf351ace461056f6e9c064bd7921c185d55e8f"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_mud.png",
+   "bytes": 757282,
+   "sha256": "6bdf6c3ad40b67d9d744964b7607dbf14d5938e36335fa61c06f4fe95d164563"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_packed_dust.png",
+   "bytes": 122571,
+   "sha256": "9a94df47e4d50aa9fa85ae26849a5db61f965c6653b98faaf4106e0c32463b10"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_rubber_bloom.png",
+   "bytes": 264750,
+   "sha256": "4e26e4c3380d603ffb9a0d82a864f6a8a3d95f857697f277ad4c495502150e55"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_rust.png",
+   "bytes": 207032,
+   "sha256": "0c9b69bb8863c584a9724dca638122125eaf9533e35ed2853cb2b99b9ce5fdde"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_rust_stain.png",
+   "bytes": 123596,
+   "sha256": "ca3dcfdc031ee6245d96c9510ae4b13ba301bc4ae37fcd41879dea83f7e7f06f"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_scratches.png",
+   "bytes": 1901369,
+   "sha256": "d175e1259b60b29e5540a52f34dafba5144aa697130675d3cabf5fd85bf95172"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_seam_dust.png",
+   "bytes": 1748692,
+   "sha256": "813753d6e6dafa2fde54af9851a15837c33c5589fc4a6f93905b13ff65811a15"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_sun_fade.png",
+   "bytes": 222212,
+   "sha256": "8e08dd6d0db855f4f21a7f64475f4091db6a67dfab5461e1e32dec1782e7f0d8"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_tape_stain.png",
+   "bytes": 84688,
+   "sha256": "4f43e8289e38f847ce0dff0cfe249b8facbc839d46f3d2eee24fc7264d65db25"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_tarnish.png",
+   "bytes": 105083,
+   "sha256": "a6c3a63353a199ab251d74e55a18f0aad09d4f67a827c23d4a595b35f15f89b1"
+  },
+  {
+   "path": "painter/layer_masks/WalkieTalkie_Main_water_runs.png",
+   "bytes": 754560,
+   "sha256": "65fb8e5d2e7d260862e0a14138e8cc4aafb8e7dd9d26b56c675cc11e6fc5c525"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 3185366,
+   "sha256": "6fcaa63bfab23cd0c58f809d5404dded3a8e99845ca1e40b557439345ef7715f"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 4559438,
+   "sha256": "d0314b18e78b043d7024b9769c71417a46f0374b1b3b0c6dbc62a36d4e82d119"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 385206,
+   "sha256": "2da118f47f6d6307381dbb9fa1c7720838ebc9de44de6d6b08cad7262e8e2812"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 7430443,
+   "sha256": "84d45408f09695237041565f8eaa743038576322331fc840c5bf37ce9433b0bb"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 1432717,
+   "sha256": "f353029eb036fe4b6f0e7b5c4c2e08ef00999527aa578c291cd2bb94a6d9ba0a"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 2334955,
+   "sha256": "2807029a6fb0ee2b90846e2609b98abf7b8fae7f8ce10554d8c95ef65ed6727a"
+  },
+  {
+   "path": "renders/hero_back.png",
+   "bytes": 2426284,
+   "sha256": "34ad59d574ea06913cdfa5f050b8a243abbba286a5f2dd1b8efc7c6ba728d30c"
+  },
+  {
+   "path": "renders/hero_front.png",
+   "bytes": 2446736,
+   "sha256": "16c0b49013b43ed9262af96864b19d28b6f61f24829b74efed2a487035210684"
+  },
+  {
+   "path": "renders/hero_full.png",
+   "bytes": 2110499,
+   "sha256": "7b2cf214b21ce739a8e77ffadb14ef886c672b43c9189d1116cc4649069b31b0"
+  },
+  {
+   "path": "renders/hero_top.png",
+   "bytes": 2527054,
+   "sha256": "66c38c80f9200c3023857539bceb2c2316d0ef463be325d1b50ec7bb7dea0d68"
+  },
+  {
+   "path": "textures/T_WalkieTalkie_Main_BaseColor.png",
+   "bytes": 9478840,
+   "sha256": "219fb5999a1a940242a36997a81c01d89b6d4fe01e02b4423d7d25ce8e075c5b"
+  },
+  {
+   "path": "textures/T_WalkieTalkie_Main_Emissive.png",
+   "bytes": 293644,
+   "sha256": "314605960c54aed0ac1f38428eba072720772a1b338461544f3b15a8c137427b"
+  },
+  {
+   "path": "textures/T_WalkieTalkie_Main_Height.png",
+   "bytes": 15211713,
+   "sha256": "5a6d0b0d22f5a1b4b419daafcfa72bdae66efa32cdfeefab3d37b7dc7ecaf669"
+  },
+  {
+   "path": "textures/T_WalkieTalkie_Main_Normal.png",
+   "bytes": 18015802,
+   "sha256": "7a91911ce40148d73574fb427c1132128add70afdcb53f45b24d141db0182b10"
+  },
+  {
+   "path": "textures/T_WalkieTalkie_Main_ORM.png",
+   "bytes": 9543498,
+   "sha256": "b96151f91500af61b7aef80de7dd37cdb137b69a516087aa0a33d12505552523"
+  }
+ ]
+}

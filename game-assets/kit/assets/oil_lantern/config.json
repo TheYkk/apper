@@ -1,0 +1,52 @@
+{
+"sets": {
+"glass": "^globe$",
+"flame": "^flame_",
+"body": ".*"
+},
+"moving": {
+"Bail": {
+"rx": "^bail_",
+"pivot": [
+0,
+0,
+0.204
+]
+},
+"WickKnob": {
+"rx": "^wick_(knob|shaft)",
+"pivot": [
+0.0733,
+0.0267,
+0.085
+]
+}
+},
+"ao_hide": [
+"glass",
+"flame"
+],
+"uv_scale": {
+"tank_body": 1.25,
+"tank_dome": 1.1,
+"emb_": 1.3,
+"hood_(cap$|chamber)": 1.2,
+"hood_inner": 0.2,
+"tag_card": 2.0,
+"bail_grip": 1.4,
+"fill_cap": 1.2,
+"flame_core": 0.6
+},
+"pack": "compact",
+"split": true,
+"concave_max": 40000,
+"bevel_radius": 0.0004,
+"edge_radius": 0.0012,
+"ao_dist": 0.05,
+"cav_dist": 0.0045,
+"margin": 0.0005,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"cull": "safe"
+}

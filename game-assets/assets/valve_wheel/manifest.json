@@ -1,0 +1,547 @@
+{
+ "name": "valve_wheel",
+ "digest": "6e57002afa3b2711150b68222fb52380e599a462646d8db4790654e093512e2b",
+ "total_bytes": 345407590,
+ "files": [
+  {
+   "path": "SM_ValveWheel.glb",
+   "bytes": 17781940,
+   "sha256": "f14413a18f598e283e4034d034f90db7f011819bdd3209b254b08b1a02f440af"
+  },
+  {
+   "path": "SM_ValveWheel_LOD0.fbx",
+   "bytes": 3433964,
+   "sha256": "961fc827f97db9398557f8beb1d12c040a88d2b6370e37e7b77171d4a8f8bd0f"
+  },
+  {
+   "path": "SM_ValveWheel_LOD1.fbx",
+   "bytes": 2140940,
+   "sha256": "dab512806516f85801355061ff29b5cf5a0b56de527dbdb9855419a033044943"
+  },
+  {
+   "path": "SM_ValveWheel_LOD2.fbx",
+   "bytes": 1237596,
+   "sha256": "c2b6b5605b449d78be23d074095be7420523910936398ad31ee74cd9a5c90973"
+  },
+  {
+   "path": "painter/SM_ValveWheel_low.fbx",
+   "bytes": 3433964,
+   "sha256": "961fc827f97db9398557f8beb1d12c040a88d2b6370e37e7b77171d4a8f8bd0f"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_bare_metal.png",
+   "bytes": 405104,
+   "sha256": "029e5d8fa06ad622fcb1532a27511e5e6ee18fb4992f4313438259db1e575087"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_chip_rust.png",
+   "bytes": 536809,
+   "sha256": "3a840c1ee59bc47bb242fc2f6b3a341da1538aa929d59ca02091495e2131c9b4"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_coat_1.png",
+   "bytes": 504653,
+   "sha256": "411ed2d73234289bbd69112b00a19bac13fa4a338db480ab4b4f978af4ecdfcd"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_coat_2.png",
+   "bytes": 272358,
+   "sha256": "7f1b0d05e82e7656e446072aa9d454c6d6f9283e11a314e37ac7769b8aab153f"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_cut_face.png",
+   "bytes": 95511,
+   "sha256": "83d5eb899525bda22b31c06119a1287ba7e5dc45c0a62f7763c3e3d4fc6320ba"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_decals.png",
+   "bytes": 91500,
+   "sha256": "f3d2df9be03f598ff3afb08033526885b533ba924b781959951454e4e576611e"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_dial_dust.png",
+   "bytes": 116942,
+   "sha256": "e90e2b014896bb91dbc80dd079ed223299bb31b1821b3f38ce8ddde0beb1774b"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_dial_yellowing.png",
+   "bytes": 167761,
+   "sha256": "82e4d3aa6bdc0c70ceda36788e923abdf1a2b78b0001322c05be15960833a41a"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_dust.png",
+   "bytes": 2968102,
+   "sha256": "455f1792acfc293fb6f724794fb705bb75e48399fe56baa51a2a1b233a06ee8d"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_edge_polish.png",
+   "bytes": 602741,
+   "sha256": "477c20f63616d127c5bc00c9cac07690fdedce25151e628dcc25a3e0c53cc81a"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_grime.png",
+   "bytes": 1958043,
+   "sha256": "d00d82798f07ef8f66a763d6cfe93986ea550084e0f600007adb0dc21653f4b4"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_moss.png",
+   "bytes": 1070021,
+   "sha256": "458f8c62b02ee2561855b6edb34be757abecb7a2719dc2f29182b6898140c8c1"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_rust.png",
+   "bytes": 2181729,
+   "sha256": "b82cfb19f1b7a40bc2674836542e715a326fb4f298f51a3d81a4472717f6ccc6"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_rust_bleed.png",
+   "bytes": 251915,
+   "sha256": "e6b72481813058b26c4ec3c2569606072ac48710d1e85a3606b24d6485f7bf23"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_rust_halo.png",
+   "bytes": 935521,
+   "sha256": "a76a9a528845fb7fca4af8ca518fb9e44bd7822ecda66100b9a9d943ebe82c6a"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_scratches.png",
+   "bytes": 1514316,
+   "sha256": "925938388cb611aa3c28eebde9fe72e5510b1b1b69b28b9298efd38eea0bd659"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_splash_dirt.png",
+   "bytes": 840193,
+   "sha256": "8a31d0af7312ab6f71ea858fc12ffdaff851bcf190b42cd8faad26daf0c8bdf3"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_sun_fade.png",
+   "bytes": 904869,
+   "sha256": "c3da339dd5b63386a8e3e3b602f7ac84bcbf84da2abe651499e411abfcd9e270"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_tarnish.png",
+   "bytes": 183917,
+   "sha256": "9d763cdebd9239917d353ebbd8353ce92b45579da168ad54985fdaf109409b06"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_verdigris.png",
+   "bytes": 131356,
+   "sha256": "42093e80bba5ba476081f6c0446f3320873f1e73d59ec7650bb353195a537d6a"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_water_streaks.png",
+   "bytes": 2380298,
+   "sha256": "a52eee90d2c56315bb3a9aa9f78ad031211024ee0cd638cc9d566f145b783078"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_weld_heat.png",
+   "bytes": 456419,
+   "sha256": "516e2a4998c975ebcc1b31f37a79358cbc715d275f9b924efa55afbe0678a648"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Pipework_white_rust.png",
+   "bytes": 190622,
+   "sha256": "deb2aeb837da50ddad118e98fe33f815512621ee14f26c6cb5901e2e621992ac"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_bare_metal.png",
+   "bytes": 431075,
+   "sha256": "ea5b1d3883a59b135f5f31f939e5f3fd68a8a8672315ea01bfc03ad60299cf51"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_chip_rust.png",
+   "bytes": 556982,
+   "sha256": "b705800904cdc53fc560aba977a67dc9eaea18081fbeeb4d4c52a0f68e1df5ad"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_coat_1.png",
+   "bytes": 558479,
+   "sha256": "6ec126b9850f5ccdb27265b08678efaa881a10faf7fc3a661bffe93819af238b"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_coat_2.png",
+   "bytes": 471369,
+   "sha256": "b516f0acf0e22ab445f7fe8872c318e527e64e04cc0e21779437d53177221fb3"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_damp_dirt.png",
+   "bytes": 723036,
+   "sha256": "e13e2f4bb7378431bd1ad743bad61d336e84fbe1dd9eda5d31ba2c1a7bcd343f"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_decals.png",
+   "bytes": 97652,
+   "sha256": "019f68b7be0ccf6720072e8fb1e84d68530ce01f9f13e0d1f87159d30769ea87"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_dust.png",
+   "bytes": 3694108,
+   "sha256": "8fcf1a1479205648c70941d366dfbe4e7f982f3ba1bf2d8fbf8c5dc94b6f1787"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_edge_polish.png",
+   "bytes": 1378184,
+   "sha256": "558c77b56344ead164f4abbf60bf20429652c50e7e0f27b311e52ca1691dce6f"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_grime.png",
+   "bytes": 4235133,
+   "sha256": "f4174825c61be9617270b79ce7e090b78cb587a2864cfd5406f7e8cb4ead9ef2"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_letter_paint.png",
+   "bytes": 91201,
+   "sha256": "b3b44a8776f6fa44a151bf56d1ab781cd0fcbbcf18ed7de8a01756f6c47efb3b"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_lime_scale.png",
+   "bytes": 492898,
+   "sha256": "8f8310c89723e0dc6cd5b24ba2364a56c466f5fddee03bf35073efbd57bd33b8"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_moss.png",
+   "bytes": 1090030,
+   "sha256": "5da170b968a0b63d8e395d34d0c284d4b79608013cb4e14ccb6a88cb8903d9ac"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_oil.png",
+   "bytes": 186045,
+   "sha256": "c8559a2a8d4424e71a58df38688c2d93c6aadbfdbf1c8d064876a9efac1307cf"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_rust.png",
+   "bytes": 3683716,
+   "sha256": "e6a64145e1f635c6a28d0417657dbfb41d37a283e6a04b4e090e8fc0fc4a8b06"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_rust_bleed.png",
+   "bytes": 255156,
+   "sha256": "7e976bccf657da810a82663059b2539e7e9e91cab2a24e9800d7387819f3a091"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_rust_halo.png",
+   "bytes": 1010643,
+   "sha256": "078afee121f8093458d93ad2421e004f39714b9e6cde61ec53959515ca6baf2f"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_scratches.png",
+   "bytes": 1836728,
+   "sha256": "c9d63168f445c3f68ed517652bac5922a20b6752cb59762056d30a4f2f109312"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_stem_grease.png",
+   "bytes": 166112,
+   "sha256": "7beea95233407b1a341d3fd5ede144e586369c172ee42cbcd185ac6e10cde037"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_sun_fade.png",
+   "bytes": 1410469,
+   "sha256": "707d7e01e99771b234405fa06a49cc199158d1e6b4df5b6688d574c926f44536"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_tarnish.png",
+   "bytes": 186932,
+   "sha256": "2fc0a1f72c98a70befb483a5203b8f2b9f0c610aa3e12b4e6eb752d89b45fbff"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_thread_polish.png",
+   "bytes": 258293,
+   "sha256": "94d60295a56d54a66afedb9134f414a5e250ffba70109bcdd4e61edbf3a03b0c"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_verdigris.png",
+   "bytes": 146765,
+   "sha256": "be14fdc762a2bad3ab7495c8946c1e537565435b5f7d3ca6fe89ab80276a26f5"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_water_streaks.png",
+   "bytes": 2134190,
+   "sha256": "497f1db3bf4b18621b35da58f7c459de97a074973cb5b9f1b89b465a2e8805b0"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Valve_white_rust.png",
+   "bytes": 122213,
+   "sha256": "14ff6eb63d6794c22c60acd9cffeb2bb0406af0074f467de3516e03b3887527d"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_bare_metal.png",
+   "bytes": 445373,
+   "sha256": "fa651bb89164d586bb76b9a44151a216906712682c955de4a8976f1168709f8e"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_chip_rust.png",
+   "bytes": 587720,
+   "sha256": "37f648f3ffa2e0a614293b72d0a3595e83bfda97182a71ad4f1e2c1be8de4b6b"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_coat_1.png",
+   "bytes": 605574,
+   "sha256": "f430fe9388163bff394c3dffea49e03a6e3bade60a8ea1e96cdd31453a5e6b1a"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_coat_2.png",
+   "bytes": 525418,
+   "sha256": "543a5577cc33fced347f445a3affc23775615deaa95e332d37fee95b27a00685"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_coat_3.png",
+   "bytes": 454195,
+   "sha256": "7654865fe575fa3f499144bfbafc79c44567ca05c2355be6c244695be61f92c0"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_dust.png",
+   "bytes": 2256878,
+   "sha256": "7bee369961a1bf7da1a4d0321dbd27077a1f55bf72436639d96a0c978625a585"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_edge_polish.png",
+   "bytes": 203465,
+   "sha256": "af3cc49b62f520328a49a1c4f105e28e241bb5780c9a6e3f4a02130c5fff0ac7"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_grime.png",
+   "bytes": 1113754,
+   "sha256": "d2ea5a0faebceb2b25ee9d4da215e5db05b3173b5ae69c225924a2f165df2d94"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_hand_grease.png",
+   "bytes": 1087245,
+   "sha256": "c7605b1617b4212856037c2038dd78d337429a54d852a6970feed9c982f74336"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_hand_polish.png",
+   "bytes": 399164,
+   "sha256": "03469e6467382df64fd2c440e85b36a80cca31f22dd3f79328eebcaaf99974b1"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_letter_paint.png",
+   "bytes": 87972,
+   "sha256": "3b5c379efc7067f13bb2d2fd495aafdb88913f7ae6a865ab88cf726d600fae58"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_oil.png",
+   "bytes": 175672,
+   "sha256": "0e4ae7d3e8a9f5a7aa9c70027392e694b12942423dd07130dea11b7b073198dd"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_rust.png",
+   "bytes": 178152,
+   "sha256": "68dbb9d10018af8bd9054b8505716c295ce73bbe590241aa5be4316f299cc0f8"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_rust_bleed.png",
+   "bytes": 240050,
+   "sha256": "3a19b7ba335c5a61b1c20a7e5fb10a99300965008afb86cb3d9cca4758c413dc"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_rust_halo.png",
+   "bytes": 896433,
+   "sha256": "e45c1d51426617264c5bf7b9c05353579671a3d51413e46598dfc3f91a9db269"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_scratches.png",
+   "bytes": 1143817,
+   "sha256": "43c5bc8f3add11351548e15a0b7fded64700e76c67276137cea062fea63460de"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_sun_fade.png",
+   "bytes": 1548430,
+   "sha256": "4ce2d369e77a4a1bc25cdabc950c6a0f3d965d1a209098846114ca1d4250fc6e"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_tarnish.png",
+   "bytes": 79050,
+   "sha256": "bb8241b291de96821c6d0388e80e00f3f3fead54048a2604a8ef6278eae93de0"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_under_dirt.png",
+   "bytes": 1126109,
+   "sha256": "451fd7a24847f4adcb148240ab0aeef61fa46e7415bdbe2a43941ba233eeab85"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_verdigris.png",
+   "bytes": 79050,
+   "sha256": "a266b6614b9a982ae3f8d1ef94aa531870c328fe6edc2ffde6f2a65d11797047"
+  },
+  {
+   "path": "painter/layer_masks/ValveWheel_Wheel_white_rust.png",
+   "bytes": 110457,
+   "sha256": "f553bdea5dad8ffdab577d85ca775b52ce203e757efd845a8e26e439b0b1dfac"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_ambient_occlusion.png",
+   "bytes": 4341647,
+   "sha256": "a19e19cf8af328c5cede2b0eb95cc63a63179132d6341c05a60804d8ba0f4a1e"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_curvature.png",
+   "bytes": 4600629,
+   "sha256": "c6ee17cbd3604f0499d6b455691c992c9f817dc50978a97a80da931962f035bc"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_id.png",
+   "bytes": 303428,
+   "sha256": "e4eb6bca568f783b59dad269ab5e4e9d67dffa02410febaa95c8e1224d71bd11"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_normal_base.png",
+   "bytes": 7708686,
+   "sha256": "0f5fbdf37381878e7557981df9da5d44d4405e6d65eb90b105a3076d3b6a7e90"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_position.png",
+   "bytes": 1359805,
+   "sha256": "27be5258f6e3e704cb7f7918279315e751f5c48e3736fcfbf9f86953669026df"
+  },
+  {
+   "path": "painter/mesh_maps/pipework_world_space_normals.png",
+   "bytes": 1983482,
+   "sha256": "c5ba522e95fdbaa9cb0456bf57a92f28b4d1ef4c9222cb4c77ad1d338f59cc59"
+  },
+  {
+   "path": "painter/mesh_maps/valve_ambient_occlusion.png",
+   "bytes": 4816912,
+   "sha256": "eb669f5698c0061be7b7edc96cd3a9a122110d50d147a93277bb0d99683691e2"
+  },
+  {
+   "path": "painter/mesh_maps/valve_curvature.png",
+   "bytes": 6197726,
+   "sha256": "d735d7c99aa4b9d9a129849d6b18a24c94d082cf3e5d7e7775917bd0527260e3"
+  },
+  {
+   "path": "painter/mesh_maps/valve_id.png",
+   "bytes": 328426,
+   "sha256": "0a123d8de45f7b38f7810e9996bef561843e9188612a3bd7c837b4c64b58a675"
+  },
+  {
+   "path": "painter/mesh_maps/valve_normal_base.png",
+   "bytes": 10004845,
+   "sha256": "53c50082b02f126e362251a3270d6a3d070e79844de997a745420376739d4c6c"
+  },
+  {
+   "path": "painter/mesh_maps/valve_position.png",
+   "bytes": 2229651,
+   "sha256": "1d989d59f3569c837af198f1256f5fcdb76970bc73b409bd47845b7d720be4e0"
+  },
+  {
+   "path": "painter/mesh_maps/valve_world_space_normals.png",
+   "bytes": 3164332,
+   "sha256": "db947e9c2936f8109b98ffbc925407a4039ab58141eda2306f997f785d1d8850"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_ambient_occlusion.png",
+   "bytes": 2800918,
+   "sha256": "e766b025e63138e662dcec85c83406234a6f08f50580a88e4cf453da1d38d043"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_curvature.png",
+   "bytes": 5224340,
+   "sha256": "8bcef9248f268433ed7c863555994bbe017063ed42d4e86a1fb5671e6c99e740"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_id.png",
+   "bytes": 251391,
+   "sha256": "7c3e8b9a9e9d4e76aaba092fc00d5562fed6c676b9638314a7666561c6d9f2ed"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_normal_base.png",
+   "bytes": 7170796,
+   "sha256": "72815673548236c07d26ca3a4dd61b92ded7d4d70324f83b6c2d0ef5ba9414e2"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_position.png",
+   "bytes": 2680306,
+   "sha256": "eb0f7a5eb7852df73576809f783927cafc98c67d3d55493684784376287f1a49"
+  },
+  {
+   "path": "painter/mesh_maps/wheel_world_space_normals.png",
+   "bytes": 4853585,
+   "sha256": "a4b66969611db56b9f12f52ee8ce64f4e2af7b9b0483eab8dc30c6d2cbb722c4"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1382371,
+   "sha256": "94248eb9e9d3acb41380fc6282a091f0364f694ce6db709502104050603858e2"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1380372,
+   "sha256": "5c98aaec05882d60340014f8af49ce46f2aa74b757d28b72ad9889cf5a867924"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1419307,
+   "sha256": "f96759388ec40cd0f229965d47536f11410d9c4632659562d95d469d39fe2126"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1329490,
+   "sha256": "5f1ee933004525b2aeb0b6f37fc750f897fdd298e960e64f8006beaa5928fe5a"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1587642,
+   "sha256": "a3ca1163b0f8ecd28dcfee2d35ba65ec17b10680427185300fddc19277092f9b"
+  },
+  {
+   "path": "textures/T_ValveWheel_Pipework_BaseColor.png",
+   "bytes": 17196997,
+   "sha256": "fc6202dd6d155f11cdc0728f46a52119a51d9d564be25a3337f3c1aefd37e42f"
+  },
+  {
+   "path": "textures/T_ValveWheel_Pipework_Height.png",
+   "bytes": 18099621,
+   "sha256": "3a7203dcb5a5c67df5575d777b93b2856eda2b518a53e354ae62b87d244ae665"
+  },
+  {
+   "path": "textures/T_ValveWheel_Pipework_Normal.png",
+   "bytes": 15972110,
+   "sha256": "5f0b3c7284fc4a08babf3f1861bf1503f2658ef898e6ce0e8de0dd94eb872ecc"
+  },
+  {
+   "path": "textures/T_ValveWheel_Pipework_ORM.png",
+   "bytes": 14108341,
+   "sha256": "8b3b9db45fd93fd28af43d7547da22d17731c077af85d980ffc1a32dd758c4d8"
+  },
+  {
+   "path": "textures/T_ValveWheel_Valve_BaseColor.png",
+   "bytes": 17608813,
+   "sha256": "2ff5c1202d5b60440621f261483efe7f31f31664a85fc66b6b7a8cfa865aa345"
+  },
+  {
+   "path": "textures/T_ValveWheel_Valve_Height.png",
+   "bytes": 18675426,
+   "sha256": "a8d040483e9e499dfac72b42ba56cd2123b31457960b09593f392b26871a2f95"
+  },
+  {
+   "path": "textures/T_ValveWheel_Valve_Normal.png",
+   "bytes": 20792392,
+   "sha256": "78d0789b5df61ba79dad49eafd670aad23a508db7538879b14065f41b15892cc"
+  },
+  {
+   "path": "textures/T_ValveWheel_Valve_ORM.png",
+   "bytes": 16614037,
+   "sha256": "aa12c54a44ef13575d28652775f6a5bab61abecf8086f64cb97b409359dda67b"
+  },
+  {
+   "path": "textures/T_ValveWheel_Wheel_BaseColor.png",
+   "bytes": 8517803,
+   "sha256": "a46192b1fca83ffbf3b80eca3075ab5f084f3052e695b38ad68d937f7bec5a58"
+  },
+  {
+   "path": "textures/T_ValveWheel_Wheel_Height.png",
+   "bytes": 12254466,
+   "sha256": "2c38c5ae25a782338c89ada7229e7b06c5f05cbb2201940d6d3c825313ff79f8"
+  },
+  {
+   "path": "textures/T_ValveWheel_Wheel_Normal.png",
+   "bytes": 13999639,
+   "sha256": "020f90b89dcc2a8763a155a2a172c472718ae9a14def69beb68ae9f7b2612f22"
+  },
+  {
+   "path": "textures/T_ValveWheel_Wheel_ORM.png",
+   "bytes": 9097367,
+   "sha256": "de7e5422d377da128593ca621c476b12e5a8f9fb35108338048d167185903a8e"
+  }
+ ]
+}

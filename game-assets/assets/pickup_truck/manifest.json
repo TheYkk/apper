@@ -1,0 +1,912 @@
+{
+ "name": "pickup_truck",
+ "digest": "44a5007b21e3725273289e27b6d71d1259af28e9615fcdafabffb721a6e94a5c",
+ "total_bytes": 587670957,
+ "files": [
+  {
+   "path": "SM_PickupTruck.glb",
+   "bytes": 37683636,
+   "sha256": "ceef224c299eb12a387fe02ca8cc1b0c961bd207517a605ea6a8ea42909207f1"
+  },
+  {
+   "path": "SM_PickupTruck_LOD0.fbx",
+   "bytes": 10169500,
+   "sha256": "ba8150e5df0f0ea63c3bd784ce1ecb4ed158c15ba3fc730eb176cf6489578ff5"
+  },
+  {
+   "path": "SM_PickupTruck_LOD1.fbx",
+   "bytes": 6258204,
+   "sha256": "f4ff47e11981ac7247f54b621a75071c5c3083bcfdf9fe544fad128575619ece"
+  },
+  {
+   "path": "SM_PickupTruck_LOD2.fbx",
+   "bytes": 3606172,
+   "sha256": "8239c50241eb2f8885baf3531dfdfabde81535e5b555ee2aebc9639390f7010e"
+  },
+  {
+   "path": "painter/SM_PickupTruck_low.fbx",
+   "bytes": 10169500,
+   "sha256": "ba8150e5df0f0ea63c3bd784ce1ecb4ed158c15ba3fc730eb176cf6489578ff5"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_chip_metal.png",
+   "bytes": 384771,
+   "sha256": "41f65aec561098e8974ffa075f1114661252b85b910447c5b183c7b393e57458"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_chip_primer.png",
+   "bytes": 408176,
+   "sha256": "289751316f81f003be3f74f66c48206ec2ccea6f7b5545de59a31b2bdc8f13f6"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_chip_rust.png",
+   "bytes": 473726,
+   "sha256": "e0548df0a0a478b88198e22daea916e59d194f50622a2377dfd511b0e1e87609"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_decals.png",
+   "bytes": 123893,
+   "sha256": "ef33510029a1897b4b93cc7bf89db20fc58b33cab6c5e55137a645d927ee5e21"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_dust.png",
+   "bytes": 2661339,
+   "sha256": "10980288a9f7dc435d44c21a868e83be559f7266a0042a43b0f53013206dc90b"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_edge_polish.png",
+   "bytes": 820210,
+   "sha256": "a319c29d582fb62182587daf1f6aa10a47b781dac8937271f0627ae26d79754d"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_grime.png",
+   "bytes": 2847516,
+   "sha256": "986ca6a14dc10ab7eef548b5b77cfcaa5f7b0058ad32511de8b9d2a31f9dbcd6"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_mud.png",
+   "bytes": 396532,
+   "sha256": "840fef7603eef8f17dc3af9292861b16d1204f166a36ba23d5756fb58b51ddd7"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_mud_splatter.png",
+   "bytes": 156756,
+   "sha256": "1f59453184ae43e3b334dbddad3767689e872183baac3eaffca6907ed46a5eda"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_mud_spray.png",
+   "bytes": 451564,
+   "sha256": "f324cee00520cf670e5457d35a2ecf24db548ac3ac4106a571d834cd65d0af48"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "78a6c68d810f2029217fe9fa127b0208e35ae8deab23aa1a0a3e8062e756308f"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_pinstripe.png",
+   "bytes": 94289,
+   "sha256": "def4039d0e1869b684668cf08cbe266c2f207db946d102b9181ea3a6a6183eb1"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_pitting.png",
+   "bytes": 136476,
+   "sha256": "dd77be7244278546d6c77b6abe98394ae58a99d3f22121bd143789de38065c12"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_rubber_cracks.png",
+   "bytes": 194740,
+   "sha256": "2a15d630be53997808e236cb4d406777b52acc26b33c93887fe4844fb5addaf0"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_rust.png",
+   "bytes": 895619,
+   "sha256": "49a04eba1de7724da0aef1d5cdf8561918a36436cdb8d1e578238e7179e70da8"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_rust_runs.png",
+   "bytes": 1451538,
+   "sha256": "421658a45874ce3c6a06de596ec5431c7d76e9fd760316af22ca679476b6b27e"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_rust_stain.png",
+   "bytes": 456323,
+   "sha256": "88795073f3d89b400573ef6d53484d5edddeaaf4f6ddd9f2ecc0c5d80dde7ddb"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_scratches.png",
+   "bytes": 2497262,
+   "sha256": "fc7af408cdb468a8fb4b653c96d3e31df680b5cc33c8f8b26b0134c37baaf038"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_sun_fade.png",
+   "bytes": 367866,
+   "sha256": "066ea86f8afd9fde6b049d6bcc897fd230a8aabddc2c11140f0d3e947a487d75"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "d78dfbd60dd1ddc81449d5a0bf6e7b96e3b49b1a891876f688b68d0a0f5293db"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_two_tone.png",
+   "bytes": 136499,
+   "sha256": "4d8d572c12e94306acaf1eb005e61827d9ec15153a30376c8041ce38459aed7c"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Body_uv_fade.png",
+   "bytes": 179269,
+   "sha256": "1a6ff4e9bdf4bbd1611627cf105ff02c822212df74d817c01568c646355f02aa"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_bed_dirt.png",
+   "bytes": 605428,
+   "sha256": "1e6ac709c239fa0464ceb7c192d10e3f4e5d063e59c8e9b13dd359088536982a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_chip_metal.png",
+   "bytes": 161624,
+   "sha256": "ab85a7685e82098020c76e025d42ff940f8d1382ba9474441b317b541af19d38"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_chip_primer.png",
+   "bytes": 181791,
+   "sha256": "8c2d6d8afa58070b4d14d01f0486edd4e78051c2a011f7bddb7a9a07a925d331"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_chip_rust.png",
+   "bytes": 164719,
+   "sha256": "69c4b2d949cec51e310966abe93be06287343c4fac1cdb78f05639e7887b2dbc"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_dust.png",
+   "bytes": 3835235,
+   "sha256": "4b47a10fb12215c8a65ba68c4e1a816ad0ba3dcc7e1b597a052b788c3412d7af"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_edge_polish.png",
+   "bytes": 837622,
+   "sha256": "9269b71009433dcb021c6534a6b6cf6fe9ea31c1b2ea1f3a778c58246f945d9b"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_grime.png",
+   "bytes": 3642603,
+   "sha256": "40f0ab7ea1b563799ceca0902d4b7e2cb34664cf912b2cd584ba71d7b47fda38"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_mud.png",
+   "bytes": 3000431,
+   "sha256": "abdf5db43b4215372bc1939dc6139152a99697d695562ff71a599002e01fcb93"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_oil.png",
+   "bytes": 351730,
+   "sha256": "7a875786cf100b3ea1c9891ce7dd4574e756c53fb2fbfee6a78f7c8c8ddd3110"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_oxide.png",
+   "bytes": 134173,
+   "sha256": "0a807ce68e578d2c9c227f822f50a425852f637751fe598bfad87dd17bbb880f"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_pitting.png",
+   "bytes": 79050,
+   "sha256": "3ae043cba9796987a7139fb9e558187a5b2d718c87d6c6466b3631297ba88771"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_rubber_cracks.png",
+   "bytes": 102510,
+   "sha256": "4595cbb8951244dcd8bc0a8ae6d4ff15d8544e6d952f8d4b49338fb94842805d"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_rust.png",
+   "bytes": 1421321,
+   "sha256": "a3a61dd0c55fad7921841a693c9854c9c86c9d75edaa710aaddf6ccdf6f41563"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_rust_stain.png",
+   "bytes": 298388,
+   "sha256": "c1888ff9b8953a6fa7f1c9a58ca6e2901c77173e5225ec5f3891d54f2c087b45"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_scratches.png",
+   "bytes": 1896905,
+   "sha256": "6e6ac6f038bf2b72f9182030ef047b68ae4cea413c2bb6ed1b2fff0add0e191a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "6ece6a2d2a5b8ec33b01a6e092aa4dd7eae0852746a04d9ac997a38c6cb185e7"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_tread_polish.png",
+   "bytes": 79050,
+   "sha256": "8d11869e22c3edd8d0cc52f06fbce9ee4e19217039a4a855d0dacadcdfa39c2b"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Chassis_uv_fade.png",
+   "bytes": 159150,
+   "sha256": "73ea8cff789967532e08adb5edad79bb3da900a0897309592fbfc44098095c0b"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_bed_dirt.png",
+   "bytes": 79050,
+   "sha256": "db20db1359c3234d428fa7a5e50ffa617d46d645c9fe444e4224867d3b378b6c"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_chip_metal.png",
+   "bytes": 108451,
+   "sha256": "ddacea8faa427c2be02a2842cbaf737132d68b381bdfe35bfc9f820b7d0a3dd0"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_chip_primer.png",
+   "bytes": 112531,
+   "sha256": "b06456ef8cd4e6372c610e5504da03e04ee7cf7c985d2c39097fa2da75cc02a3"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_chip_rust.png",
+   "bytes": 109056,
+   "sha256": "449a46096eac81a1cc71eac072ec72c7b0d1b3634b08a7ede407569800725b7a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_decals.png",
+   "bytes": 122970,
+   "sha256": "39fb3af7ed0309379274b7f9a25315fa22dd4b1cd74ab5727aca81c1ad8eadb5"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_dust.png",
+   "bytes": 3022649,
+   "sha256": "0bce0b75b50864868cbc835d252e004b3e75ebe5dd490d09a840a4e8779d4178"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_edge_polish.png",
+   "bytes": 529596,
+   "sha256": "1d34c8d1334df8c8b5bdaf312f36c1e37559213f805dfd7264db237bb74a3248"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_grime.png",
+   "bytes": 3318986,
+   "sha256": "b4b3e9322079c90cb199f8ae0080b1692debfad356058dacc9ed6a079450ce6c"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_mud.png",
+   "bytes": 908323,
+   "sha256": "36b91c2e5c1db09fc9b843631e08af0335d2bfc39c0c8e257370c20e0aeb7469"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_oil.png",
+   "bytes": 133943,
+   "sha256": "fee6ba75819fa052b12661a9b2781f68b0d8490e4808565bb298105bb7ee8367"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_oxide.png",
+   "bytes": 79050,
+   "sha256": "7b19b07722d9b8ce3d1a48cbdd5a215f24d4fe920beec2e5b56bdd33d01777af"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_pitting.png",
+   "bytes": 430520,
+   "sha256": "0a3d5ce420fc4a48c4c6267c6d09676ac632f4b3f6baa8c35251c3e3d50f7e05"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_rubber_cracks.png",
+   "bytes": 108831,
+   "sha256": "41fe7fefe47247de55ebd6426f4c8ec84254b093503e04cb3b0234b3c911f152"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_rust.png",
+   "bytes": 147544,
+   "sha256": "a7ab5182c74eda6d6c1744731a3da1c6de4c5dbc1b071b52ee1f2020c198174a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_rust_stain.png",
+   "bytes": 128572,
+   "sha256": "73ce0aa9a7b3ec2305aec7e57d3efb4b92aac61cff61de5545675f356aae2ec2"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_scratches.png",
+   "bytes": 604714,
+   "sha256": "8b29e41a12e951f5450dbb859aae5d86e341f57793c9ba91be4620398ddf3dab"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "8a54fdceea10a770f0e9d72cac133bef804920a93891c98e9a914309a68b4ce5"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_tread_polish.png",
+   "bytes": 325894,
+   "sha256": "3f62e19b19755d931964eade45f6a0234b2156d418b0ea1897fd8181ca1131c3"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Gear_uv_fade.png",
+   "bytes": 135488,
+   "sha256": "fdae914942fbdd863f8839b58f571e95867e2fa8c84cf22633b84e44caf4f7d8"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Glass_decals.png",
+   "bytes": 82537,
+   "sha256": "d4cc7107be59c1229e4b32b82bd484005aa316d717e7d603002332af6b32da9d"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Glass_dust_film.png",
+   "bytes": 3176111,
+   "sha256": "b004715818b392af9a6bf4d59f30df4b40bdfa201f7c43bb8a92758a71bbc4a2"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Glass_mud_flecks.png",
+   "bytes": 273795,
+   "sha256": "81ea82983d2cb07ec52c47bb1dfa62859bf93baaa12e053c6bcdd4b1dc5c3509"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Glass_streaks.png",
+   "bytes": 591646,
+   "sha256": "f7599bee56ca25c7825844d0edbad508fe1c7b34b8920df6cd04a359fa846530"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Glass_tint_band.png",
+   "bytes": 225054,
+   "sha256": "cfc72e43b4257dcd6bae50468d6d0c92d25347ae2c5a6504bf0bbdbd21fde14c"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_chip_metal.png",
+   "bytes": 79533,
+   "sha256": "730e3a5e7e39320c697859186bd8cee32257797b2500ea8937a062b2e5920198"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_chip_primer.png",
+   "bytes": 80481,
+   "sha256": "1b1c00bf07f452679501f4de8a35958654617a81e0a8e179bbb29923bbe10750"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_chip_rust.png",
+   "bytes": 79330,
+   "sha256": "fc41e8b78826620fb856ab90ae9b42c5c29ab1127a449c426dd13258f493ac3b"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_dash_cracks.png",
+   "bytes": 101463,
+   "sha256": "5564819ce2f40aa186c4f1f0bd894b2160edc4cf97bb79b98b0b62b2a553c3fc"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_decals.png",
+   "bytes": 89057,
+   "sha256": "c296b0697903b7bc0cfd1180f442642cebf2a2945df1636d525e48c7a0996de4"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_dust.png",
+   "bytes": 2531530,
+   "sha256": "d8200d713a02ce69eba3b1cd124ff243bbd4b7fee9caa86ffe7be08592a57174"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_edge_polish.png",
+   "bytes": 500059,
+   "sha256": "92602ea2dc7cc8187e5e8db29ca4d7e36f2453a94a0ddc73321c219d8c84dc01"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_grime.png",
+   "bytes": 3313398,
+   "sha256": "3a870be129a59572f914d2e03a451ae5868f31e27ef51f24984812096d2c1b68"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_hand_polish.png",
+   "bytes": 127161,
+   "sha256": "6ac257faa17b96f2a4e03f15a755ed61b59a5e8be43a851cd1216d55a305bd51"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_mud.png",
+   "bytes": 881175,
+   "sha256": "e0d75c18e333cedd4f7fd2b496dedc4c80f95ba04a586c2218aa0c0fc1388281"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_oxide.png",
+   "bytes": 79050,
+   "sha256": "9a1ba6203e9f26cc941d9cee5f4573c474948f33255473f3e5050f60515af9f2"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_pitting.png",
+   "bytes": 98052,
+   "sha256": "8fe1828a0a27136d5f36dac09021bd776abe73def65e9923637035cd31bbc743"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_rubber_cracks.png",
+   "bytes": 403024,
+   "sha256": "3c984c9855621ec18e7e8ec2a58ab72d9d4ffc71f58df86354d4c22c09a5bfa1"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_rust.png",
+   "bytes": 79050,
+   "sha256": "34f07a48db0ac2eded5d86c3a8c712239525ca657eb2ddb50d12cda2e5620144"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_rust_stain.png",
+   "bytes": 93878,
+   "sha256": "cd9cc7a0edd988819bc2b1feac18261afd61d1d03ef60411b22ddfe74a849904"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_scratches.png",
+   "bytes": 300065,
+   "sha256": "7ca86253a9e35f7513e55c84a1e668f4ec9fac0998f9138292468763d05f3c04"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_seat_cracks.png",
+   "bytes": 273426,
+   "sha256": "02b343af21bea381d6d808af649bdfdd1dd77985a821c7a603ebd4e2536b9576"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_seat_seams.png",
+   "bytes": 122894,
+   "sha256": "6fdaa9926073415cdd1b94a4e29bc9c39ce850bf0b2399f364accf823aae5128"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_seat_stripes.png",
+   "bytes": 94140,
+   "sha256": "b14a5f49642b53a3734465cdba16bf383bbd48efdad06d79bc349389e9d146a5"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_sun_fade.png",
+   "bytes": 158893,
+   "sha256": "800ffa324839920e9bee4cf1dfe24f9f1a72ebb6f17ee43d1e64c56dd128f4ae"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_tape.png",
+   "bytes": 80546,
+   "sha256": "86f5abdef734bd497dda9eaa95204486cd317fd6344b203972fa58c7c18d5a72"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "19714baacf6ab34b8ce5fbd4572f2775ba9794e08204c8f8c2d6253f7dc50056"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Interior_uv_fade.png",
+   "bytes": 132735,
+   "sha256": "fc0b1639e227aa9eb4fe377df6722a559d66e81d5eb3678bbb14670165329714"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_chip_metal.png",
+   "bytes": 365769,
+   "sha256": "adbfcc95daa0773998cd15719a651a91019fc340e0730807cb2f2bea440dabe4"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_chip_primer.png",
+   "bytes": 376659,
+   "sha256": "3e7a7a835b186135744a479bf4e661726da0cd9855055bea0b5be1a81927489c"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_chip_rust.png",
+   "bytes": 452199,
+   "sha256": "0c1dd2c6b7ab30e8c0ccc52b757b8850692c6581c75bc7400e23498ab262c321"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_dust.png",
+   "bytes": 6181138,
+   "sha256": "26af0f709489f5cb59c471e42f55483612f36f9285ee98b541b62178b630d82a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_edge_polish.png",
+   "bytes": 2402232,
+   "sha256": "d5e77d367f9cc855d87322ae3d41b7cb4779a8716635b10b51bf1a44e4217d9d"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_grime.png",
+   "bytes": 4899098,
+   "sha256": "4eec12ec8c115e340f4390b508190aa324e01ada27272b1c0ed2abd3b12f08ee"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_mud.png",
+   "bytes": 5461667,
+   "sha256": "ef2c076d02eac90734f7dd83c6823cb03463a7ce426bae904ec6c86b4101cbac"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_oxide.png",
+   "bytes": 135217,
+   "sha256": "6b4c3b2d5aa106adb9bc72eee9c913004a2a2b51f49d19499ab571717b4c6c5a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_packed_soil.png",
+   "bytes": 1136279,
+   "sha256": "055cb13249d7ea2e5595d8dd0f281c9a338c701f2449e0f6ae6fe8be60d21b4a"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_pinstripe.png",
+   "bytes": 212444,
+   "sha256": "bc0a87fd2e720eebd5398530b506cd8fb04c191935ef89e9597f862c86980b75"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_pitting.png",
+   "bytes": 97404,
+   "sha256": "d1a2146483dccde0f2f55509fb329bb72ad8d86206c2181a8a8229facc1873b0"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_rubber_cracks.png",
+   "bytes": 1303800,
+   "sha256": "b51224d0c7c827e014dc146f1f6dd362679de83e92048831ab3b7d1d3956f874"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_rust.png",
+   "bytes": 532549,
+   "sha256": "10c7eed3ee73cb1bf2d5ffb414215e75f36ff74d69a0734944fce629d0aba34f"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_rust_stain.png",
+   "bytes": 386347,
+   "sha256": "f841875b5032cd88ff2883f3018972f924f02250e793f50cca8fcb924e6b3dda"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_scratches.png",
+   "bytes": 779765,
+   "sha256": "cd7207856829e43008f296eb1ced20fd3f40473574e3fb62781ac5ab32c2deee"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_tread_dust.png",
+   "bytes": 615966,
+   "sha256": "bf9b4e21cf1c7ed89e9d583454e04d400419616148ba942d68c0aaa8b1202861"
+  },
+  {
+   "path": "painter/layer_masks/PickupTruck_Wheels_uv_fade.png",
+   "bytes": 80846,
+   "sha256": "8ee47629bf1abd4d7e4c8a2492447abb0a084cc9ea59673e67d0f65d97599419"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4202273,
+   "sha256": "65ec588c77e1e4a86e4a6ef4dfc7c00407503aac28bc8bc1d3911f4bbd1e3770"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 3583545,
+   "sha256": "d76069999581c764a874e88f1bfa3fc17787a6922fcca16ec26f3abd0533c0d7"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 289429,
+   "sha256": "3836ec70997ea503c5f1ea6f9a86ea8283629ba720b5ce198d7969ec639c4238"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 7239975,
+   "sha256": "d401ed6607bd962c2b74d9ec41d47708d306dc24e7506dd86eb7f584ef0283fd"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 881902,
+   "sha256": "47e8e3df40a0f4f37cc7cd9fc02040699c3b5261daeaf0ebc97fcc98a126c64f"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 1658962,
+   "sha256": "9be2be889986a5b82269b731a20af55f5e515a6e915a4f4ed26702d983989a9f"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_ambient_occlusion.png",
+   "bytes": 4225359,
+   "sha256": "0abf7a6701ceec02d396725a430c137dda2e11fac27c7b7b47ed32a8185aec31"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_curvature.png",
+   "bytes": 4281949,
+   "sha256": "922928b65cb6ac821a90b44afc297313cf4497ade8e328022948469695d9e303"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_id.png",
+   "bytes": 333949,
+   "sha256": "07f1ed7b89b1de257b7bd06e9fc4aea5f42e2989b9350bf6073f627ca8eefb3e"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_normal_base.png",
+   "bytes": 6396726,
+   "sha256": "554ab984a66afd76260a14e3476b023813697c7fa701be6bdec1592e496f8b34"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_position.png",
+   "bytes": 981230,
+   "sha256": "73b8b12393e4b45f0eaf7d74dffc5cbbb4d73d53f7eaedf0df460d8fe1c1a671"
+  },
+  {
+   "path": "painter/mesh_maps/chassis_world_space_normals.png",
+   "bytes": 2171355,
+   "sha256": "d7f335ffd2868f5a1b5d27958e538a0acae6d3d1a9b27347c765ef6cab05ee8e"
+  },
+  {
+   "path": "painter/mesh_maps/gear_ambient_occlusion.png",
+   "bytes": 3901749,
+   "sha256": "172f16b316ebe895077855bcab436a62caa29bde14e1e1b018ba74aaaaef2ded"
+  },
+  {
+   "path": "painter/mesh_maps/gear_curvature.png",
+   "bytes": 4430558,
+   "sha256": "c70c56c28555b0d990d988cd48e83dc33188dcd645b69e589b59fe6f16f2efd3"
+  },
+  {
+   "path": "painter/mesh_maps/gear_id.png",
+   "bytes": 376343,
+   "sha256": "a3e331f70a12c25717e03dffca9b19e41f49efb7b398bb79a65c9b151ad10e4b"
+  },
+  {
+   "path": "painter/mesh_maps/gear_normal_base.png",
+   "bytes": 6355356,
+   "sha256": "27d37751d11e4b6b783644330f843c55ed529727a99c1c380329f8c1ddff05e0"
+  },
+  {
+   "path": "painter/mesh_maps/gear_position.png",
+   "bytes": 928588,
+   "sha256": "872aa152235a255fe02a81a883b49c58c03e832d3fecb48be40ebbe3507cdc99"
+  },
+  {
+   "path": "painter/mesh_maps/gear_world_space_normals.png",
+   "bytes": 2789151,
+   "sha256": "fa00f17ffdf243895b4106511e3e599ece6e7e965be461066c61beff4c860983"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 4136783,
+   "sha256": "1b769b545be3dfa1a45fd8cdc542cbcf59e9fb8cd3ce8fc0b3562c0b4c7d9cf0"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 1172111,
+   "sha256": "ebcf30b080fef6e490e6832a29332f6301fb5dfec63c2a0d6b3fe6483f4fc82d"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235421,
+   "sha256": "eba8c0f65aed1531a5b4e4b072de54e70b57af04715c13fc19d5c6549085b873"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 4708932,
+   "sha256": "bed8dc608f2609f90854dd54c15c60b04c4de12181040cb20f807a43a5914218"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 708187,
+   "sha256": "acaec9246211f42c0709cf9dd2f518db47503ea8a4c014608502a85fa53f8595"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 531686,
+   "sha256": "3327c09a46787d516faf50a52ab0a0d513fc6576aff4b1fc2e505ea85b9a2551"
+  },
+  {
+   "path": "painter/mesh_maps/interior_ambient_occlusion.png",
+   "bytes": 4312232,
+   "sha256": "1ad2731483568c18d532425c074599f46d43764a96a630eda94a9c0fad81e90e"
+  },
+  {
+   "path": "painter/mesh_maps/interior_curvature.png",
+   "bytes": 3176768,
+   "sha256": "237f1d07304286fdd750a528d1b0d7af2d929520038247ebce5551355c657dc7"
+  },
+  {
+   "path": "painter/mesh_maps/interior_id.png",
+   "bytes": 324226,
+   "sha256": "937111d216c59b2c7a0cdc33ec7d64d03312a6ecf2d984b94e52ea7027229590"
+  },
+  {
+   "path": "painter/mesh_maps/interior_normal_base.png",
+   "bytes": 4993090,
+   "sha256": "8ec2bed2a98a347e0ffd2e74ccbfd3119c742fe60ea90cbb919ea222219ece8f"
+  },
+  {
+   "path": "painter/mesh_maps/interior_position.png",
+   "bytes": 1448713,
+   "sha256": "3c270aa9478541d04d8d876e3f034cd36056307d9e3e216b762b1ad7c655a074"
+  },
+  {
+   "path": "painter/mesh_maps/interior_world_space_normals.png",
+   "bytes": 1796187,
+   "sha256": "20715f13d36cc07746006d91ae9e562bcb9dd2faa564a98577e945b3a1a99e2c"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_ambient_occlusion.png",
+   "bytes": 4674612,
+   "sha256": "f7efd59624eca7352f7539d07accba4df388ce1ae499f2672ca8e2ff07b91513"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_curvature.png",
+   "bytes": 6577867,
+   "sha256": "0a0653a09e60935063091221543d033cd892deb3d09f4247733b75b76fb857be"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_id.png",
+   "bytes": 326751,
+   "sha256": "598b21759c7b0cccc7eba96c11899f771a285249ab19cf3870867e6b535c706b"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_normal_base.png",
+   "bytes": 11549063,
+   "sha256": "533b95f5bc3a78b38f7734e9e60e2ecd7989380169b3adbabd2b15b41734b53a"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_position.png",
+   "bytes": 1994137,
+   "sha256": "adbb515f7f6f13cdf4718281ce028cc4594ac6d7b36991fbcfb930a2c784e6db"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_world_space_normals.png",
+   "bytes": 5157386,
+   "sha256": "b23e7484cc4ad4cd72f8bae177ed2adcb2c7140a89b13ded9f4e28f7ae92c975"
+  },
+  {
+   "path": "renders/bed.png",
+   "bytes": 2752323,
+   "sha256": "930b0ef7e0b73aa1f7b603eef14256163affa8dd3f84bb980b94ff73ed81fbed"
+  },
+  {
+   "path": "renders/front.png",
+   "bytes": 2333851,
+   "sha256": "dadb3e641680a374c3ca65aefe1ba4dc8d7b417a98436383388d5401bddcf5d1"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2469287,
+   "sha256": "9298669cd4f450656dab97eec522911f35083be7895a44db01a1ab9c73468ddf"
+  },
+  {
+   "path": "renders/interior.png",
+   "bytes": 2177408,
+   "sha256": "bfbaa366d72db81a496c3ed140fe54b50ff85d76383d19920a2f7b647b860c14"
+  },
+  {
+   "path": "renders/rear.png",
+   "bytes": 2496668,
+   "sha256": "88ce36c0464710feedd448e80b3ef330a8c5bb01e0263764b8910cb5ebb90a7f"
+  },
+  {
+   "path": "renders/side.png",
+   "bytes": 2137566,
+   "sha256": "deffbfb7a6155781664ee4676526362f33d5d7de1202123b80c0d97b1a14271d"
+  },
+  {
+   "path": "renders/wheel.png",
+   "bytes": 2599208,
+   "sha256": "047a04d17a85b5a946caf5f0b383d27aca7b89430595afb0bf25ecae8cddc324"
+  },
+  {
+   "path": "textures/T_PickupTruck_Body_BaseColor.png",
+   "bytes": 12502229,
+   "sha256": "1b37130fabe65656b277c9ebc241572d9449dc1bed2077a070dca01c0c534796"
+  },
+  {
+   "path": "textures/T_PickupTruck_Body_Emissive.png",
+   "bytes": 26909,
+   "sha256": "761c0366fb834ba756fae3ecf6e61e469a64212bd26b88ef6388f96a325afcb0"
+  },
+  {
+   "path": "textures/T_PickupTruck_Body_Height.png",
+   "bytes": 15969661,
+   "sha256": "e189bfa485f1456ebc4fffd4371bc2cfb81cbc848454ee9ed5802a64f802b0f4"
+  },
+  {
+   "path": "textures/T_PickupTruck_Body_Normal.png",
+   "bytes": 11212957,
+   "sha256": "ee9ae69c3ac17d42246f860d9e550db86987f252873b14536af2680720682868"
+  },
+  {
+   "path": "textures/T_PickupTruck_Body_ORM.png",
+   "bytes": 13583604,
+   "sha256": "1d6aa3a48be940710566a138f98ce65f02fc2bf0a3f31ea456b00e6d02a2c18c"
+  },
+  {
+   "path": "textures/T_PickupTruck_Chassis_BaseColor.png",
+   "bytes": 13151786,
+   "sha256": "b4ccbff424256ec12666f6823aa5f615a452bb13f911d9e24fe726a80417aa2b"
+  },
+  {
+   "path": "textures/T_PickupTruck_Chassis_Emissive.png",
+   "bytes": 33580,
+   "sha256": "9a12f1da11c6afd405c17b478380ee98b6701c5e03a97e3f34cce1539d53e722"
+  },
+  {
+   "path": "textures/T_PickupTruck_Chassis_Height.png",
+   "bytes": 15789798,
+   "sha256": "2bd7259b2a8e8288beb0da385d1c802829c32506504c1ac1dd7f30e1bf2da448"
+  },
+  {
+   "path": "textures/T_PickupTruck_Chassis_Normal.png",
+   "bytes": 14323564,
+   "sha256": "0d67ece646e3670256b4a6572f093a16591606bfcd11f40082f69c9eef59d9e4"
+  },
+  {
+   "path": "textures/T_PickupTruck_Chassis_ORM.png",
+   "bytes": 13293292,
+   "sha256": "1618fa1a405fc02d22082cf64d212232eebeaa3ff8f81c45db3d3b16ecf9a8f6"
+  },
+  {
+   "path": "textures/T_PickupTruck_Gear_BaseColor.png",
+   "bytes": 10136054,
+   "sha256": "a19bdcba02fcd5e5eac786750c1182f65f35fdc63864b1cc1db714c92ce4ef81"
+  },
+  {
+   "path": "textures/T_PickupTruck_Gear_Emissive.png",
+   "bytes": 456390,
+   "sha256": "fc2f9c7d2230e3634d1fb18511b0fe28587801b8bb9462a98e6160083132517c"
+  },
+  {
+   "path": "textures/T_PickupTruck_Gear_Height.png",
+   "bytes": 10152807,
+   "sha256": "d9d307612d7e543aa841eb022e53d5b29cd1614e6b0a303798a9592bfade002e"
+  },
+  {
+   "path": "textures/T_PickupTruck_Gear_Normal.png",
+   "bytes": 11149184,
+   "sha256": "602adaf57cd35244e4a74db04d31e2a29cb4e0caf7601b9423d9a18724cc4dbd"
+  },
+  {
+   "path": "textures/T_PickupTruck_Gear_ORM.png",
+   "bytes": 13126442,
+   "sha256": "67d9d4d88028156c8d23f9e15e54234f7fa8298f825c70824f24b56e9903b581"
+  },
+  {
+   "path": "textures/T_PickupTruck_Glass_BaseColor.png",
+   "bytes": 7993086,
+   "sha256": "8945bdbdced97956ccdaacd96ab0769e9c9e80792dfb75d4b6490b916ffbd9b4"
+  },
+  {
+   "path": "textures/T_PickupTruck_Glass_Height.png",
+   "bytes": 152245,
+   "sha256": "1d231d6a5eb03e1e8ced45d933c42b258767347c2c2b83bc122519a8fb2c6df7"
+  },
+  {
+   "path": "textures/T_PickupTruck_Glass_Normal.png",
+   "bytes": 4709013,
+   "sha256": "d9fd7ad781c550511587176656332900e7063e799e9692d8346c07e59535a44c"
+  },
+  {
+   "path": "textures/T_PickupTruck_Glass_ORM.png",
+   "bytes": 9415636,
+   "sha256": "5235da57716e9b93912b01916cb02746c8c38b2016659ec7996f1dc8d71ff9c4"
+  },
+  {
+   "path": "textures/T_PickupTruck_Glass_Opacity.png",
+   "bytes": 939689,
+   "sha256": "853729a8f4466cf24d3d8ed8e7831f115a9b1c84129c67907870bf636bec41bf"
+  },
+  {
+   "path": "textures/T_PickupTruck_Interior_BaseColor.png",
+   "bytes": 9198594,
+   "sha256": "45a56aacc01882ded3d01ecee11cb553e2c25fbfd4d512418549ff64e0e9bc6e"
+  },
+  {
+   "path": "textures/T_PickupTruck_Interior_Emissive.png",
+   "bytes": 244194,
+   "sha256": "8df011156e99c0f8981ff22eb36043c0acde1110518d4d0638483c0873e79866"
+  },
+  {
+   "path": "textures/T_PickupTruck_Interior_Height.png",
+   "bytes": 16694147,
+   "sha256": "092462cba88e467d410fe990eb1034dd7e2c1a18f34bb0c7887fa40e7868b6b9"
+  },
+  {
+   "path": "textures/T_PickupTruck_Interior_Normal.png",
+   "bytes": 15747462,
+   "sha256": "912def9878eed8fced68840cbc799ed4520bede81bc585c28b7f133ca2d4996d"
+  },
+  {
+   "path": "textures/T_PickupTruck_Interior_ORM.png",
+   "bytes": 11788340,
+   "sha256": "aaee7de9469403f3a6b5daac04d20b403a12ef5bf6bb0ee0d102622719926fc3"
+  },
+  {
+   "path": "textures/T_PickupTruck_Wheels_BaseColor.png",
+   "bytes": 17205578,
+   "sha256": "cac85735ef4d8b261d423232234651ab6fe00acde570cc6f86ffc498d6328085"
+  },
+  {
+   "path": "textures/T_PickupTruck_Wheels_Height.png",
+   "bytes": 21239697,
+   "sha256": "7f4da5e3b69323597c744f844f5a9e64dd1567c16f22685121b0e71655f74ec7"
+  },
+  {
+   "path": "textures/T_PickupTruck_Wheels_Normal.png",
+   "bytes": 21195707,
+   "sha256": "931a43b0161e691a1e13f5268793630d4dd4a433e81a359a61ab0a17cb81898a"
+  },
+  {
+   "path": "textures/T_PickupTruck_Wheels_ORM.png",
+   "bytes": 16178464,
+   "sha256": "258d5bf8768bdb26f2685719070fc35d7a54f6a992b5b5123a316bb14bed18ec"
+  }
+ ]
+}

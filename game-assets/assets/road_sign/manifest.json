@@ -1,0 +1,487 @@
+{
+ "name": "road_sign",
+ "digest": "1fb8f15352b10dd832cf44d098885401df22fc7db0626ef170336d375cb61188",
+ "total_bytes": 305743925,
+ "files": [
+  {
+   "path": "SM_RoadSign.glb",
+   "bytes": 17689316,
+   "sha256": "647ae6e30ce4f125f823ab081ac402b019725a5a76428d4ad8697bd609933a6c"
+  },
+  {
+   "path": "SM_RoadSign_LOD0.fbx",
+   "bytes": 3092844,
+   "sha256": "d6b4cca63ee057be6fb4a1fde3ff5296a069026b216033f3166323963f87cc88"
+  },
+  {
+   "path": "SM_RoadSign_LOD1.fbx",
+   "bytes": 1852732,
+   "sha256": "dcd7a397c238e06f8bedd34845c48a44f903de51495caa12c8682ad110da8f2c"
+  },
+  {
+   "path": "SM_RoadSign_LOD2.fbx",
+   "bytes": 1076172,
+   "sha256": "06901d754829ae66bd0c00a15ac5d55fed1c01273a9f4aea5f52e7f8c7b56a5d"
+  },
+  {
+   "path": "painter/SM_RoadSign_low.fbx",
+   "bytes": 3092844,
+   "sha256": "d6b4cca63ee057be6fb4a1fde3ff5296a069026b216033f3166323963f87cc88"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_aggregate.png",
+   "bytes": 311539,
+   "sha256": "07c1791c2c3bf0ebe9a13deef79f191af73027cca90af41099a0ebbe5a7052bf"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_blight.png",
+   "bytes": 588589,
+   "sha256": "93e1249430745c08479deba385cac881df6b7ac655f5c6a3eb9c041c9eb04ef1"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_chewing_gum.png",
+   "bytes": 82975,
+   "sha256": "bc121c2b61729ec351884a3948feb81cb974a36095db8756b1c4909945451eca"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_cracks.png",
+   "bytes": 186842,
+   "sha256": "91ef47b6975cccf1c1a89daa1d60f740013e1134c994b74818165ddd767c00fc"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_decals.png",
+   "bytes": 84332,
+   "sha256": "7d442a0db4be3a463009fb72e8bf15e030c2b441359ff0762c3992baab969168"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_dry_tips.png",
+   "bytes": 326810,
+   "sha256": "d835ba9467e1c7b7b3835f287d0db5816b54c746903cee23aba924e82f104f0c"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_dust.png",
+   "bytes": 2513104,
+   "sha256": "5dda488cab8a669af8284cf40cd9a79a770de63112ebb5958e10ffbd4b2d57d2"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_gravel.png",
+   "bytes": 360371,
+   "sha256": "4fac918bd75240892ffa3f6eecc2a2c1891daec0bb2f32d4c57b1cc1a020f8fd"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_grime.png",
+   "bytes": 3019748,
+   "sha256": "0cb474fff4aef14a94f0d9e2e5d6309050d85d5390367eebf27b6f4290de7991"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_leaf_spots.png",
+   "bytes": 231857,
+   "sha256": "d42a36565b0595f45158cbca60a620b8b0998a8668a287fe2c3fd8f75ea4d5a8"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_leaf_veins.png",
+   "bytes": 206807,
+   "sha256": "142b33a663bacb543f04f5713323ccf58c564ed6efb146b9e63bc68869e91d46"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_lichen.png",
+   "bytes": 143198,
+   "sha256": "4606ce01dc33ad8cb30805ef265d0385c18a74a3e38e431092430be30d82c516"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_moss.png",
+   "bytes": 1313033,
+   "sha256": "3259e7ac0463676b43c51947d45c39fff4e49b94f3cc0a85529262773b8e77f3"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_roots.png",
+   "bytes": 320699,
+   "sha256": "c201d6d08826f4f7032c566dd1d9645d9884f5d516c80ad307f0382bc51a9076"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_rust_bleed.png",
+   "bytes": 156384,
+   "sha256": "c795bf7a43cc45ff236e23448621351b597981dae9062c37b6d3a51856fee68c"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Ground_tracked_soil.png",
+   "bytes": 369451,
+   "sha256": "bc3a0274f5bce6ee38703827d872aec86a3ffabc88866f00d3fcca953f094e09"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_decals.png",
+   "bytes": 89579,
+   "sha256": "afddf9ecfbf0f804b53012f078229fefec121b9ff33273cb3d728429c3d30996"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_droppings.png",
+   "bytes": 87490,
+   "sha256": "e2298eb8e9917580ed8cc68469c2ae2f692278728f3052035ecb5ccba0df5575"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_duct_tape.png",
+   "bytes": 104531,
+   "sha256": "42cbd5ae2ce078953c9075c1d7f2ab492acc13a7a27774fa04d06fe389dcddf2"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_dust.png",
+   "bytes": 2081140,
+   "sha256": "c03687ba7cb4092c988619a778741d13c8537e823822e104eb99f484f2952cf2"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_edge_polish.png",
+   "bytes": 377876,
+   "sha256": "2ef9c7dfd2c9cd09889d1dded9491551f5f088a1a439b696a91e49f0edbb236b"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_glass_cracks.png",
+   "bytes": 110247,
+   "sha256": "3c0699972e2a916d1f0674b3e4f3cfff95b6eedeed8c70f1cce81a070323f665"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_grime.png",
+   "bytes": 2401957,
+   "sha256": "16ba07f912cd8ca11af8ed0c0fb9fde40c4cb5b55dfbd7cf98b727aed1d9efcd"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_moss.png",
+   "bytes": 250266,
+   "sha256": "c32ab0c5b3c9045033a6808444fd17a47fafb6923e0a0ffaf41e40554f0863ab"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_oxide.png",
+   "bytes": 244605,
+   "sha256": "e4d736a2b588e0da950fed2224c6284abc81dd03a1986a913146a6a8b2978ae5"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_panel_dirt.png",
+   "bytes": 168093,
+   "sha256": "5047c6831d9f4cac17bd83a8e8a3c947306992f82fb9d9d9621b5df5d570e04c"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_rust.png",
+   "bytes": 2272735,
+   "sha256": "e0a60d09dc9a7606dbc624609671605f1b8934a6e34d84a00e9a663a5ca6b7e9"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_rust_bleed.png",
+   "bytes": 311451,
+   "sha256": "f05e44d517ccfde74cdf05eec6b01566f4463de771279685395d1b7582e05bbe"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_scratches.png",
+   "bytes": 1230751,
+   "sha256": "c9a77ecb4c7bc73b93a53dd52521ab23a5c07ed6c39556b8a7fe3d3630bee874"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_sheath_wear.png",
+   "bytes": 199817,
+   "sha256": "0d05661ff58adf5be136e98896acf4a4fe474ed08186b4af1b634495b62935df"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_splash_dirt.png",
+   "bytes": 476731,
+   "sha256": "8b73a51f6a0b4471748114c6a56175730d0cb41c7100f1d7b6244f2f66d72205"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_tarnish.png",
+   "bytes": 79050,
+   "sha256": "770ba38971eb83c3006b6c3ca522cb2218546503f69cbb171159047e5505f64e"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_uv_yellowing.png",
+   "bytes": 278284,
+   "sha256": "c0d8cfe3f4aa9411b7b70473f6ce0129f8348eaf8b7d5560e9c4b3e476d5882c"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_verdigris.png",
+   "bytes": 79050,
+   "sha256": "9b2f4dd5a5b7d7948963fd60cce9bf59240b0faf92c38de4e37f933cd1ce83de"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_water_streaks.png",
+   "bytes": 1524438,
+   "sha256": "5564f624cd20e01ae831a90c6648f7fd8b2b1484cd0b2b38c016e93e808d0c47"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_white_rust.png",
+   "bytes": 1704282,
+   "sha256": "aac23060c31ffe297f288cacf5be7bf657222b779eb8a591108cc26025cd4991"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Hardware_zinc_dull.png",
+   "bytes": 1497953,
+   "sha256": "67a85ebb8902c0089f2faa14bdc96f604e9569d56842f8e95ad57718c130c9d9"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_algae.png",
+   "bytes": 1058153,
+   "sha256": "fb5f967268585dfa338a4a9d61e8f05eb664ed989d2acb737ffffeb3e3178a23"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_decals.png",
+   "bytes": 139588,
+   "sha256": "c661104a4ce70b8e467fee421a41492072e25578bf1125053dd4ee2db0268119"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_droppings.png",
+   "bytes": 82519,
+   "sha256": "1c3dfe9116dffbbf3c09c946b432a56742ddee06a13d08c0389543826370aaaa"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_dust.png",
+   "bytes": 1190899,
+   "sha256": "cbd21a7b53303387ed586ccf2da8118c809d2a8e2455fc772a43d1bdd562963a"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_edge_dirt.png",
+   "bytes": 267696,
+   "sha256": "4fb8846e51f73536be68a18b3cfa61360f95d17b5a2e4aa5e4c3b88bdda08d38"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_film_cracks.png",
+   "bytes": 307741,
+   "sha256": "7167edf9de8c2940cf8bc5c4b9fd3355215c9efa975076719f1b30bf6a1355b6"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_film_peel.png",
+   "bytes": 879244,
+   "sha256": "0a4b9f69876fca787384c5cb55eb7dc70493021550b2ed4cbf3b8fca9f60d80f"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_grime.png",
+   "bytes": 874237,
+   "sha256": "18ea01214eab09b85f0a9b63504f0fcc297c048268cee788dfb18ad2d0ed6d53"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_hole_bare.png",
+   "bytes": 89636,
+   "sha256": "1b59868bfd337b9fd68ab2fcee4c57ca2f1eb1e36d25fee69e0b7a8ce31c4254"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_mineral_streaks.png",
+   "bytes": 849932,
+   "sha256": "6a74aa03800c6c59ebbc882ad521d5ebd232cf0970d71ae13e7b812e4adfd078"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_oxide.png",
+   "bytes": 2499535,
+   "sha256": "65bb5a0eb3ade9dcfeb69c91a7b99df2f330e981d0789b66923e0f56514e3091"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_rust.png",
+   "bytes": 117458,
+   "sha256": "6d0f71e18bb9e3015b5d8568c7ab3a8599baa6de524c76536a4df1b7499eed6c"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_rust_bleed.png",
+   "bytes": 234194,
+   "sha256": "e905561410e339fdf17219416191b7ad222f9ca4b3ce69413ce9a473d8f344f2"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_scratches.png",
+   "bytes": 1606312,
+   "sha256": "6c3bb1a00c3caab58396ab23d8683c9b07191d054c81a35bc825c6dc8c35549f"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_sun_fade.png",
+   "bytes": 871187,
+   "sha256": "0612945966d096435074050208c870a816953ca2b839b618d86f0cb6c18da5ab"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_truck_rub.png",
+   "bytes": 145191,
+   "sha256": "57345e4a9f52d8935aa03bc6439e734140e1785fb0131c3fba7dcd28f5697bc7"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_water_streaks.png",
+   "bytes": 1678569,
+   "sha256": "c92fb7fd6e77b3155e10df760d7f670ffbef65cc3bcfdfbf88b8f776fdc9f601"
+  },
+  {
+   "path": "painter/layer_masks/RoadSign_Signs_white_oxide.png",
+   "bytes": 1955864,
+   "sha256": "85cc9ec14857ba5b5979b9edd300f8e2c39046f7045336c6214a97c388519e74"
+  },
+  {
+   "path": "painter/mesh_maps/ground_ambient_occlusion.png",
+   "bytes": 5092828,
+   "sha256": "e1c4bfcd1bf8584beea90d386e63a6668b842e98d7846498dc39309883bf0420"
+  },
+  {
+   "path": "painter/mesh_maps/ground_curvature.png",
+   "bytes": 5046740,
+   "sha256": "518097ccb19c1b363ef47847f86d374e9c971683b69dd707da933bfef2a3181c"
+  },
+  {
+   "path": "painter/mesh_maps/ground_id.png",
+   "bytes": 346218,
+   "sha256": "781d2220f2e842f51f5be4e76b69591216f87d488cd051a4b8213a127b4eea1c"
+  },
+  {
+   "path": "painter/mesh_maps/ground_normal_base.png",
+   "bytes": 9056536,
+   "sha256": "1005d0a17e94a8be8df5f01a4039872e75977d31ad06fbe3bc7668ac7d435982"
+  },
+  {
+   "path": "painter/mesh_maps/ground_position.png",
+   "bytes": 2228627,
+   "sha256": "7983b2d6020713d9769c5269992159e8f4abe6307b397776197a04380c382b75"
+  },
+  {
+   "path": "painter/mesh_maps/ground_world_space_normals.png",
+   "bytes": 4877050,
+   "sha256": "41ff7808fae31c803fc588c6351baf475873a6d25e2c44b6b82d78aeb6f31982"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_ambient_occlusion.png",
+   "bytes": 2822846,
+   "sha256": "792ae69882d6efcdd20d855a88374475973e7ab8c6f9c90f162c9a82d0a18138"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_curvature.png",
+   "bytes": 3567993,
+   "sha256": "0f159aacc4d120c80888a666c55d796fe6bcef07259761a48a7ed5b4387b3e05"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_id.png",
+   "bytes": 301214,
+   "sha256": "ecae786ae843f0b997f3bf1ec2d624b236fd781924e1e2bf01ae5b1ca9a46ade"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_normal_base.png",
+   "bytes": 5706583,
+   "sha256": "e238615348c97e6451b50224434e868e055571da5a48d6aa3b1e87058a23fc1e"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_position.png",
+   "bytes": 745878,
+   "sha256": "8053eab9f18772cf93fc7778ae88d6da0eb212d8c6ff0af7ccdddfca6a40f97c"
+  },
+  {
+   "path": "painter/mesh_maps/hardware_world_space_normals.png",
+   "bytes": 1264170,
+   "sha256": "674e8d4890552ff9714ea65e35d3c8bc2c062fe1f32e89923916d14d4b03d220"
+  },
+  {
+   "path": "painter/mesh_maps/signs_ambient_occlusion.png",
+   "bytes": 3446607,
+   "sha256": "a67009151fa7e96cfeb2daac4da938d8733f183930a393911b09715b7f6619a5"
+  },
+  {
+   "path": "painter/mesh_maps/signs_curvature.png",
+   "bytes": 2493911,
+   "sha256": "dbc8262227945c4eb65071f42c3715487599117db3e2a28ccc40181b92113cb5"
+  },
+  {
+   "path": "painter/mesh_maps/signs_id.png",
+   "bytes": 271727,
+   "sha256": "032ec59a81f68c15d95c73c73a81a3fe3a58ce4fe5e59a892d9c7699abd96839"
+  },
+  {
+   "path": "painter/mesh_maps/signs_normal_base.png",
+   "bytes": 4607103,
+   "sha256": "84cb4f2f321733f3a71235ac7f036e2ec968392915b6131a535ed4fee92a1898"
+  },
+  {
+   "path": "painter/mesh_maps/signs_position.png",
+   "bytes": 1054821,
+   "sha256": "de79599ee8d677c7a2deeddeeb9f663057c809ae317ba0e57abb934910d09f94"
+  },
+  {
+   "path": "painter/mesh_maps/signs_world_space_normals.png",
+   "bytes": 1196738,
+   "sha256": "6a0faae821dce1c248a55d30e60bf0a3188c01bacb6dd146326208d16acfbc4b"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1345753,
+   "sha256": "42c0f0667daf90a791334391b5f16b4e1163787153be6bff639fcf57bbcfc18d"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1228525,
+   "sha256": "f191c581a73da8340597ee24aa7dd991eb41b28cf7047479012f84d5ed9f1c6c"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1586771,
+   "sha256": "618ac270cb5f001d829d691805447ae53dcaab21cbbc617447e1151e8688e882"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1324846,
+   "sha256": "336c9786610cafd1323eccbf6f76fc163f372beb1cbb6b78c9d250774fb62500"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 3058111,
+   "sha256": "468003ef2bddfe1d5b452aae040fb208b2b35fb4027046eebfd6fe47687444e8"
+  },
+  {
+   "path": "textures/T_RoadSign_Ground_BaseColor.png",
+   "bytes": 17305270,
+   "sha256": "d12c4a67c7280edc307c5e73bcebce53f9a36a889b5629a935380b980b377140"
+  },
+  {
+   "path": "textures/T_RoadSign_Ground_Height.png",
+   "bytes": 17659478,
+   "sha256": "4b52f7c51c2ff39b51cf3c90afe8a89d6e6fa2c25587cfd17bb009839fe78037"
+  },
+  {
+   "path": "textures/T_RoadSign_Ground_Normal.png",
+   "bytes": 23349897,
+   "sha256": "d5dab95c0d838772db5f74eed46647a30f598cca29ccd7425161fb07ab729129"
+  },
+  {
+   "path": "textures/T_RoadSign_Ground_ORM.png",
+   "bytes": 12435614,
+   "sha256": "b4a6434e6ea15e8917204440276d64c44dce9d2643dd90c45ce247b7e1255056"
+  },
+  {
+   "path": "textures/T_RoadSign_Hardware_BaseColor.png",
+   "bytes": 10529598,
+   "sha256": "b57a64e9f3b7b0c2c65b92a5402898f6d1a3ceccdaa9a0663daae2630195adfe"
+  },
+  {
+   "path": "textures/T_RoadSign_Hardware_Height.png",
+   "bytes": 11352445,
+   "sha256": "ce0867018fe3ef33f405e160274b68c085cceb74449224cfbddddaa2c6efaa3b"
+  },
+  {
+   "path": "textures/T_RoadSign_Hardware_Normal.png",
+   "bytes": 11074271,
+   "sha256": "1cce5f4fdc362877088476ed1b12794925df13f9ccd61cdbb4e3da8fdac9f5bf"
+  },
+  {
+   "path": "textures/T_RoadSign_Hardware_ORM.png",
+   "bytes": 10422577,
+   "sha256": "87fe410bf0f9dc1eee46304a3b78c4494bf2935be810fdce69e1d848c6904aa0"
+  },
+  {
+   "path": "textures/T_RoadSign_Signs_BaseColor.png",
+   "bytes": 12083180,
+   "sha256": "144a8500bb34ecf1f0f480685d315e3280c4a6c131e71198ef8f85c12e78d994"
+  },
+  {
+   "path": "textures/T_RoadSign_Signs_Emissive.png",
+   "bytes": 360928,
+   "sha256": "e6c84c7357d3ff9229f8b825b98570c6f0f64495d7f09c8d803655e4f6a94e92"
+  },
+  {
+   "path": "textures/T_RoadSign_Signs_Height.png",
+   "bytes": 20315378,
+   "sha256": "0ebb876408a8aa22eb8a5184a327926a1278dffd259c2509951db8436ea3d3a4"
+  },
+  {
+   "path": "textures/T_RoadSign_Signs_Normal.png",
+   "bytes": 13072468,
+   "sha256": "833301d9d3f8361629d272b3faa8118286c64c7487fddad74eae16b036d5a913"
+  },
+  {
+   "path": "textures/T_RoadSign_Signs_ORM.png",
+   "bytes": 15673297,
+   "sha256": "6b6b7d5a661eee7f90af76540e1947e5bdd359d6da396e078cf0fac3278e0c8a"
+  }
+ ]
+}

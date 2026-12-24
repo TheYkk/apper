@@ -1,0 +1,7 @@
+{"sets":{"glass":"^glass_pane","cabinet":"^(cab_|top_screws|feet|back_|grille|condenser|cond_tube|inlet|cord|plug|side_bolts|hinges)",
+"door":"^(door_|win_|header|pay_|display|key|card|logo|bill|coin_|lock|info|cup_|bin_|kick|note_)",
+"inside":".*"},
+"uv_scale":{"cab_shell":1.0,"(back_plate|back_upper|cab_skirt|cab_top)":0.55,"(back_|grille|condenser|cond|feet)":0.7,"(plug|inlet|hinges)":1.2,
+"door_gasket":0.12,"door_main":0.9,"(display_lcd|keys|key_|card_screen|logo|info)":2.3,"(coin_|card_|bill_|lock_|cup_lip|cup_fr)":1.7,"pay_plate":1.2,"header_panel":1.5,"(win_trim|kick_hoods|kick_dark|bin_floor)":0.7,"note_panel":1.4,
+"(bag_|bar_|can_|bot_)":1.35,"price_rail":1.7,"(liner|motors|rack|led_strip|div|pushers|tray|coil)":0.55},
+"bevel_radius":0.0012,"edge_radius":0.0035,"ao_dist":0.13,"cav_dist":0.012,"margin":0.0008,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

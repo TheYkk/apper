@@ -1,0 +1,447 @@
+{
+ "name": "magic_staff",
+ "digest": "b01ca6a690df31041b159d137955589df30bb4fa1a08541b74e6230a793d88af",
+ "total_bytes": 259454776,
+ "files": [
+  {
+   "path": "SM_MagicStaff.glb",
+   "bytes": 16563912,
+   "sha256": "8869619592e5a2ae7acd9ace914fe0711574f328db4476009577817eddf128ea"
+  },
+  {
+   "path": "SM_MagicStaff_LOD0.fbx",
+   "bytes": 2872732,
+   "sha256": "cde7172b703e3388ecb990231760b72a4d8255e453bc634570424e6a11184d4b"
+  },
+  {
+   "path": "SM_MagicStaff_LOD1.fbx",
+   "bytes": 1649084,
+   "sha256": "6c103a40b779dffe30000b24008f42ce7ad5530fba551ef86aeb7dd790ceb651"
+  },
+  {
+   "path": "SM_MagicStaff_LOD2.fbx",
+   "bytes": 954604,
+   "sha256": "3e2cb070cf8ba60bfc456fc4ea4db3defb97d2673fd74ab678896d69d5165846"
+  },
+  {
+   "path": "painter/SM_MagicStaff_low.fbx",
+   "bytes": 2872732,
+   "sha256": "cde7172b703e3388ecb990231760b72a4d8255e453bc634570424e6a11184d4b"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_arcane_cracks.png",
+   "bytes": 565006,
+   "sha256": "97247681de6b163282e115d0d0431d87beae665d1d8112749fd8123d4c077913"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_bark_grooves.png",
+   "bytes": 2394521,
+   "sha256": "a0105863027f9d5c557f02a67f45641441709729438a280664c7f778fb2903fc"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_bone_cracks.png",
+   "bytes": 80678,
+   "sha256": "a65af1187d55c4a17f7b58962c69149f340a5e2b2be842bc3b4fbff51283a96f"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_cord_grooves.png",
+   "bytes": 247868,
+   "sha256": "6cb80984dcea1421512ee69b72a24eafc0bc2a68f5240a5ac9fe92553ca1e924"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_crystal_flaws.png",
+   "bytes": 250929,
+   "sha256": "467658c36022bd4396e20f1c77e88d099836cb2678bbcee3fc141065d1f5f30b"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_dust.png",
+   "bytes": 2267583,
+   "sha256": "22b63a3eb3963f1bcfda9fb1679e109b968eec772cda8a4e51d5fa451fe97250"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_edge_polish.png",
+   "bytes": 798277,
+   "sha256": "7d18cbc81de32133ebeccc43f433103194a6f5f3e208aa36728254874835990c"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_engraving.png",
+   "bytes": 501920,
+   "sha256": "a5d65ed250dfcc11e498f1297f0509479bc7d9489f4def16c38686ee60e94b6b"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_feather_barbs.png",
+   "bytes": 102222,
+   "sha256": "4d2d7c38b11d0dfd06f6e1255060681eb7dc5712b041389f9d6afcb5fcb300f6"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_feather_shaft.png",
+   "bytes": 105392,
+   "sha256": "42709516c108fbe6574cc868d31f8b9385996e2c4f16e85527559906f969268f"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_feather_splits.png",
+   "bytes": 87364,
+   "sha256": "b06375dc7dc41e11e1b7f8da09f4d019fbfc16fd60fd97f58e33b0a933a67dbf"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_gilding_wear.png",
+   "bytes": 345482,
+   "sha256": "1fca9cc9d80a05bc1e7f94ed9cf479e66fa952c0bc1acd46b72ed5c0d95cf5a8"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_glass_dust.png",
+   "bytes": 98544,
+   "sha256": "984fe3eb59e90746a96dac5c4c00941918bd5847c7162b5d1f32de69d6d3b2ce"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_grime.png",
+   "bytes": 2142320,
+   "sha256": "c1208c9d9bfc86cb813e71e41dcfe500399fb06414d2dadb5cec05bcb00d4e00"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_growth_rings.png",
+   "bytes": 1636544,
+   "sha256": "e2f584d868f4d765f19572b330c921c47ce003cd29e3fe9f53fbbfbc095a322a"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_lichen.png",
+   "bytes": 445192,
+   "sha256": "2bc456e1e675a9727855b86bb0cafa6a9cdb4b9d6cff139bd5f9211db965513a"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_meniscus.png",
+   "bytes": 84960,
+   "sha256": "f69bc7e16841df382217620577a3f3402f35e39d9df45496e2d36e805e6f78fe"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_moss.png",
+   "bytes": 1217930,
+   "sha256": "c02f4505b215b086f186b2eeb3dcf0782a834d62eaf0318268cad4de3ce64e34"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_nicks.png",
+   "bytes": 121012,
+   "sha256": "8fd851e2bc1cd6abceae5078f419990eb17bca6c172a77a76fbc407dd75b1c8d"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_patina.png",
+   "bytes": 282406,
+   "sha256": "6885318c8b4d3d6b5125bc0893b3a15c78ea63a8fcc27ee1ed95ed3c725aac27"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_punched_ground.png",
+   "bytes": 118008,
+   "sha256": "d33d02bc18552fa8013c350f67b31eadad5028f227a513c4c3eb966bf2398200"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_rubbed_fibres.png",
+   "bytes": 1323999,
+   "sha256": "b09326e4043ece83b17b4a91d269d2256981307141e7cefdea61e98baf777059"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_runes.png",
+   "bytes": 101846,
+   "sha256": "514380acced96722af249473cf87a71a7c347f6d710c7d11ba65188209333d9a"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_scratches.png",
+   "bytes": 795257,
+   "sha256": "225ea37ec18900af491a11fb1a80315a0a2fc9b29f6ba77bc0a24f35b4012892"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_tarnish.png",
+   "bytes": 113463,
+   "sha256": "a3ae0a8a8916893c8a4ef5706c6c87c9072e078ef31539928298f83a8c97126c"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_turquoise_matrix.png",
+   "bytes": 89273,
+   "sha256": "5a20ef1e0a43374801536b2a816cb042e67a1bc5cc7930c6ff49c49aeb806959"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_verdigris.png",
+   "bytes": 426451,
+   "sha256": "dcf3ebca231b001accb4467f2d5250f58ed140864beea760be6e41432920725d"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_vial_liquid.png",
+   "bytes": 85599,
+   "sha256": "10ac73888e48cdd0ea170785a93293fcc3d54a64d1624c79d7bb2a4803df1b17"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_vine_bark.png",
+   "bytes": 102851,
+   "sha256": "42d37c6af1bbde560f5f043939b659b68ad20f7a5f9826583d705f8208c31545"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Head_yellowing.png",
+   "bytes": 98739,
+   "sha256": "981223f587e5bf1944aed074545f92dc81d34f37abeefc6521a5ad539a7dd500"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_arcane_cracks.png",
+   "bytes": 226939,
+   "sha256": "b9d953deda5af276544d8ab5f5e3fc7c4db3a6500cff5193f50773ece1fcf3d4"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_bark_grooves.png",
+   "bytes": 2247198,
+   "sha256": "f44d73fc0c590b84d07aed82651590e9b4f7e1ec5aa862ca9947b5815c6dbb59"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_cord_grooves.png",
+   "bytes": 305020,
+   "sha256": "5bb1aa9b1ec2f6693ca52132cdb0672b4fd940a9727e0c1b0fac805c20d1f9ae"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_crystal_flaws.png",
+   "bytes": 106166,
+   "sha256": "c46548d00a1af2ef2ff8aeee236b8608040ce6357ef4f639f36de6d829a3d5d2"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_dried_mud.png",
+   "bytes": 214974,
+   "sha256": "388f771d2d953b47c57e2864e6283ec7d32b05e0c8e308eb4bb4fc7d450ec818"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_dust.png",
+   "bytes": 2930595,
+   "sha256": "d4f563d08364706dfb8eb0a0ae2a622a936dcc65a55bf7a01609e59b267db192"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_edge_polish.png",
+   "bytes": 430521,
+   "sha256": "f530e4896a4f114ff0eafdda00e21bb1a753930c4ec6cd9a06aad32e162fadca"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_engraving.png",
+   "bytes": 452057,
+   "sha256": "34a439523cb0448210b2599074867ecc592c43d04834ac3f3328497e09ea07aa"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_gilding_wear.png",
+   "bytes": 215379,
+   "sha256": "2aea6485ce22219d2db448d1bf63c9939e943fca68aef38fc39370b7b52dacf9"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_gold_leaf.png",
+   "bytes": 136028,
+   "sha256": "5ade48cb735228bd16c0905899ff3e6a895ae07933bfbe8f2d7db55e4edc63d1"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_grime.png",
+   "bytes": 2872124,
+   "sha256": "7891225c2631e7ba9cdea19beec35e583e9bc5daa1234135e26e226735f05d40"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_growth_rings.png",
+   "bytes": 1523636,
+   "sha256": "1964e8d8d3d3dd691969fb0cc416212473f4b60c7819d42eb4f661e52509a9a4"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_hand_grime.png",
+   "bytes": 682771,
+   "sha256": "568d964a20b524b9713ef9a371e795ec06089626b09461b01b8acf032679141d"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_leather_creases.png",
+   "bytes": 290879,
+   "sha256": "1cdacc7eacb67ee64b546a0ca0035e670e19157061dbb3e5cada56d609de9cc0"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_lichen.png",
+   "bytes": 437290,
+   "sha256": "9569db06071de01da3cfb69f130fbbedfa8a8f14263c9eb602deeee23e065cef"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_moss.png",
+   "bytes": 1562966,
+   "sha256": "183b959825d209e076ebdc26b1c5e897812067f581c0a9fdc0ca81987d3f4592"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_nicks.png",
+   "bytes": 99693,
+   "sha256": "fcdd7cccbe1529eb3e5a0876d3dee7ecbf55c17f6b7ec21503b4fb319c33e47b"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_patina.png",
+   "bytes": 429081,
+   "sha256": "65ee71e7e618976644faf0dcb1fd444aec3dac2c1fdce63f8d2098e8353f5ab7"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_rubbed_fibres.png",
+   "bytes": 1279002,
+   "sha256": "649551b41c20fe2f9675e4650ba9b0d0ce5f064d4ca847fd085324f5dacf5d05"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_runes.png",
+   "bytes": 85332,
+   "sha256": "b358feca5751deed79aaee97ef3b8a691f2ea52a4f802251da63e04b3a44df94"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_scratches.png",
+   "bytes": 629592,
+   "sha256": "c1493f15fc941b37bb7a5386bb41a853638273c6f0254993508e49a8e9e8a178"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_scuffs.png",
+   "bytes": 228883,
+   "sha256": "569dce6a80be2f73d1a4012194b2c4957ba65f394aee5daf2b4244349b7f42fa"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_stitches.png",
+   "bytes": 238306,
+   "sha256": "e37119e6e53ba0dbe980747fd4f00fe46bf7c701a7d5d92f841496ac7cfc1355"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_tarnish.png",
+   "bytes": 79050,
+   "sha256": "802c99d93ca948496065aedf9460b41a1bcabec556982e9b3cd473f6ae89db16"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_tooling.png",
+   "bytes": 376675,
+   "sha256": "5c6720a5c588312065c7df7ee095c2e09c61a76191d47b215064d6ec8dc0f646"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_verdigris.png",
+   "bytes": 442372,
+   "sha256": "df5c39e0c9b56bd07e0be1037343ed3a72ff4ef5fd09e46a76fcc78c590f094d"
+  },
+  {
+   "path": "painter/layer_masks/MagicStaff_Shaft_vine_bark.png",
+   "bytes": 103881,
+   "sha256": "b18042e0e34f9936e328e45dd0326b6f1e5f5923e3cfe8aab78160d27f443148"
+  },
+  {
+   "path": "painter/mesh_maps/head_ambient_occlusion.png",
+   "bytes": 4334524,
+   "sha256": "3f403f967e69454a9ffedb59e8ba670c81da7f8e01b93e45ee7295b000143890"
+  },
+  {
+   "path": "painter/mesh_maps/head_curvature.png",
+   "bytes": 6472671,
+   "sha256": "49f1bebc3575afdae1896f21185727c9dde66b52831a66222c76e2fc0b75b478"
+  },
+  {
+   "path": "painter/mesh_maps/head_id.png",
+   "bytes": 379447,
+   "sha256": "e8f606b11c6c69429918e71e9d7ac3e84c7248393afaa1d0d391028c2eb5d884"
+  },
+  {
+   "path": "painter/mesh_maps/head_normal_base.png",
+   "bytes": 10170777,
+   "sha256": "92ddf31c6e6a34f4ff35a7e4a981a5cecafd3bc1315bf50eb849d1074957bfca"
+  },
+  {
+   "path": "painter/mesh_maps/head_position.png",
+   "bytes": 1384488,
+   "sha256": "3ec0ec8f8a176ad412d12b6af91ed59774367e7151a69a348ccdc0862c91333d"
+  },
+  {
+   "path": "painter/mesh_maps/head_world_space_normals.png",
+   "bytes": 4797558,
+   "sha256": "9408a7b69f40d87f33fcaf3d7af6e701b90a24a8495d1561e646a51ebc99c9f3"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_ambient_occlusion.png",
+   "bytes": 3170396,
+   "sha256": "570a08ac408db733d01bb26869fba5ad26df8a4f104e8866c075a28f90e72e4f"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_curvature.png",
+   "bytes": 6455605,
+   "sha256": "6613cbb8c25610175f2bcce5d94000284ac84614c4487931bbd739fef72c3631"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_id.png",
+   "bytes": 327254,
+   "sha256": "14a8f6c445b2c291c7df776f7a90dde45c756b084a463672180f5066a1e635af"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_normal_base.png",
+   "bytes": 10253078,
+   "sha256": "e7478a9d992fe626e1555c3a5b1c0f19fec5fe155748b7fcacc7d33d746709e7"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_position.png",
+   "bytes": 1345800,
+   "sha256": "1402fc369f30b64ab6064804807764eae0111fc6ceb4daf29e71c1e06b9a225b"
+  },
+  {
+   "path": "painter/mesh_maps/shaft_world_space_normals.png",
+   "bytes": 5333852,
+   "sha256": "2403ac3b3e0dcd7b88233e25395f189aef4d2bde53f09397e535b78039fd4188"
+  },
+  {
+   "path": "renders/charms_and_roots.png",
+   "bytes": 2312980,
+   "sha256": "5bb6a97f1675b115e2d4a855b6ddff981453a227666185ef9aa84ab56931afa9"
+  },
+  {
+   "path": "renders/crystal_and_rings.png",
+   "bytes": 2441930,
+   "sha256": "276a165a97dcbaed5f100a6d0fb262abfcd149dc81a55affed5cf9389f94d054"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1776259,
+   "sha256": "0b6dc3387a8134dd0360a9b265105aff1fcce96e46db007cdb5b74c4f478ee2a"
+  },
+  {
+   "path": "renders/leather_grip.png",
+   "bytes": 2330280,
+   "sha256": "a904e3328e53217cf2ebb8fc163d72a93c8a87d301ad780d08855312630cea86"
+  },
+  {
+   "path": "textures/T_MagicStaff_Head_BaseColor.png",
+   "bytes": 13716956,
+   "sha256": "17e965c91609651034d705b7734fa16750a2bfcaf9636501b85d2d88d5015307"
+  },
+  {
+   "path": "textures/T_MagicStaff_Head_Emissive.png",
+   "bytes": 6489331,
+   "sha256": "fdbf91962643d615c84b0bb9aa9ec6d3f14f0ae4e971ab310d3a6a8dae9b460f"
+  },
+  {
+   "path": "textures/T_MagicStaff_Head_Height.png",
+   "bytes": 15488085,
+   "sha256": "1c33c14bb4657b43e2cb78222d19a2040a6e6e780426429dbe3565bae436a50d"
+  },
+  {
+   "path": "textures/T_MagicStaff_Head_Normal.png",
+   "bytes": 20712099,
+   "sha256": "3b86e92a4e73b06197ee404228ac7d6085bae9e9a4aa6dd9168d7bbb619d2bd1"
+  },
+  {
+   "path": "textures/T_MagicStaff_Head_ORM.png",
+   "bytes": 13529442,
+   "sha256": "bf17bd6a016b56ffb3586df1ebd356d0f6aba117d8d3a44ea71eeb487aeec479"
+  },
+  {
+   "path": "textures/T_MagicStaff_Shaft_BaseColor.png",
+   "bytes": 13631369,
+   "sha256": "e7fd196efb610bdade4a86530ce06d709f0902d0175cffcdc6cda987dcabc5e1"
+  },
+  {
+   "path": "textures/T_MagicStaff_Shaft_Emissive.png",
+   "bytes": 1537154,
+   "sha256": "98c75b6421904a17f7146d511c6ada77bc9275dcca2818d8d102efb7cf184b95"
+  },
+  {
+   "path": "textures/T_MagicStaff_Shaft_Height.png",
+   "bytes": 16725997,
+   "sha256": "27a2576d98943cf3098565c1ed7f04e211b9e71f97e263875559c4b28fffe2f5"
+  },
+  {
+   "path": "textures/T_MagicStaff_Shaft_Normal.png",
+   "bytes": 21716464,
+   "sha256": "6628edcefd28118ee280d0cceca68201ec7edf7a6f0f135cba659e693ced8ae9"
+  },
+  {
+   "path": "textures/T_MagicStaff_Shaft_ORM.png",
+   "bytes": 12049870,
+   "sha256": "05f1c8e6c25eb0db6a3f90ea548407ea0fb09f5ea841bff025dc6a7616c0fb91"
+  }
+ ]
+}

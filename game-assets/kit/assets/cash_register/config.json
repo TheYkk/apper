@@ -1,0 +1,4 @@
+{"sets":{"glass":"^glass_","brass":"^(body|end_|plinth|front_panel|name_|hood_|crown|crank|printer|back_|lock_plate|count_frame|marble_trim)","parts":".*"},
+"uv_scale":{"body$":0.95,"end_[lr]":1.1,"front_panel":1.5,"name_plate":2.0,"(crown$|crown_oval$)":1.6,"back_door":0.8,"back_plate":1.6,"hood_floor":0.3,"marble_trim":0.4,"count_frame":1.5,
+"(key_faces|key_black|key_rims)":1.8,"(flags|flag_sale)":1.6,"flag_down":0.5,"key_slots":0.2,"key_stems":0.6,"(coins|receipt$|key_tag|notes)":1.4,"(base_back|drawer_floor|drawer_sides|base_front)":0.6,"count_wheels":1.6,"bowls":0.8},
+"bevel_radius":0.0006,"edge_radius":0.0018,"ao_dist":0.07,"cav_dist":0.007,"margin":0.0008,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

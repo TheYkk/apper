@@ -1,0 +1,417 @@
+{
+ "name": "assault_rifle",
+ "digest": "5de12ee401febe5576f831e3488ee6f0596b3f9bcda9910df59c26402fc7c3ff",
+ "total_bytes": 252634886,
+ "files": [
+  {
+   "path": "SM_AssaultRifle.glb",
+   "bytes": 13135344,
+   "sha256": "6a7671e0f1bc7c1882f752ad74bd639cc85ae8787b77edc882ac0d26225f692c"
+  },
+  {
+   "path": "SM_AssaultRifle_LOD0.fbx",
+   "bytes": 4138652,
+   "sha256": "c4a2093bc51f7dec94e32f00e34e3517eebdf495fb92019854123b7ab004bf4e"
+  },
+  {
+   "path": "SM_AssaultRifle_LOD1.fbx",
+   "bytes": 2426220,
+   "sha256": "6e341e5ae639f94f36622e68bfafa8351f711bd61c20b49a352785805f9b901a"
+  },
+  {
+   "path": "SM_AssaultRifle_LOD2.fbx",
+   "bytes": 1424332,
+   "sha256": "4a7adb75c114478667f54e1f9da5ee102195b9d7f893658b6a593c0e464a6758"
+  },
+  {
+   "path": "painter/SM_AssaultRifle_low.fbx",
+   "bytes": 4138652,
+   "sha256": "c4a2093bc51f7dec94e32f00e34e3517eebdf495fb92019854123b7ab004bf4e"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_coat_thinning.png",
+   "bytes": 1088312,
+   "sha256": "36567f28ed4c7bea82a742dd41fcd20008d94ef638d68cda46c0aeb473755104"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_decals.png",
+   "bytes": 80468,
+   "sha256": "b307ba158e26bd1ffa9924186202b28cdbaa6274a2bccb3ff66f050d331837f2"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_dried_mud.png",
+   "bytes": 2799037,
+   "sha256": "c313c2d9af4e3cbe44e08d34732d0ecbb7675679f02ebbd8cab7d4394aad24d8"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_dust.png",
+   "bytes": 4033228,
+   "sha256": "1a4ef5592cdc256b316c022be4f131cdd70c54dd8f30a4c1411345bb4fd56c62"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_edge_polish.png",
+   "bytes": 648720,
+   "sha256": "270884dbedf69e37dad4c7e0715236833faa09b60defffb9f8fe1ca6d2cf4c8b"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_grime.png",
+   "bytes": 3789555,
+   "sha256": "2acf97a702204ecbfbe8295ecde457e97aceebf0bb56c59ea21ba3f9490774ee"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_hand_grime.png",
+   "bytes": 506380,
+   "sha256": "fc61fdb862c1762e9f87f146126331e32a03904ce8d21b51afab57d925631ee0"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_hand_polish.png",
+   "bytes": 219931,
+   "sha256": "630f22e98863ada4149f4cce90f66624bf538b82a453b04378e8ed9d2aabe6a8"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_heat_tint.png",
+   "bytes": 399666,
+   "sha256": "611581406173d7641c26d8094ef11bfb0e9d0bfbb58179e2c1f16dbd15f0b20d"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_lens_dust.png",
+   "bytes": 88029,
+   "sha256": "6955ee2f7ac04d48047d25d133b5464e40234f6263c3106e19eb1ff9b1acb899"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_lens_smears.png",
+   "bytes": 89584,
+   "sha256": "ec9b0256edcc4e939610862a4f267fe65162ab5574d81de7277a914e597a3db7"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_markings.png",
+   "bytes": 130289,
+   "sha256": "e6a1bb8498129c17a6f8452320396b2c337f9d3147763d37d3a1df5c84e33258"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_oil_film.png",
+   "bytes": 2029676,
+   "sha256": "2212d967be61d2fd1639af3937d3b373d021e5bbb46cdc8767433c52d64d3421"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_patina.png",
+   "bytes": 79050,
+   "sha256": "25b659a3ec1df052623471c652d50f6cadebdedadfd457d21b3481a40fd485a8"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_plum_wear.png",
+   "bytes": 356810,
+   "sha256": "1f3886e0c62c840b90264ec527885268c344b39d1595625167d25cf8adfc7cea"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_polymer_shine.png",
+   "bytes": 224902,
+   "sha256": "0f89d23a35d52d7b035d8ab0b5fcee7cc0c60f38392ae1483167b67b305400b3"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_rust.png",
+   "bytes": 336428,
+   "sha256": "985f1af5eccbe64bda574c6620e321e8d9ba18609c243b272c9fb81c864f2438"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_rust_stain.png",
+   "bytes": 556804,
+   "sha256": "3d2174f33ff934276f1fac079d2fbe5b59192782483b87ba348b885c0e3be58e"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_scratches.png",
+   "bytes": 2269213,
+   "sha256": "6dfcfd26cfbcdfd87b1bbdcb7f063cc7e8fcab39cbd6d70ed9cefa7073d3eb97"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_scuffs.png",
+   "bytes": 270325,
+   "sha256": "5b74f72fc2839a1f82c741880f92d407e760405851e058dcabac0945c57b9d8a"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_soot.png",
+   "bytes": 461782,
+   "sha256": "a0d0a4f5a4d7b1223a109e8b4bdc968e929ff3b585b6c6d139e323dce7fbb53c"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_stipple_pits.png",
+   "bytes": 352306,
+   "sha256": "ef7fb4acd00f1af88e314f6a0573f9af11efd43b96ea41a3fbfb1b261920a608"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_sun_fade.png",
+   "bytes": 178354,
+   "sha256": "5642617f7f0773b985712af5d666f8c55429713e8b7d767b08c0ff4c32782ad3"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Attach_tarnish.png",
+   "bytes": 79050,
+   "sha256": "03ff74f57c6a45ecb34f927ebbda157c1aa4d58674ed050d55257f6b5c9c056f"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_brass_strikes.png",
+   "bytes": 88312,
+   "sha256": "ede5fa5baba203c62ff91a9f668094c50dce7aa76623ce246153c67f360f3a6b"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_coat_thinning.png",
+   "bytes": 620453,
+   "sha256": "a43a6c228d8fceb11781e5496ba44a8bec4d4f288bdad48768037af21e5e060f"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_decals.png",
+   "bytes": 84382,
+   "sha256": "f5390f61ace1969954c148263d5ddcb4eca79f110621fdfb83b5e974c6803474"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_dried_mud.png",
+   "bytes": 2221424,
+   "sha256": "b85dcff2d4d64724e2467434cb81564cc021eb2e01f4172d5ac3db87036f1d18"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_dust.png",
+   "bytes": 3017299,
+   "sha256": "512ade70a4fff20b5f8dfa6853d069df36cde2b644d50c91a7201c142aee98ca"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_edge_polish.png",
+   "bytes": 395826,
+   "sha256": "c14904e74e16853c8c04a20be5d24097952c3ba7d75d3f6a24662be29e521ccd"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_grime.png",
+   "bytes": 2734175,
+   "sha256": "26092d3c46a4b9b05830bea4eb3ee0c2f46275abe89cb1135bdc7ea36385a480"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_grooves.png",
+   "bytes": 132689,
+   "sha256": "aad5920b2126d8c4afd3568131bea458678fb2bd67b51ed4d1c0cfe8db0d17c3"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_hand_grime.png",
+   "bytes": 603704,
+   "sha256": "950f138776f5b808be4bbfb66c6d809f51528d56fa325180911f495286ccca2a"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_hand_polish.png",
+   "bytes": 174270,
+   "sha256": "297fb3bc8620281958de2cb1d0452892607d073354b5c9a1681dbf56f221c8e6"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_lens_dust.png",
+   "bytes": 79050,
+   "sha256": "5a37fdfc0fb5f937a0a63629b7078c5f1ef862a69251af52bdad2b16c0da59fd"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_lens_smears.png",
+   "bytes": 79050,
+   "sha256": "392641cc905e5ee2802c77694edb22cec60dfa86dd16a233bf35831d69d285c1"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_markings.png",
+   "bytes": 124808,
+   "sha256": "18a9e453a7eb5636f7ce006d6d79dfed37f324003b7049c9bd408d8fc0882c1f"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_oil_film.png",
+   "bytes": 1265076,
+   "sha256": "d6ec94ef92b009a6bd0c2dd5cc6b29f115774828c6fd8062b64aea789fd9b500"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_patina.png",
+   "bytes": 134356,
+   "sha256": "39ead413a4395c3418f5694593c34c4e68269b7d368f6be341b69042e04663aa"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_plum_wear.png",
+   "bytes": 283182,
+   "sha256": "de68009df053c1710dabf7f32ff9523bef83b53b059acf746e7f26eb6dcd781d"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_polymer_shine.png",
+   "bytes": 525602,
+   "sha256": "2f817e76d0e6a172f5afa6053a2a37db8ea524f655bf07968f2a6ffe22149044"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_rounds_behind_window.png",
+   "bytes": 90313,
+   "sha256": "5f014f995918df506ed04af34ef8257f2ee3d41f128b8c92da6b11b6d02cb4ae"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_rust.png",
+   "bytes": 205976,
+   "sha256": "31153a674698b56ec20633723f65f204c415823ca3aba78f0555d4ac466c2dec"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_rust_stain.png",
+   "bytes": 349878,
+   "sha256": "49b1d768c13d4993c832fcfd1a9ec88640a35025a25b2964fb96f93c3c42e9b1"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_scratches.png",
+   "bytes": 2718007,
+   "sha256": "023b4b416d4ac48d493451ab3a1bb0bed8803e69ee778b8c5e02093c79535e97"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_scuffs.png",
+   "bytes": 298797,
+   "sha256": "9660d42b5c555d915019b1390d1615c48b4c67043fefdc20c3b7dcb87aac8d4a"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_soot.png",
+   "bytes": 444336,
+   "sha256": "ce68e174cd486b97c04b47ddcf3c2cdc6d71e238567f6cf0efbbac3e893f831d"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_stencil.png",
+   "bytes": 84496,
+   "sha256": "0ad15c4684f25b462d654205d5700d6db284fd97e2ed3e8942a81420fca04f9d"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_stipple_pits.png",
+   "bytes": 306498,
+   "sha256": "7e1e6b233d0bb6827286ff9340753aed6f78942bec375f0a5e0f15a8f539066c"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_sun_fade.png",
+   "bytes": 343487,
+   "sha256": "06b863f3921c4b89e7c9b9374c32020c253479f1b1fe5c4fb98b8e2d641c90b4"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_tally_cuts.png",
+   "bytes": 81849,
+   "sha256": "d04bf9da6f0ef305c67939021ff71672e01104035347bcc08c16f4f1b9de4f03"
+  },
+  {
+   "path": "painter/layer_masks/AssaultRifle_Body_tarnish.png",
+   "bytes": 80174,
+   "sha256": "b85e6cb2f5b33a81d288993ec14f764e0b904f04f8c5ed0709d5b5d896259e38"
+  },
+  {
+   "path": "painter/mesh_maps/attach_ambient_occlusion.png",
+   "bytes": 4080160,
+   "sha256": "81ab22db20dfb775dba80bbe0665d430598bceb79c7664139f3a092ad9bd99ba"
+  },
+  {
+   "path": "painter/mesh_maps/attach_curvature.png",
+   "bytes": 7206092,
+   "sha256": "7768c15e49ac4844bcba7f782901aca241d3f582a9ea3096251cc2c7f5c2bda2"
+  },
+  {
+   "path": "painter/mesh_maps/attach_id.png",
+   "bytes": 373358,
+   "sha256": "31c55044bf2a75fa329e31a71cba8b4d8b97d29f756e95d9325b21345f518fb4"
+  },
+  {
+   "path": "painter/mesh_maps/attach_normal_base.png",
+   "bytes": 11163789,
+   "sha256": "0f5c440acd82a75cde94dc2d1c1ea5b48b08eef543931b9901791b2979594d48"
+  },
+  {
+   "path": "painter/mesh_maps/attach_position.png",
+   "bytes": 1102745,
+   "sha256": "c4ac2b0fcace33c02352155f3adaae31acf341d4d6299ca2d18ab0e3d51f7e2c"
+  },
+  {
+   "path": "painter/mesh_maps/attach_world_space_normals.png",
+   "bytes": 3022369,
+   "sha256": "da04135789bc4e08b837cac73bd387f6f811fbe8731751646e1d40497fe7a644"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 3475187,
+   "sha256": "2b68126d3840f47e68760cc3e39967ffa5e7a82850f995cd26f47f7aa4ee5eb6"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 5530965,
+   "sha256": "73df816229cceb0f898f38fa89c6ee0c4c791a74e95467ef1a0ea97756252e43"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 355694,
+   "sha256": "7622f6f07891bdca2a7e10215dc5bebd15620d774cb80b2ad418eeebd0f0b093"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 8891663,
+   "sha256": "8d23003b7a449d9d413655cbf6c129c1f0fa66a7b0243714cdff2d5b4ff74475"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1491363,
+   "sha256": "4d179b0a182dcadef466f63b3f2e6f0bb7709b0f1352ca3cdbeaa14f3b569b03"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 2812954,
+   "sha256": "565a1a61e779f7f8e90d4e5a8857ba0279458bf1927bb204cf613f870b39305d"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1926423,
+   "sha256": "1b7df1d9a1ef99881a64abbdf8add2fcb4110d10462e0b90ec0b2dc7abc52e8a"
+  },
+  {
+   "path": "renders/muzzle.png",
+   "bytes": 1814912,
+   "sha256": "68a8a760356b9de07aa1252b042f97a1fc8eadb2cb4aabfbb1ff94b59cfdf687"
+  },
+  {
+   "path": "renders/receiver.png",
+   "bytes": 2184321,
+   "sha256": "56efebcca18e230b69edea3d6743f21fa8e1c198404bd6770000ac13d4987bba"
+  },
+  {
+   "path": "renders/stock.png",
+   "bytes": 2126643,
+   "sha256": "6973ace87035ff05066c42f4c840e1b6327346b34cf0612e9d6e553962daec4b"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Attach_BaseColor.png",
+   "bytes": 15024597,
+   "sha256": "b2ca66cf30c7cf1738da27ea82ed638d70fa457af97cb5890b752395e2958602"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Attach_Emissive.png",
+   "bytes": 227277,
+   "sha256": "88ccc6c593be7922c714671d2be641e8b89053da5559d16897c64d6fc775b67d"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Attach_Height.png",
+   "bytes": 20647287,
+   "sha256": "e7b0a1f63b4ab63914ddab3e23e562c50d162578469dcf77f00bebfcf892999c"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Attach_Normal.png",
+   "bytes": 19520549,
+   "sha256": "84b7c5853a898a2085ed9ee8d2605ecf6145e86ea2504ff48fdbdefebaf88a90"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Attach_ORM.png",
+   "bytes": 15464853,
+   "sha256": "b0bf1aa3f028ee70dffccdbc6d5d00778d3ef4da1e85877104ec52386d73a703"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Body_BaseColor.png",
+   "bytes": 13168915,
+   "sha256": "3b0fb2cfa7d28de9c74bd0253c28756370cc9b23bed5bc27dd7b9a9999c8c5e0"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Body_Height.png",
+   "bytes": 17930746,
+   "sha256": "9c1ef052c8f2aad3bc1013f0e48b938ac8fe903eec0918d7cb9337a83500f6b0"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Body_Normal.png",
+   "bytes": 17410666,
+   "sha256": "1a964fb506efe6fce78fbd111da3b86364aa170fe2a25ecf2b0217333accbc98"
+  },
+  {
+   "path": "textures/T_AssaultRifle_Body_ORM.png",
+   "bytes": 11782790,
+   "sha256": "802ac54fe4ace81d3a1eeed351f5d64b4fe81f0d233740805b5206fd10ff5734"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "name": "robot_arm",
+ "digest": "ea882ecda2ec6832f1b56303d8897e2ea830f99d4a12f26fef0c6db3fb7bea9e",
+ "total_bytes": 344686185,
+ "files": [
+  {
+   "path": "SM_RobotArm.glb",
+   "bytes": 17915296,
+   "sha256": "bebbaf1540c23e8b79d536c709b6eca2a759ec4d01d594b7e182d464c5ea2dfe"
+  },
+  {
+   "path": "SM_RobotArm_LOD0.fbx",
+   "bytes": 2945148,
+   "sha256": "fa97097b849025470fa7621f58363bf68dae3bf0497af553c91893f2fb047433"
+  },
+  {
+   "path": "SM_RobotArm_LOD1.fbx",
+   "bytes": 1911388,
+   "sha256": "6d62da1a445f4cc2dc095f6a8df45a72eaa607a47e9ab2913a58b14fde276d23"
+  },
+  {
+   "path": "SM_RobotArm_LOD2.fbx",
+   "bytes": 1137276,
+   "sha256": "80ead99ee19defb9b07711fc1d5911288e79f3a13275605b2e65677675a36f4b"
+  },
+  {
+   "path": "painter/SM_RobotArm_low.fbx",
+   "bytes": 2945148,
+   "sha256": "fa97097b849025470fa7621f58363bf68dae3bf0497af553c91893f2fb047433"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_chip_metal.png",
+   "bytes": 354091,
+   "sha256": "e2d7d109a43d0bfe1b03e2f902c0d0c99611f47a233a780fe426d12f2c0ab810"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_chip_primer.png",
+   "bytes": 397534,
+   "sha256": "1fe8dab8c5a3ca5fcb5712b59c5b298d9458264153bfc79d7d146788a507337b"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_chip_rust.png",
+   "bytes": 392056,
+   "sha256": "e5f26d8bfd08b55c7286cb84f6573270ea97efefd7f4037796f8f21caff2b97f"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_decals.png",
+   "bytes": 153903,
+   "sha256": "4168942924b728335c38edd659efa6173863f1c28214d270f6ae95796f1ea5ca"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_dust.png",
+   "bytes": 5589179,
+   "sha256": "a7a000baeb6ef3c46cdf87ac8ea35b09a152e53ebd22b93d78233486608ac5af"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_edge_polish.png",
+   "bytes": 2450717,
+   "sha256": "0ae34859ae820d6492a7949ac313869d7bdebf408f2896a5e738f222c8cb9daa"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_grime.png",
+   "bytes": 3472861,
+   "sha256": "5b46644f50cfc19d6e0a50994cf614a69b2660f6f281cba0d2b818e64cc9f2af"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_hand_grease.png",
+   "bytes": 425822,
+   "sha256": "4ce9776907a9edb04219fc358ec2bf29f7a12267e85b03458cdd9dfb59aa69eb"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_oil.png",
+   "bytes": 196089,
+   "sha256": "c18ed69429f730497bed7f2a0431f5da1d3dc019f16cc5e52a4ccb4c27f948a6"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_rust.png",
+   "bytes": 383978,
+   "sha256": "cbe684b35ee141312e99d4530838127d9e9b167727cacd718634f743e803a178"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_rust_runs.png",
+   "bytes": 550820,
+   "sha256": "22c65815d16b9e48c8e8118520ae7635d1eab6969af9b21d359d0ba2b4d64e5f"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_rust_stain.png",
+   "bytes": 544526,
+   "sha256": "f6f2bc1156b513a30e28e67a56ad67dd156f6dbba3e5970d2e795c36d26908d0"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_scratches.png",
+   "bytes": 1882069,
+   "sha256": "7f9c15b592db13ef3b599b9eed3c9e92744f0879d1509c5c1426981f29497d95"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_sun_fade.png",
+   "bytes": 464287,
+   "sha256": "dbb7f4a899ca3e1b0541904ee8f6c74361f09233ad7e273af703ca2bef226b87"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Base_water_runs.png",
+   "bytes": 567526,
+   "sha256": "bce61156e1bd72bd3c05b2a482e3a1d2cff7eee9758c8d82516cd5508f04f613"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_chip_metal.png",
+   "bytes": 543494,
+   "sha256": "c91eaf61df53eede28154454c0aa473cb26e808cb7a1d049d0d95747754f0a51"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_chip_primer.png",
+   "bytes": 578313,
+   "sha256": "ec0d04b3f2af9e09e5d43093c5412cdaf1693ba8e9efa4a9fe6f1502e65572ca"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_chip_rust.png",
+   "bytes": 637860,
+   "sha256": "707d66fe9ac9df13dee3b998291ea333ac8fcaaa72f07261ce23ac1d279a1c0e"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_decals.png",
+   "bytes": 147413,
+   "sha256": "9f5164a4b70b20c40e23ec77390d60c9233918727c4f95bd98298c26454ee80b"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_dust.png",
+   "bytes": 3443218,
+   "sha256": "cbd839e1c34a60bed61fdb816dbdfca36220aa73892de3cce7b68ea02952fee8"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_edge_polish.png",
+   "bytes": 2715967,
+   "sha256": "8713f8e824a003c6b578a0a168ac696e4f1a140bbe08a3bdabdaaf3123c833f0"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_grime.png",
+   "bytes": 4248111,
+   "sha256": "109be8ec0be9376b6285cfc07fe5b618376199dae0fd96bb0a1dfb79ec22876a"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_hand_grease.png",
+   "bytes": 260601,
+   "sha256": "000e19ffd882818d6a9b7f567ee79ab147666afd3ebd81d45ff73aa89027b804"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_oil.png",
+   "bytes": 266464,
+   "sha256": "e5c9c07adfebe43ebf91e91e0eb427be727854a3d5fada3017de2a725cf91295"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_panel_lines.png",
+   "bytes": 173905,
+   "sha256": "e4d6f41b05973a140f93e41dec64a30b42ff963952272b2a8b5c4ccc6a3e0e78"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_rust.png",
+   "bytes": 580347,
+   "sha256": "54d1875124d29e3af1ba7ec975e11664fb7632db7f5c9b1f38806ab382927033"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_rust_runs.png",
+   "bytes": 1242778,
+   "sha256": "dcf1cfb3a736d30926a46148bb4a7dbb5b1540fa3ee4bc16f65758949ac4080e"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_rust_stain.png",
+   "bytes": 615563,
+   "sha256": "8de04d9592ecc71a1875fa0fb6a6b0dbc608b62d08d39b293684753c31601848"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_scratches.png",
+   "bytes": 2092994,
+   "sha256": "4a8d24529d5751b2b38d5a0579242604cc42fdcb5c1ffba6e9e31570bea1ac55"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_sun_fade.png",
+   "bytes": 850218,
+   "sha256": "c273e655f1808eb09990291a55c5d9d4392b77b4a950a63937acbaf10f4ad4cb"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Lower_water_runs.png",
+   "bytes": 1340206,
+   "sha256": "ff5378262601d8f5f415e11636f413594fdc166a42cc4032130a14f1fd3cf97e"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_chip_metal.png",
+   "bytes": 484307,
+   "sha256": "197091fa2f7641ad7f8bfe7f7322de4788bf8b26654bcaa7829467b9d23b855c"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_chip_primer.png",
+   "bytes": 528081,
+   "sha256": "65c090cb2fc4bc4f3c5e4e3a4b1877a050a410188fa91fbe0a7c93cf84b0af21"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_chip_rust.png",
+   "bytes": 556074,
+   "sha256": "8ed564a262c873a4e3eee2609d5050a8e09163d4a8230f60f68f8106b61ea534"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_decals.png",
+   "bytes": 178548,
+   "sha256": "b6e68d633d557eccbf45c298d2a5a7ec7cda6c181ac39dcefbd17478fbc3a7f2"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_dust.png",
+   "bytes": 3657093,
+   "sha256": "4ede3c073b7c60a2dc54278a895def1209822dfb328fe99b0422322d6c8e6c83"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_edge_polish.png",
+   "bytes": 2903614,
+   "sha256": "4a90381bbe65b6bb61bba71cdb3a2633d3c75824f7031a2837205971023c70cf"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_grime.png",
+   "bytes": 3410513,
+   "sha256": "381333116b100a2d3897f65e1a52b970b3683cd93559fbebb06cf595fd60f287"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_hand_grease.png",
+   "bytes": 476133,
+   "sha256": "b1c5e910573d0d910e7f302ba85a3cc5cbf918aa31d6eb6f122b16c0752273ff"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_oil.png",
+   "bytes": 185855,
+   "sha256": "d1a2cce6877654ce69a9f5607b997ea9fd0d7f7c37a8cfe370412b563d3e1f7a"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_panel_lines.png",
+   "bytes": 108711,
+   "sha256": "44b74ce6a575f0890b93618d97068057b4e361d8e4cd28d2f3fbe6f0bb5e80f6"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_rust.png",
+   "bytes": 482558,
+   "sha256": "5974c1b8b37b26220d3e563a7ded92496331fb64ea6666041229efca95b9a152"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_rust_runs.png",
+   "bytes": 1343739,
+   "sha256": "6d3d7c28011b8a3bda518231acfbad3546197bf7e11dd63bc2eb8b0984a07b27"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_rust_stain.png",
+   "bytes": 618295,
+   "sha256": "d6b42c4fdf6263f225ae2cc5038b6c513e31f4ce8b4ad21e442e01f1f25b00d9"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_scratches.png",
+   "bytes": 2179268,
+   "sha256": "820148d1427d2ff71378bda5b8f526ee99becd2ac67725c679be69baf1014c70"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_sun_fade.png",
+   "bytes": 623304,
+   "sha256": "7063fbdaef360b10dd697324471e0b3198559a411d438665a47ecee0df226b60"
+  },
+  {
+   "path": "painter/layer_masks/RobotArm_Upper_water_runs.png",
+   "bytes": 1401466,
+   "sha256": "f1cdf190fde374f700c7c5585863f42b572dfc547c0fcf13ab3e9b014dace85c"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 4044605,
+   "sha256": "fd41aa5bcfc01a3fc28dd162a91e080516c415daa772a4ed8104769e5eb78e34"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 4495792,
+   "sha256": "16f9e9062e4d39268bc174e1a8063cb624d9fa5a934876b180dd3e46afd58108"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 348957,
+   "sha256": "24c7bb40e9380fa258527fe29fdecb2383f5058bc414a0a465ed89fdb2287276"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 6240730,
+   "sha256": "7da1168aa045514194f3eddff319fea0e98eebb3677432a993c491140dadffca"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 1602184,
+   "sha256": "dd3be45ec617496a626f58c53d33635e7c0968f11335166e8615e7ee98c65128"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 2372786,
+   "sha256": "e84083aae7c0b000a216d490886f6904ff5c854e7ac2b18f602bdf5579cc3915"
+  },
+  {
+   "path": "painter/mesh_maps/lower_ambient_occlusion.png",
+   "bytes": 4657335,
+   "sha256": "eb2e1fc1d034ef02ec978211210adf9ee0a618404ff806c9531cb500fe1f4172"
+  },
+  {
+   "path": "painter/mesh_maps/lower_curvature.png",
+   "bytes": 5025343,
+   "sha256": "abe956ffbc523429afd243d317b285b9a2e5ca0fe6204f337db5a575d285addd"
+  },
+  {
+   "path": "painter/mesh_maps/lower_id.png",
+   "bytes": 332237,
+   "sha256": "3ff6230793c23e643a8dc1b7998324d845f5f168b1debae9b0ca5a0b6dd1bcf6"
+  },
+  {
+   "path": "painter/mesh_maps/lower_normal_base.png",
+   "bytes": 7046556,
+   "sha256": "46478db283ea147d068ff1961aafee1a2d77978b8af0b49904c0239786ceaf05"
+  },
+  {
+   "path": "painter/mesh_maps/lower_position.png",
+   "bytes": 1791976,
+   "sha256": "a0266f82a595fb350ca32acebdec112035fbe35afe032de03bf676f6f2b44e28"
+  },
+  {
+   "path": "painter/mesh_maps/lower_world_space_normals.png",
+   "bytes": 1830423,
+   "sha256": "82767e0f83a20bdaeb2d41d5360d004d006f90605358f2d6ee31f102d3299feb"
+  },
+  {
+   "path": "painter/mesh_maps/upper_ambient_occlusion.png",
+   "bytes": 4805917,
+   "sha256": "a61a398eba60fb774440c2098cdbc29b66ac28023363b9eb9443797b988b6554"
+  },
+  {
+   "path": "painter/mesh_maps/upper_curvature.png",
+   "bytes": 5670441,
+   "sha256": "adefc21eb464774bb005de19097ebdd999db49fa1dedc2b87c50afa195b52eef"
+  },
+  {
+   "path": "painter/mesh_maps/upper_id.png",
+   "bytes": 346792,
+   "sha256": "9c485b84029071b6aae3a3b5d1edc120aeb3eafb92fc05972a89a0dd06cc5fa4"
+  },
+  {
+   "path": "painter/mesh_maps/upper_normal_base.png",
+   "bytes": 7361510,
+   "sha256": "1a29e77b27e57bee69baa971e2e2806db54d27a1d94a809ce699a9cd9a5833df"
+  },
+  {
+   "path": "painter/mesh_maps/upper_position.png",
+   "bytes": 1702943,
+   "sha256": "ddbd32caae9b2151814bd85e77f65fb32b44e7b4cd1204c47404bad049792791"
+  },
+  {
+   "path": "painter/mesh_maps/upper_world_space_normals.png",
+   "bytes": 2235005,
+   "sha256": "4d441b88898fa6247a7a6a7c8a0988a831331bf92b35c1bf25eb88696350f0a0"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2126763,
+   "sha256": "80a65d5d7b7c4c9ed64622eddcac5f22bc73cd0262b963a7bbf4c687616f6ce9"
+  },
+  {
+   "path": "renders/elbow_wrist.png",
+   "bytes": 2314738,
+   "sha256": "493f600c97327b233f6b7a77680d85439dec23cd2db4bafb21e5d3c35bfdf922"
+  },
+  {
+   "path": "renders/gripper.png",
+   "bytes": 2056350,
+   "sha256": "5e858ad6cc38e2d8d719412b45bbd5776438601f668f0b87f221d282404755a5"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2127222,
+   "sha256": "ebe883b3f41f5548f231df1c2f4d4d40fa5915c95af0bc580c87d6280cd530a8"
+  },
+  {
+   "path": "renders/operator_screen.png",
+   "bytes": 2401193,
+   "sha256": "08d8a478e031211ce4ddd68d3a5b343fe6dd06b2907fb5d606aa01df7239cad5"
+  },
+  {
+   "path": "textures/T_RobotArm_Base_BaseColor.png",
+   "bytes": 14531480,
+   "sha256": "0c7877af3c9dce424132d17d6e75341101b58dbde107ba30542203add5068b3f"
+  },
+  {
+   "path": "textures/T_RobotArm_Base_Emissive.png",
+   "bytes": 602823,
+   "sha256": "9c20d34ce37a1ac111994ba2e5bd1c9296a78bf42aa46826d468a9824b3fd6a9"
+  },
+  {
+   "path": "textures/T_RobotArm_Base_Height.png",
+   "bytes": 17906089,
+   "sha256": "9946479c2ce421d79ace4ccc14b18c4b2631484edf56842d3f6d0e969d1950c7"
+  },
+  {
+   "path": "textures/T_RobotArm_Base_Normal.png",
+   "bytes": 12622400,
+   "sha256": "00e55ea6d89d3b8cdf40f65092391c21a1598b56021753a866b716628b0adef1"
+  },
+  {
+   "path": "textures/T_RobotArm_Base_ORM.png",
+   "bytes": 14087274,
+   "sha256": "132d886dfd3aae37837e20132e08b014ff568ef7aa2a2b2a78854d1355db9983"
+  },
+  {
+   "path": "textures/T_RobotArm_Lower_BaseColor.png",
+   "bytes": 14861476,
+   "sha256": "78824760a0bd7711d925509c949c9192596dfea441b1cb005310db96957415ac"
+  },
+  {
+   "path": "textures/T_RobotArm_Lower_Height.png",
+   "bytes": 18623061,
+   "sha256": "4e0c836b8ff2eb78d6dd1ed69c58cfef50187628470f5fb2833cc17b7351f5a8"
+  },
+  {
+   "path": "textures/T_RobotArm_Lower_Normal.png",
+   "bytes": 14032812,
+   "sha256": "cae64df2a1c3f9c91e173563c7b6d42a3e4fe15105acca7edd3b4fb858e05be5"
+  },
+  {
+   "path": "textures/T_RobotArm_Lower_ORM.png",
+   "bytes": 15502199,
+   "sha256": "0924dd676dd38664a3b6592df566c8483d00855bd66f63173ab75d81c0e7f07c"
+  },
+  {
+   "path": "textures/T_RobotArm_Upper_BaseColor.png",
+   "bytes": 14336330,
+   "sha256": "d52d8f0874636fd72069fbc1a580ab3d94d4c793b27cc35c764c43e6eab5c2e8"
+  },
+  {
+   "path": "textures/T_RobotArm_Upper_Emissive.png",
+   "bytes": 265985,
+   "sha256": "e0ab50a19e403fd142c3a5a2c1bd51bdea8500026257dbecb3e12e46775c97a7"
+  },
+  {
+   "path": "textures/T_RobotArm_Upper_Height.png",
+   "bytes": 20188481,
+   "sha256": "813e51664247e11cc3ad33dcb52787ff5dd29f4493d6fef4cef6f48679dc9621"
+  },
+  {
+   "path": "textures/T_RobotArm_Upper_Normal.png",
+   "bytes": 14765481,
+   "sha256": "31a0de8787294ac459ce4e0bb06d58b3ec67d97a60c4fe13be249d4b6d4fccce"
+  },
+  {
+   "path": "textures/T_RobotArm_Upper_ORM.png",
+   "bytes": 15867771,
+   "sha256": "72376e64334b713af7a81f228030836f8933da1e05123f0f757e91c16bebd5c0"
+  }
+ ]
+}

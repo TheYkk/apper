@@ -1,0 +1,302 @@
+{
+ "name": "laser_rifle",
+ "digest": "641a462556aee6b3c525aab815fa5221657f91193e8744ba8fda439ee2b98f3e",
+ "total_bytes": 223782681,
+ "files": [
+  {
+   "path": "SM_LaserRifle.glb",
+   "bytes": 13288192,
+   "sha256": "a0f40c4489fe1689ab87f10b086b603956ae41c942d89cea2cdf064b44d3c1ea"
+  },
+  {
+   "path": "SM_LaserRifle_LOD0.fbx",
+   "bytes": 2246972,
+   "sha256": "24d8de2d0c90493dbb8652294b1023dbf076e1855d5fa3a6ebdbde1bb4fb464c"
+  },
+  {
+   "path": "SM_LaserRifle_LOD1.fbx",
+   "bytes": 1501548,
+   "sha256": "124e459aafddaf959ffa6b5b05df00ac30c68be57cce2bbb4fac0713b213fbd9"
+  },
+  {
+   "path": "SM_LaserRifle_LOD2.fbx",
+   "bytes": 856348,
+   "sha256": "d9dc9f5f63ed7aafedbc9f24034fe9d46bbff616245cd9d469a219ec0b9ee0ba"
+  },
+  {
+   "path": "painter/SM_LaserRifle_low.fbx",
+   "bytes": 2246972,
+   "sha256": "24d8de2d0c90493dbb8652294b1023dbf076e1855d5fa3a6ebdbde1bb4fb464c"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_chip_metal.png",
+   "bytes": 355865,
+   "sha256": "ba2be1f75e59130220d517bf7b74de5750634bde34698c0818f88e70cd55c33f"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_chip_primer.png",
+   "bytes": 367300,
+   "sha256": "357b0478210ef3a223c705da6bb9c7a174b5e6c526cdfbdd6d6fb7764b1c6ba9"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_chip_rust.png",
+   "bytes": 427291,
+   "sha256": "90925f9d9783b9825d84f0ff7fcb2e46e78a5886f692c8ae308b0a4eab38909d"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_decals.png",
+   "bytes": 110437,
+   "sha256": "9c510023aca176fbd14c2f577b67fd1c5ba93b889f98b99eadc78212ae524e77"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_dust.png",
+   "bytes": 3882974,
+   "sha256": "32f0f129907b7ed608cb482dcbd549b4345ef0b1f544beb151ef756f2abfe76c"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_edge_polish.png",
+   "bytes": 3661593,
+   "sha256": "b144ab03ef0aaa61a92e2971fbf1c501f984cf33277f1cd82c4c7f45e0253188"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_grime.png",
+   "bytes": 2954805,
+   "sha256": "dbbad2a74c7bbd426998c5e87b30df0550984b5dcf9f3b725a645777a6e9af79"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_hand_grease.png",
+   "bytes": 469944,
+   "sha256": "735cf30f844f15665d5f81e7f895432175b24d6d002a1da07ba9806e19816ffd"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_mud.png",
+   "bytes": 203078,
+   "sha256": "9f53b718a252af86bdc8e8cc20bb051694f435201f5514b2417c9d301c06efb0"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_panel_lines.png",
+   "bytes": 102804,
+   "sha256": "a48f853eceaf0d6b7ff813a9e139cc19137a143d01b7bc0223488dbec71c8fad"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_rust.png",
+   "bytes": 895691,
+   "sha256": "004412d605478611c812197a23bea8108327e303f4f8c196b32940affe0beea4"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_rust_stain.png",
+   "bytes": 300452,
+   "sha256": "3829d401afb9c0a969233041de9a7f51ab94123da09f06bf4f7d398998f76a7c"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_scratches.png",
+   "bytes": 1869042,
+   "sha256": "0a54ccb045b02cec344bab3515f2a86d07ab265efc2d707268384d02145cfa8d"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Barrel_soot.png",
+   "bytes": 116264,
+   "sha256": "38d300eb1e122be35ca9568a5f8b340cf4fa1dd58451104de1ba5b10ff22583c"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_chip_metal.png",
+   "bytes": 342174,
+   "sha256": "10baa807cedeec5edf3d79ecb7fd69128d9ed6503825afdbd49bb60bae5657eb"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_chip_primer.png",
+   "bytes": 365232,
+   "sha256": "2ca2649fa3a0a3f1e04bb1abd1a7d1813ec0603088404d82618f8134e38a206d"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_chip_rust.png",
+   "bytes": 390752,
+   "sha256": "4620033860c2f821bfed130de7cb69d9952c131231fc1d109b76467014cfeff3"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_decals.png",
+   "bytes": 134890,
+   "sha256": "d8293a9cb9ecf2bfe30d1ad3be9800b3e8759e824c510b69c439a78f87c5c087"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_dust.png",
+   "bytes": 3734847,
+   "sha256": "489f32cc7274b5a3eafb3b4f7cadf9aed764b7aebb3715818530d1d567e5663f"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_edge_polish.png",
+   "bytes": 3148039,
+   "sha256": "ece6993a573e61c86c17ce8eb0d0e4405611e742fdc7e98b8b2ccd5c0cbaf080"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_grime.png",
+   "bytes": 3427460,
+   "sha256": "b466c736e7034423b8e46b4f788549b4e8bcedfef89823adbd32b5a54e8e3bd8"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_hand_grease.png",
+   "bytes": 390043,
+   "sha256": "f126ba54317f0f4fc94357aafbecc7958389ee243051df7910fcae46350a3566"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_mud.png",
+   "bytes": 210009,
+   "sha256": "7b2e15be35ea0ce394d35622519725aac943dac3a0f9f67d42bf760f86d4f2a3"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_panel_lines.png",
+   "bytes": 102793,
+   "sha256": "668784548ecef4c172f8538f7086b36bf5a782d52ff837df068933614609d9a5"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_rust.png",
+   "bytes": 336972,
+   "sha256": "9c2192d4f8656dbe825fa456e115e90d001b439a8b25d9d1ac112030944e60f7"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_rust_stain.png",
+   "bytes": 346651,
+   "sha256": "ef644ec450fc1c9ae86fcf4d63350b35afd78e5d2612894d0a9c9e1272f4c942"
+  },
+  {
+   "path": "painter/layer_masks/LaserRifle_Receiver_scratches.png",
+   "bytes": 1886960,
+   "sha256": "cf549d01580667b4bfc55c36bbaa76c8779abbcf414185ab5dd7da859007924a"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_ambient_occlusion.png",
+   "bytes": 3595695,
+   "sha256": "26c351b8a706fdd00dcdce78b08d40624384e77f8cb9644b9863a44060b16b7b"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_curvature.png",
+   "bytes": 6108284,
+   "sha256": "95ca760222d9d950ee330c982770ef111afcb2d9b24c4e6c669c976c512071a5"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_id.png",
+   "bytes": 356939,
+   "sha256": "bdd2710c82dd222879edf28475dcb73b94beef975f44f979b1a54a06f7991ef4"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_normal_base.png",
+   "bytes": 9321043,
+   "sha256": "78b6665e849ebb3c7dce00f2360d431ffc415f9beafcfcd4b5e46fe5d88fa710"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_position.png",
+   "bytes": 1646595,
+   "sha256": "17a6a3b3b106b64bcd3a85a608494708dc691934232f38b911cd26350db6ee25"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_world_space_normals.png",
+   "bytes": 2728128,
+   "sha256": "a953cb832a4eed1066af8fac3a5edf7351a6a2511a7ef5f34e557b9da2956bdc"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_ambient_occlusion.png",
+   "bytes": 3597573,
+   "sha256": "2d6dcf1004b2b7e31bd7767b8c5d168920f59b39b3892e42035dd467fec0f40d"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_curvature.png",
+   "bytes": 5544923,
+   "sha256": "aee95cb25a111d53b4de26d1241f386500a5a3722abf7d0db56cfb896a7a1596"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_id.png",
+   "bytes": 348447,
+   "sha256": "d69273b0622e5ac5fb54c6306f59182a26170627a4e02243e0bcde93e77336ac"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_normal_base.png",
+   "bytes": 7933631,
+   "sha256": "ebe0aaff0bfacc2b7613da5e2adb81f8bbf43edc371432049049c7b7cc2deda6"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_position.png",
+   "bytes": 1344282,
+   "sha256": "1ddf64f6bf50669f90cccaeb7aac5e9b7b1731e78cefd4ba1d60ad961f78e0b2"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_world_space_normals.png",
+   "bytes": 1514361,
+   "sha256": "772bc87c6eb7f437a5fad192251ff09356fbc5107b2af4b454d08987a82e2166"
+  },
+  {
+   "path": "renders/energy_window.png",
+   "bytes": 2305405,
+   "sha256": "9ec033aadf3b2cff07cf9e9051ee04135177b88195bc3c1c8555511c0d8c1fdc"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1966672,
+   "sha256": "17f823419c0de0c2950d09586062a5785f7a24f34b11edc158306c09c497dc38"
+  },
+  {
+   "path": "renders/muzzle.png",
+   "bytes": 2166142,
+   "sha256": "e27f1d8ba8c465194e2959cc03ecd374666c407284a9e2b48985cb2440dc15c1"
+  },
+  {
+   "path": "renders/right_side.png",
+   "bytes": 2021812,
+   "sha256": "675cff95599900aa773d8fcc18d490fe68497cb61fea87f65c2af1741c143579"
+  },
+  {
+   "path": "renders/stock_scope.png",
+   "bytes": 2224311,
+   "sha256": "1213ec8a41d8c5fc0e20fb4554e33620596e285f93969c0d99f288d25db48f0b"
+  },
+  {
+   "path": "textures/T_LaserRifle_Barrel_BaseColor.png",
+   "bytes": 12032045,
+   "sha256": "b7b73e53371b9de79b6a22d3d5982b461dda41dfdec5d539e6545bb227a66037"
+  },
+  {
+   "path": "textures/T_LaserRifle_Barrel_Emissive.png",
+   "bytes": 2327540,
+   "sha256": "e28d030925a6f2a1d4f6d3df8e718b80aa667df75d5916095b6d94de042494c6"
+  },
+  {
+   "path": "textures/T_LaserRifle_Barrel_Height.png",
+   "bytes": 16447561,
+   "sha256": "ed345b2781c89db522b6a071fbc07a83ded9c202f571cfd1a5940fa15da1950f"
+  },
+  {
+   "path": "textures/T_LaserRifle_Barrel_Normal.png",
+   "bytes": 16119079,
+   "sha256": "2ce9c39eccfad57f6c48c786cd9247840afcd98236112a4a90b54a6e71db0d98"
+  },
+  {
+   "path": "textures/T_LaserRifle_Barrel_ORM.png",
+   "bytes": 13151569,
+   "sha256": "45ccd7a62f4310fc978a31777ad693eef6749bff311bd3cd76ee84984332b9c3"
+  },
+  {
+   "path": "textures/T_LaserRifle_Receiver_BaseColor.png",
+   "bytes": 12250783,
+   "sha256": "39053137e6554d4ea9ca07a40fbad32b412678efe9b22a154afe9c699662edb3"
+  },
+  {
+   "path": "textures/T_LaserRifle_Receiver_Emissive.png",
+   "bytes": 890334,
+   "sha256": "935b49f20ec5d3053597ad4c9480cff02acb513f1bfdb12eea3f90d238dce5b8"
+  },
+  {
+   "path": "textures/T_LaserRifle_Receiver_Height.png",
+   "bytes": 16204721,
+   "sha256": "9af99271ac3ba12898597217433b227068c30eaa9c345c621f3d175b8916673a"
+  },
+  {
+   "path": "textures/T_LaserRifle_Receiver_Normal.png",
+   "bytes": 16193713,
+   "sha256": "8e2fc8542377202198dc820f1af4564713293d4003f8480dac8ed7906c3f74fe"
+  },
+  {
+   "path": "textures/T_LaserRifle_Receiver_ORM.png",
+   "bytes": 12766699,
+   "sha256": "6d5c0c94a560e25404249ff2868d7d8c15f580b42bf080fb563eeda59280114e"
+  }
+ ]
+}

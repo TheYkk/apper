@@ -1,0 +1,427 @@
+{
+ "name": "fire_hydrant",
+ "digest": "c0f3423522616d119a54f85b0aff394ea9e10e618ddb58f3504e38d7245c5924",
+ "total_bytes": 225879979,
+ "files": [
+  {
+   "path": "SM_FireHydrant.glb",
+   "bytes": 14320736,
+   "sha256": "528fbb7f242a27ad43fbcb35e0541f6c5721b83ed269053035176fc0df710a36"
+  },
+  {
+   "path": "SM_FireHydrant_LOD0.fbx",
+   "bytes": 3109516,
+   "sha256": "d92a3404e57106a2968b21dcd0fbf320e421a02cd730da8651e07efc0a0d4641"
+  },
+  {
+   "path": "SM_FireHydrant_LOD1.fbx",
+   "bytes": 1925500,
+   "sha256": "d01adab0e0b68ab228f95ba1185e64649ed453243db55f56a02ef9e150c4bdc8"
+  },
+  {
+   "path": "SM_FireHydrant_LOD2.fbx",
+   "bytes": 1087276,
+   "sha256": "34787ce370a4754596eb170857418b805aa3c8989cb7e8cc80755ea7db6da999"
+  },
+  {
+   "path": "painter/SM_FireHydrant_low.fbx",
+   "bytes": 3109516,
+   "sha256": "d92a3404e57106a2968b21dcd0fbf320e421a02cd730da8651e07efc0a0d4641"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_aggregate.png",
+   "bytes": 432492,
+   "sha256": "ce4f5b7081f276a73e12cfffe721057a134b840fb66c3a48c58d7131730d6110"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_algae.png",
+   "bytes": 177085,
+   "sha256": "3c315b54f28aa07982fe4f9321afd2241996dd4b39f2384ad0a9192e2bf704c7"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_bare_iron.png",
+   "bytes": 281824,
+   "sha256": "676222d14c4a9c5772f282110cdacc9005d319216b101168ebf9f43969397d39"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_chip_rust.png",
+   "bytes": 354697,
+   "sha256": "afae260eb3f2abe2800ee7784992c4206b3298d5c90be88c18fa55f0f9208e0d"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_coat_1.png",
+   "bytes": 316005,
+   "sha256": "d9c2625cb88422b545823ae8bbb6b7c4a2ccc9cec820cb50052a638f708d3e7d"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_coat_2.png",
+   "bytes": 302856,
+   "sha256": "0f4714e2c5568b0a5c90b0cdb85095b437fe73b0d4e43719bfd556f1878a204c"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_coat_3.png",
+   "bytes": 279249,
+   "sha256": "2a3f27433f649161d382f53588ad5790e10604b0aa76ca2948562e4043f71029"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_cracks.png",
+   "bytes": 241032,
+   "sha256": "9d576b433b05091fd59f4a81858a687fb2fd4e435ac3a3bc8db39a7d08a4b906"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_decals.png",
+   "bytes": 87072,
+   "sha256": "dcfa332da05cd97e92383fbd13933855f2d550b2341769ce8f194ac697fd85e3"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_dust.png",
+   "bytes": 3416547,
+   "sha256": "836c6a43d6a0c38564f143e26a7912405fb609f7538a3d966f688a4714002703"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_enamel_cracks.png",
+   "bytes": 125879,
+   "sha256": "d5047de736dd81b833d647a79b6e36fd49a5a991badb33243f8c9ac13de517fa"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_grime.png",
+   "bytes": 3165472,
+   "sha256": "77fdd7aa647eca982604c48597944e7e31bf26deafd6cd5fdf77cc0a9eefe504"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_joint_rust.png",
+   "bytes": 79818,
+   "sha256": "5eeb59cbff8c8ca66fa2a6bf040d31be2e1252a8eabcfad0a1d76209d0ca2b97"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_mineral.png",
+   "bytes": 183102,
+   "sha256": "26372b635a2ad42dd1313a70db640a1612f7909d9d0bc294881b9bbd6ec6b978"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_moss.png",
+   "bytes": 1805673,
+   "sha256": "bac06ab6e85892b7e21d9f3064700a7b400217aa64c47bc8760c2e05123cfd2a"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_overpaint.png",
+   "bytes": 79050,
+   "sha256": "52a2006a6c099d3e36723aea5448f19720e1a659b9650f4615d2f7c4f0743e16"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_overspray.png",
+   "bytes": 150928,
+   "sha256": "bd58ee9ad541f68f5ca9a7d2537c544334b57ea56b799eb3cbce9865dd2a9695"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_paint_sags.png",
+   "bytes": 201576,
+   "sha256": "3a5f97eaa40b81d0339564422dea8b31047f4cc09c8ffab23cee08c0982d1e4a"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_rust.png",
+   "bytes": 966554,
+   "sha256": "3924ff3c591cabd90c75bbd63492fce274a602d585c47193ac8dac9600cd80ea"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_rust_bleed.png",
+   "bytes": 1057943,
+   "sha256": "d04a10f28bacda8c8b918cb939af28a7a6d1a68709e833790c52ed84eb997195"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_rust_halo.png",
+   "bytes": 336311,
+   "sha256": "ce283676b4b1ff1386c2975bb7940f766aa347dcf05eae6991ca2362e1ffa960"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_rust_runs.png",
+   "bytes": 258348,
+   "sha256": "d491088bdc1ceb1eba8aff8f8c5a5523c3fd76edb9a930fedaf9d94222830ad4"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_scratches.png",
+   "bytes": 164443,
+   "sha256": "03fafe078ee74bd61a0bada1f0dc08302bd35b617146ecd613006d9f8a03eba1"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_splash_dirt.png",
+   "bytes": 137713,
+   "sha256": "91dfdf8b925def0e47e4f6ffd9c0b3c6b5bb8ea61543320ffc9b31a41d1c3464"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_verdigris.png",
+   "bytes": 93587,
+   "sha256": "5222a20f230979d99df36c385ceba105ec6ff5042c1e8ec0a969ad555a7128a8"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_water_runs.png",
+   "bytes": 125187,
+   "sha256": "cee2d9a487c2c39df0f194ff377e376fd63411c51f436827833e95e9fb13e5ae"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Base_wrench_polish.png",
+   "bytes": 194807,
+   "sha256": "bfc02ada5dcfea3cdb031a602e58134ced37dcfe6a7a287c1a2392df8dcd63e8"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_aggregate.png",
+   "bytes": 79050,
+   "sha256": "e3b0d5523e244b87a23aeaf1e3d1e233c85574182f801dc871732aa81b72f543"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_algae.png",
+   "bytes": 606590,
+   "sha256": "ed065ca79b70e3479d4ef2de8226371c2a9c3c8d578c2d4b8ad4a98c25146da1"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_bare_iron.png",
+   "bytes": 534538,
+   "sha256": "d1f7a24e71245519e306c8d9213a10a9e3e36c3b85b8046198c5d9704c4c350d"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_chip_rust.png",
+   "bytes": 665586,
+   "sha256": "f8702b892eb522a2e9c52c3ca3568ccd4a5731d97f5b24f88256ad2c0abd188a"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_coat_1.png",
+   "bytes": 787362,
+   "sha256": "731718a5e8973c1bf4139da2d12758f59e8e31022ff89fda2adc790205a33e91"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_coat_2.png",
+   "bytes": 672610,
+   "sha256": "fa900fc4201fc678b6e6f22c858eecbf0bbed9aaa272c94ad9485a4d8a2b258c"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_coat_3.png",
+   "bytes": 559189,
+   "sha256": "6538f8dc0c0e78e8dafaa40cbc1e6c996b64e478ab37b2a8fc75395329987c69"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_cracks.png",
+   "bytes": 79050,
+   "sha256": "49dce65adc9142f6d70b21ec7a10af77366006ddc5b5527f9b3fdd39821cffb4"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_decals.png",
+   "bytes": 92894,
+   "sha256": "ebe13f94f8e43a344d081ae6d42075a1c3e3de931265675056d797f5a105f183"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_dust.png",
+   "bytes": 3775648,
+   "sha256": "097e536d4eb981432fcb9351c95d05a0717ba16a7398100d263cdc156d530a24"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_enamel_cracks.png",
+   "bytes": 376133,
+   "sha256": "0ce97aa8c2cf5564a29d6b15d4d6b3676f54c8700ed863a11188f1622278326c"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_grime.png",
+   "bytes": 2494553,
+   "sha256": "2062e1ec32e825a0223a012d21707de8f4bb3030202dcc1d9514fb9e4f563c71"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_joint_rust.png",
+   "bytes": 371611,
+   "sha256": "e787ef8b3555730df0d59f541d8b2880592a90d75ee371d52c9f30fdf198a5d7"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_mineral.png",
+   "bytes": 497386,
+   "sha256": "5b4a479eb889bd475c7420e4aa0ec1f317e3d2c4aeb94aa8cfa3a9c8aa6d356d"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_moss.png",
+   "bytes": 699967,
+   "sha256": "5929762faedfb2c48fbc67defa5759bae910efb7b684de86991ef387fbe626cc"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_overpaint.png",
+   "bytes": 116186,
+   "sha256": "130c64bad79dcdbdcef4fd9ceede5bea0f2b6ec16285bd8856a6eced378e954f"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_overspray.png",
+   "bytes": 79050,
+   "sha256": "4f6cbe67383757577e06388c4f4857185376c18c9a5c0aacc28304e4fa0f2a3f"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_paint_sags.png",
+   "bytes": 1130768,
+   "sha256": "1644726131887849b60d3c547b0da182e8c51cf621bc4b19435d104f6cf994cb"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_rust.png",
+   "bytes": 79050,
+   "sha256": "3036ae1716866c86c7b4581093d2f53fbde390911d013368878bcf30e8893717"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_rust_bleed.png",
+   "bytes": 1649153,
+   "sha256": "a6567661dbf49f855b004175330ca522ca99848bce57dbbed3001907dbc02da5"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_rust_halo.png",
+   "bytes": 1246523,
+   "sha256": "16737f4529051ff788d236bd02862c850d8e5136a61b1446730a5ee739b74f58"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_rust_runs.png",
+   "bytes": 1393666,
+   "sha256": "f06f2b37ba38f1d7143b1ce5442640588958a1c74c5c71525f5c6d66b5ed0092"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_scratches.png",
+   "bytes": 726989,
+   "sha256": "f0f91eb4de3e660de9e8a6cb1b35d36fd15630b445da4212c992e9a153d44acc"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_splash_dirt.png",
+   "bytes": 805937,
+   "sha256": "60be5e8bfa39c4bb6b8aa1b1625d78f8b20e33fb916ddc9e0330709f25717605"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_verdigris.png",
+   "bytes": 125017,
+   "sha256": "98a4db249df8239868fcb314d0383443b06552e5c2f02a05db19defbd4444b23"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_water_runs.png",
+   "bytes": 918787,
+   "sha256": "04ac44ce0fedcc75886d9f12e8dd17026b5c1dd6a777e2b9e9d1e6daaf835d30"
+  },
+  {
+   "path": "painter/layer_masks/FireHydrant_Main_wrench_polish.png",
+   "bytes": 114263,
+   "sha256": "638fc84df1d7ad422e1f4b95e188ef4504f4f22e482460072067c861b1cbe4d1"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 3721300,
+   "sha256": "91ea1283786be9996a6105fb7f54efe91ea2a1d2ba44e1c16efd006052dbfccb"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 4390716,
+   "sha256": "07bc989505282571d95d267cd3a866b5b67787fc23839c4c96ee23f130bf16e0"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 364193,
+   "sha256": "b160352af8037a7270c21fe594cc12cb2ea7957347337ccb1ef8172264d1a69a"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 7368335,
+   "sha256": "0617ca187d77a60dba18922cf1732c4ab378d3aa7d1c9d97ac516ee6482f5da4"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 1993699,
+   "sha256": "c7861a7dbd269a98306879d6507708d8102a396c530188f0065240c7f08b2037"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 3655563,
+   "sha256": "3f745ced85b7b2bd9fbadb43f9215536199ffe9bb845e700b962f309fe4cc19c"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 4416549,
+   "sha256": "b8200306ee6e8702a9dcb0e72caaebf5fd1bbbaa2bfddfba478813abd772a66c"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 5774966,
+   "sha256": "af7586d72c1ac4570b30bf9fe38034e398b2aa829a9833a400b21fb183d9e2dc"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 346589,
+   "sha256": "806b8a942e310855f2c3e8b4d5c4af0b9b366f7038b60f1e47de37ef82b7c360"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 9182707,
+   "sha256": "920a9842358476295c06444ea73b4c325e25695176db5c684f8ea60c6c66d4b5"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 2943900,
+   "sha256": "69ae3f33e74ccc2c6003831a5e72b443d09bbf3ee620677d2c19bf9a69f1e7fd"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 4557065,
+   "sha256": "855712a7a7dd78cd01d170e54b4c048585ad165fa30553a1145ba88d8230c7d1"
+  },
+  {
+   "path": "renders/close_back.png",
+   "bytes": 1605142,
+   "sha256": "7d229b984257c5f98a1eed548efb816980242d4d5ab5a4f0bb4a2b99101a51e5"
+  },
+  {
+   "path": "renders/close_base.png",
+   "bytes": 1832964,
+   "sha256": "34e13c950409e9a9030dc218d0b9acb9cf96994978e3ea9e5c614b382c4d1d1a"
+  },
+  {
+   "path": "renders/close_bonnet.png",
+   "bytes": 1448228,
+   "sha256": "a789d4cedba022b37f8a330289d0d8221dcaf3e1eb2e96b724a806f0a86e18dc"
+  },
+  {
+   "path": "renders/close_front.png",
+   "bytes": 1706101,
+   "sha256": "936244770ac1e3489f2e5b16e864a52b388ad13785008a4c8a5439cec2e75b3e"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2511106,
+   "sha256": "61457711bf2b78251648184ccbd84b5eec8e4f047e972a7182088fbaf8b045d8"
+  },
+  {
+   "path": "textures/T_FireHydrant_Base_BaseColor.png",
+   "bytes": 12393747,
+   "sha256": "e09249d195a081f8fc84a3fb64dc2116eefe9eabc29ac54942613ac8678b4c6c"
+  },
+  {
+   "path": "textures/T_FireHydrant_Base_Height.png",
+   "bytes": 11813365,
+   "sha256": "73422d97a9ea1117c3bf788c592e0fec154f1a915a1d23fde282b64b1d0cbe7f"
+  },
+  {
+   "path": "textures/T_FireHydrant_Base_Normal.png",
+   "bytes": 16921467,
+   "sha256": "192c8ed3feae635fcae96ecbcc55a3711f95e63537533de9462cbc57dc1c2fb9"
+  },
+  {
+   "path": "textures/T_FireHydrant_Base_ORM.png",
+   "bytes": 10562845,
+   "sha256": "c54d29af8e4b3e096401ad6453435cdeaa9e98916e96e73c2f670551638c0820"
+  },
+  {
+   "path": "textures/T_FireHydrant_Main_BaseColor.png",
+   "bytes": 12387183,
+   "sha256": "4c8c529a3d02e9e1d2fd04d69f2ba1bddf9274de2b08642d746859ba51521ad2"
+  },
+  {
+   "path": "textures/T_FireHydrant_Main_Height.png",
+   "bytes": 13589830,
+   "sha256": "20ea3525e84f52e9af98f031be7eba12b1ce40d884e39d3694fc5745822e7731"
+  },
+  {
+   "path": "textures/T_FireHydrant_Main_Normal.png",
+   "bytes": 17856747,
+   "sha256": "1b9219888728f59b4aad8ef0cf4bdb33c449c42b224ad0a84c1f6f5317d18018"
+  },
+  {
+   "path": "textures/T_FireHydrant_Main_ORM.png",
+   "bytes": 13290322,
+   "sha256": "131437d1119b658c082b42c1419816a541dc763c905fdcd57d67b6610de8b3a5"
+  }
+ ]
+}

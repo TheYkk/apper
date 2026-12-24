@@ -1,0 +1,3 @@
+{"sets":{"glass":"^(bottle_|disp_tube|floor_puddle)","body":"^(cab_|side_|door_|back_|coil|comp|drier|thermo|rocker|drain|cord|plug|feet)","parts":".*"},
+"uv_scale":{"cab_shell":0.95,"(back_panel|comp_shelf)":0.5,"(comp_bay|door_handle_dark)":0.1,"back_(rating|warn)":1.5,"door_(notice|sticker|tape)":1.8,"(coil_wires|cord)":0.6,"bottle_surface":0.5,"floor_puddle":0.5,"disp_tube":0.6,"(ind_|hot_|cold_)":1.6,"(alcove|tray_box|tray_water)":0.6,"stack_cup":0.7,"bottle_bubble":0.4},
+"pack":"compact","bevel_radius":0.0009,"edge_radius":0.0025,"ao_dist":0.10,"cav_dist":0.009,"margin":0.0008,"split":true,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

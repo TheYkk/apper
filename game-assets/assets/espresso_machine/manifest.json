@@ -1,0 +1,427 @@
+{
+ "name": "espresso_machine",
+ "digest": "570baa6c23ce01c09787d9cb09dc5bc279ccfb3a132bf906f867b60d1cb3476b",
+ "total_bytes": 189726650,
+ "files": [
+  {
+   "path": "SM_EspressoMachine.glb",
+   "bytes": 11039900,
+   "sha256": "bbadafd5792ca55f5dcb6f814160ee18c39975280834c054581fbb0dda14282f"
+  },
+  {
+   "path": "SM_EspressoMachine_LOD0.fbx",
+   "bytes": 2912892,
+   "sha256": "f4275e7414d2c4b2eda941f2998bc10c902a67d32df6983b674128c383018150"
+  },
+  {
+   "path": "SM_EspressoMachine_LOD1.fbx",
+   "bytes": 1776412,
+   "sha256": "0b3d26741a34efd9ed7dc902961bf2bdce81a30026daf657041b2925cd8e6d72"
+  },
+  {
+   "path": "SM_EspressoMachine_LOD2.fbx",
+   "bytes": 1017308,
+   "sha256": "fba1fd212be696b99ae626512da615ba8b14a77dafca2d6cd6fb93303b456bcb"
+  },
+  {
+   "path": "painter/SM_EspressoMachine_low.fbx",
+   "bytes": 2912892,
+   "sha256": "f4275e7414d2c4b2eda941f2998bc10c902a67d32df6983b674128c383018150"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_chip_metal.png",
+   "bytes": 217367,
+   "sha256": "6ffd8f06e8ba648505962c7484e13edbc02709252dae9d83c5416c2655586d56"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_chip_primer.png",
+   "bytes": 206740,
+   "sha256": "386f7ca0406c5c1a310b9b98fb496aa2b34eafe0fdd3e7d266ddd9d57409245c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_chip_rust.png",
+   "bytes": 357752,
+   "sha256": "4729a0ab2ced2625ff7fc7580a765219888bf79ac05660654142629caf5a1392"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_drops.png",
+   "bytes": 220813,
+   "sha256": "882182162a610f5ee97a74775d7606730590c265a1d2aeef5304eab7d8eb52cb"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_film.png",
+   "bytes": 253239,
+   "sha256": "1e652a5973f3d7b642e85ba95a3478c3293e85d6c6d3f9ab0274f385fc8f4649"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_grounds.png",
+   "bytes": 179352,
+   "sha256": "7dc59836934e189462ffa5e89c3626cc4282e4838e5118eee716de337b224b79"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_pool.png",
+   "bytes": 145678,
+   "sha256": "81673ec52929c3520bc4a38ef574c8b9d78f853a43af529ae95437fdccf2f149"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_runs.png",
+   "bytes": 100164,
+   "sha256": "c4831ebd7a2be8e5d3b44e62fb09e081d15eea1dd5fa36fa16f666364c9fbc94"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_coffee_splatter.png",
+   "bytes": 139122,
+   "sha256": "71dbea93a341abc608aaadcf9f19460671e16fb4a4a6bf874f2305eb2300c42b"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_crazing.png",
+   "bytes": 224973,
+   "sha256": "9c3e0d01d140e7fc27b6217012f53d7d9d2e657c28fde900f954bc937026ecfd"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_decals.png",
+   "bytes": 84592,
+   "sha256": "5ebb3c25b3eed04c0ee7624c68f5caa950ecdcae8040e8d465c3a8e8f5167132"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_dust.png",
+   "bytes": 2920714,
+   "sha256": "e4be1d74a6dc0057d50486d96e4c2547f98ee55b942d07a9f98713a12796b84f"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_edge_polish.png",
+   "bytes": 744228,
+   "sha256": "e48e4df984765e7ce9aa0b7f4c1f3ce0c78287e55a6e6b4ae7005e1e630fa96c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_gold_script.png",
+   "bytes": 91322,
+   "sha256": "9e50120db36af93f523c14a181f8afda903bbc991ba534a16bd20812bb0c34a1"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_grime.png",
+   "bytes": 2609816,
+   "sha256": "03cb646f545abbc49d2a42701e7f66d0b44f0cf99764a4be2910643c207a5aa6"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_hand_grease.png",
+   "bytes": 79050,
+   "sha256": "531c487cf3082f64e97cadd95a4c8d50d018517b673ee17577ad1aa9400bb2d6"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_limescale.png",
+   "bytes": 570364,
+   "sha256": "a5cd3dd3764f3c42542638de844c4092cb40f0f8ee19f898f763845e1771b3c3"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_milk_dried.png",
+   "bytes": 122652,
+   "sha256": "605d85b5c0cd54a1bb7ed7e34c20c36c9b798adc7b5f7f6e76857cf9fb987a09"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_pinstripe.png",
+   "bytes": 84662,
+   "sha256": "ddfc71b26c7e6f0ea85b0b471d5f38424d226b42f6b161b28ab0b5af26ed5c46"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_rust.png",
+   "bytes": 82773,
+   "sha256": "f507b3f67899197e7a34b1aa8bafd977b7cdc953c7112055db1b0aca3c77a2f8"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_rust_runs.png",
+   "bytes": 80414,
+   "sha256": "3c34a09e762ce160fc0fcc3c3c5f8364a796de8b4c3152cd9f7ea804f60b6678"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_rust_stain.png",
+   "bytes": 159704,
+   "sha256": "6ec4ad70e4e677540fdc24079c2165ff0a38d6aba84feeac7803b36130233016"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_scratches.png",
+   "bytes": 1701057,
+   "sha256": "c7fd20a2992c4eca3dd972417a1ee77486a48941ade07b74a2fc244d33b91646"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_tarnish.png",
+   "bytes": 85362,
+   "sha256": "9891f5b29f2bd3cdbc7e43524d86ca724d60e699a3ed83aa71115882cd1b38a6"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_verdigris.png",
+   "bytes": 82658,
+   "sha256": "55152cb5fb944a37a1151d2fdeef05fea1ff6733c05290544153ac5106c74ced"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Body_water_rings.png",
+   "bytes": 145601,
+   "sha256": "24c4502ac00e05292c987e251a4e67f3b7c617400dbce82975eec3bb364aedee"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_badge_engraving.png",
+   "bytes": 104442,
+   "sha256": "37a313ce85365bc961bb3ca87576c40b07270b51224b23322fa0fd2e82831cf8"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_burnt_oil.png",
+   "bytes": 255489,
+   "sha256": "db0da82ad8623cbd8404df188c85f9ea025d077467c3043e6c67006ccad46a4c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_chip_metal.png",
+   "bytes": 79050,
+   "sha256": "f537b2e4cd9390357c937b184012ec56bef9264438529904bcae7708953d2a4e"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_chip_primer.png",
+   "bytes": 79050,
+   "sha256": "9ea558fcb830f1d66c9e8b0c7753c804ae819d74ab6dd177f9c578c59c86ab5f"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_chip_rust.png",
+   "bytes": 79050,
+   "sha256": "d68893efec6898509c54b3853253ef345ebea9f6c5d84f9693dadbc3f261ade5"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_coffee_drips.png",
+   "bytes": 88928,
+   "sha256": "88d8021194cd22379ea722e171c36a275a4c10b33b83ab5cb45bce88d11a17c9"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_coffee_drops.png",
+   "bytes": 90568,
+   "sha256": "b4ef3255d2ab50d784db96b1d4319f634bf22c6bc46014f25c4b273cb9377345"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_coffee_grounds.png",
+   "bytes": 102709,
+   "sha256": "706524478791a44dbc00dc456dd855d3bc1ea26c2e6ca6d0763d3ff354c532b3"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_coffee_stain.png",
+   "bytes": 164232,
+   "sha256": "7973b166cb817f2c52a69cda2091a8debce97c02432397adf81f80b7962dba4c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_coffee_varnish.png",
+   "bytes": 332400,
+   "sha256": "5837c9a5916f798e5da5dda14b030a1a07d4e3e981c6e50d0c838fc68edd797f"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_crazing.png",
+   "bytes": 79050,
+   "sha256": "167c87c454acc14d2d1bc38894858f5452a8488c54023b5c36e43864887fbebf"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_decals.png",
+   "bytes": 402719,
+   "sha256": "74e5508469ac79030270c810357c8b40ecdaa4142e2ea8fae79b7291e03ca099"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_dust.png",
+   "bytes": 1791995,
+   "sha256": "339d8bb906d09696753846ac25e972b0304affb70f95fda5cf3a9d0bbd99d571"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_edge_polish.png",
+   "bytes": 1576091,
+   "sha256": "d3dc4301833792f91a945715b9637ed99155aaf0aae708d66396a604fa298810"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_grime.png",
+   "bytes": 2302786,
+   "sha256": "22da749dd7764563fcb7017c8e64933e1c989a5de48f2d85961f9eb90031025d"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_hand_grease.png",
+   "bytes": 183455,
+   "sha256": "07dfd42d926261ac45d9bec06a69130275830caf9225b7dd6afd7f05eace7eec"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_limescale.png",
+   "bytes": 167632,
+   "sha256": "d53105dd50fe1647ea2c03223e631af86ecbf121d95f72b62d97a592b7bc2c4d"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_milk_burnt.png",
+   "bytes": 94199,
+   "sha256": "93ac73fd31d1eb8e5acaaea89a26ff101dd092b8f5a615bffd6ddb046de00243"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_milk_crust.png",
+   "bytes": 107549,
+   "sha256": "e0b6b725e36ceb54b528597b3cf00ea6e4ce2ddfdc353b3236f1831989b8e95c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_milk_drips.png",
+   "bytes": 83650,
+   "sha256": "d963fb15290c1bda5a56466461136617498213ae310e979919b9f7ecdb6dd53c"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_milk_film.png",
+   "bytes": 83513,
+   "sha256": "4697c077f67703f47c944749c7e74e877663992fbecca62176f630a988aa0d37"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_rust.png",
+   "bytes": 202841,
+   "sha256": "c5e3af61e7a5e623cf182d91c613fd1e9fdacdf9bd5f0ef409f94b331d35ea52"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_rust_stain.png",
+   "bytes": 79050,
+   "sha256": "03b2396ac5c1b602c3fcdc6c4a24afa4e86cce5f84415d312c1824bf652dd51f"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_scratches.png",
+   "bytes": 823376,
+   "sha256": "649964d6de785bc6582d1be79588a9688a8cf23b7888971529a4b8fb2ed37b25"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_tarnish.png",
+   "bytes": 443355,
+   "sha256": "0b72dc7c38a9156f63706bd33e2a4cfb6450cf033850e72f6b18ccb512f4b2cc"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_towel_stains.png",
+   "bytes": 259354,
+   "sha256": "0160d84bfa3a044fb12e5760963b4e3478ff466eb4aa675f2274d63f5614ff8f"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_verdigris.png",
+   "bytes": 293394,
+   "sha256": "94110a3fdc83d57d2bb85bd7ef4e6bf0fbe0abbbc3ba35533869e2e276b02916"
+  },
+  {
+   "path": "painter/layer_masks/EspressoMachine_Parts_water_marks.png",
+   "bytes": 219045,
+   "sha256": "93c31739bb2f2e19f2a8f18b13fd289345f1772effb52989d6ccf942e6a0f895"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 2889485,
+   "sha256": "5b1e61a778e76caa02bc346bc0e5a75938a992ad3f5ac32bd777b11c11ebf9b4"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 3326150,
+   "sha256": "039c42df0120991e20f849b237513f8b8627b9ac30dc36a1b9373bf2634f16af"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 302195,
+   "sha256": "52bb1ece573e1356a4607c3fcb5c1caa318a160768c74f9472fc8f06a9c2c20d"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 6677601,
+   "sha256": "d1e1ea97004ecc61bafb12d4fb71712d126a127a45139e95f363540e59cf89ad"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 967075,
+   "sha256": "1c435879fd1c1081f001c226c470ad56766eadddd4cfed401c96c9aa27425a39"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 631624,
+   "sha256": "2a6c24890ab4698bc519ed31307a20fe74b1f894465a9b4dc96737fad4c7af00"
+  },
+  {
+   "path": "painter/mesh_maps/parts_ambient_occlusion.png",
+   "bytes": 3703858,
+   "sha256": "f81696fcf33370eb38714a491355bf332c224657bebd511ed98848a98ec24186"
+  },
+  {
+   "path": "painter/mesh_maps/parts_curvature.png",
+   "bytes": 5434381,
+   "sha256": "29f1cbb2777240975aa18a112cceaf82d681128d96d3dbdda3f2b42f51d98dea"
+  },
+  {
+   "path": "painter/mesh_maps/parts_id.png",
+   "bytes": 374548,
+   "sha256": "2121c0deb5d928b179df1766c95c6da7c9ffb70fc8f5dd88f634183f3d9dcbcd"
+  },
+  {
+   "path": "painter/mesh_maps/parts_normal_base.png",
+   "bytes": 8927090,
+   "sha256": "edb819ad59f45bb146cf34e17cb528d2f9b724b2c2eb12ba72f8bad5b11bf30c"
+  },
+  {
+   "path": "painter/mesh_maps/parts_position.png",
+   "bytes": 2962686,
+   "sha256": "a4188f9b0058bc4a4bb5852fd76d4cda0362e659f3de0908d1882bfb737da058"
+  },
+  {
+   "path": "painter/mesh_maps/parts_world_space_normals.png",
+   "bytes": 5443092,
+   "sha256": "458c2e24e19b6afe09ed74b776ac94556ceea29c2f3c13377e4bcc1c41a69347"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1496876,
+   "sha256": "ffcf07457fa62447f5dc28c04f9bd00cc4f0cddc16ac9212fa8fe979de8053e3"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1544687,
+   "sha256": "42bcbc11882d3071e5c1d15412218fde6fbc1a96359ff6eb02dece159e69aaf7"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1506285,
+   "sha256": "e7c36a8f66f5b953247f504ae7d82404bddd4c2ba0f1968503893bbed431f932"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1918297,
+   "sha256": "421b57f13c8a5f2ca00f8c146103175b4dc0dbb37abeab73fd1cd7ab30a61b78"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Body_BaseColor.png",
+   "bytes": 10284513,
+   "sha256": "bfe2f7ae14446ee499a65ffd60bfa1a79980a44c58416de86ef386a9f3549e59"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Body_Height.png",
+   "bytes": 15871951,
+   "sha256": "6f0adc2d58368b8c950e5502368d8a98ced8d5cca8b9e1eddd7fc1e4fbe6d8c4"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Body_Normal.png",
+   "bytes": 12331680,
+   "sha256": "db954ba0e84e19667ec664d83cb28cf83ee2f7b2d05a75a0ed687b3de0cdaaf7"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Body_ORM.png",
+   "bytes": 14008187,
+   "sha256": "869da8e2f155bc96f2efa040c5267550ca72f0acf599da69db0d51cdcbc19555"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Parts_BaseColor.png",
+   "bytes": 8950204,
+   "sha256": "53a1aa3a2394d355a10b6679ad90fc49e155581af5d098c28d33759ba6e15d7f"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Parts_Emissive.png",
+   "bytes": 226844,
+   "sha256": "8410abc1cfb366cbe5eb7a220ad922c8eb5877c58a54fe37fffafb31260d82c2"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Parts_Height.png",
+   "bytes": 13697869,
+   "sha256": "7935ca30b8564166480c5da1b3672d1a1903578ac8f1ecda4aaedfa25421da1c"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Parts_Normal.png",
+   "bytes": 12463057,
+   "sha256": "d46fd397e89e2f403c5c2f758a5ac44fd6b3c015ad889b36d93ef00278e3e644"
+  },
+  {
+   "path": "textures/T_EspressoMachine_Parts_ORM.png",
+   "bytes": 11867870,
+   "sha256": "09260eaa8b77120a786d9f473de688b56005cd94e7071d8c49a3197d2b48d3d5"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "name": "cryo_pod",
+ "digest": "9adcc918ca16c0844125406b39fa98b53b7edaacda3bb78030ededd6eb3c09e8",
+ "total_bytes": 254955416,
+ "files": [
+  {
+   "path": "SM_CryoPod.glb",
+   "bytes": 16859192,
+   "sha256": "f57db21cbbc6a03298510d0754bae1b34525bba458a279d78c77fc13e9d39667"
+  },
+  {
+   "path": "SM_CryoPod_LOD0.fbx",
+   "bytes": 2416828,
+   "sha256": "c7d7b179f400537a527aa4ac46c2899d7b7d5deace2b94c52090a3537ce9d295"
+  },
+  {
+   "path": "SM_CryoPod_LOD1.fbx",
+   "bytes": 1472940,
+   "sha256": "49ce16372acd8a8cd500f23e45e0526b898010b71bdde0e20cfe7014d00a54aa"
+  },
+  {
+   "path": "SM_CryoPod_LOD2.fbx",
+   "bytes": 890972,
+   "sha256": "902b1d5f3f5df8e2efed5d37294ae986d99e5201d0922cb9604b562960a78d7f"
+  },
+  {
+   "path": "painter/SM_CryoPod_low.fbx",
+   "bytes": 2416828,
+   "sha256": "c7d7b179f400537a527aa4ac46c2899d7b7d5deace2b94c52090a3537ce9d295"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_chip_metal.png",
+   "bytes": 364988,
+   "sha256": "3ff10424811db16922528a99b173b2a78e488ca74b295dee0fefb86944deebc6"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_chip_primer.png",
+   "bytes": 410832,
+   "sha256": "12e22bc5c32948bc62760de953f31ebecec158865422be8f783b7e248dfd3c84"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_chip_rust.png",
+   "bytes": 362856,
+   "sha256": "872fada0ba96d52f3b833685b90032f69715c65c58bd35ce77dcdddef333ad45"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_decals.png",
+   "bytes": 129089,
+   "sha256": "a3d47cb76837551e0ca73b828978535ee22a3f04a68584a8405073345a611d6e"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_dust.png",
+   "bytes": 4350469,
+   "sha256": "24b46831e3959d9da94895869f63754bcd8cddffc27b7f7870890dabd023a8c3"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_edge_polish.png",
+   "bytes": 2128065,
+   "sha256": "d86b098e1fcbb471340d0711b68caedf153c67c483a2b4496daab941005b103b"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_frost.png",
+   "bytes": 509969,
+   "sha256": "1301a3b1bb50ade7131d2f5499694729ef0023cdc9f9406380b5125119f4767b"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_grime.png",
+   "bytes": 4891791,
+   "sha256": "a4db1a91ac272b5c7ae06abf7cbbed87e0f16da915d4c885c55dea2e9b5d2dd9"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_oil.png",
+   "bytes": 137180,
+   "sha256": "f1cfe2c83b93c80437921039b7e95c3ce1c1fecfbfd5fd0c8253ee9d70a8585e"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_panel_lines.png",
+   "bytes": 102354,
+   "sha256": "4ca579da801b3ecbcb2c74d8bcb7a2a4f346d5113b74a50006471d9bf3ab7dcb"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_rust.png",
+   "bytes": 314553,
+   "sha256": "6be008f01d4e57ed889794fd0552d861501967826e2c3d7bcaa8d420e3efd741"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_rust_runs.png",
+   "bytes": 1053564,
+   "sha256": "c45201b0bd4284a50f70538e48684152770b9c38016a0fddf76c2abc180f0225"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_rust_stain.png",
+   "bytes": 426445,
+   "sha256": "c6491be00488cc3eae4486452a6431a5efdd80202cc101faec87e2b03eb4f923"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_scratches.png",
+   "bytes": 2517720,
+   "sha256": "dbfb5b071a1773eeb53e48a3f7b784fc6fd97f3c0d50d0416a524e7c983ca006"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Base_water_runs.png",
+   "bytes": 1292143,
+   "sha256": "f7e5fa7447bd829440b0061b8b21106681e8c4ff01cc9aad62b95fc11decd81a"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Glass_frost.png",
+   "bytes": 1659109,
+   "sha256": "13785e66380b057d8a91b0d60b25b12748e0084f0f7dc4f89f071793b5db1abf"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Glass_scratches.png",
+   "bytes": 877476,
+   "sha256": "b7d7844ae012ec5e17ef1a07bb4ac928f6a117407e9ee55e57bb8fd4a620a8c4"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_chip_metal.png",
+   "bytes": 329290,
+   "sha256": "e6eca71e0b96970198798c931365f245f8b550f37fea9d7b47a56b9d12ee7191"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_chip_primer.png",
+   "bytes": 358098,
+   "sha256": "ab84c400409a4ad557b1197a7ddbeff59f8b7aa9c4e03cf58e49e4a6b9675a2a"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_chip_rust.png",
+   "bytes": 343902,
+   "sha256": "7f58a8b7635e6878f628a2fc40bc759813bad76d6af1e3a832ed3314803d6f1a"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_decals.png",
+   "bytes": 118445,
+   "sha256": "5a46a154fccf63572d914ea6e135cd3c2f98960abe2e532f89248c5fa6357d50"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_dust.png",
+   "bytes": 2765684,
+   "sha256": "fcb9d5252d41e38c79b3aaf0479223e28a44584a24451387e9602d228014ba65"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_edge_polish.png",
+   "bytes": 1720961,
+   "sha256": "6ef8c4d8032c813de78ead6b1d5e9cd3c13296b778719795a6e99c00f7605ba3"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_frost.png",
+   "bytes": 2427232,
+   "sha256": "4be11cb1c70d97697236849fc2cde6cdf293f5aaa5cfffee004b9a2e2d9a3c24"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_grime.png",
+   "bytes": 2798868,
+   "sha256": "943bb79147178780394994172c608b053c08fab15db790d5747ed8899465bcac"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_hand_grease.png",
+   "bytes": 175506,
+   "sha256": "74160c5fd758609f57ce535c61ec2c2f4b7dcba1293f1a6adc3f73ce6611c5cd"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_panel_lines.png",
+   "bytes": 113250,
+   "sha256": "912f4df4a09c61a62071e3cfc7d0bed58d0eae98e5fa4671593a66223fddeec3"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_rust.png",
+   "bytes": 213205,
+   "sha256": "102b5febb41bf79a560dd19300e1daaea6a0f277d333c31ec7150929728621db"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_rust_runs.png",
+   "bytes": 1496480,
+   "sha256": "e04ca8a5c5b0da87ce9c68b13f0fd0ae800213d15db03e0643c754ecc47517cf"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_rust_stain.png",
+   "bytes": 325102,
+   "sha256": "b61f307a959841fb6b91e4b1af63643b7895c9ac34c0f715fed42d25f637d28e"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_scratches.png",
+   "bytes": 1835875,
+   "sha256": "70031a6773878d86ca24e5b944633d09929ab3c13cdc0aca322d57bb66e0f11f"
+  },
+  {
+   "path": "painter/layer_masks/CryoPod_Pod_water_runs.png",
+   "bytes": 1719633,
+   "sha256": "e19c716d063be0002fd29a73c36f7a5dc4dacdc14072151cfe6deced37735942"
+  },
+  {
+   "path": "painter/mesh_maps/base_ambient_occlusion.png",
+   "bytes": 4432822,
+   "sha256": "f8dd403676f00fc933b22c6b5d4b38a1b2e6c0347e70af3876fc18415a6e8501"
+  },
+  {
+   "path": "painter/mesh_maps/base_curvature.png",
+   "bytes": 3811071,
+   "sha256": "6fa25ff9650405890b64cc0bfdbda85835dbc928f7249449d7da14f8fc15f843"
+  },
+  {
+   "path": "painter/mesh_maps/base_id.png",
+   "bytes": 363168,
+   "sha256": "1069929647c1fe008e686c51b714fc5e82a36769a08de07da9290df38aedcd96"
+  },
+  {
+   "path": "painter/mesh_maps/base_normal_base.png",
+   "bytes": 4972312,
+   "sha256": "b2eb8982c7d7a10e30e4cdfc30810362f4d5a41aaf4d91cb7ac84db5ca9f95fe"
+  },
+  {
+   "path": "painter/mesh_maps/base_position.png",
+   "bytes": 2079176,
+   "sha256": "f695b8b37a037fce72e06d9cd766a4ecb786bac6406cfd0f8fa67673523185b7"
+  },
+  {
+   "path": "painter/mesh_maps/base_world_space_normals.png",
+   "bytes": 1595904,
+   "sha256": "4047d7f2f0ee40d6d4c5f77fbbb03fcdbbc4535ef3449f5fbf9485eef11c5d73"
+  },
+  {
+   "path": "painter/mesh_maps/glass_ambient_occlusion.png",
+   "bytes": 2890909,
+   "sha256": "1db427525975afe7cbc2b72ca07363eeb6ea96f55638ef6541eac463072f149c"
+  },
+  {
+   "path": "painter/mesh_maps/glass_curvature.png",
+   "bytes": 1936691,
+   "sha256": "0cf1fa4873c120807c94db77adb040e1e39785abbe8cd9f7705279f9885df491"
+  },
+  {
+   "path": "painter/mesh_maps/glass_id.png",
+   "bytes": 235421,
+   "sha256": "6717ab0bb1a06c2cffc91c33b4a888846980a831b00e140ff9ec6e982038e69b"
+  },
+  {
+   "path": "painter/mesh_maps/glass_normal_base.png",
+   "bytes": 1895451,
+   "sha256": "7dcef73b5b9dc2ff9028b35a81f50b2ffaaddda7a5bdcc9b5162c84d4197c643"
+  },
+  {
+   "path": "painter/mesh_maps/glass_position.png",
+   "bytes": 1626360,
+   "sha256": "ed59e7582b23465ced105e31519159e52787b28efd73f3641e91e42c2680b781"
+  },
+  {
+   "path": "painter/mesh_maps/glass_world_space_normals.png",
+   "bytes": 743104,
+   "sha256": "17caab8effc966bf1a8162437ad22f5582518a4a86723961227162641af5b3ef"
+  },
+  {
+   "path": "painter/mesh_maps/pod_ambient_occlusion.png",
+   "bytes": 2888308,
+   "sha256": "02b537c9e853317d8c6719bc61c3c6e3c4b298ea6eb0c59f4e8b86b24a508b1d"
+  },
+  {
+   "path": "painter/mesh_maps/pod_curvature.png",
+   "bytes": 3939997,
+   "sha256": "6e6e1714c4b828716af814a83520a1d885852e277b2988f05bd3c8a913b5917d"
+  },
+  {
+   "path": "painter/mesh_maps/pod_id.png",
+   "bytes": 339778,
+   "sha256": "99caa0ac718db52bf5a607b269b99520fad35df0f5ca2ce82f9a605fa274f3e6"
+  },
+  {
+   "path": "painter/mesh_maps/pod_normal_base.png",
+   "bytes": 4949217,
+   "sha256": "c1c2b3e3e6d76d193471114a45fde4d5f6bcae115310e2b5577217fe2d6233b9"
+  },
+  {
+   "path": "painter/mesh_maps/pod_position.png",
+   "bytes": 2203360,
+   "sha256": "475c06daeee9a41e135b7b971b9ea3fa07c699717e46b8da3e3b08144abc8295"
+  },
+  {
+   "path": "painter/mesh_maps/pod_world_space_normals.png",
+   "bytes": 1651675,
+   "sha256": "af758173e3058ea1843dfcf66ec46ae4f17d3495b0e85721a0b8f8557a885b84"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 2144537,
+   "sha256": "1d2817a838f8f8b2587030e0a8cfa77a95803569cb251c3af0ba7d0e7560183e"
+  },
+  {
+   "path": "renders/chamber.png",
+   "bytes": 2483076,
+   "sha256": "8333b06e8d020c8eead173d84d66f3b0f360cca5cd4cc4cc1b7b4ffb8c3f1664"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2197067,
+   "sha256": "3dedbe13f6724d67ad40b9bcba59e5a38a3b071cd994b3af88f6d700c197734a"
+  },
+  {
+   "path": "renders/side.png",
+   "bytes": 2267535,
+   "sha256": "45658e5a4086c776e8a21c153dc001f4402b84b1b5b60fa8378925ce5245df4e"
+  },
+  {
+   "path": "renders/vitals.png",
+   "bytes": 2425345,
+   "sha256": "1d3a3c7398427aceef1abc34fd749db58d56bb51344f34be2a58a5dc6fb734b0"
+  },
+  {
+   "path": "textures/T_CryoPod_Base_BaseColor.png",
+   "bytes": 13922266,
+   "sha256": "92e1cc9e11623ffa92756abdefc1b734a717b54b9bc13dda1501c006766aa5cb"
+  },
+  {
+   "path": "textures/T_CryoPod_Base_Emissive.png",
+   "bytes": 314481,
+   "sha256": "d903fc20b1eac4a15f9a218f70ca191f66c487393df4e9648679adfed28f5918"
+  },
+  {
+   "path": "textures/T_CryoPod_Base_Height.png",
+   "bytes": 17250196,
+   "sha256": "164724f4df682e53f8125b15ecf489a9df2fa10a764fb1c1d184d1df005b5240"
+  },
+  {
+   "path": "textures/T_CryoPod_Base_Normal.png",
+   "bytes": 11671485,
+   "sha256": "4f2ff71e96faa151ab1082e4f58006870ec444aee91fdd02fb410930cfcb4455"
+  },
+  {
+   "path": "textures/T_CryoPod_Base_ORM.png",
+   "bytes": 15510074,
+   "sha256": "46d82660f9696276df6de730b3fa63e0d9104d01466e5fd48ba6ed3b22ef6b25"
+  },
+  {
+   "path": "textures/T_CryoPod_Glass_BaseColor.png",
+   "bytes": 5352607,
+   "sha256": "5d8d53f8195e90b8a60ccce61daa2564de2c99d636067448b87b5c57bbd3bd66"
+  },
+  {
+   "path": "textures/T_CryoPod_Glass_Height.png",
+   "bytes": 8759873,
+   "sha256": "c5bff034a1e91c1877e102705af1795828525b04c12dc2f17f9898152ac7a18f"
+  },
+  {
+   "path": "textures/T_CryoPod_Glass_Normal.png",
+   "bytes": 6679586,
+   "sha256": "563b884e726a4950bbed2e0e164b6e103f8005cad29297a63e033738b85d1e29"
+  },
+  {
+   "path": "textures/T_CryoPod_Glass_ORM.png",
+   "bytes": 8307244,
+   "sha256": "9b685b1ffe4266c66667a02b77b1781fae082ea79956d4b2fa8ed6421b2baba3"
+  },
+  {
+   "path": "textures/T_CryoPod_Glass_Opacity.png",
+   "bytes": 2276126,
+   "sha256": "bd1070cdcdb05310c853805307b1e2618b25667fb7d87d04bc5ce2e38fae7a4c"
+  },
+  {
+   "path": "textures/T_CryoPod_Pod_BaseColor.png",
+   "bytes": 11598859,
+   "sha256": "e38980723a1c62e38ea62ec44e2d0c390285783a9d375dc43fcacd87418204bb"
+  },
+  {
+   "path": "textures/T_CryoPod_Pod_Emissive.png",
+   "bytes": 2963612,
+   "sha256": "c9db9407091a0255a3db96000613cca51dc61757e2ef9dc39ecd6fa862c90ae1"
+  },
+  {
+   "path": "textures/T_CryoPod_Pod_Height.png",
+   "bytes": 13366028,
+   "sha256": "e2b680ad827b9d773e1061b053462ba7603d33f196b09f99bb0c088cad1803a9"
+  },
+  {
+   "path": "textures/T_CryoPod_Pod_Normal.png",
+   "bytes": 9963737,
+   "sha256": "772a77e4c75a8c488e4ed014fdc955c71e153bb9fa0a4b1554fd1b6620672483"
+  },
+  {
+   "path": "textures/T_CryoPod_Pod_ORM.png",
+   "bytes": 10620064,
+   "sha256": "539fedefcc662c04fed6358d05437f9979e562a9cce29a1dcb79407b20471e2e"
+  }
+ ]
+}

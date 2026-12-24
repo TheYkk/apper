@@ -1,0 +1,332 @@
+{
+ "name": "railgun",
+ "digest": "73897d74af295b3f1ea40263f1acfba5dbe5699c6c2808da1daf913050df8a25",
+ "total_bytes": 233228214,
+ "files": [
+  {
+   "path": "SM_Railgun.glb",
+   "bytes": 15020236,
+   "sha256": "1969b40c6ca2eca0b10f1ebdba99afaf695ce9b129765832f3d9ae5f4c6bae32"
+  },
+  {
+   "path": "SM_Railgun_LOD0.fbx",
+   "bytes": 2850476,
+   "sha256": "2a05303883a8bc0a653d107a4893b3a8975c893c6134fcb4e27026055dd4f7e3"
+  },
+  {
+   "path": "SM_Railgun_LOD1.fbx",
+   "bytes": 1964828,
+   "sha256": "0a8ca3fb4c5959d29c0ef110f4277df187ca2ec5d757275f2f45a11cca091b85"
+  },
+  {
+   "path": "SM_Railgun_LOD2.fbx",
+   "bytes": 1135276,
+   "sha256": "545ef35ead99593b6d5d4bf6919fad00468431160c7971d3a16c062d60890c3a"
+  },
+  {
+   "path": "painter/SM_Railgun_low.fbx",
+   "bytes": 2850476,
+   "sha256": "2a05303883a8bc0a653d107a4893b3a8975c893c6134fcb4e27026055dd4f7e3"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_chip_metal.png",
+   "bytes": 547375,
+   "sha256": "c93e10026f256cf9cebb30ddfb0d5cc8ae5aad5d5d676a11ad115f9365ab94df"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_chip_primer.png",
+   "bytes": 582994,
+   "sha256": "bc68e21070731443c83a5a1a6edb950002e57c69bd17fa837f376dc43f384a45"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_chip_rust.png",
+   "bytes": 635776,
+   "sha256": "53b80ce9a7ade54c26d58a8fd4042c33256b41a1a8a0c7270ba7bba87836a3a7"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_decals.png",
+   "bytes": 125383,
+   "sha256": "dffba510939f0c703620b1b3baf6fce8359f73270118b8e1725fc79c057bbe54"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_dust.png",
+   "bytes": 3467512,
+   "sha256": "f89452a48ecc26905e34c1b5c3e348d01027bc9d0a379673fcd8b91b1705131a"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_edge_polish.png",
+   "bytes": 3525182,
+   "sha256": "ac54bece7672d78cc531994f7ce53efb0f39558adacc7ad8309d6ce00a8250dc"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_grime.png",
+   "bytes": 3320534,
+   "sha256": "9b3ea0389ee695b29e0f756d403a66940c8da78530836b6c2394ceacd969399d"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_hand_grease.png",
+   "bytes": 190919,
+   "sha256": "d41c2f177c9f6e9294e72476dca3a90136d60ec9b71c0f07bd5080a31559055b"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_heat_tint.png",
+   "bytes": 150990,
+   "sha256": "8e80b860a7c51409bea5fbe0e41dc8ec2a57ea4752985ce9c5a515428f29828f"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_mud.png",
+   "bytes": 180744,
+   "sha256": "6ab7b28259109981342b9bac52ceff70269c91329a369e0aa271ad84b87f28c3"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_oil.png",
+   "bytes": 230003,
+   "sha256": "c42ea215f593158ee38f9b037e791ae1ed09ecbf5556d849c9efb03c50348d8b"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_rail_erosion.png",
+   "bytes": 345901,
+   "sha256": "da83b6c9a4387430dbccdab1ce73aa3ff34c833e239fbf521bc9ee391f10ddff"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_rust.png",
+   "bytes": 292752,
+   "sha256": "d5e7bbefda4dc3fcd71d4ba579e4a7ee95d0e0c3a1647a89328d550d57490051"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_rust_runs.png",
+   "bytes": 203016,
+   "sha256": "41daa356f8bf2f6190244e59327a105b1547884d61bab848088a1a688ffd8f16"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_rust_stain.png",
+   "bytes": 503737,
+   "sha256": "e50c23ee1f60c4605a263f35c2e74a98c9c6710e2157e5bb58e5093ecf58bebf"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_scratches.png",
+   "bytes": 1685544,
+   "sha256": "9c557b064c5deab195d8413ecda58b98c8d3e8f844005d746d2c3c5b8ca20e38"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_soot.png",
+   "bytes": 179635,
+   "sha256": "4f17d142704c89c7e43d01d4b5ed0ecfbbc33f5eca2c9058d3a20bd0d3f8f471"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Barrel_water_runs.png",
+   "bytes": 274454,
+   "sha256": "a2b65ee7f6903527a1346fdcd26de86c045431f12bd617f95d8fb006a16be3ec"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_chip_metal.png",
+   "bytes": 335123,
+   "sha256": "9925bee3e7e2ff77f5eb2add37392cab4dd6a7bf26f096634c21766c8ad87d44"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_chip_primer.png",
+   "bytes": 357170,
+   "sha256": "89fcabb922f3cd21006dd91bcfd0defe71be1ec33f0dd0cd860243cd5ced5818"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_chip_rust.png",
+   "bytes": 362840,
+   "sha256": "73d10f1976328970c87a767664f374f171746810d83a9b8f4852fb4fa4eb148c"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_decals.png",
+   "bytes": 192541,
+   "sha256": "147ae618012633bbefe0d37420f4a8873eeee92bfa7f30a357005f71f9fe4ab9"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_dust.png",
+   "bytes": 3641708,
+   "sha256": "bf5cc7fce1b0be2d452e188cbed50c9ce3fc4a724cbb28ad902f54e4ac5c9a69"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_edge_polish.png",
+   "bytes": 3567663,
+   "sha256": "9f358d544b344f214208b25a00a19ba723f985533fd07fa3a834b03524372e9f"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_grime.png",
+   "bytes": 4193115,
+   "sha256": "62deab8eaea928511d17abb16c1fe41e1bf8a0a9d2851cf99f671e17f1978369"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_hand_grease.png",
+   "bytes": 575024,
+   "sha256": "888411ac45d13d8feef0fe83f02787a0059ddc75be2a988652f08aa6034532c0"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_mud.png",
+   "bytes": 135021,
+   "sha256": "6f5fa3cbdbff8c44b8499441b8d39a50001bbd875021bb96779cee22c0dc336e"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_panel_lines.png",
+   "bytes": 107073,
+   "sha256": "722cff4bd48fd5819a85144f1fe83ac4a971e7329e6ba02103b5f208eefc506f"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_rust.png",
+   "bytes": 669881,
+   "sha256": "f51f4b0117f322053ac71778726af9188bbf198afb5acba899f2df745800334c"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_rust_runs.png",
+   "bytes": 185542,
+   "sha256": "87c5e387dee49e80b502ccdd69d49bef431f010cafd1b89cf90fb76d847c4457"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_rust_stain.png",
+   "bytes": 312103,
+   "sha256": "fe62c2d74e70f9e05d906ec8f7df38c5153fa591324b2d8673be4dd51fef230a"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_scratches.png",
+   "bytes": 1799974,
+   "sha256": "44a5ac0a92f4f592c96a30f7f5862798df15ee21ff694702a27ff2ae2ab76470"
+  },
+  {
+   "path": "painter/layer_masks/Railgun_Receiver_water_runs.png",
+   "bytes": 310541,
+   "sha256": "e758071458fb129383d9596dc577f004ab05ebdc19d6650305f670ccce14cc8e"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_ambient_occlusion.png",
+   "bytes": 3795008,
+   "sha256": "666527b31e9fe9a52eccbabf67407fc4cd6eb72aa710991823798b85298c4e97"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_curvature.png",
+   "bytes": 5916593,
+   "sha256": "12a44a71997c1740d02ecd7370bc1b9465299353eccbcd8f425fdd9d507d5d22"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_id.png",
+   "bytes": 351612,
+   "sha256": "59bc58528d7b695e140c3e028c77f14c070cb21aac1f2800711f4449b5590803"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_normal_base.png",
+   "bytes": 8283275,
+   "sha256": "cb3a8c3d8ca9644d900bce88e2ceb4f4c891073823eeb9a52a17298b8b327d36"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_position.png",
+   "bytes": 1152063,
+   "sha256": "aa2d129986f3b8196941e049fc8bc538e803dbbbbed012d00c14d8e9f29b2ae4"
+  },
+  {
+   "path": "painter/mesh_maps/barrel_world_space_normals.png",
+   "bytes": 1674951,
+   "sha256": "1022fa978b24cf8264eceb92a6bd7a45a3ff00a7036b2ff77ad690da11372dd6"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_ambient_occlusion.png",
+   "bytes": 4445397,
+   "sha256": "541925f1af7d2a420c613f814913d1514906a93ead9b88ca421d277dcf1f6dd5"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_curvature.png",
+   "bytes": 6278256,
+   "sha256": "215889f91e375ab585965a257158c933e7eb784688918bd6007fbef28fd9e514"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_id.png",
+   "bytes": 378406,
+   "sha256": "57e7aa98646031dc0deb11d14a627f583c1be35c33b73d086134fe4873a89a10"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_normal_base.png",
+   "bytes": 8223941,
+   "sha256": "bd95b4fd5bbcbe96dffdb8aa9866228e741cc6c420c0f9330915f72552b4985f"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_position.png",
+   "bytes": 1361532,
+   "sha256": "8736a6a32409ec559696738f4cd7074b68670a3e41c642c928e79a443b2d3c04"
+  },
+  {
+   "path": "painter/mesh_maps/receiver_world_space_normals.png",
+   "bytes": 2435099,
+   "sha256": "75159f19219247735ae91cac61c9ce4e4c1e3978228ade28b6c41babff0a34f1"
+  },
+  {
+   "path": "renders/capacitors_screen.png",
+   "bytes": 2259534,
+   "sha256": "24273795580e01d808decdbfe6a9f74882702a026a4cb877372a1dcb3b3bea4f"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1891670,
+   "sha256": "2fd695353acb3eedcdcc04efa4a7dc68dfc59e4506d2afcec7025cd14d827f3a"
+  },
+  {
+   "path": "renders/muzzle.png",
+   "bytes": 2132092,
+   "sha256": "256f51c8c495e252c44e0d805688ff9ea28b78221c5eeb28a686b21ec385df63"
+  },
+  {
+   "path": "renders/right_side.png",
+   "bytes": 1924117,
+   "sha256": "0c604310961c0e52e1b27c46a9da739f827e819f6b42fafd26242c1ed71ad2df"
+  },
+  {
+   "path": "renders/stock_scope.png",
+   "bytes": 2206199,
+   "sha256": "6d91e1cfe0a2df710fd2e47b768c1dab05fd262ddc8e048fd11bae820c6bcf26"
+  },
+  {
+   "path": "textures/T_Railgun_Barrel_BaseColor.png",
+   "bytes": 12235000,
+   "sha256": "9f25290d415eb45ddc5606deb9a2c4d5e657b43f6f31e7bed1d8d4ae11881bc9"
+  },
+  {
+   "path": "textures/T_Railgun_Barrel_Emissive.png",
+   "bytes": 2112141,
+   "sha256": "3d25ea59ec31ffd3a98a380ef514d11d4a93c4969b8d39629c00686ef8eb508b"
+  },
+  {
+   "path": "textures/T_Railgun_Barrel_Height.png",
+   "bytes": 14958771,
+   "sha256": "8e0ec065860a3d77cfe9eb7185074979d4089db4c707febe1077dc7af32282b7"
+  },
+  {
+   "path": "textures/T_Railgun_Barrel_Normal.png",
+   "bytes": 14741515,
+   "sha256": "73bdc279ee5f2882ea30baa780cff1929f507a20c0d564ddf4726c638e37d099"
+  },
+  {
+   "path": "textures/T_Railgun_Barrel_ORM.png",
+   "bytes": 13055719,
+   "sha256": "122de02d071a0d7043686a68d6a52bbd70162d446471713da7039c4f208dbda8"
+  },
+  {
+   "path": "textures/T_Railgun_Receiver_BaseColor.png",
+   "bytes": 13607332,
+   "sha256": "a6a2297cec5f1ebaeea1e646a27dbe2f50df7f29cd4b1fee5462982ae01d0bf8"
+  },
+  {
+   "path": "textures/T_Railgun_Receiver_Emissive.png",
+   "bytes": 475980,
+   "sha256": "39d2234457647a360222aff3525f12a03bcf92b4e26afe13e8401321aa5c30f6"
+  },
+  {
+   "path": "textures/T_Railgun_Receiver_Height.png",
+   "bytes": 18205528,
+   "sha256": "bfb0bb0cacbfdefa58de1e6638fa691e8d018b2dc1bb58c2f0c5b774282e571f"
+  },
+  {
+   "path": "textures/T_Railgun_Receiver_Normal.png",
+   "bytes": 16565158,
+   "sha256": "69d4ae9d8444d407372b9f20a6d5568e7f3d51630ea289d8c44e99c68cca0507"
+  },
+  {
+   "path": "textures/T_Railgun_Receiver_ORM.png",
+   "bytes": 15552263,
+   "sha256": "2bbad3cd832a49ca5c443256f2f1dd71365c5623223b5e46854f18cc489448cb"
+  }
+ ]
+}

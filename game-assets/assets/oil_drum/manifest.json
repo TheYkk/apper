@@ -1,0 +1,372 @@
+{
+ "name": "oil_drum",
+ "digest": "acfef08cd799a94e5e23e1674c574aaa2d9f283b61457c02d09b13f0a839902b",
+ "total_bytes": 210850675,
+ "files": [
+  {
+   "path": "SM_OilDrum.glb",
+   "bytes": 9730760,
+   "sha256": "1dcdbc185e299e3fe3de64c714b4751493397aad6f1365b82eb1d977de59ec59"
+  },
+  {
+   "path": "SM_OilDrum_LOD0.fbx",
+   "bytes": 2145148,
+   "sha256": "207bd4137e426f561821ae52feb8e01089731b63ee7a1c7dfce9d5411e4a8963"
+  },
+  {
+   "path": "SM_OilDrum_LOD1.fbx",
+   "bytes": 1256652,
+   "sha256": "b4ade6a6f1f758732f41de140b3de8f02a0b06d036e409d5075969e0627f6486"
+  },
+  {
+   "path": "SM_OilDrum_LOD2.fbx",
+   "bytes": 697740,
+   "sha256": "d19787825ae6d06ec8ce15d3b1e157da99aa58fd684b8e3c3c0d788a4768b456"
+  },
+  {
+   "path": "painter/SM_OilDrum_low.fbx",
+   "bytes": 2145148,
+   "sha256": "207bd4137e426f561821ae52feb8e01089731b63ee7a1c7dfce9d5411e4a8963"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_band.png",
+   "bytes": 115839,
+   "sha256": "2bc18ba84d1d0e92d34cbc97668484058a9608c5da9913d75e19fa0e8533923f"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_bare_metal.png",
+   "bytes": 267923,
+   "sha256": "6707f9000536ad46f238144032d3d19015462c685dae6c968c8405f4e4d9326e"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_chip_rust.png",
+   "bytes": 331506,
+   "sha256": "8cb84ec9e902778353716c609ded1ecd8c7f3cf76c60a7711c2c7b5705bc9948"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_coat_1.png",
+   "bytes": 341278,
+   "sha256": "bff18fdf3fa6029aa9dfbd7dba750fd70b8e925370a00352303ed47f5b5045ea"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_coat_2.png",
+   "bytes": 284721,
+   "sha256": "5dd12b082fe8b2a1a6c44ec6291cdae64c8ad5a25b7feb3eddfa80a652a91e15"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_decals.png",
+   "bytes": 179666,
+   "sha256": "f2871e61d268721972983963661598b7762bafe7ba3d67a7b88c51f9b10b6860"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_deep_scratches.png",
+   "bytes": 609799,
+   "sha256": "3e2c385f59af2960006cb57ded56cc14619289429cbdfb5be59863470e360036"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_dust.png",
+   "bytes": 3100629,
+   "sha256": "b6a169b85adf567886adc771dc5f5917ae578aaa75a3107b811f483d3c2f7533"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_edge_polish.png",
+   "bytes": 836894,
+   "sha256": "8ce3e3bc634d333970c07727666379c8f70c0b68748afce1a02ce7bc8fd76c29"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_grime.png",
+   "bytes": 1066361,
+   "sha256": "d7800fbd119b0ea631e63da85a8c3154c618857ff9cd0f2a8a42d91cc6a47b99"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_hoop_rust.png",
+   "bytes": 247903,
+   "sha256": "80ff6e89ec1c89ec6e0ed37e8465bd00683a199ec6f975f8799ab0d0e04509b4"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_hoop_wear.png",
+   "bytes": 288460,
+   "sha256": "8229c105c7e0f9fe8d33b8b72f7d5df37358cd9f9072812db5ba7708fe379aa5"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_lid_dirt.png",
+   "bytes": 325564,
+   "sha256": "e055cbdd6ffa52690bb88d8c77da34a9360121e8675b28dda4b9945c81c8087c"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_mineral_streaks.png",
+   "bytes": 410847,
+   "sha256": "76798318f9b72f2d3485accc60f7dcb66789dff49d47b8966d504b94a5bf5405"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_oil.png",
+   "bytes": 264345,
+   "sha256": "33d8289b7c430fa7c9c38b165bd6567147c3cf94ed9ba215645130a066055f39"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_old_oil.png",
+   "bytes": 354660,
+   "sha256": "76f7e8300b19da3f4d82ecd35e03fb7bebdfb5ae6035dc63884542ba0101f991"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_rust.png",
+   "bytes": 1119744,
+   "sha256": "9756a26ccdd054af9396e2ad28a4e6f389240ad3c1b269e5a92d87efef192e8f"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_rust_bleed.png",
+   "bytes": 307330,
+   "sha256": "46c7d7cdaa69202b4d16dade1df82d928f230500d5f1c018ddd500e357559617"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_rust_halo.png",
+   "bytes": 577946,
+   "sha256": "5bcf6d9d6ad6d5a8c0209f03ccc9dc22b139b541f41dd11221870cb5b44ffd51"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_scratches.png",
+   "bytes": 1517398,
+   "sha256": "cfbae10d0441f7e8ab2cb41b1ec8958c861674eebb1671fa2e6e7b415a6c2ee0"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_scuffs.png",
+   "bytes": 904475,
+   "sha256": "c3b320818919148164029779d134b1d4385c4da893a89e9b45443734d13f8462"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_sun_fade.png",
+   "bytes": 785154,
+   "sha256": "42b948348715762c54991056b96b91791a896b0427c8575f8277b5089f231a62"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_tide_marks.png",
+   "bytes": 100777,
+   "sha256": "4ac58d216d304b0e2d97e09ef539ad9e0a34094c2b6b4a507d617e7e90a9aeb2"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_water_streaks.png",
+   "bytes": 687821,
+   "sha256": "c659cafb1a1ee6b68613cb38f8010ef1a9f5fbd6c3e71b9a5ad45db369ad5b97"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Drum_white_rust.png",
+   "bytes": 370618,
+   "sha256": "b10bbf90a4fb9ad965c86644bb211833fd8f2d338735101f983627a08b28df58"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_bare_metal.png",
+   "bytes": 246448,
+   "sha256": "fb9b5be32031dd240a24c6f617f52a0007f7f830e8dac4c9db54f4cd1d3f0ad9"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_chip_rust.png",
+   "bytes": 289879,
+   "sha256": "4c3a093f897c31fa71a67f6a855cd321955f1b6ad4dd6e6b8d3f8d55025a150e"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_coat_1.png",
+   "bytes": 302211,
+   "sha256": "418b07debc1d2b36b5657dbc47e59db5e4eed6adf760e1e1167e4306a7f8a464"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_coat_2.png",
+   "bytes": 226062,
+   "sha256": "2a410aa445fa484e087cfac86a160ae75ce31cd182a27864e788deb1c542f1bf"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_decals.png",
+   "bytes": 80597,
+   "sha256": "0fb29ce40786864585d3012ad1c730889de3a8d1d1d33c756a6e0b16bdc6be69"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_dust.png",
+   "bytes": 3139518,
+   "sha256": "efccc022cd32f68bc23b06a395a4b8833eae9e7f6b81ef002ebb874d5013152d"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_edge_polish.png",
+   "bytes": 1695269,
+   "sha256": "0c57089729cb3bb26c23c59c7a14cd2f1ddd284361da1d541f24bc3a3dfeaab0"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_grime.png",
+   "bytes": 2035923,
+   "sha256": "c21824ba39970026440c676765d0152fbd6f99fc83310288e2a70be4604adce4"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_hand_grease.png",
+   "bytes": 130865,
+   "sha256": "96491f780da690c3cbd39a8cf76c8b13c86a2a9eac2f66ea1618609e175f5a3a"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_hose_stripe.png",
+   "bytes": 158143,
+   "sha256": "10570d50f8d5c553f2154d635c54c066aea1451058c0e6a051ffca402a8e10cd"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_oil.png",
+   "bytes": 525237,
+   "sha256": "3c065cffe89fd92c91a778378941b56fadd75686f1fa3ed88d8b05280690fa26"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_oxide.png",
+   "bytes": 239260,
+   "sha256": "5b97b94f300aa12b6842d80c6cae7dc029dc7643fd44250e3c5c7c15825924dc"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_rubber_bloom.png",
+   "bytes": 386510,
+   "sha256": "ba04f9b4153dc27b61b19e0ae6c3c21125a144fa5260564823db7840fa206f54"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_rubber_cracks.png",
+   "bytes": 311735,
+   "sha256": "5adb2f5423d9df60f8c775c7c19721e27a786fe99f831e79ff1bebb1e1b6edd1"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_rust.png",
+   "bytes": 772381,
+   "sha256": "17d453d585f7360aba75db8e931aecaf680ea15f63341d780ec34e3c34a9ba9c"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_rust_halo.png",
+   "bytes": 440979,
+   "sha256": "77c474167deb1cb022b1d4ff37e658fc80208d46d988035bb53971f82af1ccb0"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_scratches.png",
+   "bytes": 716320,
+   "sha256": "9a25a244113aff117937dddaf933a9aa14fcec88f36cd07246ac1f569c89875f"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_verdigris.png",
+   "bytes": 246204,
+   "sha256": "7f01d836f6321f21cdbd93cef2c5ce919b6962c6edbb5d9bd85b9cbcb1b99ce2"
+  },
+  {
+   "path": "painter/layer_masks/OilDrum_Pump_worn_varnish.png",
+   "bytes": 161908,
+   "sha256": "5db767dd4aa378ab111c59d68f497b4845e963db97efad982a5e1876314312e5"
+  },
+  {
+   "path": "painter/mesh_maps/drum_ambient_occlusion.png",
+   "bytes": 3225153,
+   "sha256": "d8cd780a9e2ca0635e37bdcfeb4a94b92ec90c5502debf0891f0cf15ca09e804"
+  },
+  {
+   "path": "painter/mesh_maps/drum_curvature.png",
+   "bytes": 4405486,
+   "sha256": "d2d888cfde4dfd33b22c161944b930188c9dd520764239ff48dd6c408e769ca9"
+  },
+  {
+   "path": "painter/mesh_maps/drum_id.png",
+   "bytes": 314962,
+   "sha256": "dab64e553fd7bf47118ea8d41811b4e714b12c731cd8f7e5dbddbe2427a2e271"
+  },
+  {
+   "path": "painter/mesh_maps/drum_normal_base.png",
+   "bytes": 7608923,
+   "sha256": "4e6be104458494968466cd44542427527e5f8d5d6debde581740c2caa187532f"
+  },
+  {
+   "path": "painter/mesh_maps/drum_position.png",
+   "bytes": 2327954,
+   "sha256": "653e0cb01f46115c5f94a61a48588a729ff8b015108716bebc7930c0eff29f40"
+  },
+  {
+   "path": "painter/mesh_maps/drum_world_space_normals.png",
+   "bytes": 3422081,
+   "sha256": "94f416516bf373f8498f910c0c6cbc7ae056bb93ce1fb3436eb0761cec7f3962"
+  },
+  {
+   "path": "painter/mesh_maps/pump_ambient_occlusion.png",
+   "bytes": 3817994,
+   "sha256": "4f83129c7a722b6e47b004f42e96e2ed122a29f886eab20b9e7eb4e4ee71e771"
+  },
+  {
+   "path": "painter/mesh_maps/pump_curvature.png",
+   "bytes": 7280082,
+   "sha256": "bc61deadc1ef893f4c348e67af9238b43816ebe4d46189e0ed84df0212430239"
+  },
+  {
+   "path": "painter/mesh_maps/pump_id.png",
+   "bytes": 328922,
+   "sha256": "0c1807d360adf12385b2d80db54ee7a51f3278bc2320451b8741b8836e236951"
+  },
+  {
+   "path": "painter/mesh_maps/pump_normal_base.png",
+   "bytes": 10313502,
+   "sha256": "eae142fd7d04dc36abfdc8ef6b441dad39f86993fb7ad560ff666ad41c9b0bd8"
+  },
+  {
+   "path": "painter/mesh_maps/pump_position.png",
+   "bytes": 1870201,
+   "sha256": "555f4395de7926e878daac24da166dd19a25452bfc7d4f339ae16b1d0a07334a"
+  },
+  {
+   "path": "painter/mesh_maps/pump_world_space_normals.png",
+   "bytes": 3614465,
+   "sha256": "bdd8f0a695176e69d50894ab636939dddae6c10ac3c5c6635fda77a35c93b750"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 1835597,
+   "sha256": "58b559efa898901ae74848c7113ba013edcf9620bf84521ad87d448ebe45f9c1"
+  },
+  {
+   "path": "renders/close_label.png",
+   "bytes": 1984401,
+   "sha256": "f6b19d526ffdec3cab952378643b9d56f6db00bb7b9cb47812aa6246349627ba"
+  },
+  {
+   "path": "renders/close_lid.png",
+   "bytes": 2171590,
+   "sha256": "3f482a777ea47e276c13d63e82da0f6f0fc992372584efc9aa979a1b718a56c2"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1820856,
+   "sha256": "2d3363c4626f39aba3a0634e63a135647072687e60c3b89aef79d85bb587a8bd"
+  },
+  {
+   "path": "textures/T_OilDrum_Drum_BaseColor.png",
+   "bytes": 11813531,
+   "sha256": "f4e4ee93d688cac57ed829eb803db00fd05d5a1c8f1636a5ff6c813a87080066"
+  },
+  {
+   "path": "textures/T_OilDrum_Drum_Height.png",
+   "bytes": 16343287,
+   "sha256": "03b32b466b39b6362033daddcc380b80655144243a1210682cf2aa980638a289"
+  },
+  {
+   "path": "textures/T_OilDrum_Drum_Normal.png",
+   "bytes": 10958645,
+   "sha256": "84e51796b36f8c6946bf2251d98c5e63bfcc39479e545b39a3b107f70a5ec79a"
+  },
+  {
+   "path": "textures/T_OilDrum_Drum_ORM.png",
+   "bytes": 12086672,
+   "sha256": "bd06d357747ba95fceea983d076a6205e38604f5ede7dd51d58efc579e9faefd"
+  },
+  {
+   "path": "textures/T_OilDrum_Pump_BaseColor.png",
+   "bytes": 11012155,
+   "sha256": "0322d8afe3d6bfef589c011b3dcce11d2aee2f10338b97e398934c45db5a2da5"
+  },
+  {
+   "path": "textures/T_OilDrum_Pump_Height.png",
+   "bytes": 18529322,
+   "sha256": "d755c3e6c5a038e883812208bef0d03edddfad57ea154cab914e53da9eabd9d0"
+  },
+  {
+   "path": "textures/T_OilDrum_Pump_Normal.png",
+   "bytes": 17325073,
+   "sha256": "b4b8b647639d7f483d411b56b595304519be9199b4b90b035d78afdb0b3f1bb2"
+  },
+  {
+   "path": "textures/T_OilDrum_Pump_ORM.png",
+   "bytes": 12961266,
+   "sha256": "cbd8bc7b0c2e436cb5d2c4a2cf1718f8eb443d6e589520024783ee4df2e435a8"
+  }
+ ]
+}

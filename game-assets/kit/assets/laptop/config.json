@@ -1,0 +1,50 @@
+{
+"sets": {
+"lid": "^lid_",
+"base": ".*"
+},
+"moving": {
+"Lid": {
+"rx": "^lid_",
+"pivot": [
+0,
+0.116,
+0.03
+],
+"rot": [
+-112,
+0,
+0
+]
+}
+},
+"uv_scale": {
+"lid_shell": 1.25,
+"lid_panel": 1.35,
+"lid_(logo|brand|light|lamps|mic)": 1.6,
+"lid_chin": 0.8,
+"key_": 1.7,
+"tp_": 1.4,
+"(palm|btn|status|led|stick_nub)": 1.8,
+"(kb_tray|tp_tray|deck_vent|rear_vent|pc_bay)": 0.3,
+"base_top": 1.35,
+"base_bottom": 0.85,
+"base_seam": 0.2,
+"plate_": 1.6,
+"(usb|vga|lan|jack|audio|odd|lock)": 1.5,
+"heatsink": 0.5,
+"brick_": 0.8,
+"(pwr_cord|lanyard)": 0.8
+},
+"pack": "",
+"split": true,
+"concave_max": 40000,
+"bevel_radius": 0.0004,
+"edge_radius": 0.0012,
+"ao_dist": 0.05,
+"cav_dist": 0.0045,
+"margin": 0.0005,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4
+}

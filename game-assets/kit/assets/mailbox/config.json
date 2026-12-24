@@ -1,0 +1,1 @@
+{"sets": {"shell": "^(body|rim|panel|rivets_side|base_skirt|back_plate|pad|grout)", "front": ".*"}, "uv_scale": {"(pad)": 0.7, "(info|times|data)": 1.5, "(hop_well|hop_tray|hop_cheeks)": 0.5, "(lock|hop_letter)": 1.3}, "concave_max": 1000000, "margin": 0.0012, "spp_ao": 10, "spp_nrm": 5, "spp_edge": 4, "cut_z": {"leg_": [0.066,0.090,0.150], "(rim_|panel_|body)": [1.01]}}

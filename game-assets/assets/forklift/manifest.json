@@ -1,0 +1,802 @@
+{
+ "name": "forklift",
+ "digest": "be6a86585105ae09258c8738f6aecc0be8b31ee6038d87cea4db08edf0664225",
+ "total_bytes": 498597118,
+ "files": [
+  {
+   "path": "SM_Forklift.glb",
+   "bytes": 27565808,
+   "sha256": "a4315f9cf36abd2eaf9c107d86ecc40daf2d112cec33c030707c864e03eba2dd"
+  },
+  {
+   "path": "SM_Forklift_LOD0.fbx",
+   "bytes": 7517644,
+   "sha256": "5dfee15ae161bd942e4813c81a7d08e8dc2b021c2a376e964d714a69952f3ffc"
+  },
+  {
+   "path": "SM_Forklift_LOD1.fbx",
+   "bytes": 5137932,
+   "sha256": "435cebc2664dbb0ce1a97abcd7099ad6eeeb505dbe9f44d831bec51a7b0ff41f"
+  },
+  {
+   "path": "SM_Forklift_LOD2.fbx",
+   "bytes": 2933740,
+   "sha256": "cc35f6eb27bd3957c4e8ebec2295997ba153eff09c4fc614458f39521e043d16"
+  },
+  {
+   "path": "painter/SM_Forklift_low.fbx",
+   "bytes": 7517644,
+   "sha256": "5dfee15ae161bd942e4813c81a7d08e8dc2b021c2a376e964d714a69952f3ffc"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_chip_metal.png",
+   "bytes": 362878,
+   "sha256": "bac3fc8637ee99654b57717b6b6faaa37d7fe24d5189f1d9dd03c5af3f98eaf0"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_chip_primer.png",
+   "bytes": 382338,
+   "sha256": "2310d4000f4e3a9f9cde9b02b8614c4cd1750a446115c06bdd9791d2c9933a10"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_chip_rust.png",
+   "bytes": 474289,
+   "sha256": "87b3865b67ccb358bff7ad2057c45c212c8353afe4adba70ce6c8876369288e1"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_decals.png",
+   "bytes": 169533,
+   "sha256": "28a8c3a947ae26f7e9a1b3ca9188931b2bfe679204ab896e18efb4708952844b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_dust.png",
+   "bytes": 4674504,
+   "sha256": "ce1d2e8e7d28fc2d948747c73069fc5e96a538b5b4579c5313f6f8ad70fdae81"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_edge_polish.png",
+   "bytes": 846997,
+   "sha256": "120d9935c22345ddbc6a66fcc480cea332d067b07db5a69b98e231881befc8e2"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_fork_polish.png",
+   "bytes": 79050,
+   "sha256": "a092816c0c6eefc28494197fc21501119ef27ca7f5a6d063943728189b99ae71"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_grease.png",
+   "bytes": 79050,
+   "sha256": "3330dac1e047bcd5be31a44f5300cf952f04519fcf3486f238696a1e04c72902"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_grime.png",
+   "bytes": 2896900,
+   "sha256": "a4ff2368ef1820b41f57f4fe163a307032ad5124530ca5f61713065703f821d2"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_mud.png",
+   "bytes": 79050,
+   "sha256": "f09be4056e63bddf31f9f881c585cd0b9bcd65e40ae29df9ebdd293561b2b6ba"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_oil.png",
+   "bytes": 128173,
+   "sha256": "400a0d2bb2ef45d8756faba618a55b8e20ce4bc944a7c9f2b727464257ecb33e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_oxide.png",
+   "bytes": 79050,
+   "sha256": "01912f31d3156a3bc07d2d2544677417140dd2f9c8790ca5e61c80332fcdb795"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_pitting.png",
+   "bytes": 79050,
+   "sha256": "8a23ffe6654fbfe036799c1e84d131c47fb0d79eb1b0b84766266cc68ba558b1"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_roller_track.png",
+   "bytes": 79050,
+   "sha256": "a8d36fdef0266dee9ef74569363163dac05f72118f7e739673429cc922c5a65a"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_rubber_cracks.png",
+   "bytes": 176266,
+   "sha256": "2ddb5ac26a81316bbcc53e1d9b7383acdd522ae918b9cba164f5e8b244c5cf74"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_rubs.png",
+   "bytes": 265378,
+   "sha256": "787aaf6887befbdfa22fa3f6eb794b4d5892091b068c8256b0a22484e7cdcc4a"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_rust.png",
+   "bytes": 231028,
+   "sha256": "266240e7564d73602e6ef819ce20c175eb057029a45e117335477c751e2e7b8b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_rust_runs.png",
+   "bytes": 1350202,
+   "sha256": "f2d5856fa63793b9f9b6bcff33e378bb54739755ec6c56777b44af6294e67d6c"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_rust_stain.png",
+   "bytes": 484198,
+   "sha256": "eba97fff5a997ec1343a4c4aa9d8fbccc7d2c516da5714626104225f5fb22c55"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_scratches.png",
+   "bytes": 1609483,
+   "sha256": "d75d401381a2ca80c9b933cc434195fa0e8d0def64b9aabce0807e0e21b79807"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_splash.png",
+   "bytes": 1148059,
+   "sha256": "41d1ba99f85e3da9137597cc98af4897dafa076869f2dad76d854c97d1f592ab"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_sun_fade.png",
+   "bytes": 182095,
+   "sha256": "982c6bd4e9255eff7add58e8e8cd614daca8761a3a9015a924a0d1b211982c80"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "0abbd12386f49eed9244b040b027d43941ee2f785fa8a95071fc679a107cbe65"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_tread_polish.png",
+   "bytes": 155061,
+   "sha256": "da23c7dac4a1a8bcff132940db0c8bdb75885291b98057088575cef845d7398b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_uv_fade.png",
+   "bytes": 171298,
+   "sha256": "1f951ea279a939b76ab465baa16cc8006e76beee4632d51edc3addb6ebd80eb8"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Body_water_runs.png",
+   "bytes": 524690,
+   "sha256": "15567510e07deb2f60f14d9a92bbb39df2f5db1602bc9d8010d953cb42ca2c21"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_chip_metal.png",
+   "bytes": 96924,
+   "sha256": "b43ca283bc6e8ea61b22db6c167d183cb045d2eaf02031704e106c8790368517"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_chip_primer.png",
+   "bytes": 98548,
+   "sha256": "88cc1bd1040a0b8e11767b3e7adbd2f1ea0be1164bac451d2c4ff495dc360183"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_chip_rust.png",
+   "bytes": 99466,
+   "sha256": "a787757a8c6b91ba884b8f6fc390115bd180ead13d9da43e11eeac605a55325d"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_decals.png",
+   "bytes": 94052,
+   "sha256": "1394b3af14eb4f0db2291f3e44f10382884774c89b1542fe6ad7f7cf95331e24"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_dust.png",
+   "bytes": 4405894,
+   "sha256": "9bf89d5211e0c7e84d8e641c83a123a11741b885502fd5a77e5bcddc69cea997"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_edge_polish.png",
+   "bytes": 3472589,
+   "sha256": "4c9e6fdb0e44e62ed42e8fd5d5d7626edcdae0f97dcadf35d8d361b8a63b935b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_fork_polish.png",
+   "bytes": 79050,
+   "sha256": "1462404b5b22cffc94ae3477d9b9b2299a394e0fe76a881b06ef3951fed0c27a"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_grease.png",
+   "bytes": 79050,
+   "sha256": "e841ebb78e9ffe3a50cee3ae9d7fe2625e8a109a260252af27a4cee1dc0d69d5"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_grime.png",
+   "bytes": 3876798,
+   "sha256": "7925bc764d5c17dd2e65b11e0903f68d858b4099b3d81584439da2441434c1d7"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_mud.png",
+   "bytes": 79050,
+   "sha256": "44f95df864f01c390c199d77f1b687c9af0074c3aee98edfbe31248d64c7e2bb"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_oxide.png",
+   "bytes": 79050,
+   "sha256": "95d984b8286d4ce6eec6210f2fe5f505c42c5e2c6aa8bc97b608bf93f7e184f1"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_pitting.png",
+   "bytes": 118990,
+   "sha256": "bcc58331c1eaf02f6ae6f76ab923eb2ed30e07cfac61f6843f71e93bc7ad771e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_roller_track.png",
+   "bytes": 79050,
+   "sha256": "795a0774015f0a021caffc038bdc4437945eb8f288b82ef3feb0327a7c7bfe2b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_rubber_cracks.png",
+   "bytes": 466435,
+   "sha256": "656b909fc636d21635778349c0e22abd7c048c631c87cc770805e98c6e2f06c8"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_rubs.png",
+   "bytes": 79050,
+   "sha256": "ebd55eda4bd78acba4f5fd33b3a3f2b36a726afbee97453ff4bcff617cc254b1"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_rust.png",
+   "bytes": 337950,
+   "sha256": "9cf51c160803186592bce3e393849376043b387070d597b93fd6f11dfeb6f4dd"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_rust_runs.png",
+   "bytes": 92055,
+   "sha256": "8f15d9726b002c9e66de22cd5647b3981888c5d58b412b63fb323a226c08e503"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_rust_stain.png",
+   "bytes": 92576,
+   "sha256": "d156f7aa91d952d68f3534d4b548d5351b62f20ff77f5e1ab33e12e9484a874e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_scratches.png",
+   "bytes": 834403,
+   "sha256": "38a64a7f7dd897331a8524d5de3fc4b2081a0906be5b82c5bb360d067f45172f"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_seat_wear.png",
+   "bytes": 108040,
+   "sha256": "927c1b202e61d43159dfa774df522291a79dc0afd1debb155ee7199dc47188b6"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_splash.png",
+   "bytes": 79050,
+   "sha256": "42fb679ab81d695d74cb951e35fefa443c22e664d6c359e3fd33ff27d94ed895"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_stitching.png",
+   "bytes": 117578,
+   "sha256": "da211708be6fb1deb8354bc8eaddfef186fe1340af6164ff0a944519a1f24bdd"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "648e091e0e9cd63c40b0777fa12b7beaf8ec28f0b9e9d18c3f8ae79c3f848f49"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_torn_foam.png",
+   "bytes": 80868,
+   "sha256": "4524d73757bf19346f028bbc13161b2edccc4c6c4521491013eb72bc481de262"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "6d8f31b79c4a7330b18755e6db24a349b4c3a9d8161e5b480448065bb782900e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_tread_polish.png",
+   "bytes": 79050,
+   "sha256": "43b8eface6c54d8c7a1a64855bb7b838f703badefeeacd4c2aaa197ebdbed976"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_uv_fade.png",
+   "bytes": 389001,
+   "sha256": "090eee5ed14bc4b1cdb425c66cb9dd3ef064dc5d23b78f8333f7d869380dfbb3"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Cabin_water_runs.png",
+   "bytes": 79050,
+   "sha256": "95dc36107d3ad87a711455f8395099981af1270e251de2d3bdc0273060e58836"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_chain_grease.png",
+   "bytes": 142317,
+   "sha256": "7a2ed2fcd95b6850263f35cc78ea528f0fd525e6abc6eb2d4ccc26dc2ef25f5f"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_chip_metal.png",
+   "bytes": 410246,
+   "sha256": "9d59b2506364731fe816fe5b21e248bfc246901329f140731d9a5481ee329bae"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_chip_primer.png",
+   "bytes": 446674,
+   "sha256": "c1633a2a35eba6dee61ae1ee81405dd8f1eca57576afd465cc503b0b385f450e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_chip_rust.png",
+   "bytes": 509948,
+   "sha256": "398cce9d6cc2c59bb2057dd1164dbcbd5fff2e7de9f05538fa7c85411ded63f4"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_decals.png",
+   "bytes": 123740,
+   "sha256": "682fcb7c386dc732a348010da8a38f1dfd796e3bdf7032dd47abbbcfd2cc3521"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_dust.png",
+   "bytes": 3877242,
+   "sha256": "eda7dd10e7b7dec09c6050c9bf51959f4ec69fc30b776382d7cf845cdee7a747"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_edge_polish.png",
+   "bytes": 1097182,
+   "sha256": "62f26d9af2229df906739aa5a7d91dc7202f7aaee7bec927d25664633084bdff"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_fork_polish.png",
+   "bytes": 467112,
+   "sha256": "cc89db505df8cbe33a6ac366d92830acde032b124ede1cee3a0aa9e7940cd5f0"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_grease.png",
+   "bytes": 457193,
+   "sha256": "41facf6f94abbe26a6ab8f2cdbfa0bebd512832e83178e4c2e95a379077f33d9"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_grime.png",
+   "bytes": 3637996,
+   "sha256": "b053f470e8275c332911a337464e81494600952e190022fba0c7c3caa22377b0"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_mud.png",
+   "bytes": 79050,
+   "sha256": "0e9d52e338ae8d3350b81440938bb2f8dbdb998f521441f1f5eea34dceae0826"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_oil.png",
+   "bytes": 239224,
+   "sha256": "c334f67257b3e668888e6434e27452675148a9405b2cfcce097b1d636aa1a7d6"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_oxide.png",
+   "bytes": 79050,
+   "sha256": "adfbe1fca2605dfee7a2c539bd082349d03d7ec693bdf151f9acefac6312be23"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_pitting.png",
+   "bytes": 137130,
+   "sha256": "c7b3ea88ea4a03b34f6549bd330e2059b6e6b514e4cab96cc7f0a3ce6a1630b6"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_roller_track.png",
+   "bytes": 223580,
+   "sha256": "9159f717ec9ce623cbd4601909692732a6d9f0152616e326de6ad7d717806572"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_rubber_cracks.png",
+   "bytes": 177632,
+   "sha256": "77f25b081cc975b6be785591ed6d353e3e555e5afde1a5b25243882b75683a81"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_rubs.png",
+   "bytes": 79050,
+   "sha256": "b1f90831560dc25c7d45ad1e0361e1f3588c6dbb093bcbcfb14075f8134ea77f"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_rust.png",
+   "bytes": 1241196,
+   "sha256": "1443a68dba8a2e609ad8e964a6666008989030037586ead908f5f38dd9aefdae"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_rust_runs.png",
+   "bytes": 79050,
+   "sha256": "1f54e6d7d72d9ba339d93270c4c914fe83450ad7925e711b146a09735bdb17a9"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_rust_stain.png",
+   "bytes": 607618,
+   "sha256": "d37ccb7ee595f5a943ddb8d32ad9c805f150bd8e4f2e97bd76e8c89dfaefc66f"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_scratches.png",
+   "bytes": 1465332,
+   "sha256": "4588be6de27edf64356d26067e66bfb94133f8cf857de33c2795f55481f65a90"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_splash.png",
+   "bytes": 79050,
+   "sha256": "1bbce78b313677c7d56f4f96844a7a25aca18d83701c15489fd34cb6041f728a"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_sun_fade.png",
+   "bytes": 79050,
+   "sha256": "59be8fedce7c62ea8eaf8b3258e0c141cccd489e842bb36ded237a08788beaf3"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_tread_dust.png",
+   "bytes": 79050,
+   "sha256": "5dc1a131ea37ca065961ebc7a3add43bd1ed316ce93750eb27d593b29c601f87"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_tread_polish.png",
+   "bytes": 79050,
+   "sha256": "9e5d1e8a9e8b68711d91cfe915dfa6f2321921aae5702ad1f4f5329f5c390ee9"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_uv_fade.png",
+   "bytes": 83445,
+   "sha256": "11bf64af31f93a158f1e1ae9123858ef4dafc74ffbbdcf67430d6b3b9e8ae787"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Mast_water_runs.png",
+   "bytes": 79050,
+   "sha256": "9dc5f7ebdde7d1a41bb2b5cb81c43d3dbefb1fb2b12751f80797e60dc9ed64a8"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_chip_metal.png",
+   "bytes": 452670,
+   "sha256": "e611f606b3ec89bdeb47b9d2d1136c7d1b1219c0d1cccc4d7e9339c1bc80d486"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_chip_primer.png",
+   "bytes": 483066,
+   "sha256": "8833bad7c490cab74f77f3dd01f5ae6de54b0a8bdf7beb68d80c800788bc6e4c"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_chip_rust.png",
+   "bytes": 546075,
+   "sha256": "6fcb427694e076ed29eea2523245d30e09560d3d48e0df93d25f5d4732e8d0c7"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_dust.png",
+   "bytes": 5952524,
+   "sha256": "b8cdcd4b326447e9ad5c7b5b7b25656f9628270e8fad63a3bfdc1bd54b543906"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_edge_polish.png",
+   "bytes": 2261530,
+   "sha256": "9e03e8f82da5ae6df5c8be779e32047e93ea6ecf6e9de73a9482185d3788c4a6"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_fork_polish.png",
+   "bytes": 79050,
+   "sha256": "da307f636698dce0ace427b3378f7247a2bd41d6c59d00f15261f84f20b9e004"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_grease.png",
+   "bytes": 79050,
+   "sha256": "712fef56a3a454e3b0fe37539f84971c01573bc5122e2640d852dc8b1eb79c07"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_grime.png",
+   "bytes": 5750953,
+   "sha256": "daf91ac36b57b4bdb96ac22b87bcfad3d6b826b5a22e25ef6840e5927492cbd7"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_mud.png",
+   "bytes": 1136009,
+   "sha256": "77d4a107004241061fccfcd158fb5d6d5a46e9367b24921333fd3678d0e83e2b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_oil.png",
+   "bytes": 251046,
+   "sha256": "240dc940931478693bbe08996c2e9935cfef519c6fd5e1b0843ebbb518f226f6"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_oxide.png",
+   "bytes": 79050,
+   "sha256": "6d337f0cd931a682ae67e6339771919688143e856563ff77800718f8888e9973"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_pitting.png",
+   "bytes": 90244,
+   "sha256": "01e56ecb60b38b2414361b4c46e9decb59d0ada9078f34627d9e6152ff3c2e6e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_roller_track.png",
+   "bytes": 79050,
+   "sha256": "1bd615b242b04e3576d27c2dbb5e2b9167b163576461f9996f85977b9ba565cb"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_rubber_cracks.png",
+   "bytes": 838669,
+   "sha256": "b779493644b4b05061bbdf234e89d87f5d24db1dc39120d7b7966c3e98e261ce"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_rubs.png",
+   "bytes": 79050,
+   "sha256": "4916a203e9b45a323637b2c4988a17fa303a4c0c3f0c0d121e7e8aa67753476d"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_rust.png",
+   "bytes": 568603,
+   "sha256": "4b525ec8a30384cf5f0f2e7f9c857f699aa2f8b45011d7254d1a921a1f025152"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_rust_runs.png",
+   "bytes": 362452,
+   "sha256": "08b74e52e8267c8ef6e583dcd93462bfa3b12af6979974c75e634b8315770ea7"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_rust_stain.png",
+   "bytes": 555128,
+   "sha256": "32d022db5ace06613dece929adffb0cc82352fe70e3b0d9c912484e4128683b2"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_scratches.png",
+   "bytes": 687232,
+   "sha256": "cf6fdc828b7f2d78b8643630a2591196b1ae29e1425ed382f7a562254c0746bc"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_splash.png",
+   "bytes": 2843622,
+   "sha256": "2ec92cf114f93bad71a6c96d8e52170a5e11fc96cd9067bb800e88e0e8700107"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_sun_fade.png",
+   "bytes": 158564,
+   "sha256": "7dffe40e8222bd3b8d00a458a1e5a5a9cdc97f80a207bcc201d8aede4e2b773b"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_tread_dust.png",
+   "bytes": 1141960,
+   "sha256": "bd80bd00015179d94923a29083dbae97f3b196ea102e4e925ee45b922f97802e"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_tread_polish.png",
+   "bytes": 79050,
+   "sha256": "01add667db5e61745744ef88c3252a7be556e6500a134dc9c449abd3835a7481"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_uv_fade.png",
+   "bytes": 82439,
+   "sha256": "ab54570968cf91ec99a25c7b5e9551838aff4d03010314c2a9cb66efabeed925"
+  },
+  {
+   "path": "painter/layer_masks/Forklift_Wheels_water_runs.png",
+   "bytes": 374009,
+   "sha256": "b2b61a862b7ec318e092d6bb452e4909858f7ffa28c44202706285f9e565496c"
+  },
+  {
+   "path": "painter/mesh_maps/body_ambient_occlusion.png",
+   "bytes": 4326702,
+   "sha256": "090d7a69fa8151746f6917583c8fee32e16b3bf44fc69c21861fb31e0e9f948b"
+  },
+  {
+   "path": "painter/mesh_maps/body_curvature.png",
+   "bytes": 5282089,
+   "sha256": "24ec42009e7961540810a04c26553490fb6e21f34970042a11153a4cde08e4db"
+  },
+  {
+   "path": "painter/mesh_maps/body_id.png",
+   "bytes": 317790,
+   "sha256": "4564d5e08b3d1223135e3e81679b255c57db1dc567b7cfc94185b820f70c8176"
+  },
+  {
+   "path": "painter/mesh_maps/body_normal_base.png",
+   "bytes": 6861993,
+   "sha256": "2353638260581bf09ce2776df15bf87ff9e5098f16336b567bebd27f5bbf33a6"
+  },
+  {
+   "path": "painter/mesh_maps/body_position.png",
+   "bytes": 1406607,
+   "sha256": "60b91a8090af5dd260e33efffb40ac0ba7dcba114ec6e5a3d5a00f6e102ac9d3"
+  },
+  {
+   "path": "painter/mesh_maps/body_world_space_normals.png",
+   "bytes": 1833135,
+   "sha256": "d67e29979b40e774011cbac597ba298822a800118f7c93fa027123b49f6bee62"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_ambient_occlusion.png",
+   "bytes": 4962917,
+   "sha256": "d867acbfeb84c42f6dfe19f637ec1b5dd37476d38afd98fbc7ae6fdcbab75522"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_curvature.png",
+   "bytes": 7299329,
+   "sha256": "2c0c014009145b24cb6319fcf3ca4dceef12f4c63383843e85f6d291739036b5"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_id.png",
+   "bytes": 349872,
+   "sha256": "22f7410a6d7839594ac515b103a9082e9bcd157b5ef3c08631aaa27ec70c0862"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_normal_base.png",
+   "bytes": 11358994,
+   "sha256": "1fd48551b017248bd5a86e918b4e824437ee9f95a21c77803209c51c5ef78172"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_position.png",
+   "bytes": 1511465,
+   "sha256": "e427d89b253eab906280f7f7ecf42e8231dff5d8d962c5d292e4405eefd82edf"
+  },
+  {
+   "path": "painter/mesh_maps/cabin_world_space_normals.png",
+   "bytes": 3398075,
+   "sha256": "786c89101203044d32bd19f05f517c769a45ad4b67ae2b942ca38e9a15d15251"
+  },
+  {
+   "path": "painter/mesh_maps/mast_ambient_occlusion.png",
+   "bytes": 4342016,
+   "sha256": "17ad28acbe5cb2930b34092f6dee8c594631b2cd450df23071a66cb70b47de83"
+  },
+  {
+   "path": "painter/mesh_maps/mast_curvature.png",
+   "bytes": 5440302,
+   "sha256": "7a9573addcbb4d921b12ae95069ad593aafe444f18e6a197518589da0d76337c"
+  },
+  {
+   "path": "painter/mesh_maps/mast_id.png",
+   "bytes": 303951,
+   "sha256": "837dc62736ecec9bbdce828bb00e97731bb588856a5004ed5f26a64f6638dbec"
+  },
+  {
+   "path": "painter/mesh_maps/mast_normal_base.png",
+   "bytes": 7098028,
+   "sha256": "1ed6b6a692c8b94c30c8643fe02b625051555c95b48cdc6f91489a3ef1233250"
+  },
+  {
+   "path": "painter/mesh_maps/mast_position.png",
+   "bytes": 913670,
+   "sha256": "d6e9fa5880caa665f6283b5571773d455c25345867d88bb7495d88d51341b133"
+  },
+  {
+   "path": "painter/mesh_maps/mast_world_space_normals.png",
+   "bytes": 1393136,
+   "sha256": "47943fb585ba9df40ec9ee6ba31cee7dc4e122ef1c12b8d9d88cf1f79b3968b7"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_ambient_occlusion.png",
+   "bytes": 4367142,
+   "sha256": "81c9a704020a755c1c26e50d54a108616127fe6a9f980e7bcdc7088c8c781288"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_curvature.png",
+   "bytes": 6884939,
+   "sha256": "dcdae21664fdf14f265aa34d07b640678accc29e9543a1be196d5798b7373133"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_id.png",
+   "bytes": 357128,
+   "sha256": "915474b66d6159cee2eef6a944e116b4bdf1430c0e4f4615093513f7aa044552"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_normal_base.png",
+   "bytes": 10566736,
+   "sha256": "2e0590be66d5ad03e4c761acf15b7207f25b1521906ecabb4a6b234f068d1061"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_position.png",
+   "bytes": 2151368,
+   "sha256": "f7aefb1efb5fc192612874c01a9ef0da2f78914dc19bbb3c25b15df771dcb035"
+  },
+  {
+   "path": "painter/mesh_maps/wheels_world_space_normals.png",
+   "bytes": 4039077,
+   "sha256": "1042aaf245302d20b98a741787c3d6de1f02ff13f7f5150a7349ddf91fdb67fa"
+  },
+  {
+   "path": "renders/cabin.png",
+   "bytes": 2099132,
+   "sha256": "c15e294a4ffad0c13aceaa6d9f60ac5937cc2faaab73bceff62a0f3977205a30"
+  },
+  {
+   "path": "renders/counterweight.png",
+   "bytes": 1959817,
+   "sha256": "663e3e367d2bc2a64f97e5a36bd5f2510494091ad0527059c9db30f2ec0c01c1"
+  },
+  {
+   "path": "renders/forks.png",
+   "bytes": 2059000,
+   "sha256": "0eb5fe1637ac096f1ca39ffac845cfa5755f8da389cff92e290fb2ceda024dc0"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2353900,
+   "sha256": "a4cd858b828bf79cdcfdd0ac151db0240ddef3e5c3a0a8c295468bd3aace51de"
+  },
+  {
+   "path": "renders/rear.png",
+   "bytes": 2429466,
+   "sha256": "bdba2a5f9453ecde73c7ddd92a34ca1f5b0a80d73d86c2c7017d7f544f86f21b"
+  },
+  {
+   "path": "renders/side.png",
+   "bytes": 2182707,
+   "sha256": "c2e09a59f76bb53a4f3f45a08e9d4963d688d4317f872e27df789363f85b0880"
+  },
+  {
+   "path": "textures/T_Forklift_Body_BaseColor.png",
+   "bytes": 14299635,
+   "sha256": "cd47404ddfc17f6afdf44cf54997c12813303210ded5336a2bf7afbf2bcdb417"
+  },
+  {
+   "path": "textures/T_Forklift_Body_Emissive.png",
+   "bytes": 281922,
+   "sha256": "3dbda6064b2d551152e3f809d979057864f882c25ce10a101d80f2150b492e57"
+  },
+  {
+   "path": "textures/T_Forklift_Body_Height.png",
+   "bytes": 19376496,
+   "sha256": "d11f8a2a66549afd2f3949ea34ce9ef2bfcd5636e59247a4d91fa036b770e545"
+  },
+  {
+   "path": "textures/T_Forklift_Body_Normal.png",
+   "bytes": 16134924,
+   "sha256": "c4a374c98364284d9d3a765ed3bdb49920b52b72b8fcf57542827f14cfab76a1"
+  },
+  {
+   "path": "textures/T_Forklift_Body_ORM.png",
+   "bytes": 14669950,
+   "sha256": "33991f3adee0f3a2e563a0b4780d13873cd6dbedf586fe696766133594800610"
+  },
+  {
+   "path": "textures/T_Forklift_Cabin_BaseColor.png",
+   "bytes": 12405372,
+   "sha256": "c0abb2bfb838e1edb55bc2f0174b5053837c8fd4ea38a6be5305b4a9745fd4cb"
+  },
+  {
+   "path": "textures/T_Forklift_Cabin_Emissive.png",
+   "bytes": 477784,
+   "sha256": "c8cd0537b2534e51c49e3bd151725277ca8125e1dbac7bdcb437957128566b51"
+  },
+  {
+   "path": "textures/T_Forklift_Cabin_Height.png",
+   "bytes": 19600168,
+   "sha256": "a57962dc7b6e4f63f323923b45c98823d92c1d21cbb779f0c37de205d848d1d9"
+  },
+  {
+   "path": "textures/T_Forklift_Cabin_Normal.png",
+   "bytes": 21509107,
+   "sha256": "dc6bf7669a9f99f08b0247bddcbdb285b2d949a65e0bb08931bb5887720cd530"
+  },
+  {
+   "path": "textures/T_Forklift_Cabin_ORM.png",
+   "bytes": 14813925,
+   "sha256": "b32e8b4a90cc6d76633361e7b9b5a970dafabe9b2378210f73f242c7b636beaa"
+  },
+  {
+   "path": "textures/T_Forklift_Mast_BaseColor.png",
+   "bytes": 12694609,
+   "sha256": "bd2ccaec61e220d39671ce400ffe4185f1be878a1f6d92380cd3b32147f36f1f"
+  },
+  {
+   "path": "textures/T_Forklift_Mast_Height.png",
+   "bytes": 18147617,
+   "sha256": "36dd05f8f8ccd5319ac75a4eb020bc30b93330db49d6815eec19961e5a86c3f2"
+  },
+  {
+   "path": "textures/T_Forklift_Mast_Normal.png",
+   "bytes": 13658157,
+   "sha256": "27f46e3e52a8b8280e6fb413d001e1521b9f3c2fe84f8a90d0dab66212df9a51"
+  },
+  {
+   "path": "textures/T_Forklift_Mast_ORM.png",
+   "bytes": 14943385,
+   "sha256": "482bbd64365568422671fa4db8352835c57ea8693b2d2c15770b936986bbd0d1"
+  },
+  {
+   "path": "textures/T_Forklift_Wheels_BaseColor.png",
+   "bytes": 16867876,
+   "sha256": "46bfeaee5e3b8b4dd4e482448fe391e260cca1f48ddbf833ad7298aac3484bb5"
+  },
+  {
+   "path": "textures/T_Forklift_Wheels_Height.png",
+   "bytes": 21307123,
+   "sha256": "180f331e87235c3a29b41e2722bdacfa7d9848e2957fe77dde16be7052a88193"
+  },
+  {
+   "path": "textures/T_Forklift_Wheels_Normal.png",
+   "bytes": 17589307,
+   "sha256": "2e3c815a370508060b276b5dfa2e9ff720ec50c3c561f6270259c18ffc9b5dfb"
+  },
+  {
+   "path": "textures/T_Forklift_Wheels_ORM.png",
+   "bytes": 15790721,
+   "sha256": "c3e1bf39d1a4dd12b8257c58e86f94dc870f5f674242965cb0e611b314f931d2"
+  }
+ ]
+}

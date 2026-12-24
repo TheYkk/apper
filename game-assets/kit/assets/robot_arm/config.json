@@ -1,0 +1,5 @@
+{"sets":{"base":"^b_","lower":"^(j1_|j2_)","upper":".*"},
+"uv_scale":{"b_scr_face":2.2,"(b_scr_box|b_scr_btns|b_estop|b_key|b_lamps|j4_covers|j1_plates|j2_edge$)":1.4,"(j3_cheek|j1_cheek|j6_body|j2_arm)":1.1,"(b_plate$|b_plate2|b_ring$|j2_boss|j3_block|b_cable|j1_disc|j1_deck$)":0.75,"(j\\d_hose$|.*fins|j1_balance$|j4_hose$)":0.7},
+"pack":"compact","split":true,
+"moving":{"J1_Turret":{"rx":"^j1_","pivot":[0,0,0.343]},"J2_LowerArm":{"rx":"^j2_","pivot":[0.16,0,0.62],"parent":"J1_Turret"},"J3_Elbow":{"rx":"^j3_","pivot":[0.010,0,1.324],"parent":"J2_LowerArm"},"J4_Forearm":{"rx":"^j4_","pivot":[0.2528,0,1.4929],"parent":"J3_Elbow"},"J5_Wrist":{"rx":"^j5_","pivot":[0.830,0,1.411],"parent":"J4_Forearm"},"J6_Gripper":{"rx":"^j6_","pivot":[0.8697,0,1.3017],"parent":"J5_Wrist"},"FingerLeft":{"rx":"^g1_","pivot":[0.923,0.062,1.155],"parent":"J6_Gripper"},"FingerRight":{"rx":"^g2_","pivot":[0.923,-0.062,1.155],"parent":"J6_Gripper"}},
+"bevel_radius":0.0014,"edge_radius":0.0040,"ao_dist":0.14,"cav_dist":0.012,"margin":0.0009,"concave_max":30000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

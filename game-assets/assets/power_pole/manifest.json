@@ -1,0 +1,717 @@
+{
+ "name": "power_pole",
+ "digest": "4b27448a426a9f772777035dfe438006c65d6831c252e15030039b08e8bebeb2",
+ "total_bytes": 378702666,
+ "files": [
+  {
+   "path": "SM_PowerPole.glb",
+   "bytes": 24945124,
+   "sha256": "1ca8f4a3966209da1066087341c57fc571f87fb7480caaccdbd7b0cc230fad8a"
+  },
+  {
+   "path": "SM_PowerPole_LOD0.fbx",
+   "bytes": 5365212,
+   "sha256": "7e713719d022c5adfd58b7fa5f6d0872d7c7a078bf1b304495c535e8a4ccddae"
+  },
+  {
+   "path": "SM_PowerPole_LOD1.fbx",
+   "bytes": 3179708,
+   "sha256": "e75ee68d3c27dee13e372c3c2ae60027642e21dfaf1fedb250b89d16af1e360f"
+  },
+  {
+   "path": "SM_PowerPole_LOD2.fbx",
+   "bytes": 1851436,
+   "sha256": "dd32a847ba2f30c7a7fc227932d14d468a767cf812af7ad86999df27c82fcbf3"
+  },
+  {
+   "path": "painter/SM_PowerPole_low.fbx",
+   "bytes": 5365212,
+   "sha256": "7e713719d022c5adfd58b7fa5f6d0872d7c7a078bf1b304495c535e8a4ccddae"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_bare_metal.png",
+   "bytes": 264470,
+   "sha256": "ba97ed6c063fddea656f6c3d58200edcf95347975b1f17377dc1898126e7756f"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_chalk_fade.png",
+   "bytes": 811955,
+   "sha256": "be8c959f5d0c9f2b08e1919f7f1c17c6dbb3c84be88c2b01f2b750edba910a15"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_chip_rust.png",
+   "bytes": 314849,
+   "sha256": "d0e24f7e46739f30645c5e0586809204eaa9e1d33e6e1e683fb1083d2b2084ec"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_coat_1.png",
+   "bytes": 333146,
+   "sha256": "6abe7db4d6a66811d7d3594c9d2e96c8f0b433dd1c796beece4783060a999cd2"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_coat_2.png",
+   "bytes": 286614,
+   "sha256": "4bc2efc0e3c023d4843ed92ca5495abf958fb5432a2722e1f75dce604a8eafe1"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_decals.png",
+   "bytes": 110438,
+   "sha256": "5a858a2b0a4cdeded8eff803243dcb1ce4e5db0ad322ff9884c623d78da646b6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_droppings.png",
+   "bytes": 90236,
+   "sha256": "13d29f53955b0120e62fef52cd78a84059c0fd1fc844f1775d7aac7d32ddcdba"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_dust.png",
+   "bytes": 2325332,
+   "sha256": "72765b76f27470367a9b18686ba0cfc7142af562b8f8f49a902247bf5e424275"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_edge_polish.png",
+   "bytes": 524450,
+   "sha256": "58d620a78d597209e7a5e8dc7951142301f27b83758a37a29d67c15b3244b802"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_glass_dirt.png",
+   "bytes": 138548,
+   "sha256": "191557fd4bb43b6b10988cb0f16823b3b199622dae2b8e34b4e7e1a85e59d7e0"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_glaze_chips.png",
+   "bytes": 132978,
+   "sha256": "d107c208f2f1af4faafef8cebebff50261fccbf3d13ab19cd526f40d0d2d67c0"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_grime.png",
+   "bytes": 2589648,
+   "sha256": "eaf927507d770f90240eab8fb8fac73d071d403c7e2a593aaadb32d8a0673d56"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_guard_scuffs.png",
+   "bytes": 191231,
+   "sha256": "27608ce03cd88f9c88de31c4cb3f9d151e1a2b1ec314e16f5cd50a23b1c0f537"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_lichen.png",
+   "bytes": 113982,
+   "sha256": "9b610b376d9514a2e00da21d4dbf2e7fbdb514e3cd882fcdec826b348b536622"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_oil.png",
+   "bytes": 279761,
+   "sha256": "fd77680accf3e0f16a2c1a3214eab65761adc2e8dc36fee717c23e0c400f8cf0"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_porcelain_soot.png",
+   "bytes": 479549,
+   "sha256": "2147ea5fd505127768d99668fcd0989424568420135ec11dc19c5bedfdb1463e"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_rust.png",
+   "bytes": 1758811,
+   "sha256": "d7a00dde7027852ed69fa99b201755e3215920b1cb4b0d16ad8077b943d52355"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_rust_bleed.png",
+   "bytes": 286341,
+   "sha256": "e245ae9e62f4e22aa371c9fc7d22f24a034b0a5268fea18602cc7cd378a833c5"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_rust_halo.png",
+   "bytes": 511989,
+   "sha256": "f948ecf29f86e65ed74bd4848f4d6f59a131e64ce2f6a29528054a1c02be6dc3"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_scratches.png",
+   "bytes": 1382316,
+   "sha256": "069a209f48435c34b8136b8c0f94420013914969cb4409a3daf05ba80538e939"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_tarnish.png",
+   "bytes": 258553,
+   "sha256": "27a42f6798afd72f719497e935603bbe8afe813bd50f622dc1efc48ba80ed6ae"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_uv_chalk.png",
+   "bytes": 464013,
+   "sha256": "4b844bad54539c4990ce0233a12a9c458dc0ce9b2eef7f61a29811b9a22ef6c9"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_verdigris.png",
+   "bytes": 186418,
+   "sha256": "93f85e32ceb5606269a642763568c8afeed68bc8862f203b97a07c3f432b54c6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_water_streaks.png",
+   "bytes": 1514875,
+   "sha256": "7db3d3d7bf430d644bcbc821f8c054b303be005c650b9b429ddd088540b09947"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_white_rust.png",
+   "bytes": 881348,
+   "sha256": "503c407acc12442aaf2ece0d0e894e2252c2771d578183ad5e9bec51f89e5c49"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Equipment_zinc_dull.png",
+   "bytes": 674599,
+   "sha256": "e1cf5574d9410eb2350f125b6f6a58a12e6d79ecb35b9d949ab367322309a650"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_blight.png",
+   "bytes": 520892,
+   "sha256": "77e49c0479aa39b46b6b9c5129feb3684a1373a2f1f0fb2bec6abbe5bd80edbb"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_dry_tips.png",
+   "bytes": 545517,
+   "sha256": "5d961cb6c285dda12683d1b7105148a73423d2cdfc04fbadd5e16c59dea8f485"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_dust.png",
+   "bytes": 2332997,
+   "sha256": "a32b2a0465556a5737df5ff264e40ba8b37fe6be99d9c9eac6a3e6028faa222d"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_edge_polish.png",
+   "bytes": 98253,
+   "sha256": "2e0186c8711ee85b4ebdb1d9f3b91e810433820f739fa9120c5c7ebac5f2e530"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_gravel.png",
+   "bytes": 487053,
+   "sha256": "b6ca43e8e8388a0f875ced5990d2d65160e690646603a393dc0a49357eaad1ad"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_grime.png",
+   "bytes": 1676527,
+   "sha256": "7f9f4d4b45c65aee327ea09081d632db2108025cd954981f564f97be10f32dab"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_leaf_spots.png",
+   "bytes": 182355,
+   "sha256": "7adcf90cf01edc693a2277734675c6cce14e3d180e21cacbf96cc0bc4e727feb"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_leaf_veins.png",
+   "bytes": 173418,
+   "sha256": "d670a42f095de5c5875979736313624e909a102d68fc33c0fd9a166a125c6778"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_lichen.png",
+   "bytes": 102372,
+   "sha256": "fcd2ec24d96b4818b33c56c60b62e2b6b40b32c325dc1d4ec5f352b2cd75176c"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_moss.png",
+   "bytes": 758993,
+   "sha256": "3b4dcfeb49d02ad41f96d83ce81f1fdf0101a724a415c8a59e2b49928db27fca"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_roots.png",
+   "bytes": 304612,
+   "sha256": "15dbd3b6bd2e3a9c6fb92691810dde731b1a82da0e60e0c1b766e9c5ed0d6e80"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_rust.png",
+   "bytes": 79050,
+   "sha256": "af106f35ec2ef62c28056148c13008b4e97fb9847fff2775be3bd66ea3a7f795"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_tarnish.png",
+   "bytes": 122052,
+   "sha256": "6a13cecd9b0a8a1a2d7797fd6e959a3b7b7dafae521f85a2851838a967df62ab"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_verdigris.png",
+   "bytes": 103086,
+   "sha256": "62351329f8b3b5e8a04e906c641f182048a3c7c57e04e5ee6251049e98ec92f5"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Ground_white_rust.png",
+   "bytes": 79050,
+   "sha256": "48fdc6b841d7c974a82e89683d087afb81d8bf9d322c7b1cf483d1f44221e739"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_checks.png",
+   "bytes": 293898,
+   "sha256": "cc56a8fb6f825f1bea6fe43b09eec4201f7e87ff05091b74efe4b9d621219e92"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_copper_stain.png",
+   "bytes": 164026,
+   "sha256": "26f337ce00cbcc5e9b69f24374229e90d96169b0e3944e119436880c7403dd43"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_creosote.png",
+   "bytes": 267960,
+   "sha256": "e750c32c06bd2a8b33268816fd4283326f23a74f10749a0493ace0dc391a95d0"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_decals.png",
+   "bytes": 169669,
+   "sha256": "353339512e36f7ad05320b8dc0534540e2d5c26c98644f9ba4d7b32ed725adc8"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_droppings.png",
+   "bytes": 79524,
+   "sha256": "5f26008679873a4f4670bcc2d9e37a734cccc09277c21062663e20176fe84f4b"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_dust.png",
+   "bytes": 738127,
+   "sha256": "2a6899c90fc5d1e294d8faedf45db41f68edbbbf40e07307ff7d48cb4c7ca8dc"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_edge_polish.png",
+   "bytes": 150846,
+   "sha256": "e364222cbc2c9d1c6fad296ed2aaf97274fa26cea5d141110966990de7cd3345"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_grime.png",
+   "bytes": 817046,
+   "sha256": "4bf12084414f30c970147afdd075c8efcb4da237b0c82a34766c20cd413eded6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_hazard_band.png",
+   "bytes": 94397,
+   "sha256": "45944fb19dd55e43edda64b4b013303bad0b0d6bb71c264c6aa0eef95ab498f0"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_inspection_ring.png",
+   "bytes": 85166,
+   "sha256": "c8c48993612bca887b9506ec4aaebad0b994a66f483db5d0ef7d851d34da1381"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_knots.png",
+   "bytes": 91989,
+   "sha256": "072f366e05a1bc5e8150a0d5e0a4111b00ce34328e84d770793f3c1f3602ae39"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_lichen.png",
+   "bytes": 331143,
+   "sha256": "b10189bf27c236c127c1ea99fbd8fcc31a0aca4ffe7075a87ccbad568ed89954"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_moss.png",
+   "bytes": 1050175,
+   "sha256": "cc6546acd47842f964c0ec89604a536f5cf48524f82a569d7d089b519585f280"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_pale_streaks.png",
+   "bytes": 605330,
+   "sha256": "3a0949d00bbb4220923237ba7e476aeb777d4fd27f3601468ea262f2f4c62d5c"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_peck_holes.png",
+   "bytes": 84086,
+   "sha256": "bb24ce80d8039173c7ae7fd1cf32c3ea3c3022f0a16538c1c296a2ba5005c7c6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_pecked_wood.png",
+   "bytes": 91665,
+   "sha256": "44dbdb499a71c032884ee3d76d6bc380efc715893e5463a907fe1d4ba23fa617"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_rust.png",
+   "bytes": 361535,
+   "sha256": "136988867107f4e5ac5f776bb1a6cba12fdae2e0ee520dce3cc7089ead88ad80"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_rust_bleed.png",
+   "bytes": 403238,
+   "sha256": "25bfc9501904de3e2ed5915d45f60c1697d0dde3eeacece2dc3bb9af7d8dd0a2"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_silver_grey.png",
+   "bytes": 1701703,
+   "sha256": "b1af35618c0dc323f22825952cd4c6aac76a6d41ebce19512fa920c101b39213"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_splash_dirt.png",
+   "bytes": 235857,
+   "sha256": "840bedb30fcc4c98111949ad6f056268ca3b801846f95b14bafbb7f1e6fbf72e"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_staple_rust.png",
+   "bytes": 141213,
+   "sha256": "a386f3cffa02f2d660c1b65e521ec48fda94cda8d854d03ce86f37ab9cd6ee1b"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_staples.png",
+   "bytes": 87085,
+   "sha256": "3c4ee88ba7c78f247feeacf2d2323401468977fe7771782a7ee18c253352c7e8"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_tar_runs.png",
+   "bytes": 629860,
+   "sha256": "45dbebff654a8aacd1af692e32bbed95b23478cabaf71bae0bb0a8395fb3aab3"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_tarnish.png",
+   "bytes": 187475,
+   "sha256": "7beb33700b00e5b498ce686e0d2e1792f9e87a5a6e61a2c709ac5ba3a0d59df8"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_verdigris.png",
+   "bytes": 175782,
+   "sha256": "9e61a637cc501931560da4426c8674f5a71d789add708afa9dd4453c940a9d5c"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_water_streaks.png",
+   "bytes": 1028855,
+   "sha256": "b12d51c293d522cb6d0038e6d13319987925cb81b7485146ff95549ae0fb82db"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_white_rust.png",
+   "bytes": 193428,
+   "sha256": "ed6c3c6eec22d57d7c9326ee66b1312846b876303f7f93975c1dd2ec1cb1dd67"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Pole_zinc_dull.png",
+   "bytes": 201843,
+   "sha256": "d0c44c9d30b30de7c09491c0d945675aabd1158ea1018f67b35d3efbd7b88d7f"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_arc_burn.png",
+   "bytes": 79050,
+   "sha256": "409071c8d0ccc4b44aca565e5a966b13dc2d60da95721a91ec39f81c76863487"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_checks.png",
+   "bytes": 314816,
+   "sha256": "ba535748f59087f5350ca04940ffc986bc3cd7cd9ea4705ee651e9a9c8f6b2ea"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_conductor_oxide.png",
+   "bytes": 419383,
+   "sha256": "d0ffa963a9b54c00f8839c30e0a5929c95bf8a05c388edf1a6313470134dea4d"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_decals.png",
+   "bytes": 87748,
+   "sha256": "183d3d26f54f3e8adccc6050d2bd1817910d61153b8223b15c85f9adfe4c2103"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_droppings.png",
+   "bytes": 90497,
+   "sha256": "3fd7b44f7161d542afe5d1567ebbde5172b209210b8a9b893657f9a18d5bf118"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_dust.png",
+   "bytes": 2335676,
+   "sha256": "232ad27740df71c86381d215d415d6c3c33c840f166846391075ec0e2a6476f6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_edge_polish.png",
+   "bytes": 881395,
+   "sha256": "e2a1b48fb6fc3e5982441534ce639910babc43cc3ff6e83da29ccf1eb71f9201"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_end_grain.png",
+   "bytes": 126538,
+   "sha256": "9782ae194b10471c59d97b8885a5e6e681d7559c10b9cfd4f46eddfa12f8f90a"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_glaze_chips.png",
+   "bytes": 113209,
+   "sha256": "9dc56730d0a46c64d4b461e773836778ff92173c254eae5d2611a7d16e190753"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_glaze_thin.png",
+   "bytes": 876044,
+   "sha256": "95ccea505793a52a7fdd1df10a9db83f6b3a2ce1b68e252e575407e010d52d7f"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_grime.png",
+   "bytes": 1563444,
+   "sha256": "a24a41d7790a1f2288dbfc8a380f758de4f165f7cd79c9d58bd31e263e502a55"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_lichen.png",
+   "bytes": 245891,
+   "sha256": "0ffd76314ff199e0b7fd96ffba542e16d326181f2e17550db5dda4d688134efd"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_moss.png",
+   "bytes": 214201,
+   "sha256": "44ba1ebc80e867bb327a0728477430188c263d6829fcf60b0bff5f960b598773"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_porcelain_soot.png",
+   "bytes": 761122,
+   "sha256": "87ea61c91f7c7a4cd79cec5ff86399b883cd080cbe47fabf0c02678ccf77c84e"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_rust.png",
+   "bytes": 980489,
+   "sha256": "a433928d37a4a78d43d346eeedad278b05a513d02b23f5e8fe71b904bb8db5c6"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_rust_bleed.png",
+   "bytes": 107198,
+   "sha256": "279630c9a86a17350bad295c9d9d7720e132ed59155dce43d312e5c877c3dbcb"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_scratches.png",
+   "bytes": 1409579,
+   "sha256": "c6ef81272099b39593359fdf9f97ec55a9179fe6bbb0c849ef14de2fa1b98d5d"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_silver_grey.png",
+   "bytes": 1166029,
+   "sha256": "2aacbad68f2c4d9d5cad904e268fb55495fdaf09b20349df908867f2ec126b8f"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_tarnish.png",
+   "bytes": 79050,
+   "sha256": "0434836c6d81e4ea12337687c5cdf236579e4f8c2a58af1f8b09f79e663fa644"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_verdigris.png",
+   "bytes": 79050,
+   "sha256": "f62d33d5df14ad9236bf584edb6600a1dd26e44c3675c6b0664e843d6fac5b8e"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_water_streaks.png",
+   "bytes": 1121225,
+   "sha256": "94151ef6f03598b062cddcc928bbe123bff76ae1a1d3e4c97e62d9e00bf21dc5"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_white_rust.png",
+   "bytes": 848100,
+   "sha256": "3b603ba5c904655c7fd4aaa8687fe1d01a3c19a4285337d4193f4dd4c9952f80"
+  },
+  {
+   "path": "painter/layer_masks/PowerPole_Top_zinc_dull.png",
+   "bytes": 377715,
+   "sha256": "c4e55fa27e6cee7cb388e97c129335e2bec785db1684b4ee450994f0904c1184"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_ambient_occlusion.png",
+   "bytes": 4171984,
+   "sha256": "219fecc27c9f0dbfed8ee7d1b3585ad9e9a90a7a376f25b7aa3834e87675ef89"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_curvature.png",
+   "bytes": 5368561,
+   "sha256": "5d4e0b8a4794d1c527737ef319635aa9a1f5df6b41a5fbdb9c7e953d348e348c"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_id.png",
+   "bytes": 383531,
+   "sha256": "8661f60659f97372d2bb7d0ed0b19a6ea1aaa341380cc2f898ff416f16f38c02"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_normal_base.png",
+   "bytes": 8337275,
+   "sha256": "be52a1f352863d0fc23cfbe767f16098517cecf9c2efda421c1fea6feb2f871a"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_position.png",
+   "bytes": 1031549,
+   "sha256": "8d8408e25a19310caf1cfdc8ab658d596f4fc375b409a1529a3d8890708a73d9"
+  },
+  {
+   "path": "painter/mesh_maps/equipment_world_space_normals.png",
+   "bytes": 3506106,
+   "sha256": "8cdb01531416a50056c7352b7b5190a61734852ec32a9006135b3ed43624f2ee"
+  },
+  {
+   "path": "painter/mesh_maps/ground_ambient_occlusion.png",
+   "bytes": 4691155,
+   "sha256": "106d6245fe2290dd62d0c6b6aa1592a85be9becea2e7cfd82f01225cf4880fb1"
+  },
+  {
+   "path": "painter/mesh_maps/ground_curvature.png",
+   "bytes": 4694822,
+   "sha256": "8e8d13bc8bbb6797f7301a4d1f4e913235ae811e179050bd786c660b5c55577e"
+  },
+  {
+   "path": "painter/mesh_maps/ground_id.png",
+   "bytes": 348080,
+   "sha256": "c2a68c1695d5dcc4f441b022337c2ea5413134ecad21dcc5e15aa0f27aa4aa55"
+  },
+  {
+   "path": "painter/mesh_maps/ground_normal_base.png",
+   "bytes": 10041456,
+   "sha256": "a48ea5494a0b0fa61239a64f01e2813471fcc8f63057b71d615539b4499f7f6d"
+  },
+  {
+   "path": "painter/mesh_maps/ground_position.png",
+   "bytes": 1501360,
+   "sha256": "f1348e088ab6d9393b2387f933c564bbcf09325437665fc2bcb6dbe5591f570f"
+  },
+  {
+   "path": "painter/mesh_maps/ground_world_space_normals.png",
+   "bytes": 4828035,
+   "sha256": "2eecb03fa2bf751969aa2bea6cdeb6960f85684ce340971fa9de63577004ed7c"
+  },
+  {
+   "path": "painter/mesh_maps/pole_ambient_occlusion.png",
+   "bytes": 2534668,
+   "sha256": "960160a1d9c96bd0a4497872b03aa6206867614befbe812851739b41946b8af4"
+  },
+  {
+   "path": "painter/mesh_maps/pole_curvature.png",
+   "bytes": 2579820,
+   "sha256": "2cc6ac27f5feba57f127a76041901c23c508df94dee1ba10c8899d1059b6448a"
+  },
+  {
+   "path": "painter/mesh_maps/pole_id.png",
+   "bytes": 268476,
+   "sha256": "9fff4f59d552ab17974f44eff24790b32da0381ec39be0e9f22f7ecf930b192c"
+  },
+  {
+   "path": "painter/mesh_maps/pole_normal_base.png",
+   "bytes": 4931720,
+   "sha256": "218dfc0f79b59ebff6bd31a06355da0ff50338c1dcc11d2a75b103bb73fc4e44"
+  },
+  {
+   "path": "painter/mesh_maps/pole_position.png",
+   "bytes": 391355,
+   "sha256": "f3e4d0cf680d1b6ae832559ede017334447d5a8e27e6f521c7b31d607f20ea0f"
+  },
+  {
+   "path": "painter/mesh_maps/pole_world_space_normals.png",
+   "bytes": 1054423,
+   "sha256": "a6f873497118f78ccbc0cab07bbfa4e19ba7b39c36ee7ecc300a024cd103dd0e"
+  },
+  {
+   "path": "painter/mesh_maps/top_ambient_occlusion.png",
+   "bytes": 4102584,
+   "sha256": "498c1ae9c09fb00988f13be30376b0a51cd5565e44cd6bb0f6e65b18ff27ff0a"
+  },
+  {
+   "path": "painter/mesh_maps/top_curvature.png",
+   "bytes": 5685827,
+   "sha256": "e3cedcb9dcab7882231c22958d32d57be4240c83659153026d7b975581add40f"
+  },
+  {
+   "path": "painter/mesh_maps/top_id.png",
+   "bytes": 374815,
+   "sha256": "e0045b9aad57de8f55cbbb9a3c8d3daf9e59bbd79e46d1f4508aff618e1f6ad9"
+  },
+  {
+   "path": "painter/mesh_maps/top_normal_base.png",
+   "bytes": 9304885,
+   "sha256": "85b2ee12d04e8b9030d9dfe653202032defceae3820c61f361d2b26952ab009d"
+  },
+  {
+   "path": "painter/mesh_maps/top_position.png",
+   "bytes": 1346504,
+   "sha256": "5b4e17c34a48236300821d3e3beb1c5464241b7c794fcae21ca186cac9874860"
+  },
+  {
+   "path": "painter/mesh_maps/top_world_space_normals.png",
+   "bytes": 3887310,
+   "sha256": "2a2a6483f5f2510e1c3191d9018891dd9659fd2dc95a5d2b6bcf8e32172596c5"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1170257,
+   "sha256": "63cec09d1620cf240532936be16ee9f08499362081e4d0fdc504b68d024e779d"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1064057,
+   "sha256": "412328b7cb2ae39092065c998d2a2202a52bdcda2cb4f476aa08cf169d393f1f"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1101958,
+   "sha256": "cb6145dc840c9bcb68c6e8ef9fc81cbb8efbc3b902572aeb90d04c228c97220c"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1402766,
+   "sha256": "47ae6913e8a74029f9099f0089480524fa27f1c29dbfc50627cd4cf49ef54c3b"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1927351,
+   "sha256": "60e369684b655ceba1a745bb1d2845cb76968727dbcbe24817ef1909b5181e51"
+  },
+  {
+   "path": "textures/T_PowerPole_Equipment_BaseColor.png",
+   "bytes": 11846034,
+   "sha256": "09c30c7f0ec7acfb2b9f61ad4d15ab2fc582470d013159d6bb3b3a58d31f565f"
+  },
+  {
+   "path": "textures/T_PowerPole_Equipment_Height.png",
+   "bytes": 12961810,
+   "sha256": "e55939d43855e5ed6f5b2b4feb8252ce4402a1b3485137e7918209d98c06b246"
+  },
+  {
+   "path": "textures/T_PowerPole_Equipment_Normal.png",
+   "bytes": 12417464,
+   "sha256": "545aa14708400074f0e2f6fa116415316a7fe4925bc9d3e1ab788bc89b16e4c9"
+  },
+  {
+   "path": "textures/T_PowerPole_Equipment_ORM.png",
+   "bytes": 13121041,
+   "sha256": "b0c896928db1d2fc3192695b8c3c1030f84643a8f95b5bf83eba6f5c310ae7a3"
+  },
+  {
+   "path": "textures/T_PowerPole_Ground_BaseColor.png",
+   "bytes": 13998093,
+   "sha256": "b8494636c79b41bed1a433161ceb88e860f0b58b233c38fa10f723b0f5460b94"
+  },
+  {
+   "path": "textures/T_PowerPole_Ground_Height.png",
+   "bytes": 16234539,
+   "sha256": "31adaf9856be71a941ea3eb844fe53bc061bd1281eaa9dec177377c6b4afb5cd"
+  },
+  {
+   "path": "textures/T_PowerPole_Ground_Normal.png",
+   "bytes": 20725201,
+   "sha256": "f81d95bb55dba5dc92a3f9f00862e4401d8c0b9d34e41d52120672e81cb90d16"
+  },
+  {
+   "path": "textures/T_PowerPole_Ground_ORM.png",
+   "bytes": 10661169,
+   "sha256": "a345f961adbd81d927cf7a3a293a8710265c2908de81636462b03f9ba48b968a"
+  },
+  {
+   "path": "textures/T_PowerPole_Pole_BaseColor.png",
+   "bytes": 7318472,
+   "sha256": "3f61db7058d3950457c98905c0a21009e8b24ca76eb647a7bb822ec7e2043a05"
+  },
+  {
+   "path": "textures/T_PowerPole_Pole_Height.png",
+   "bytes": 11676698,
+   "sha256": "0bf3a60300be9eb16e0cef88a0f98cdebef65a898274822d892175ea36017c3a"
+  },
+  {
+   "path": "textures/T_PowerPole_Pole_Normal.png",
+   "bytes": 8302113,
+   "sha256": "fffb12726acec24c26e3b1cb9f61972b1d374edc91cf170399916eb56744dbf7"
+  },
+  {
+   "path": "textures/T_PowerPole_Pole_ORM.png",
+   "bytes": 7248215,
+   "sha256": "f8b3367f619525fd6d35abe271ae1631ab4e8750fc9b8f9b235285e4f45efce2"
+  },
+  {
+   "path": "textures/T_PowerPole_Top_BaseColor.png",
+   "bytes": 10391460,
+   "sha256": "df19096a7e8d6eda1222cf8452debd764c2b9a1bf4131d2e13c461200010d3b1"
+  },
+  {
+   "path": "textures/T_PowerPole_Top_Height.png",
+   "bytes": 12724024,
+   "sha256": "60c63c9019343d87ed86045f265a8ee4b7cfe3848592d6d62502c16ea8b7a4b1"
+  },
+  {
+   "path": "textures/T_PowerPole_Top_Normal.png",
+   "bytes": 14815522,
+   "sha256": "32566c9da933700f3dee044d138e44948d7354a6df9bc18e6d04e5120afb9b88"
+  },
+  {
+   "path": "textures/T_PowerPole_Top_ORM.png",
+   "bytes": 12308382,
+   "sha256": "15905311fcd0772821f7cf2e8f794cd33839f8f3c2e7eaf149f24dc7a1142788"
+  }
+ ]
+}

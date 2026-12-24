@@ -1,0 +1,577 @@
+{
+ "name": "traffic_light",
+ "digest": "8758eab457c8ff521b4840ab92cd3c0587b4b78000542492092fa7352789d0fe",
+ "total_bytes": 271348591,
+ "files": [
+  {
+   "path": "SM_TrafficLight.glb",
+   "bytes": 15041052,
+   "sha256": "901e0b292b0095728e67af1ffeebae96fe245fe07a709b74dc2a1fd9b6cac44f"
+  },
+  {
+   "path": "SM_TrafficLight_LOD0.fbx",
+   "bytes": 2682956,
+   "sha256": "b0a8ba1ce739cb712325694a90b5c1ae59884225eae65e8f34c6f60c07d097ef"
+  },
+  {
+   "path": "SM_TrafficLight_LOD1.fbx",
+   "bytes": 1677436,
+   "sha256": "1f18cb96db19f6df67214f7466497882efc483f350f868c699c4ccf0d54c6c2c"
+  },
+  {
+   "path": "SM_TrafficLight_LOD2.fbx",
+   "bytes": 981452,
+   "sha256": "9acc4babc1dc63cba73f40d25bad6897679c8c4e28e0b92ed074f798bef8bb49"
+  },
+  {
+   "path": "painter/SM_TrafficLight_low.fbx",
+   "bytes": 2682956,
+   "sha256": "b0a8ba1ce739cb712325694a90b5c1ae59884225eae65e8f34c6f60c07d097ef"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_bare_metal.png",
+   "bytes": 232747,
+   "sha256": "970f1419319e4c7726d8533d09a1943fc07898c41cba95de7bde0ccd93af1b31"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_chip_rust.png",
+   "bytes": 114868,
+   "sha256": "c562b864d4dad8e99e52e493538699a6705d3713bafa493f569d7e96b2ee590d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_coat_1.png",
+   "bytes": 255443,
+   "sha256": "0ff4d957d828c21ecaa1c76f202183b071f6b8c84ba36fa5c903252dbf349f26"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_coat_2.png",
+   "bytes": 110424,
+   "sha256": "10bd8aa12ed125f141fdfb62371b37c1d08561116c8a4e6ba387c863ecc27b91"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_crazing.png",
+   "bytes": 263379,
+   "sha256": "5d8d30c4d3909e17f31d0ccadabe23bcb1c2f80c3a9a8a1c5b62226a8455a544"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_decals.png",
+   "bytes": 85128,
+   "sha256": "5d6e135640b2786f242989355192e79bb8391462e4c561202fd80997c9c97179"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_droppings.png",
+   "bytes": 82102,
+   "sha256": "a871912573ac685189000d28872b73dd06aa89ba8cf8210fc2d00a735b989f6f"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_dust.png",
+   "bytes": 2568910,
+   "sha256": "42556e6bd9e46902bae99237c64d96e0198369f897b62496e83dc94c3611d77c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_edge_polish.png",
+   "bytes": 338610,
+   "sha256": "384623ce7f22d9724e04fc02a334249677cfe0fe2887c997373ba7c74a0fef5c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_edge_whitening.png",
+   "bytes": 921801,
+   "sha256": "f23254f1115dcc46bc4d8c932f267ad91f7a2c8b7ed11d5682ea5fa2305a6dd7"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_grime.png",
+   "bytes": 1956607,
+   "sha256": "8e93721f72575a79edcb0a8071cb39e38e8587fc517fe9f9df319c8c8b987937"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_lens_dirt.png",
+   "bytes": 303131,
+   "sha256": "27b4810467b9bd763fdaac73ea6190de4217e9f16914678255c702393ed18740"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_mineral_streaks.png",
+   "bytes": 283191,
+   "sha256": "7c46f1d825630ecbe5fad2732229e6fdea470a0f8343caba97d2d09500aa6a2b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_reflective_tape.png",
+   "bytes": 87177,
+   "sha256": "7357b155e173f74eae3dd6129faa1acac4201896524032eb97a0b3018df39b90"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_rust.png",
+   "bytes": 185047,
+   "sha256": "d02df5b45aa5c37ebb20c633ae3b5d77413ebfb019af18afa3f52ec18aaeee27"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_rust_bleed.png",
+   "bytes": 103127,
+   "sha256": "a625df4b770d05e00eb90ba3d73cd9a75e5efb676f57a14c57f65ec08b9e174a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_rust_halo.png",
+   "bytes": 128194,
+   "sha256": "325fb3c1fb2cea980f212b4adf69ee37f72f39beb09b4253494f61a158472588"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_scratches.png",
+   "bytes": 862432,
+   "sha256": "472370a887716b495021321bba810410fbec64f66aabea1b1ac0c50e932536b0"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_sun_fade.png",
+   "bytes": 347100,
+   "sha256": "56347dedc466249106ad3139287d4c3a642890befecdb0d364736baf52786148"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_top_soot.png",
+   "bytes": 224537,
+   "sha256": "f8016528caccef7395bb8ab79381b9464561a1808dab0b741e56e62ed5421aea"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_uv_chalk.png",
+   "bytes": 557454,
+   "sha256": "29d0e1a4446fd8b48cc84df3b1c66154a6fdfc9fb671acd835494d7febdd387b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_visor_dust.png",
+   "bytes": 354338,
+   "sha256": "5bd3d611af10eec9a6c613504fa4cf9c74994425724930c7ba0c62dbfd6f0064"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Head_water_streaks.png",
+   "bytes": 2065313,
+   "sha256": "d3ac5b09416f3af92237a3c9a222751300543733ea50dbd10fd6ca9f56c39f1b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_bare_metal.png",
+   "bytes": 119231,
+   "sha256": "5c72697f7a44de6997245affda6b9338babdf75b7e8722927597900897d534ff"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_chip_rust.png",
+   "bytes": 127775,
+   "sha256": "06f7c02df457f95e79a1de6582ea23951fe6e7e3ac8d7c8933d75cc050da2e9a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_coat_1.png",
+   "bytes": 142030,
+   "sha256": "9581fdccba756fdb2dcaa359e33afcf23165f2bbc5c80f343eb4f8199b0c6e63"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_coat_2.png",
+   "bytes": 126604,
+   "sha256": "c5d62cc87d1da564d1d5353cf4b594b7df1e48436227e8daf129c33582a8725a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_crazing.png",
+   "bytes": 485625,
+   "sha256": "fbfdebb9233dea8235a097b8f960318c630e8ca4e944612adb96a5c905c0f26a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_decals.png",
+   "bytes": 174239,
+   "sha256": "33f654161c403edecb8490b1e1d07e4869d8cc4523c35e34e052f853aacb08cd"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_dust.png",
+   "bytes": 2217584,
+   "sha256": "dfd34b22523f8e4385bb8015b93bb8b666c3e2eb16b8cb76353e6de3e87b3b26"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_edge_polish.png",
+   "bytes": 585766,
+   "sha256": "24d6a80d16bff0def84da3278fce813a1f09c978389e6491319fff4bc99124c6"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_edge_whitening.png",
+   "bytes": 872052,
+   "sha256": "9b30d96b1f99b55e81671262194b6d9097ee7db53f45695bdbb68dd5f8329966"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_grime.png",
+   "bytes": 1559327,
+   "sha256": "79b6afc46816be84499365f2d5290597d5cff1e3aac21130e8ebf432f57f6acf"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_hand_grease.png",
+   "bytes": 366666,
+   "sha256": "01cc4f7be6fe722f49f45e916d992521d856090b01f7602ae1fc857ba21d148d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_hand_polish.png",
+   "bytes": 358151,
+   "sha256": "610256659810601879a91c591aae1df53bbaf41b4a71708eef1491bd0801228a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_lens_dirt.png",
+   "bytes": 181598,
+   "sha256": "965d0d80fa418c2bb8972708dcbd2d85905fc38c8fc4899fc350d09359e6514d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_mineral_streaks.png",
+   "bytes": 366084,
+   "sha256": "9422d7b5b4ecd86f17847c69c5febe076ced49387a0b9c2c17aa8f018e082b5c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_oxide.png",
+   "bytes": 249422,
+   "sha256": "424dfc1dc9b52d083975f05801c68a78bffb5b2fc08e6db3f3219dfe2dd1932c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_rust.png",
+   "bytes": 215311,
+   "sha256": "f6bb48a60fb6ecb81c334d5ec614bf7a089f274d22e8ee80f132d7c88e68c4d5"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_rust_bleed.png",
+   "bytes": 120683,
+   "sha256": "a83008865fc2de6061e98c23a29f00ea6ea48ba1417b0ba350f74593d7cbd7d4"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_rust_halo.png",
+   "bytes": 187940,
+   "sha256": "40e465c05309978c2333549cbfd2658c7b94ed55f752f1cf03e60992490b4c74"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_scratches.png",
+   "bytes": 1109602,
+   "sha256": "7d45073e874a1b4731f37a71eae6bf86945eae25207bd5eaea6ec936bf8b5103"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_stone_hit.png",
+   "bytes": 80503,
+   "sha256": "b845114f871965f68423b33e5558fd0b6b1c7e94dbaa91f022510b222266f38e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_sun_fade.png",
+   "bytes": 333083,
+   "sha256": "c910c8521cf717921eae7f5b6f33017fbd36b9db6abc0b7a2d556b072af848d0"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_top_soot.png",
+   "bytes": 548434,
+   "sha256": "66ae974167c0270197243c81e7d032df2dcb8363753d6adc930840ee30310cb9"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_uv_chalk.png",
+   "bytes": 404165,
+   "sha256": "a4e2888bb22e0a5f4006264b2e1397753ac2ea5ec8a9fe57fb0622d8385337ea"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Ped_water_streaks.png",
+   "bytes": 1840302,
+   "sha256": "33292ad450de59ceee112e118eb250f04f9fdd3442aa2bf2ca96ac14db49494a"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_aggregate.png",
+   "bytes": 405930,
+   "sha256": "d75f5bd3f842c45102349a479b0ed2311e320eb240df44d5df569dbcc95d74c9"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_bare_metal.png",
+   "bytes": 201000,
+   "sha256": "8032bc61af7136224709f95dae70ceaef462afcb9a88741285c5560e5c8ed5b1"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_chip_rust.png",
+   "bytes": 233817,
+   "sha256": "e00d5a2ab8b6422fec8ee24fb3e9e6ce48430099ca595c9fb423e2a65d15d569"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_coat_1.png",
+   "bytes": 313413,
+   "sha256": "5fa5f0e65c6e8a38ba104c4b0ce020a46a7df7a79ffac372fdb07707cab67efe"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_coat_2.png",
+   "bytes": 256863,
+   "sha256": "c6234874e5aeac9db2ad4e7d1b5e4bb5d098a69415da80ec2487ff5bb47d7138"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_coat_3.png",
+   "bytes": 213502,
+   "sha256": "c82427380de3343282840b89a4a20ac17f64dd6d815e7a0a7c5104fc1bef53c8"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_cracks.png",
+   "bytes": 225348,
+   "sha256": "f27fbaaad175ef41975f9ff7ea43a4d51a590c7a3247e84ef93b609de177241d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_decals.png",
+   "bytes": 141976,
+   "sha256": "ef626ab506c716cf6f81a9738d70cf904bb602e71ebe346ad89397f258d843d5"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_deep_scratches.png",
+   "bytes": 381843,
+   "sha256": "5f94a7ed60fb5f2272206419dd41ff98eade67d2855d293c92f92028e4b747c4"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_duct_tape.png",
+   "bytes": 79627,
+   "sha256": "3f625018eb06582f101ee91861bd6500cd6edc9bf47720a177b339cea1790009"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_dust.png",
+   "bytes": 2340945,
+   "sha256": "4694ad33db14e062ebf7b0b6b568a0db534c77530cace7e0aa6230299103b15e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_edge_polish.png",
+   "bytes": 925832,
+   "sha256": "3630949ae8f1219cc6ccd2d60ea37b2effee2bfbc9cc34798d8157d1a8829a82"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_grime.png",
+   "bytes": 1664711,
+   "sha256": "9c5fd80ac16a0c993081530b2d515295fe14f69f05913210666820b7b810ac3b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_mineral_streaks.png",
+   "bytes": 610278,
+   "sha256": "fccc2476207d682c64de6b300717d7810084d68c31257df5126362585fc318c1"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_moss.png",
+   "bytes": 268832,
+   "sha256": "aa1808a09d60cf66ae2833bbc8d41ee053438e34b14bd25f0345bbcd5b99beb8"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_road_salt.png",
+   "bytes": 795612,
+   "sha256": "11262a74c0ec8b2eb2c521c96d3783f88d7852bdb90ba5f93c45739bd23b0e47"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_rust.png",
+   "bytes": 475840,
+   "sha256": "d365e9e06f36fe0af97fb1f86bf9a7141147dc953bbdc459eac18d645d695542"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_rust_bleed.png",
+   "bytes": 454162,
+   "sha256": "8db8a32ee45806d7dff6019a12509047c52c20a7630c186afa3fabd44079c01d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_rust_halo.png",
+   "bytes": 559818,
+   "sha256": "5de98ae56906a58117858b0ef44c7391ae3df75059510cabefd8b893ec00df79"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_scratches.png",
+   "bytes": 942540,
+   "sha256": "010c004a84e0fef33b2e2622e3de04f27ed54117a42d08e42bc27b45cdb94e54"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_splash_dirt.png",
+   "bytes": 2445273,
+   "sha256": "4de882ab2b1d271c9f05a3a514c82998a96303855f4e22e79805c88a432b94c4"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_sun_fade.png",
+   "bytes": 494746,
+   "sha256": "038831f369cb670ed09dbe7cd7b49bf20871893ab21dbffb76ccb006967d0c33"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_uv_chalk.png",
+   "bytes": 79050,
+   "sha256": "c36521fef680a5a2c43fd865f220046593af281ec2b8dc4845de400b08013b0c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficLight_Pole_water_streaks.png",
+   "bytes": 1060288,
+   "sha256": "a275a815000d49fd13df1fb590293c6b23f225680d9bf1ee89e3910df464ba66"
+  },
+  {
+   "path": "painter/mesh_maps/head_ambient_occlusion.png",
+   "bytes": 3259125,
+   "sha256": "a47885e1ef32ac577815842acf14d0356d39957cd9a67bc31c8a63dddac65858"
+  },
+  {
+   "path": "painter/mesh_maps/head_curvature.png",
+   "bytes": 3636894,
+   "sha256": "01a7cdbe30bc2d868ab50e73d4c81c1dc406a0d54c29ee27bb3cd9ec57938a0d"
+  },
+  {
+   "path": "painter/mesh_maps/head_id.png",
+   "bytes": 327422,
+   "sha256": "1153d6c79ec6528b24ea4879caef23c0d005c4332a5ee8ffc456c0b3c59bfba4"
+  },
+  {
+   "path": "painter/mesh_maps/head_normal_base.png",
+   "bytes": 5692241,
+   "sha256": "420079adb72a172e9f2e18d584408bb22b06328525ef102df2e8e54d111661e7"
+  },
+  {
+   "path": "painter/mesh_maps/head_position.png",
+   "bytes": 1624777,
+   "sha256": "487776fa8038b5fde134f3721d8484655edad07096ba2df4a6558d8ec1014e0d"
+  },
+  {
+   "path": "painter/mesh_maps/head_world_space_normals.png",
+   "bytes": 1710313,
+   "sha256": "dfb79d0dda8b7c6ede5b0a2e8e979323f32e2a862e1b22facb62e229eb7cc071"
+  },
+  {
+   "path": "painter/mesh_maps/ped_ambient_occlusion.png",
+   "bytes": 3191633,
+   "sha256": "73464131689bf4d5eb448ac396bb4b465e3b841003e37ed3aaca6de6e750ac65"
+  },
+  {
+   "path": "painter/mesh_maps/ped_curvature.png",
+   "bytes": 4342837,
+   "sha256": "0f656509f3783f2d459b99a6a948e99be3ec0c1ebed1d687f4d3f136c214e81f"
+  },
+  {
+   "path": "painter/mesh_maps/ped_id.png",
+   "bytes": 311272,
+   "sha256": "ba8ad9b8fbd6c78abcea8031960d652d619594f0fb99fa7017f8ad66129a569e"
+  },
+  {
+   "path": "painter/mesh_maps/ped_normal_base.png",
+   "bytes": 5517782,
+   "sha256": "d704a5c4a6ea666259011378b0a91f14d3e5c9a8cbfef8e041fd31b02c06903b"
+  },
+  {
+   "path": "painter/mesh_maps/ped_position.png",
+   "bytes": 663138,
+   "sha256": "1a52d839337072cc82a8412dc19cd991fa7e62ad6eb8d178628eea8b48d26eae"
+  },
+  {
+   "path": "painter/mesh_maps/ped_world_space_normals.png",
+   "bytes": 1417776,
+   "sha256": "65461df9c3d9aeace3681d691efe64df222bb3a2e81cee1d2135600547def0ea"
+  },
+  {
+   "path": "painter/mesh_maps/pole_ambient_occlusion.png",
+   "bytes": 3121863,
+   "sha256": "f2298c10d26fccd2858a2922323d2ae92061713b7f72a0aa44c6abe65fa1839b"
+  },
+  {
+   "path": "painter/mesh_maps/pole_curvature.png",
+   "bytes": 4673352,
+   "sha256": "fc2cec2db8e5fc5b8ce03f870d9df021e68dfa509dfdc42e9b30429ff00cf0c8"
+  },
+  {
+   "path": "painter/mesh_maps/pole_id.png",
+   "bytes": 288183,
+   "sha256": "601fcb1cdab484c6df45c1c1baa44bcf96af4f733bb7dea7d06d723064146f67"
+  },
+  {
+   "path": "painter/mesh_maps/pole_normal_base.png",
+   "bytes": 6124890,
+   "sha256": "bc81841211cf7270037862b0382273a4caa7595a63fceec8181c0be71585499f"
+  },
+  {
+   "path": "painter/mesh_maps/pole_position.png",
+   "bytes": 757380,
+   "sha256": "ee27c5b7fb94344e6aaa5c397a37d72686c8937136dc1a80240f49d1b7be632e"
+  },
+  {
+   "path": "painter/mesh_maps/pole_world_space_normals.png",
+   "bytes": 1873344,
+   "sha256": "9034c4244ce8924cbb50c5260768f99fe014b982556b5a487bca9c9402c29e05"
+  },
+  {
+   "path": "renders/back.png",
+   "bytes": 1645734,
+   "sha256": "44bae5148d9bbaeb72caba02753c42eaa707a1e9626e8b4c03688ae24e15ee02"
+  },
+  {
+   "path": "renders/close_base.png",
+   "bytes": 1654187,
+   "sha256": "82d2751b2b9dcc759cea059825587bca7016c3bdd1c1017409aefcfbc030e7bf"
+  },
+  {
+   "path": "renders/close_button.png",
+   "bytes": 1600233,
+   "sha256": "390bc4cb662b31f6817b5b202326ff623ec62d3feaa4768e605445fb2d53940a"
+  },
+  {
+   "path": "renders/close_head.png",
+   "bytes": 1861693,
+   "sha256": "fac3aa0ac20797b74769b14ef1880f05130a68c9028c394ce4abc1319356d2cc"
+  },
+  {
+   "path": "renders/close_ped.png",
+   "bytes": 1817905,
+   "sha256": "3bef720e02ceed10b88cdb5dc3904971ebec61b226ffa66bb2de8e68444dc2ab"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1000595,
+   "sha256": "135917129556a31f2746433a561e89dea28b35039bb130c6054a73cd0ff7e261"
+  },
+  {
+   "path": "textures/T_TrafficLight_Head_BaseColor.png",
+   "bytes": 9280885,
+   "sha256": "1175377974e5556d419d52445bb8a93bbdcff695b4c442bc9aeacde2352cb0d5"
+  },
+  {
+   "path": "textures/T_TrafficLight_Head_Emissive.png",
+   "bytes": 559893,
+   "sha256": "c107469e9a938d922756bb35f5184d65b43d9dda05c4fb1a5f9ae94e1b7711f1"
+  },
+  {
+   "path": "textures/T_TrafficLight_Head_Height.png",
+   "bytes": 13270374,
+   "sha256": "f56ca9a3629e37ec59edb2ab06106803231a9e95f3adffe7e16767df1d7d0e52"
+  },
+  {
+   "path": "textures/T_TrafficLight_Head_Normal.png",
+   "bytes": 11608268,
+   "sha256": "8c710394f6eb66f273b128725c1c9621caa611d304c00b70ddf851c96b82aab8"
+  },
+  {
+   "path": "textures/T_TrafficLight_Head_ORM.png",
+   "bytes": 9410285,
+   "sha256": "2dd10505a67714679bae235f010fde60ebf79b81b2b3862e1e361e434bea19e5"
+  },
+  {
+   "path": "textures/T_TrafficLight_Ped_BaseColor.png",
+   "bytes": 9281395,
+   "sha256": "83a17214501ba94d9c802a599e7ec76cb031f2868a36aa5dcb4c3d11b418fdd8"
+  },
+  {
+   "path": "textures/T_TrafficLight_Ped_Emissive.png",
+   "bytes": 298740,
+   "sha256": "f61243adb0b5262f52efde296100f1a549e1031b2f4ee984d3124268b4792d36"
+  },
+  {
+   "path": "textures/T_TrafficLight_Ped_Height.png",
+   "bytes": 15924755,
+   "sha256": "42eea9f86c52f9ea80cceff4c286c5ebe6e060cf3ec10d4f7e40d60d501eb97d"
+  },
+  {
+   "path": "textures/T_TrafficLight_Ped_Normal.png",
+   "bytes": 12069274,
+   "sha256": "96434bcb425bb5c439bc1ae8bc0d9c9d606ef2b45d4ffd4740346ce95135e64e"
+  },
+  {
+   "path": "textures/T_TrafficLight_Ped_ORM.png",
+   "bytes": 9906327,
+   "sha256": "06f7b588964c5aa13ff1c99b3ca08ceab2db508946dcc58a5b2e1eb56c999694"
+  },
+  {
+   "path": "textures/T_TrafficLight_Pole_BaseColor.png",
+   "bytes": 14410896,
+   "sha256": "2695dc3e476572283d2a4a72fd29c722b60ed171617335003d11d8f719e64df8"
+  },
+  {
+   "path": "textures/T_TrafficLight_Pole_Height.png",
+   "bytes": 17905655,
+   "sha256": "b2f8fe05573475bfb98110fec93ece9ff45974a3973b29114ef5bbeb90f328a8"
+  },
+  {
+   "path": "textures/T_TrafficLight_Pole_Normal.png",
+   "bytes": 14757172,
+   "sha256": "4966df8323dc0d3ab66887d13675abfaa0fcef2496b63bb7839620d74b152275"
+  },
+  {
+   "path": "textures/T_TrafficLight_Pole_ORM.png",
+   "bytes": 10709768,
+   "sha256": "950286fd859adc0211c8e78a33f4288bb3464e6a3f8e8ad8c944af4f51c4a26e"
+  }
+ ]
+}

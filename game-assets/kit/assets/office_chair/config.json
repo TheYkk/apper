@@ -1,0 +1,132 @@
+{
+"sets": {
+"soft": "^(seat_(cush|pip|btn)|back_(cush|pip|btn|head)|arm_(pad|seam)|law_)",
+"hard": ".*"
+},
+"moving": {
+"Swivel": {
+"rx": "^(sw_|seat_|arm_|law_)",
+"pivot": [
+0,
+0,
+0.32
+]
+},
+"Back": {
+"rx": "^back_",
+"pivot": [
+0,
+0.085,
+0.418
+],
+"parent": "Swivel"
+},
+"Caster0": {
+"rx": "^cast0_",
+"pivot": [
+0.17634,
+-0.24271,
+0.066
+]
+},
+"Wheel0": {
+"rx": "^wheel0_",
+"pivot": [
+0.17634,
+-0.22271,
+0.029
+],
+"parent": "Caster0"
+},
+"Caster1": {
+"rx": "^cast1_",
+"pivot": [
+0.28532,
+0.09271,
+0.066
+]
+},
+"Wheel1": {
+"rx": "^wheel1_",
+"pivot": [
+0.28532,
+0.11271,
+0.029
+],
+"parent": "Caster1"
+},
+"Caster2": {
+"rx": "^cast2_",
+"pivot": [
+0.0,
+0.3,
+0.066
+]
+},
+"Wheel2": {
+"rx": "^wheel2_",
+"pivot": [
+0.0,
+0.32,
+0.029
+],
+"parent": "Caster2"
+},
+"Caster3": {
+"rx": "^cast3_",
+"pivot": [
+-0.28532,
+0.09271,
+0.066
+]
+},
+"Wheel3": {
+"rx": "^wheel3_",
+"pivot": [
+-0.28532,
+0.11271,
+0.029
+],
+"parent": "Caster3"
+},
+"Caster4": {
+"rx": "^cast4_",
+"pivot": [
+-0.17634,
+-0.24271,
+0.066
+]
+},
+"Wheel4": {
+"rx": "^wheel4_",
+"pivot": [
+-0.17634,
+-0.22271,
+0.029
+],
+"parent": "Caster4"
+}
+},
+"uv_scale": {
+"(seat|back)_piping": 0.8,
+"law_tag": 1.6,
+"arm_pad": 1.2,
+"back_shell": 0.9,
+"(cast|wheel)": 0.9,
+"sw_plate": 0.5,
+"seat_pan": 0.6,
+"(star|hub)": 1.2
+},
+"pack": "compact",
+"split": true,
+"concave_max": 40000,
+"bevel_radius": 0.001,
+"edge_radius": 0.003,
+"ao_dist": 0.1,
+"cav_dist": 0.01,
+"margin": 0.0005,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"max_strip": 0.6
+}

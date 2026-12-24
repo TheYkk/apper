@@ -1,0 +1,447 @@
+{
+ "name": "neon_sign",
+ "digest": "48ec40059b11ac82bbc9deec5a067be0d289bf23d2cbc3fe838d61159fc6f387",
+ "total_bytes": 260584478,
+ "files": [
+  {
+   "path": "SM_NeonSign.glb",
+   "bytes": 17327284,
+   "sha256": "3f6085b17fc614b87351ccaf062a171bec59a3aaa1d0d543d7c31c45a5022945"
+  },
+  {
+   "path": "SM_NeonSign_LOD0.fbx",
+   "bytes": 3764476,
+   "sha256": "83d72cb51fbd789730cccd079477a69bbfc1ba3eb2a32dfad70d980299bff916"
+  },
+  {
+   "path": "SM_NeonSign_LOD1.fbx",
+   "bytes": 2522780,
+   "sha256": "0aaefc97962e8a081cb8cdc65836497b27d9ed71f57c9b0a674d026c5ad4ce7e"
+  },
+  {
+   "path": "SM_NeonSign_LOD2.fbx",
+   "bytes": 1495916,
+   "sha256": "0f2b59dab9ee5f6f881c6afb07f82c58e05abdab82428ed4439696afdae83928"
+  },
+  {
+   "path": "painter/SM_NeonSign_low.fbx",
+   "bytes": 3764476,
+   "sha256": "83d72cb51fbd789730cccd079477a69bbfc1ba3eb2a32dfad70d980299bff916"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_chip_metal.png",
+   "bytes": 275856,
+   "sha256": "8b6e54f03d17730c3022beaa2f47988389c8d20c638b208a3324766a99d1025c"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_chip_primer.png",
+   "bytes": 278829,
+   "sha256": "ec0868c2b5216da717f2998c1e870a686bf81250df5abc80b85c8640fc1f96a8"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_chip_rust.png",
+   "bytes": 351159,
+   "sha256": "350d8321fff0685b641d33a83ae97cfc28692d1e2af22195711adb5acc112f8d"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_decals.png",
+   "bytes": 79970,
+   "sha256": "eec1ad6fcec22b59da06f7dd374a35ab524f2b446029d89c55c30be0093766c9"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_dust.png",
+   "bytes": 2272385,
+   "sha256": "e8838e816727d300eddaa9948a5a18f2daa102e176658defa0fc07a634a4abcc"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_edge_polish.png",
+   "bytes": 1246732,
+   "sha256": "e8ffb3fd7bad0971b9dc49c82bdbe6c01682a51d1c7e270d76208787bf501634"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_engraving.png",
+   "bytes": 99404,
+   "sha256": "be1eaab0335d43b488250ab3d4322505b2edaadb71313a45338369fbcfe3659f"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_grime.png",
+   "bytes": 1999614,
+   "sha256": "37ccd2def5ccb6073e8bb363efa9320d4f9a8fc57dbe9bb1733b1ee8d23bb6d7"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_ground_splash.png",
+   "bytes": 274018,
+   "sha256": "cc418dc3a739fc1d9f84c1d8e9f9e3e63d4fc4ca5519cb55a7553bf563caa916"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_labels.png",
+   "bytes": 88573,
+   "sha256": "e40e3166b6a8c75a138b110ecb5b620c590d9ac369ebea4ad8fb530cb44429d4"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_paper_label.png",
+   "bytes": 82294,
+   "sha256": "e34ed510b630a60db1989662bacce0da19d2065dfdc0657bce8c6139ec50c340"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_rust.png",
+   "bytes": 1722331,
+   "sha256": "76498b042b073ef02993924b6e24e3e7545f1a37278e1725faade4f54aa8f9e2"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_rust_runs.png",
+   "bytes": 148250,
+   "sha256": "d10ec0a36199eaf63ac9d85da860513c08c368f37a21397a129bc6a1839f83c3"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_rust_stain.png",
+   "bytes": 270271,
+   "sha256": "4a4b8994abf03b66cd805a65fcdcd1db6e10c60b381de6aa005e55c3042fdf3a"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_scratches.png",
+   "bytes": 800307,
+   "sha256": "aac4a7b262c637d5447dc362f1fc1babb493ad03fc5b788eb410a3e66c2721b3"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_stencil.png",
+   "bytes": 89749,
+   "sha256": "6f8a13b0558eef222843aecaf4121ea1b33549a74f0c58b25e3d5c123f1d31f7"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_tracking_soot.png",
+   "bytes": 133529,
+   "sha256": "0e26d02653587404359a6428db4c91163a877f1ec556b780970e851cb7daa1fe"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_water_runs.png",
+   "bytes": 551880,
+   "sha256": "8d78063b928fb7c4c74c9f02cd3cfb176d827966ea61a1856489071679e6f765"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Back_white_rust.png",
+   "bytes": 521715,
+   "sha256": "d29037b30968a91aeb2df910d85b1a5b2d81c68fd411525a24d8d45138216b4d"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_bird_lime.png",
+   "bytes": 118220,
+   "sha256": "4212f1bf87fcb42c82001cc25cf62552963ad80b6e303ae8a65fccb9e302ab94"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_chip_metal.png",
+   "bytes": 159710,
+   "sha256": "0de965136339e039d0e75afd903b1d69295068c91b8635ee2496df0885712d49"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_chip_primer.png",
+   "bytes": 160687,
+   "sha256": "bbc0aaed159a3c6e37ad9f9fb5d4e1b3cc5f2faf5cbac8972fd6c823683e5a40"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_chip_rust.png",
+   "bytes": 185040,
+   "sha256": "18c867394bc496a550b3ba36cc15fe8a3c4777ac7138c787df3614f8232fd50b"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_decals.png",
+   "bytes": 82293,
+   "sha256": "02caa01ac17a606cb13c7435660e83c9c77807342ae7795327c98540f4b95627"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_dust.png",
+   "bytes": 1009429,
+   "sha256": "c01578d9381d0b56f66d365e41a5c1fbae9a3ce167e2845f12abd6297176a5f8"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_edge_polish.png",
+   "bytes": 541411,
+   "sha256": "3516d00a29454dc73181dd73467af064c780da1cd3464602e4454c9eb7e29a91"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_electrode_soot.png",
+   "bytes": 525472,
+   "sha256": "8af1875e46d477d6e8e9aac79f9269b9de9ec80e106113ba84e1f325f62d803e"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_grime.png",
+   "bytes": 1314570,
+   "sha256": "1b1c43fcbaf43428d8585ac6276d965331c88dc06145c5bf3b919520643dd42d"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_paint_crazing.png",
+   "bytes": 591360,
+   "sha256": "03aaf442d5d8c5d07b0469ccaf29c6fb8c26260566a2a4fc0cede2716b54fc7f"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_rust.png",
+   "bytes": 592517,
+   "sha256": "b3c14aafa346771e264322fa23fa546a45bc8464d2d232865d86770d831bed25"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_rust_runs.png",
+   "bytes": 223149,
+   "sha256": "c997762a03c337f619fac7d7787761c1c3d43043e862ed4047d6d464b8f18287"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_rust_stain.png",
+   "bytes": 153491,
+   "sha256": "83125c8a620510bb392aa7fee266e03176c9fe56582b4758772fefe34e4d4a73"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_scratches.png",
+   "bytes": 186244,
+   "sha256": "42fd482b34c6f102bdaf054047d5c98daa771842ab920111ef17af13679cf4de"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_side_runs.png",
+   "bytes": 226758,
+   "sha256": "f091429b5da5070603d0e9a0697427f459b2fec76952ff52cc0f033c5f9c64ab"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_sign_painting.png",
+   "bytes": 147946,
+   "sha256": "90b0fce59e7a172f3f3026736b38e1679bcc9c18e2aefc0f88c16a0b70f8724e"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Panel_sun_fade.png",
+   "bytes": 784885,
+   "sha256": "87d90763c0f4d27a28aabc8715dfc1d25979099d548bfb6c8bca54b0f36c364f"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_blackout_flaked.png",
+   "bytes": 342092,
+   "sha256": "d85c3913358de85fd330993405abea3a0d371ae5cd8d4341a6217be6797d4f78"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_burnt_phosphor.png",
+   "bytes": 165420,
+   "sha256": "278d136c6b197f85e9dbb8b1ef0810aa675bcffdc90195cf682cbbd33f790cf7"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_dust.png",
+   "bytes": 1649752,
+   "sha256": "497e9c66d7f6dea3a2a4264b9d39f0868c6f24b9e8cb3a98c566dd7a51021c88"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_edge_polish.png",
+   "bytes": 622896,
+   "sha256": "426d96c9949f5a8b07048445b1f53726fa6fb951320434ba1b8ec676bc4a5bfb"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_grime.png",
+   "bytes": 2357537,
+   "sha256": "b479da83998524e90546b179d671c6deffa240c550c53ec20fc692b149ab7966"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_rain_specks.png",
+   "bytes": 189302,
+   "sha256": "458d25dd438416e1083b024900d6a86396608ae14a99d8978d4bae40f27e6d27"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_scratches.png",
+   "bytes": 197199,
+   "sha256": "bd0657af2b4ce21d69a7419f959fcc4bc24f735401ca9198be48d53c497baebb"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_standoff_grime.png",
+   "bytes": 211136,
+   "sha256": "d411e28c7ffeda45d5cfefe7c887abb7a5170999a9327d06ceb1331f50d90d30"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_tube_dust.png",
+   "bytes": 1124718,
+   "sha256": "65225e2de57e94184fc3f49e9b7eb05230a9f5b4b46936070357f48310f5433c"
+  },
+  {
+   "path": "painter/layer_masks/NeonSign_Tubes_verdigris.png",
+   "bytes": 198886,
+   "sha256": "2044c911e00618e6768a629775ab0fc33d5508265122a894c34fdd3ca558f23b"
+  },
+  {
+   "path": "painter/mesh_maps/back_ambient_occlusion.png",
+   "bytes": 4703121,
+   "sha256": "fa1838bf2fa028b33ac683d0e17108564019ea39a726133fa26951373003cced"
+  },
+  {
+   "path": "painter/mesh_maps/back_curvature.png",
+   "bytes": 3439786,
+   "sha256": "8cd7f17c5232bd5073948a7f1ca8f0ffd4fb5713f8cc294e9fa9b12b4eef6f7e"
+  },
+  {
+   "path": "painter/mesh_maps/back_id.png",
+   "bytes": 308268,
+   "sha256": "745e90ed8eef43667482c8a3b77f2f24053783ab48cda99af473aa116ad0894d"
+  },
+  {
+   "path": "painter/mesh_maps/back_normal_base.png",
+   "bytes": 4288407,
+   "sha256": "e2512b6a677258e465b61504632a4a781032557a22366d76a7c4728562218a36"
+  },
+  {
+   "path": "painter/mesh_maps/back_position.png",
+   "bytes": 767632,
+   "sha256": "738bf7c92fdbeed8da65f014c2a2c741009729208031d231f4d89e87b84063ff"
+  },
+  {
+   "path": "painter/mesh_maps/back_world_space_normals.png",
+   "bytes": 1088554,
+   "sha256": "0549e035ecedf68059248c77684819f8f0f8abd24e301b2d557f9ad7e9b1edaa"
+  },
+  {
+   "path": "painter/mesh_maps/panel_ambient_occlusion.png",
+   "bytes": 4743667,
+   "sha256": "952e898638ec1a688ff563b792e5c542ca4b95211df86eaa0d5db50781b91103"
+  },
+  {
+   "path": "painter/mesh_maps/panel_curvature.png",
+   "bytes": 1593696,
+   "sha256": "fa386e184ec6eba73a98bcf24d2f4ebc62d95be7ab8acb6960bf88b7c1da4eb5"
+  },
+  {
+   "path": "painter/mesh_maps/panel_id.png",
+   "bytes": 275475,
+   "sha256": "e5798a25d7d0ce1daa780639b58359c23424df5bb104f53b959376993bb6bd0c"
+  },
+  {
+   "path": "painter/mesh_maps/panel_normal_base.png",
+   "bytes": 2336499,
+   "sha256": "bb295fff0c67b4e67618ce0e0d48285ffe5596e4453ae5dfd70616bc9f779e53"
+  },
+  {
+   "path": "painter/mesh_maps/panel_position.png",
+   "bytes": 814798,
+   "sha256": "7acc3bb9ae3cb4d9647e473c65e78089f55f506ac813e755555244f8296e4477"
+  },
+  {
+   "path": "painter/mesh_maps/panel_world_space_normals.png",
+   "bytes": 421081,
+   "sha256": "1849c941ff02a915520f71d4f9f9bdf93494e75fb6b6bfea7904e10da1046d65"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_ambient_occlusion.png",
+   "bytes": 4459255,
+   "sha256": "89af62cbd9376f10838660e903b379920960f229f90284418a7db63667453983"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_curvature.png",
+   "bytes": 6897931,
+   "sha256": "9d97087dbcc5b5b77a309f9ff665d438f103b2b376123f13f4e4943010d08069"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_id.png",
+   "bytes": 480436,
+   "sha256": "2446d49c01babe192c864ead58a2f5e6c438c8f820e694e4b5f229bb76f3cc75"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_normal_base.png",
+   "bytes": 11111647,
+   "sha256": "029115d35af9980b525b7a6cf44d6cafc89cd469fb155e53108bb2e87194618d"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_position.png",
+   "bytes": 1815126,
+   "sha256": "2e6b6679ed811658562af7456cb467aaa1293b90451ebd29f1cfb7f7d115edd0"
+  },
+  {
+   "path": "painter/mesh_maps/tubes_world_space_normals.png",
+   "bytes": 3551300,
+   "sha256": "2169a42ca343da6f606d0391b356bb409d30b95acae7316b5816d7faebc8dcaf"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1120412,
+   "sha256": "6f101b9f22a3d3fbf32e48f00844c9717950c0c03a662843308ec96e975ef1a0"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1262897,
+   "sha256": "19e9870ab3a378f6b8a965b742bd7838a1f8d4d3117d2b08797df8cdafdb946b"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1158923,
+   "sha256": "8172cdebb7f1b6067cf75ec29af5ad969c5111897f64a395948e8cd0cda325dd"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1168650,
+   "sha256": "fd22198ebc8e0235102dd50f5f5a3918be385afc605121c9a3086ff75a509d86"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 1420709,
+   "sha256": "06d20a0b02e89f52edfdbc345812d292d96b439a26bb4902cc9a96201ace44a5"
+  },
+  {
+   "path": "textures/T_NeonSign_Back_BaseColor.png",
+   "bytes": 11567865,
+   "sha256": "745f975d2406852fa53925c3f098613aa3ef08309988f1f6eb3e64ab3dc5e818"
+  },
+  {
+   "path": "textures/T_NeonSign_Back_Height.png",
+   "bytes": 20799002,
+   "sha256": "a42b59b7120648c9f48390d1afd341c8b71e3757070916431b010ff9426749ee"
+  },
+  {
+   "path": "textures/T_NeonSign_Back_Normal.png",
+   "bytes": 12666262,
+   "sha256": "80bad8cddbe50094bfd7d982705a142df0a38a0cc497fd074d5926cbe9f10d9f"
+  },
+  {
+   "path": "textures/T_NeonSign_Back_ORM.png",
+   "bytes": 14619620,
+   "sha256": "512b409ac7b71cf7b4ce5bc7cbbd48092699f9dba533705ef59e1f434ebdd977"
+  },
+  {
+   "path": "textures/T_NeonSign_Panel_BaseColor.png",
+   "bytes": 6699397,
+   "sha256": "78828b63b1245d3c96a99c7f7f341f07f405879c00aef1dfd03be16443241ad2"
+  },
+  {
+   "path": "textures/T_NeonSign_Panel_Emissive.png",
+   "bytes": 3285066,
+   "sha256": "b4e780d8ced94b74769d7b4486e7224ee25bac1936a9d6197ee005447b97991c"
+  },
+  {
+   "path": "textures/T_NeonSign_Panel_Height.png",
+   "bytes": 16480807,
+   "sha256": "2c75c8465f0d7d5272bd062158c870ffa1c1a7441abe0ea17d454fec75a39644"
+  },
+  {
+   "path": "textures/T_NeonSign_Panel_Normal.png",
+   "bytes": 8304380,
+   "sha256": "70e55d4f31396c1c94b701cbd2d1b61ff82d05038ae195fdcb3cf1ced4fd331a"
+  },
+  {
+   "path": "textures/T_NeonSign_Panel_ORM.png",
+   "bytes": 11463564,
+   "sha256": "00501a7f28f87762ddb68dfefd7d6bf2f35cabe888ac59b3c0f78ab4918d1771"
+  },
+  {
+   "path": "textures/T_NeonSign_Tubes_BaseColor.png",
+   "bytes": 6643245,
+   "sha256": "818bb1708883c605668f9af8f8d3bf8eacfdc7b5b8ed69a0b99cbd3d8cd00157"
+  },
+  {
+   "path": "textures/T_NeonSign_Tubes_Emissive.png",
+   "bytes": 2439168,
+   "sha256": "f516b8f6b0943607a4c9dd62362bc5b5a051979d399cebcdf5f7420a456fdb0f"
+  },
+  {
+   "path": "textures/T_NeonSign_Tubes_Height.png",
+   "bytes": 8662068,
+   "sha256": "b950ba611847315cde7e542046e52ca7852fedc084e42869e1b09770423a5d3e"
+  },
+  {
+   "path": "textures/T_NeonSign_Tubes_Normal.png",
+   "bytes": 12908475,
+   "sha256": "3155c05fd729f1e11284dcc39741165306b598f99ba674161d7e0fc45d30c4c7"
+  },
+  {
+   "path": "textures/T_NeonSign_Tubes_ORM.png",
+   "bytes": 10593371,
+   "sha256": "b19882cf0f4b23ecd93fb285e9ba8c767bcef70e1b24f8c8fc34bce2dc517469"
+  }
+ ]
+}

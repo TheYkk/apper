@@ -1,0 +1,104 @@
+# Classic cast-iron street hydrant, metres, Z up, front = -Y. Fictional foundry HALVORN.
+# Letters, chain links and slab outlines are pre-computed literals (font outlines, catenary by arc length).
+def polar(n, r, z, ph=0) = [(r*sin((ph + 360*i/n)*pi/180), -r*cos((ph + 360*i/n)*pi/180), z) for i in range(n)]
+def spin(n, ph=0) = [(0, 0, ph + 360*i/n) for i in range(n)]
+def stadium(l, r, n=5) = [(l*0.5 + r*cos((-90 + 180*i/n)*pi/180), r*sin((-90 + 180*i/n)*pi/180), 0) for i in range(n+1)] + [(-l*0.5 + r*cos((90 + 180*i/n)*pi/180), r*sin((90 + 180*i/n)*pi/180), 0) for i in range(n+1)]
+def rod(pts, r, s=8) = sweep(circle2d(r, segs=s), pts)
+def tofront(m) = m | rot(90,0,0) | move(0,0,0.465)
+def toright(m) = m | rot(0,90,0) | move(0,0,0.465)
+def toleft(m) = m | rot(0,-90,0) | move(0,0,0.465)
+
+# ---------- prototypes ----------
+_link = sweep(circle2d(0.0021, segs=6), stadium(0.0095, 0.0047), closed=true) | mat("chain_steel", metallic=1)
+_stone = icosphere(0.010, subdiv=1) | deform("noise", amount=0.003, scale=90, octaves=2, seed=5) | mat("concrete")
+_boltv = cyl(0.0150, 0.0022, segs=20, z0=0) | add(cyl(0.0125, 0.0090, segs=6, z0=0.0018) | bevel(top_rim, 0.0012)) | mat("bolt_paint")
+_nutv = cyl(0.0125, 0.0100, segs=6, z0=0) | bevel(top_rim, 0.0012) | add(cyl(0.0075, 0.0070, segs=12, z0=0.0095) | bevel(top_rim, 0.0010)) | mat("bolt_paint")
+_boltb = cyl(0.0135, 0.0020, segs=20, z0=0) | add(cyl(0.0112, 0.0080, segs=6, z0=0.0016) | bevel(top_rim, 0.0011)) | mat("bolt_paint")
+_anchor = cyl(0.0200, 0.0030, segs=22, z0=0) | add(cyl(0.0158, 0.0125, segs=6, z0=0.0028) | bevel(top_rim, 0.0015)) | add(cyl(0.0092, 0.0170, segs=14, z0=0.0150) | bevel(top_rim, 0.0014)) | mat("anchor_steel", metallic=1)
+_thread = torus(0.0091, 0.0008, segs=12, rings=3)
+_screw = cyl(0.0068, 0.0040, segs=14, z0=0) | bevel(top_rim, 0.0012, segs=2) | cut(box(0.0020, 0.02, 0.0020, at=(0,0,0.0042))) | mat("bolt_paint")
+
+# ---------- footing ----------
+grout = revolve([(0,0.040),(0.200,0.040),(0.197,0.064),(0.186,0.0705),(0.176,0.0735),(0.165,0.0738),(0,0.0738)], segs=48) | deform("noise", amount=0.003, scale=45, octaves=2, seed=9) | mat("mortar")
+
+# ---------- base ----------
+base_flange = revolve([(0,0.0640),(0.150,0.0640),(0.172,0.0640),(0.172,0.0735),(0.172,0.0940),(0.169,0.0970),(0.1240,0.0985),(0.1160,0.1020),(0.1100,0.1090),(0.1050,0.1200),(0.1000,0.1340),(0.0985,0.1450),(0.0985,0.1770),(0.1010,0.1840),(0.1060,0.1890),(0.1140,0.1915),(0.1440,0.1930),(0.1460,0.1950),(0.1460,0.2140),(0.1440,0.2160),(0.1300,0.2160),(0,0.2160)], segs=64) | mat("body_paint")
+_gus = extrude2d([(0.090,0.094),(0.158,0.094),(0.158,0.101),(0.116,0.146),(0.106,0.158),(0.090,0.158)], -0.0055, 0.0055) | bevel(all, 0.0018) | rot(90,0,0) | mat("body_paint")
+gussets = inst(_gus, name="gussets", at=[(0,0,0) for i in range(8)], rot=spin(8, 0))
+anchors = inst(_anchor, name="anchors", at=polar(8, 0.1455, 0.0968, 22.5), rot=[(0,0,17*i) for i in range(8)])
+anchor_threads = union([_thread | move(p[0],p[1],0.0968+0.0185+k*0.0032) for p in polar(8, 0.1455, 0, 22.5) for k in range(4)]) | mat("anchor_steel", metallic=1)
+
+# ---------- breakaway joint ----------
+gasket_lo = cyl(0.1405, 0.0040, segs=56, z0=0.2155) | mat("gasket")
+barrel = revolve([(0,0.2190),(0.1300,0.2190),(0.1440,0.2190),(0.1460,0.2210),(0.1460,0.2380),(0.1440,0.2400),(0.1160,0.2415),(0.1080,0.2445),(0.1030,0.2500),(0.1005,0.2580),(0.1005,0.3420),(0.1025,0.3440),(0.1050,0.3480),(0.1050,0.3560),(0.1025,0.3600),(0.1020,0.3700),(0.1050,0.3860),(0.1080,0.4050),(0.1090,0.4250),(0.1090,0.5150),(0.1070,0.5350),(0.1050,0.5500),(0.1060,0.5610),(0.1100,0.5680),(0.1160,0.5715),(0.1370,0.5730),(0.1390,0.5750),(0.1390,0.5920),(0.1370,0.5940),(0.1250,0.5940),(0,0.5940)], segs=64) | mat("body_paint")
+bolts_break = inst(_boltv, name="bolts_break", at=polar(8, 0.1290, 0.2395, 0), rot=[(0,0,23*i) for i in range(8)])
+nuts_break = inst(_nutv, name="nuts_break", at=polar(8, 0.1290, 0.1932, 0), rot=[(180,0,11+29*i) for i in range(8)])
+frangible = pipe(0.1475, 0.1420, 0.0050, segs=56, z0=0.2150) | cut(box(0.006,0.02,0.02), at=polar(8, 0.146, 0.2175, 22.5)) | mat("gasket")
+
+# ---------- raised castings on the barrel ----------
+_seam = box(0.0040, 0.0040, 0.086)
+seams = union([_seam | move(0,-0.1002,0.2990) | rot(0,0,a) for a in [62,-62]]) | add(union([box(0.0040,0.0040,0.110) | move(0,-0.1088,0.4700) | rot(0,0,a) for a in [55,-55,145,-145]])) | mat("body_paint")
+plate_back = box(0.1070, 0.030, 0.0710) | bevel(all, 0.004) | move(0, 0.1040, 0.4700) | mat("body_paint")
+plate_rim = box(0.110, 0.030, 0.074) | bevel(all, 0.005, segs=2) | cut(box(0.098, 0.10, 0.062)) | move(0, 0.1062, 0.4700) | mat("body_paint")
+plate_screws = inst(_screw, name="plate_screws", at=[(sx*0.0450,0.1186,0.4700+sz*0.0270) for sx in [-1,1] for sz in [-1,1]], rot=[(-90,0,20),(-90,0,75),(-90,0,140),(-90,0,50)])
+back_lug = cyl(0.030, 0.030, segs=28, axis="y", at=(0,0.0980,0.3130)) | bevel(all, 0.003, segs=2) | mat("body_paint")
+back_plug = cyl(0.0185, 0.012, segs=6, axis="y", at=(0,0.1170,0.3130)) | bevel(all, 0.0015) | mat("bolt_paint")
+
+# ---------- front pumper nozzle ----------
+_fb = revolve([(0,0.050),(0.0960,0.050),(0.0930,0.070),(0.0860,0.088),(0.0800,0.102),(0.0775,0.114),(0.0775,0.122),(0.0800,0.125),(0.0890,0.1262),(0.0905,0.1280),(0.0905,0.1390),(0.0890,0.1405),(0.0740,0.1415),(0.0740,0.1440),(0.0660,0.1440),(0,0.1440)], segs=52)
+nozzle_front = tofront(_fb) | mat("body_paint")
+nozzle_front_ring = tofront(revolve([(0.050,0.140),(0.0705,0.140),(0.0705,0.1475),(0.0670,0.1475),(0.0670,0.1510),(0.050,0.1510)], segs=48)) | mat("brass", metallic=1)
+screws_front = inst(_screw, name="screws_front", at=[(0.0830*cos(a*pi/180),-0.1398,0.465+0.0830*sin(a*pi/180)) for a in [0,45,90,135,180,225,270,315]], rot=[(90,0,0),(90,40,0),(90,80,0),(90,15,0),(90,110,0),(90,60,0),(90,30,0),(90,150,0)])
+_cf = revolve([(0,0.1500),(0.0640,0.1500),(0.0755,0.1500),(0.0770,0.1515),(0.0770,0.1575),(0.0745,0.1595),(0.0735,0.1810),(0.0755,0.1830),(0.0755,0.1880),(0.0720,0.1915),(0.0640,0.1935),(0.0610,0.1915),(0.0420,0.1925),(0.0380,0.1950),(0.0340,0.2010),(0.0300,0.2040),(0,0.2040)], segs=52)
+cap_front = tofront(_cf) | mat("cap_paint")
+_lugf = box(0.0095, 0.0130, 0.0230) | bevel(all, 0.0022)
+lugs_front = union([tofront(_lugf | move(0,0.0765,0.1700) | rot(0,0,i*30+15)) for i in range(12)]) | mat("cap_paint")
+nut_front = tofront(cone(0.0230,0.0205,0.0270,segs=5,z0=0.2020) | bevel(top_rim,0.0025,segs=2) | rot(0,0,14)) | mat("cap_paint")
+
+# ---------- side hose nozzles ----------
+_sb = revolve([(0,0.060),(0.0740,0.060),(0.0720,0.080),(0.0650,0.094),(0.0580,0.105),(0.0550,0.114),(0.0550,0.119),(0.0570,0.1215),(0.0635,0.1225),(0.0650,0.1240),(0.0650,0.1330),(0.0635,0.1345),(0.0520,0.1355),(0.0520,0.1380),(0.0450,0.1380),(0,0.1380)], segs=42)
+nozzle_right = toright(_sb) | mat("body_paint")
+nozzle_left = toleft(_sb) | mat("body_paint")
+_sr = revolve([(0.034,0.1345),(0.0490,0.1345),(0.0490,0.1410),(0.0460,0.1410),(0.0460,0.1445),(0.034,0.1445)], segs=40)
+nozzle_right_ring = toright(_sr) | mat("brass", metallic=1)
+nozzle_left_ring = toleft(_sr) | mat("brass", metallic=1)
+_cs = revolve([(0,0.1435),(0.0430,0.1435),(0.0525,0.1435),(0.0540,0.1450),(0.0540,0.1500),(0.0518,0.1518),(0.0508,0.1700),(0.0526,0.1718),(0.0526,0.1762),(0.0495,0.1790),(0.0430,0.1805),(0.0405,0.1790),(0.0300,0.1798),(0.0268,0.1825),(0.0240,0.1875),(0.0215,0.1895),(0,0.1895)], segs=42)
+_lugs = box(0.0080, 0.0110, 0.0190) | bevel(all, 0.0019)
+cap_right = toright(_cs) | mat("cap_paint")
+cap_left = toleft(_cs | rot(0,0,8)) | mat("cap_paint")
+lugs_right = union([toright(_lugs | move(0,0.0532,0.1610) | rot(0,0,i*36+18)) for i in range(10)]) | mat("cap_paint")
+lugs_left = union([toleft(_lugs | move(0,0.0532,0.1610) | rot(0,0,i*36+18)) for i in range(10)]) | mat("cap_paint")
+nut_right = toright(cone(0.0200,0.0178,0.0245,segs=5,z0=0.1880) | bevel(top_rim,0.0022,segs=2) | rot(0,0,40)) | mat("cap_paint")
+nut_left = toleft(cone(0.0200,0.0178,0.0245,segs=5,z0=0.1880) | bevel(top_rim,0.0022,segs=2) | rot(0,0,-13)) | mat("cap_paint")
+
+# ---------- chain ears and eyebolts ----------
+_ear = torus(0.0078, 0.0030, segs=18, rings=8) | rot(90,0,0)
+ear_front = _ear | rot(0,0,78) | move(0.0590,-0.1705,0.4085) | mat("cap_paint")
+ear_right = _ear | move(0.1700,-0.004,0.4125) | mat("cap_paint")
+ear_left = _ear | move(-0.1700,-0.004,0.4125) | mat("cap_paint")
+_eye = torus(0.0078, 0.0028, segs=18, rings=8) | rot(90,0,0) | move(0.0135,0,0) | add(cyl(0.0095,0.0100,segs=16,axis="x",at=(0.0000,0,0)) | bevel(all,0.0018)) | mat("bolt_paint")
+eye_front = _eye | rot(0,0,-50) | move(0.0660,-0.0790,0.3520)
+eye_right = _eye | move(0.1040,-0.004,0.3650)
+eye_left = _eye | rot(0,0,180) | move(-0.1040,-0.004,0.3650)
+
+# ---------- bonnet ----------
+gasket_hi = cyl(0.1335, 0.0040, segs=56, z0=0.5935) | mat("gasket")
+bonnet = revolve([(0,0.5970),(0.1250,0.5970),(0.1370,0.5970),(0.1390,0.5990),(0.1390,0.6140),(0.1370,0.6160),(0.1180,0.6175),(0.1130,0.6210),(0.1110,0.6270),(0.1110,0.6400),(0.1095,0.6560),(0.1045,0.6760),(0.0965,0.6950),(0.0850,0.7120),(0.0710,0.7255),(0.0570,0.7345),(0.0480,0.7385),(0.0460,0.7410),(0.0460,0.7530),(0.0440,0.7555),(0.0360,0.7555),(0,0.7555)], segs=64) | mat("bonnet_paint")
+_rib = extrude2d([(0.0950,0.6100),(0.1190,0.6100),(0.1180,0.6400),(0.1165,0.6580),(0.1110,0.6800),(0.1020,0.7005),(0.0895,0.7185),(0.0745,0.7325),(0.0590,0.7425),(0.0440,0.7480),(0.0440,0.7200),(0.0800,0.6900)], -0.0052, 0.0052) | bevel(all, 0.0020, segs=2) | rot(90,0,0) | mat("bonnet_paint")
+ribs = inst(_rib, name="ribs", at=[(0,0,0) for i in range(8)], rot=spin(8, 22.5))
+bolts_bonnet = inst(_boltv, name="bolts_bonnet", at=polar(8, 0.1255, 0.6155, 0), rot=[(0,0,37*i) for i in range(8)])
+nuts_bonnet = inst(_nutv, name="nuts_bonnet", at=polar(8, 0.1255, 0.5732, 0), rot=[(180,0,41*i) for i in range(8)])
+hold_nut = cyl(0.0400, 0.0130, segs=8, z0=0.7550) | bevel(top_rim, 0.0020) | mat("bonnet_paint")
+weather_cap = revolve([(0,0.7660),(0.0385,0.7660),(0.0385,0.7715),(0.0360,0.7760),(0.0300,0.7800),(0.0235,0.7815),(0,0.7815)], segs=36) | mat("bonnet_paint")
+op_nut = cone(0.0225,0.0195,0.0540,segs=5,z0=0.7800) | bevel(top_rim,0.0030,segs=2) | rot(0,0,25) | mat("op_nut", metallic=1)
+op_washer = cyl(0.0265, 0.0030, segs=28, z0=0.7805) | mat("op_nut", metallic=1)
+lube_plug = cyl(0.0085, 0.0070, segs=6, z0=0) | bevel(top_rim,0.0010) | add(cyl(0.0110,0.0030,segs=16,z0=-0.0015)) | rot(-38,0,0) | rot(0,0,0) | move(0,0.0900,0.7060) | mat("brass", metallic=1)
+#@
+# ---------- inspection tag on the left nozzle neck ----------
+tag_loop = torus(0.0600, 0.0011, segs=44, rings=5) | rot(0,90,0) | rot(0,0,-4) | move(-0.1170,0,0.4600) | mat("wire", metallic=1)
+tag_tie = union([rod(bezier([(-0.1214,-0.0590,0.4460),(-0.1235,-0.0640,0.4340),(-0.1225,-0.0735,0.4240),(-0.1222,-0.0735,0.4110)], segs=12), 0.0009, 6), rod(bezier([(-0.1218,-0.0590,0.4460),(-0.1205,-0.0600,0.4340),(-0.1225,-0.0620,0.4240),(-0.1222,-0.0735,0.4110)], segs=12), 0.0009, 6)]) | mat("wire", metallic=1)
+tag_twist = tube([(-0.1218+0.0016*cos(i*1.3),-0.0600+0.0016*sin(i*1.3)-0.0006*i,0.4400-0.0016*i) for i in range(12)], r=0.0008) | mat("wire", metallic=1)
+def tagpose(m) = m | rot(90,0,0) | rot(-6,0,0) | rot(0,4,-16) | move(-0.1220,-0.0690,0.3780)
+_tagsh = rect2d(0.0460, 0.0840, r=0.0060, segs=4) | cut2d(circle2d(0.0036, at=(0,0.0350), segs=14))
+tag = tagpose(_tagsh | extrude2d(-0.0006, 0.0006)) | mat("tag_face")
+tag_eyelet = tagpose(torus(0.0044, 0.0010, segs=16, rings=6) | move(0,0.0350,0)) | mat("brass", metallic=1)

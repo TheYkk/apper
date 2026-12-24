@@ -1,0 +1,252 @@
+{
+ "name": "flintlock_pistol",
+ "digest": "2679e629e067dd9a26ad14da7a6214f0af1048bea35409a9115e76cedc2a1146",
+ "total_bytes": 118063693,
+ "files": [
+  {
+   "path": "SM_FlintlockPistol.glb",
+   "bytes": 6494204,
+   "sha256": "5f22584123105f6dd84209a5126d501acd9d2119ec13cdbc4ddcdadc3c073f36"
+  },
+  {
+   "path": "SM_FlintlockPistol_LOD0.fbx",
+   "bytes": 1869084,
+   "sha256": "e5110c5caf3d5e5a3ea35ca815e1cd21d21376096c716ab44cc9a3f65c2fa4d8"
+  },
+  {
+   "path": "SM_FlintlockPistol_LOD1.fbx",
+   "bytes": 1086156,
+   "sha256": "cd60233ba9c8cfc64f3de70eedfb2598077666d1c3466847ca6f85d5f51841ef"
+  },
+  {
+   "path": "SM_FlintlockPistol_LOD2.fbx",
+   "bytes": 634300,
+   "sha256": "dfe2b2309357eafed64d5de68c4e83d69fc4c71583d8c43c136ea98717fe94b6"
+  },
+  {
+   "path": "painter/SM_FlintlockPistol_low.fbx",
+   "bytes": 1869084,
+   "sha256": "e5110c5caf3d5e5a3ea35ca815e1cd21d21376096c716ab44cc9a3f65c2fa4d8"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_browning.png",
+   "bytes": 457270,
+   "sha256": "8c218ef02fe56205902e31a8984eab4b9efae5c08d6a992690fcc559652f9dd3"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_carving.png",
+   "bytes": 207118,
+   "sha256": "4084be0c2879adf97914b1d559a5c6c6e76ed05be3f5050aee17bb1983124cb0"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_chalk_cortex.png",
+   "bytes": 85494,
+   "sha256": "9d5bdf9f4add21c219c048324b8bacea75c3d028cc7bb11fea855c4045d88ee8"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_curl_figure.png",
+   "bytes": 323821,
+   "sha256": "92c60a2f9fa24a9a8200563d6b0766cd95bed045f37cee8533a956cee262cc7e"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_dents.png",
+   "bytes": 93398,
+   "sha256": "d973f36aa49cf03692749c083f9622a70f4226078344314b1ee3f65fdac3c383"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_dust.png",
+   "bytes": 2208770,
+   "sha256": "a9460e781575229d6f94393bba1554fb69d6e5645305d764ef53eba4c06ec0d1"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_edge_polish.png",
+   "bytes": 674250,
+   "sha256": "fe9de03c2bf49c910a4ccbc1b83ca02ac09ad6371e8bf8274bf96c614f79e347"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_engraving.png",
+   "bytes": 813342,
+   "sha256": "d935009182eff2fc0f60d6ff58500a7dbe47834e87d744bb960d7509a15a027e"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_flint_edges.png",
+   "bytes": 97878,
+   "sha256": "901d399a05175ad6016dd661164c747208375873ea4dc9f51b697515db69b70d"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_flint_strikes.png",
+   "bytes": 87244,
+   "sha256": "3be407253f3bd79a44f82ba998262eca5a8ecb1ac66db5156766a77467751225"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_gilding_wear.png",
+   "bytes": 85047,
+   "sha256": "25ce75f7e19fd5b55c301660059135126a90c2b8d7e874d9851ddf6738c43653"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_gold_inlay.png",
+   "bytes": 222819,
+   "sha256": "8fd7507b9518ec3f179999beeb431e325d99a9b207ef4fa505a61bf6d7984b84"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_grime.png",
+   "bytes": 2913744,
+   "sha256": "1f1d242b3006ea9a60e3b5882cf46cfdac99216729f7b49018922feef9e5bab4"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_hand_grime.png",
+   "bytes": 843332,
+   "sha256": "95c50796c5c908f9fd922eb4cf67aa7bfe24322dab48063fd5696bca40d831d6"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_horn_streaks.png",
+   "bytes": 97284,
+   "sha256": "0fd312b3bf6007e84677e331d89052a98692e9d74375cae4d656cc331e5313f1"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_leather_creases.png",
+   "bytes": 87687,
+   "sha256": "bbafe66a0d59af099a845ed78a7a25bf9c60f9964f09ba361a09e3d50b3bb341"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_nicks.png",
+   "bytes": 113591,
+   "sha256": "0a04a45a2a49d652a42fefa113031e6400d401f387ad9d43c3da5ed8171a7e96"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_patina.png",
+   "bytes": 930184,
+   "sha256": "f68caac4bdf5627cc7f14ee2b676c59c70fce3f4c0deb6fb188ced355fa916a7"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_pattern_weld.png",
+   "bytes": 122498,
+   "sha256": "03ae69e148488f696de2a794f8e11360a9fcf9fb89393740904a2852635e2542"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_plum_wear.png",
+   "bytes": 322303,
+   "sha256": "eb6659d3fb997979cfcadea641f7864416fa6e5a19e8df948cad3af666a2c852"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_powder_burn.png",
+   "bytes": 351343,
+   "sha256": "99bb20b074e6d812e90c0e48cdb5484aee664f14379121a1a000e23d6f26d4a2"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_powder_soot.png",
+   "bytes": 384183,
+   "sha256": "51e24c5ac5ae577ebefae2298a1bf5ffcfa30d57ad082b2bd497fec755e07d61"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_rust.png",
+   "bytes": 378800,
+   "sha256": "dccb20fc3eb8e2bed3783e3bfe70bf9789c8f9240e0c14260b890edca4edc255"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_rust_stain.png",
+   "bytes": 691524,
+   "sha256": "c41d8a64751cce49afcb7d7a9dc26e569fc73cbaa15a7492e43e27bd350cdfc8"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_scratches.png",
+   "bytes": 2496536,
+   "sha256": "713956b6a95a7fdc9f48bc5fddaf5459c23738427145fb85443f26f308ec17ab"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_silver_wire.png",
+   "bytes": 278673,
+   "sha256": "733526c00f0c3a0caee90b4484449593c85fd0b60fb8d6d888f7044f8014fc41"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_struck_steel.png",
+   "bytes": 82476,
+   "sha256": "ce4a5c605f14645f7572d0d27690b83a96ba41eed37217ce027068e81504ee6d"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_tarnish.png",
+   "bytes": 219881,
+   "sha256": "20b06f874b3e1b724c06a4c043981a922e262516737946c9e223b211bd6087b4"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_verdigris.png",
+   "bytes": 673864,
+   "sha256": "0b6db1456737aff180de653cd5174ebffe307581e37e9bcb71d53119aad9396a"
+  },
+  {
+   "path": "painter/layer_masks/FlintlockPistol_Main_wood_cracks.png",
+   "bytes": 201965,
+   "sha256": "ac0de2122c68aec8b7d7e6f5f3fe467effe41a7a689550d0775374a1313c6a0e"
+  },
+  {
+   "path": "painter/mesh_maps/main_ambient_occlusion.png",
+   "bytes": 3703873,
+   "sha256": "36ae9f0e4d9db24cd26a91125f13851a5486f419e3a920318e1225778e6f2955"
+  },
+  {
+   "path": "painter/mesh_maps/main_curvature.png",
+   "bytes": 5922591,
+   "sha256": "b44e5bb7a0220c099cf44bac8c684a64486369ccbf6069daedf7d301ca8f5769"
+  },
+  {
+   "path": "painter/mesh_maps/main_id.png",
+   "bytes": 371435,
+   "sha256": "707be49965c3f4095878460a6b58d1b847d8d0d455df8aa5bf19a305670979ad"
+  },
+  {
+   "path": "painter/mesh_maps/main_normal_base.png",
+   "bytes": 8955553,
+   "sha256": "7528511cfc64d3133d8d5d03d41c7f32457b19915dcef3ee2e170c39bff70720"
+  },
+  {
+   "path": "painter/mesh_maps/main_position.png",
+   "bytes": 1461106,
+   "sha256": "0f0ac84e3c6b05c0284847e66aa68fe60582c2d624eebaec0f267e024e7c2c4e"
+  },
+  {
+   "path": "painter/mesh_maps/main_world_space_normals.png",
+   "bytes": 3693144,
+   "sha256": "450b543addc5e0452543fc6f3c8cbd52ec8d1e240020749c3a2c2731a1709964"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2044697,
+   "sha256": "10f0be4859f3de1dfb9eba36b2ef81e2787daa329806251282372dbfd712d951"
+  },
+  {
+   "path": "renders/lock_and_flint.png",
+   "bytes": 2349242,
+   "sha256": "53af336467d9a2bb0741eb0fd7c6632b9b2d90d6d2aa39cfa1c77d0daae810a8"
+  },
+  {
+   "path": "renders/muzzle_and_ramrod.png",
+   "bytes": 2007388,
+   "sha256": "7fe026317573dc9601e91444d4cf440a073f47b9b0f237c3059daf1cac71be89"
+  },
+  {
+   "path": "renders/silver_wire_grip.png",
+   "bytes": 2217879,
+   "sha256": "ea2d57b7608d7947768c2dd3b74cb8bf4e0f7c2791a387c267037aaa7c0341e9"
+  },
+  {
+   "path": "textures/T_FlintlockPistol_Main_BaseColor.png",
+   "bytes": 13188251,
+   "sha256": "6c5469eac40d704d4895ce25175db396970b563481f07f68080fe1c85fd1527f"
+  },
+  {
+   "path": "textures/T_FlintlockPistol_Main_Height.png",
+   "bytes": 15111394,
+   "sha256": "680d446e68500d62111e9f10edac4b9568bc0489c267b61fc0c9096a3181f1bf"
+  },
+  {
+   "path": "textures/T_FlintlockPistol_Main_Normal.png",
+   "bytes": 14226000,
+   "sha256": "7dfa4406514f6a75af1efb2ddae6ba3dca543d08b641791c34efb9ad586a0372"
+  },
+  {
+   "path": "textures/T_FlintlockPistol_Main_ORM.png",
+   "bytes": 14311993,
+   "sha256": "6b58befefe3bb37eda19bf109819473354cbcb4982f2f6d0eddef52fe5c70312"
+  }
+ ]
+}

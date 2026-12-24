@@ -1,0 +1,5 @@
+{"sets":{"engine":"^(crank|case_|cyl_|head_[fr]|rocker|pushrod|cam|bolts_cam|gear|bolts_gear|oil_f|oil_l|filter|primary|bolts_derby|bolts_primary|stator|manifold|carb$|air|spark|coil|header|muffler|exh|horn|fuel_line|tank_petcock|engine_mounts|bolts_mount|chain|sprocket|bolts_sprocket)",
+"body":"^(tank|knee|seat|fender|bag|blanket|tool_roll|roll|strap|side_cover|screws_side|oil_tank|oil_cap|battery|headlight|gauge|tail|plate|ind_|mirror|master|switch|grip|bar_ends)",
+"chassis":".*"},
+"uv_scale":{"(knobs|tyre|oil_tank|battery|manifold|cyl_core|coil)":0.8,"(gauge_face|plate$)":2.4,"tank$":1.8,"(fender_[fr]$|seat$|bag|side_cover)":1.25,"(chain|throttle|clutch|brake_hose|frame_)":0.8,"(primary|cam_cover|rocker|air_cover|air_insert|muffler)":1.2,"fender_.*lip":0.7},
+"bevel_radius":0.0011,"edge_radius":0.0032,"ao_dist":0.16,"cav_dist":0.013,"margin":0.0006,"concave_max":1,"spp_ao":10,"spp_nrm":5,"spp_edge":4,"stack_any":"(knobs|spokes|nipples|chain|disc_bolts|bolts|air_bolts)","stack_n":6}

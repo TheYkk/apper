@@ -1,0 +1,352 @@
+{
+ "name": "crossbow",
+ "digest": "d6199ba4cd38581dc794fcab6cb3e39282790eb016b8ea213f782ba361ecbf03",
+ "total_bytes": 226517860,
+ "files": [
+  {
+   "path": "SM_Crossbow.glb",
+   "bytes": 12554396,
+   "sha256": "98215a573dd3b8beff5d74aabbc93d8db083079ecd8f3596f1b3abb13824bbb8"
+  },
+  {
+   "path": "SM_Crossbow_LOD0.fbx",
+   "bytes": 2873564,
+   "sha256": "80362be664a6cd96ee7f21908299495fe582302a13db7867ea36db966e3a2aea"
+  },
+  {
+   "path": "SM_Crossbow_LOD1.fbx",
+   "bytes": 1693100,
+   "sha256": "d5ea8dd49423d07eee62115a0b46574016e0748901d806fdc57a1182fa812bd5"
+  },
+  {
+   "path": "SM_Crossbow_LOD2.fbx",
+   "bytes": 1007036,
+   "sha256": "08be366125ae5ca0271a488b51598c2b3d3731e79685d8e7d6433a62ac5faf84"
+  },
+  {
+   "path": "painter/SM_Crossbow_low.fbx",
+   "bytes": 2873564,
+   "sha256": "80362be664a6cd96ee7f21908299495fe582302a13db7867ea36db966e3a2aea"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_cord_grooves.png",
+   "bytes": 1238139,
+   "sha256": "41b3c6e02f940f4ffb8c421880724be4f76b132933dc413764ca21d9eafeedba"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_crest_paint.png",
+   "bytes": 97328,
+   "sha256": "20f7c65630f094397b1edf88baeb76fb4497021bcf11599d1f46c33afd8fc78f"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_dried_mud.png",
+   "bytes": 1682853,
+   "sha256": "ba68a2a796e8cc819b3a63e6ee56d67733aa4eefe531f7623093280c544824c7"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_dust.png",
+   "bytes": 3231692,
+   "sha256": "b4adeb2a5faf81ac44bbad5e55d9f4a9813ef553d15282a45e0e898cbf867301"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_edge_polish.png",
+   "bytes": 487314,
+   "sha256": "7f691aae1d6483e05e452d80b7d8db7e595a69f067ca8ee969895fc3a3b00790"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_engraving.png",
+   "bytes": 95172,
+   "sha256": "3478feda4da8bd89c64a86d632189ee1e36c8443b6965e5c7b4807410b5cbc25"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_feather_bars.png",
+   "bytes": 406874,
+   "sha256": "23fff0c5dcdc63af4f1efbe83bd639dfe4f0ce762e01a3ca4f9e3011a2110418"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_feather_splits.png",
+   "bytes": 113405,
+   "sha256": "92d846d75569c7084415ec42d1691c1d2582abdcba8f0d9498073407709a9640"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_fire_scale.png",
+   "bytes": 753754,
+   "sha256": "a02798a382fb60f155e66d7ecfb3a444d8ee2eb28cea796a2c96acd46e7c6178"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_grime.png",
+   "bytes": 2864258,
+   "sha256": "a6efe8bec344c1b66dbef79e22fa877cb83c91f3cb7e820787c35804eb8a4b69"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_leather_creases.png",
+   "bytes": 92504,
+   "sha256": "65f3e48d13ce5b0b7f49d096c1b4c91aeb2f75b6670cd4c5995c287abc8e4ea0"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_patina.png",
+   "bytes": 79050,
+   "sha256": "4ec4356453ca6c4a602fafd30b664f45cc437a7b87a0cfbc6f293adedf068d01"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_pattern_weld.png",
+   "bytes": 95692,
+   "sha256": "7ab906feba72208147839a5c16d471255c5a50b24c4c3e30e7f45975531c1d6a"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_rust.png",
+   "bytes": 846963,
+   "sha256": "cced7857d5a8529c575057f0e6145ddb00383dc5887fbfbf1f8f09eb46321363"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_rust_stain.png",
+   "bytes": 463251,
+   "sha256": "f9261949e312e902ee9a2b7a2b6b67f08a84da4d40f55de40188747b65b372a5"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_scratches.png",
+   "bytes": 1349675,
+   "sha256": "64d895b025ed4acf50919c7bb802bcbe97d796670a18906e3e3f121e6fddb0fa"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_scuffs.png",
+   "bytes": 89922,
+   "sha256": "9b17c579e5569575346f22df8c071a04647d3513f4c53b5db5f82162191d00e7"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Bow_verdigris.png",
+   "bytes": 79050,
+   "sha256": "f3889f5dbb3fe0c8429cb7ded7ae0a371cf1dd5a982bb06251a14572578ac49f"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_bone_cracks.png",
+   "bytes": 118629,
+   "sha256": "2e0bb3c9ec68a7449ec6de3366a3e00e4f59d2b3b4f15dd94ee6ad4880025ddc"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_carving.png",
+   "bytes": 507280,
+   "sha256": "34d55c9605488327a37d244c5111be663e65cee88e00730fb0ae8ba8f0476bc9"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_cord_grooves.png",
+   "bytes": 462786,
+   "sha256": "2b370fd3316c315a9602e38e3554c4aaa6f83678f9a8c40828412ba7075591c7"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_dents.png",
+   "bytes": 104235,
+   "sha256": "fb98044360e9d3268a7a509c349ed13acc7ab3b50f375b8f971925942e0fab91"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_dried_mud.png",
+   "bytes": 1959813,
+   "sha256": "3b4056d2f52c769f29819878d49b7c30c911af42939d0f8007b7e5a8965b8449"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_dust.png",
+   "bytes": 2868283,
+   "sha256": "b15430f586fcefe4acc00e48120587edb5c8b3ef9c185a7fec092927d1503eec"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_edge_polish.png",
+   "bytes": 541666,
+   "sha256": "bd49036cf82fa2a0ccf0529cda1881a9f0e7d503159fbd73ee2efa784bfd6769"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_engraving.png",
+   "bytes": 398192,
+   "sha256": "7c19c61949cc27b49150fc60c9b593895c0eb590e8f19d279a7f8f441aaaf41a"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_fire_scale.png",
+   "bytes": 470369,
+   "sha256": "e2378cc8010617b4ff7d5b52d121d101ae5938138f56accf5dbc22f5c30977d7"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_grime.png",
+   "bytes": 2877540,
+   "sha256": "7e8846572f7734b6307aaacc7e0cc4e78a638d617a7cd8f4fa2c7e5719c39ceb"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_hand_grime.png",
+   "bytes": 1026307,
+   "sha256": "ec42631d3a9ff95a024a7aaa223d5900ccfd15c0349d0a40b711de56da08d310"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_hand_polish.png",
+   "bytes": 353641,
+   "sha256": "a117c4ea7de92782b1fa61a19b353af9f356f84020670cc3280ebda25d602807"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_leather_creases.png",
+   "bytes": 180382,
+   "sha256": "28d54457bec522d4228707e3697adaf53bd2f91126947945d0f233a1762ca69a"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_patina.png",
+   "bytes": 459829,
+   "sha256": "1647029f0272786d714c3a7ecc875ea52cfb6f0c565dee013166f3bfc24c5572"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_rust.png",
+   "bytes": 661662,
+   "sha256": "bc358c8c100993faffecd9276c085e807183ab4f4d19b36c9c6a986c30cad077"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_rust_stain.png",
+   "bytes": 189437,
+   "sha256": "9a365d91b46db4b3629e7664a24431acf7ae083020bbc20aa797e6ab1cf69c72"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_scratches.png",
+   "bytes": 1988096,
+   "sha256": "63cfe2059ffbab81ef30eca88097974fd0164e9a60b54a9ed55e3509574c1545"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_scrimshaw.png",
+   "bytes": 226605,
+   "sha256": "197ef7575c6b53ed35c595a09e18f2a231c6df88ebe35848ba2b69daa94927ee"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_scuffs.png",
+   "bytes": 207145,
+   "sha256": "b52771cc2c5f87e51ba1792ad47a10ef2beb84f1a3f59dadf3a26856015ff16d"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_stitches.png",
+   "bytes": 110904,
+   "sha256": "693f01a06862d58408f47ef78bc564ded67696b1d0bc6c47c9610d8858062c34"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_tooling.png",
+   "bytes": 312012,
+   "sha256": "a7bccf45fb141210d28bd98b34b83ab87ec00b33783713b9619c46da7243bc99"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_verdigris.png",
+   "bytes": 282068,
+   "sha256": "373c9b83303fd01471887d871e213d8747a6b4a77c5b8af52fb4fd59bcccdf99"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_wrap_seams.png",
+   "bytes": 102142,
+   "sha256": "2254df1a4cc0a2611c215b88329d58a87dc9370ba49ff27176b9787f04ee2dac"
+  },
+  {
+   "path": "painter/layer_masks/Crossbow_Tiller_yellowing.png",
+   "bytes": 309496,
+   "sha256": "7fc4b669c0d5d89e1f6e43107132b2f848f40e6090c726ae837335ddbd3e1d22"
+  },
+  {
+   "path": "painter/mesh_maps/bow_ambient_occlusion.png",
+   "bytes": 4208099,
+   "sha256": "fe9e3e177a13f20fa9b7ac4e9fb525445b22edb4bf60b88122774a7ff9428e8a"
+  },
+  {
+   "path": "painter/mesh_maps/bow_curvature.png",
+   "bytes": 7078678,
+   "sha256": "ff539d2205b404627ceda8cf96832df6e335f6600f72aba033909d1bd996b588"
+  },
+  {
+   "path": "painter/mesh_maps/bow_id.png",
+   "bytes": 296450,
+   "sha256": "0df5175ca3518b948bd28d1d4584d23143a1a4c12d7023078e9615e1cc10a4e2"
+  },
+  {
+   "path": "painter/mesh_maps/bow_normal_base.png",
+   "bytes": 10323999,
+   "sha256": "07bccde2c0e25ce470ff3e651d9d7867375f1a5dcfe79becbaa9db596ecf615c"
+  },
+  {
+   "path": "painter/mesh_maps/bow_position.png",
+   "bytes": 1136639,
+   "sha256": "2d7a5734b0e9474058eba717f63c9666a3c95d2f897625c9c3382b569a6d693c"
+  },
+  {
+   "path": "painter/mesh_maps/bow_world_space_normals.png",
+   "bytes": 3054847,
+   "sha256": "3b290a3dc01b94ebe65a0c6d8c4249566ad2aaa975a21e93528f1878cc06e50b"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_ambient_occlusion.png",
+   "bytes": 3695567,
+   "sha256": "f70253a18143527135851f24b5d05467aa626e083ca3badb8c50beed87c92742"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_curvature.png",
+   "bytes": 5272532,
+   "sha256": "b2b2c24eb1cb1fef1f27e39a2d94f5ed52e71c2bb30c75c7cf04f062800b44ac"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_id.png",
+   "bytes": 343175,
+   "sha256": "cf2d490d6251d5bd632474600e40326b3cc7bf3587a45915d25db0fb182ed0aa"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_normal_base.png",
+   "bytes": 8456625,
+   "sha256": "c0f5bd4002d1f14e3c574b26bf6c8eaf8b433850a3ed1949db988c9cd62dcf51"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_position.png",
+   "bytes": 1066912,
+   "sha256": "44cfe7d31f39918cab13f45f48f93de69cda43ce7f297c3bde98629f59ba403a"
+  },
+  {
+   "path": "painter/mesh_maps/tiller_world_space_normals.png",
+   "bytes": 2804390,
+   "sha256": "f841e100fede095c25ebc985d1605431c0da70f57618b293e61bb0d37e7d8686"
+  },
+  {
+   "path": "renders/hero_top.png",
+   "bytes": 2200120,
+   "sha256": "496730386fcc7b3e2f0f0ec8dda80f50a284c93edfa6665383bdbbe81154125f"
+  },
+  {
+   "path": "renders/lock_closeup.png",
+   "bytes": 2471802,
+   "sha256": "c2d5580cd74c73f10f42333904279471f0e5e7ed9ff6a9120e9f519d06e66d1a"
+  },
+  {
+   "path": "textures/T_Crossbow_Bow_BaseColor.png",
+   "bytes": 14657284,
+   "sha256": "83b9512ffc4b5764ea8c5cac4bfc3dd0f9daa7bd877715f0e1ae94a20b98e934"
+  },
+  {
+   "path": "textures/T_Crossbow_Bow_Height.png",
+   "bytes": 17811890,
+   "sha256": "5aab7b389e7c8da3635d1a86409e14f94907bc2e352253c3d55d8e7868e3add7"
+  },
+  {
+   "path": "textures/T_Crossbow_Bow_Normal.png",
+   "bytes": 18484287,
+   "sha256": "f332d5ef7ea8367ed3428b310578d8fd62d9692f3f60f162d90594c6edb8938a"
+  },
+  {
+   "path": "textures/T_Crossbow_Bow_ORM.png",
+   "bytes": 14180751,
+   "sha256": "df2b57ecf20fb24c7f58d160549ea3c25af6a6e3d11d4b1271398efc204a4886"
+  },
+  {
+   "path": "textures/T_Crossbow_Tiller_BaseColor.png",
+   "bytes": 13364952,
+   "sha256": "ba735a3e377cbaaebd4744ce0dbd64dfd87f8e5888f268436cd2c52f38f71043"
+  },
+  {
+   "path": "textures/T_Crossbow_Tiller_Height.png",
+   "bytes": 14690637,
+   "sha256": "599599e695f0c0c7392b01f5ae0a47fa5c9d33358dc08bc130773f0c0935edc0"
+  },
+  {
+   "path": "textures/T_Crossbow_Tiller_Normal.png",
+   "bytes": 15727644,
+   "sha256": "133192c558c18d4fe838d39456268a061458222fe89d884b53b08ef955380877"
+  },
+  {
+   "path": "textures/T_Crossbow_Tiller_ORM.png",
+   "bytes": 13403505,
+   "sha256": "a67e4ea397904560e654cbceff6b4cb649d4db59142f8d61862e401726b9988a"
+  }
+ ]
+}

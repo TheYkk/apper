@@ -1,0 +1,1 @@
+{"sets":{"lamp":"^(lamp|bezel|case_|tape|cable)","cone":".*"},"pack":"compact","split":true,"concave_max":0,"uv_scale":{"lamp_lens_":1.2,"sleeve_(low|top)":1.1,"tape":0.9,"cone_shell":1.0},"bevel_radius":0.0008,"edge_radius":0.0024,"ao_dist":0.12,"cav_dist":0.009,"margin":0.0014,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

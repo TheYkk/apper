@@ -1,0 +1,402 @@
+{
+ "name": "traffic_cone",
+ "digest": "0941520872d3fbd79bfd624d9fa189f53955472a4f5bd3c405e30e51f8ac73b9",
+ "total_bytes": 234927766,
+ "files": [
+  {
+   "path": "SM_TrafficCone.glb",
+   "bytes": 12926028,
+   "sha256": "ee015e225a6fca82edc85c72aeffe088de354f3e57d207178abe60ddf6c3e549"
+  },
+  {
+   "path": "SM_TrafficCone_LOD0.fbx",
+   "bytes": 2299388,
+   "sha256": "8955153a4d2d909e66a3dbf60aa0d51bdeef472e3ff380f7a5ee80e3d9efef6e"
+  },
+  {
+   "path": "SM_TrafficCone_LOD1.fbx",
+   "bytes": 1353100,
+   "sha256": "3213470ed7c0e8e9be2902f5034518ea5306b556c1e4b7147c2cf3d3f5fa2b56"
+  },
+  {
+   "path": "SM_TrafficCone_LOD2.fbx",
+   "bytes": 743404,
+   "sha256": "07e6b8ca88ef5d18af6b9b5063800845a0bb97eb5b7280f5a9bb7c7847d82dc7"
+  },
+  {
+   "path": "painter/SM_TrafficCone_low.fbx",
+   "bytes": 2299388,
+   "sha256": "8955153a4d2d909e66a3dbf60aa0d51bdeef472e3ff380f7a5ee80e3d9efef6e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_border_dirt.png",
+   "bytes": 371075,
+   "sha256": "0b228ddbd23e1042ecebcb5e5f6b876c360e760e8538e59495c3848b1979ab07"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_crease_lines.png",
+   "bytes": 201649,
+   "sha256": "b209619ea86b1f31d31c4edf3dfab149738e1698229f4d76e970cac118c91927"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_crumb_flecks.png",
+   "bytes": 371407,
+   "sha256": "241f01c42d593d5e5f49f5fd4acd34723f4f6ea54564f75c279e30a11d21e0ae"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_decals.png",
+   "bytes": 147781,
+   "sha256": "748e2227ee6b99496ca9356d8daa76781d8d7d205c3051f6b22eea2ecc3536dd"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_dried_mud.png",
+   "bytes": 1293375,
+   "sha256": "b09dea98c6fc06413e0254cf9198ffa092c0691958efc9ba8edf2514dace0daa"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_dust.png",
+   "bytes": 2243450,
+   "sha256": "4e85842d759f507915ef91f15396f3e6a264095d1177d37183d6f056ad043c3b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_edge_whitening.png",
+   "bytes": 1171519,
+   "sha256": "d062c6f73162fb00ed2d9693e185a670f4cfcb0cb5882ed34c063f74a02e5624"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_gouges.png",
+   "bytes": 496923,
+   "sha256": "38e6fa5c7967a03aa58390e94f5778254f54da8af49446b188b09e6fb56d4b8f"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_grime.png",
+   "bytes": 1675309,
+   "sha256": "b1e0b44dde08b5fb4e6be56027a95d86b553d614d71032438189208ebffbdc09"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_hand_grease.png",
+   "bytes": 255505,
+   "sha256": "39162878956e266293254a5a067395212297eb70aa7133f29f5ab2291af7f9c8"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_mineral_streaks.png",
+   "bytes": 837415,
+   "sha256": "250bbe14ddd9085d69d3a89a3d8ce5db931d1d8f3b4b5591344a513862ef69c0"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_mould_line.png",
+   "bytes": 102138,
+   "sha256": "a76425b94a8f67fbe709a4052f677ed06c60731b5cbe57ce239d61218f6a4b1b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_mud_spatter.png",
+   "bytes": 244188,
+   "sha256": "8349a4b2660768cdab7a9ea4f14f64676c9a1e3e831175709393b1361473ed29"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_prism_cells.png",
+   "bytes": 810358,
+   "sha256": "045fcdcbcf532d8659a2ad62622a1fac5411540551cdb37dbc2249de73b566d3"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_rubber_crumb.png",
+   "bytes": 135016,
+   "sha256": "3beba44c0bb0f36dc22d7c34f7c490b2ff171dec8141d33f63fb7d7409a74eb4"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_rubber_nicks.png",
+   "bytes": 425568,
+   "sha256": "3249bcced6aa199e16524e16dc85e89e5bd956c4ec37956fa8b075a166885b26"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_rubber_scuff.png",
+   "bytes": 1203304,
+   "sha256": "840032bdebdc92281a26d1279f3b2eb7d7c0792ce14e26a770a70c5a99e9fc12"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_scratches.png",
+   "bytes": 1445177,
+   "sha256": "9163916b5e5ad69a9e95c0c0304183d332447dd58612a0e89f99be63487486d6"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_sheeting_peel.png",
+   "bytes": 208009,
+   "sha256": "b5503536632faa15e4cad15bb915d8d17c8247abb7be98459d65d6d5c9a9825d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_sheeting_seam.png",
+   "bytes": 82769,
+   "sha256": "8b3709f75d31353d9b6a464b75a784d5df6bc04547a894d3ca3b7487dac7430e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_splash_mud.png",
+   "bytes": 1921161,
+   "sha256": "236d1a616cf4bc5096a26ba4910ea75786ef6807ee588053243b7abdad8f9e50"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_stress_whitening.png",
+   "bytes": 334864,
+   "sha256": "e882f341b07204b5d9d406fc326f671a243498ab8ecf8b02e9a3c3385fbd2ce7"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_sun_fade.png",
+   "bytes": 932975,
+   "sha256": "98c1f85ca2c872678cfb05a67581935faeb8baf5a53b070192e459e4fe6d3996"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_tar_spots.png",
+   "bytes": 126346,
+   "sha256": "de454008d74ba4bfec08f6300b2baf441fa4cf62d582a13a4c32f5da6be6cc6b"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_tread_print.png",
+   "bytes": 128322,
+   "sha256": "04c763e1a49aba2e6de44b54800660eef8fcbd186ac1b74651e465ed201f5e29"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_tyre_scuffs.png",
+   "bytes": 842808,
+   "sha256": "48c798a6a6d1779bf32a7b41a68879078fe0b3e00ad25ee74c4f0e65e6ed60eb"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Cone_water_streaks.png",
+   "bytes": 1975232,
+   "sha256": "ab495c505ea0895fbecb5c08af4eec1adbcdcf24e62761be848f5570bec127ba"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_decals.png",
+   "bytes": 98829,
+   "sha256": "6d3bd21bd8bf688563b3b9837c7eaf0a22c3e5c4e42fda7b0254871c35a28f7c"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_dust.png",
+   "bytes": 3143932,
+   "sha256": "b9a372698bf1fd4f3a5793fecda4ceb5aac513007bb7df5752151af422d9f8c8"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_edge_polish.png",
+   "bytes": 277214,
+   "sha256": "e3d196e9a8b7f5ee4cef38ae73441a9abebc3462a52a2fd4b310dea13127ae0e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_edge_whitening.png",
+   "bytes": 1979333,
+   "sha256": "f941b420027b05909325e57c40471dcb42cb4d9299ebdf22fe9cf779b5a34448"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_gouges.png",
+   "bytes": 418069,
+   "sha256": "61e55b43e6b19217fbdc93ab1c8378612c0f854beffe11abcef88e1ca1b27701"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_grime.png",
+   "bytes": 3200303,
+   "sha256": "7a200653c1ac0ae2c444180234e374fdcf1cf742efced2256a77dedd80e1b7d7"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_hand_grease.png",
+   "bytes": 121818,
+   "sha256": "0b818c2f52f4b8ec5d92a050a3a1686485b10d6ba930c504ceabce02f5b6934f"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_lens_dirt.png",
+   "bytes": 502545,
+   "sha256": "562a258c4e5b7add3edd26a13f83fc571c30a9538ce02123aaf5349d6d69aa4f"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_mud_spatter.png",
+   "bytes": 188514,
+   "sha256": "6c200eaa5fb7376d72632152e3d1ac092da497cdcd6a899d2153da87e494aba4"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_paint_loss.png",
+   "bytes": 485357,
+   "sha256": "a443b679a493fad2f87bce66523b92264b5efdd77659967d8276440dcfc68b80"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_rubber_scuff.png",
+   "bytes": 709043,
+   "sha256": "1cedc2511bbc5923ac05f6008f377d90ea174fbea249a0489ec0d2a3afb28060"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_rubber_scuffs.png",
+   "bytes": 869756,
+   "sha256": "0989a8492a1906be595e0a760cd451670bb798272522888282a961e36f3cd961"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_rust.png",
+   "bytes": 214091,
+   "sha256": "117d6764adf2af73f3e1db508827be4fa1f4904f33d45ee4977454913bea62d7"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_rust_bleed.png",
+   "bytes": 137166,
+   "sha256": "0ce62c16f86b526389d85fe357c599b48ac16c0fcb090e5675d14fa416cbada5"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_scratches.png",
+   "bytes": 1553860,
+   "sha256": "201593818a5d79ab2ac34d94bf8c7142c10f5dfff1e3944ac720aaea20fb638d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_stone_crack.png",
+   "bytes": 100132,
+   "sha256": "ff717525560fe49265f1529c0dc1ba62118a05801752a05463f341363ac82e74"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_sun_fade.png",
+   "bytes": 964751,
+   "sha256": "025eefb550f976c13a7de272e3b8a005e99dc7c4eb506cc8488ce034fdee2f2e"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_tape_creases.png",
+   "bytes": 477520,
+   "sha256": "9e5dc961e4a7499a6f1a1b370350340263e05151ce0c1aa48d3b9d30b709f52d"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_tape_dirt.png",
+   "bytes": 529473,
+   "sha256": "311b7e463559e70d76333831b17e761cab4b2e5ccbd93d26981850ee43726146"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_top_soot.png",
+   "bytes": 618135,
+   "sha256": "516ce7b41d5e9122d0e074d26c4c98f6c7a6206d7239eef3afd2442488d04231"
+  },
+  {
+   "path": "painter/layer_masks/TrafficCone_Lamp_water_streaks.png",
+   "bytes": 1413465,
+   "sha256": "1234de33be4d845194fdb26549251463cb528afd16c6701cc0282ae8017e5279"
+  },
+  {
+   "path": "painter/mesh_maps/cone_ambient_occlusion.png",
+   "bytes": 3701299,
+   "sha256": "2e1cf6cd0253900f3ed0c5649778bb5336cd1b16276da994914411d871c178de"
+  },
+  {
+   "path": "painter/mesh_maps/cone_curvature.png",
+   "bytes": 4120108,
+   "sha256": "78171cc87f355585017316a76abb4329cf3bca82e609a327e2884a2607f16c7e"
+  },
+  {
+   "path": "painter/mesh_maps/cone_id.png",
+   "bytes": 300324,
+   "sha256": "e29f10f65e0f6765f92112d6f785256df57da739a20725e03ba0eaaecf55cfa8"
+  },
+  {
+   "path": "painter/mesh_maps/cone_normal_base.png",
+   "bytes": 7611584,
+   "sha256": "ee933dcc50c220dcc699517f829c84aa0c10876d9cefa0a3d747e89ad993f44e"
+  },
+  {
+   "path": "painter/mesh_maps/cone_position.png",
+   "bytes": 2466077,
+   "sha256": "b2fa60480ccb31e7d5b4f1e224d5610471afc0604a95d53b94148161667d31ba"
+  },
+  {
+   "path": "painter/mesh_maps/cone_world_space_normals.png",
+   "bytes": 3716852,
+   "sha256": "7a59749e1422d082c084b18397395ef5838b8c937f8a17062af5ae3b9a724fcf"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_ambient_occlusion.png",
+   "bytes": 3407415,
+   "sha256": "aa106d1110581ed7e1b7c8addbd82435df6612d1576da44b2017cd69366a0324"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_curvature.png",
+   "bytes": 5732721,
+   "sha256": "3097b1f6925bbd433b3c86309ec7e55d0088d9974f653e192ea3f99737d72887"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_id.png",
+   "bytes": 330517,
+   "sha256": "2dab9c8cd802ca53e8bbf88c82de7f69ad7421baef20db5daa4f3c3647c3a53d"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_normal_base.png",
+   "bytes": 10072461,
+   "sha256": "840e57e9c948b4e4ad0c1b8eb39131f91c76098b1a33e5051b0286e72d58819c"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_position.png",
+   "bytes": 1642336,
+   "sha256": "1a75522243c623a790ebc7cf3700f766df7ba33b77828bf978375ebbdc1c22fe"
+  },
+  {
+   "path": "painter/mesh_maps/lamp_world_space_normals.png",
+   "bytes": 3354960,
+   "sha256": "8db0599360d27e97d03a67bdc27816da9ba46bddb789491c2bbe0c11643a6ce6"
+  },
+  {
+   "path": "renders/close_1.png",
+   "bytes": 1200583,
+   "sha256": "7e571853f3229c0ea6677cc708a5bff7f740518c5cd434d731f4e76f56d599e7"
+  },
+  {
+   "path": "renders/close_2.png",
+   "bytes": 1370467,
+   "sha256": "0aeb846fe8a1ff97beeda8431daa47b12eeafac7d0aa42efa2c406448defb1b0"
+  },
+  {
+   "path": "renders/close_3.png",
+   "bytes": 1191831,
+   "sha256": "fce42d1c0de5dd98acec0984276ee96b12586251d420a3721b982a7b355b324b"
+  },
+  {
+   "path": "renders/close_4.png",
+   "bytes": 1188321,
+   "sha256": "0a85bf99a2a4ba97b353f71c29764351cde687fdab9ef366550372af0b7d4558"
+  },
+  {
+   "path": "renders/hero.png",
+   "bytes": 2814384,
+   "sha256": "0ef65827cccee19c0f009fd9c81169b0359e276ea525611431fa661e036055d9"
+  },
+  {
+   "path": "textures/T_TrafficCone_Cone_BaseColor.png",
+   "bytes": 13174129,
+   "sha256": "8b0298a48599509137d984c18027b7ee54b0e4ee97c724bb0887a3204950f8c3"
+  },
+  {
+   "path": "textures/T_TrafficCone_Cone_Height.png",
+   "bytes": 16715481,
+   "sha256": "911e194a7880ba3b2297c7a7481cd100a070abcb157babdd5ba56894e2a8c5b7"
+  },
+  {
+   "path": "textures/T_TrafficCone_Cone_Normal.png",
+   "bytes": 17771735,
+   "sha256": "adc2b82c50b8b777be3f42994df78c82621199a40f46fc4fb552f8b97d13bf8d"
+  },
+  {
+   "path": "textures/T_TrafficCone_Cone_ORM.png",
+   "bytes": 11982175,
+   "sha256": "b852cd19ab2ae0840f4bf327169ca86dfc3596d9958396870b0fc61bba8bf2ca"
+  },
+  {
+   "path": "textures/T_TrafficCone_Lamp_BaseColor.png",
+   "bytes": 14723815,
+   "sha256": "c31a1aa4de34d0c287eeb7e22a0b94cd6d1417e98621296ea4c5c8d09aef7573"
+  },
+  {
+   "path": "textures/T_TrafficCone_Lamp_Emissive.png",
+   "bytes": 2289855,
+   "sha256": "018a46e39d527b44b1d5c29f6cd0319967102f04b554d84f7dd9efad8328c79d"
+  },
+  {
+   "path": "textures/T_TrafficCone_Lamp_Height.png",
+   "bytes": 17214973,
+   "sha256": "7ec871f48fa74381f054af839e2e483d9b1ab3e7ecea1846bdc09cbe0e8ad2ee"
+  },
+  {
+   "path": "textures/T_TrafficCone_Lamp_Normal.png",
+   "bytes": 17737419,
+   "sha256": "ff39ed947518fe782068b266fd1488a864d26506e384e1d58259ed6c3efc05f9"
+  },
+  {
+   "path": "textures/T_TrafficCone_Lamp_ORM.png",
+   "bytes": 11487687,
+   "sha256": "eb0ae2ef5b9025a3b30a51f76252e7beaf28fe65354eb332c07675baab148c5e"
+  }
+ ]
+}

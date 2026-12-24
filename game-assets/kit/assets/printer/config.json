@@ -1,0 +1,4 @@
+{"sets":{"parts":"^(panel_|lcd|soft|num|mode|fn_|nav|key|aux|led|adf_sheet|adf_paperclip|out_sheet|jam|note|stapler|tray._(paper|label|guides|window)|front_logo|usb|power|door_latch|port|inlet|cord|plug|net|back_|exit|adf_roll|feet|paper_stop)","shell":".*"},
+"uv_scale":{"panel_(face)":1.5,"panel_wedge":0.4,"(lcd$|soft|num|mode|fn_|nav|key|aux|led|front_logo)":2.0,"back_panel":0.5,"back_(rating|warn)":1.5,"back_fan_dark":0.2,"(cord|netcable|exit_brush)":0.6,"tray._paper":0.6,"(adf_sheet_4|out_sheet_4)":1.3,"adf_sheet_[0-3]":0.5,"out_sheet_[0-3]":0.8,"note":1.4,"jam":1.1,"stapler":1.2,
+"tray._box":0.35,"(scan_post_b|bay_back)":0.4,"base_frame":0.8,"(bay_slot|adf_slot|adf_low|side_grip_dark)":0.15,"tray._front":1.2,"adf_(body|cover)":1.1},
+"pack":"compact","bevel_radius":0.0008,"edge_radius":0.0022,"ao_dist":0.09,"cav_dist":0.008,"margin":0.0008,"split":true,"concave_max":14000,"spp_ao":10,"spp_nrm":5,"spp_edge":4}

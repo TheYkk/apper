@@ -1,0 +1,36 @@
+{
+"sets": {
+"glass": "^glass_door",
+"shell": "^(case|base_|feet|side_|top_|back_|cord|plug|mitt|book|salt|pepper_)",
+"front": ".*"
+},
+"uv_scale": {
+"case_wrap": 0.95,
+"back_(rating|warning)": 1.6,
+"(back_plate_cover|base_pan)": 0.6,
+"back_dark": 0.2,
+"mitt_book": 1.3,
+"(salt|pepper_)": 1.4,
+"cav_shell": 0.5,
+"cav_front": 0.6,
+"door_core": 0.35,
+"mesh_plate": 0.4,
+"panel_box": 0.25,
+"panel_plate": 1.6,
+"(display|fkey|nkey|knob|open|indic|door_brand)": 2.0,
+"door_face": 1.1,
+"(pizza|pepperoni|plate|mug|olive|coffee)": 1.5,
+"turntable": 0.7
+},
+"bevel_radius": 0.0007,
+"edge_radius": 0.002,
+"ao_dist": 0.08,
+"cav_dist": 0.007,
+"margin": 0.0008,
+"split": true,
+"concave_max": 14000,
+"spp_ao": 10,
+"spp_nrm": 5,
+"spp_edge": 4,
+"pack": "compact"
+}
